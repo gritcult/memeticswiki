@@ -1,0 +1,52 @@
+{
+  "title": "Joshua Treviño",
+  "type": "person",
+  "short": "American political commentator who proposed six degrees of acceptance for ideas passing through the Overton window.",
+  "aliases": [
+    "Joshua Trevino"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Nationality": "American",
+    "Occupation": "Political commentator; policy executive",
+    "Known for": "A six-stage scale of acceptance for the [[Overton window]]"
+  },
+  "lead": [
+    "**Joshua Treviño** is an American political commentator and former United States Army officer who was a speechwriter in the George W. Bush administration and later worked for think tanks, including the Texas Public Policy Foundation.[1] He is cited in discussions of the [[Overton window]] for a 2006 blog post on how ideas become acceptable.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Treviño graduated from Furman University and was a 2006 Lincoln Fellow of the Claremont Institute. He was also vice president for public policy at the Pacific Research Institute, and he is now chief transformation officer at the Texas Public Policy Foundation.[1]"
+      ]
+    },
+    {
+      "title": "Six degrees of acceptance",
+      "paras": [
+        "In 2006 Treviño suggested that ideas pass through six degrees of acceptance on their way into the window: unthinkable, radical, acceptable, sensible, popular and policy.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Overton window"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Joshua Treviño",
+      "url": "https://en.wikipedia.org/wiki/Joshua_Trevi%C3%B1o"
+    },
+    {
+      "kind": "web",
+      "author": "thereisnospoon",
+      "title": "The Overton Window (quoting Joshua Treviño's post on Swords Crossed)",
+      "site": "Daily Kos",
+      "url": "https://www.dailykos.com/stories/2006/5/9/208784/-",
+      "date": "2006-05-09"
+    }
+  ]
+}

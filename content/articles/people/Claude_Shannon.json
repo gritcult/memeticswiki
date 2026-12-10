@@ -1,0 +1,208 @@
+{
+  "title": "Claude Shannon",
+  "type": "person",
+  "short": "American mathematician and engineer (1916 to 2001) who founded information theory and defined information as a measurable quantity, entropy.",
+  "aliases": [
+    "Claude E. Shannon",
+    "Claude Elwood Shannon",
+    "Shannon"
+  ],
+  "categories": [
+    "People",
+    "Cybernetics",
+    "Computing"
+  ],
+  "infobox": {
+    "Born": "30 April 1916, Petoskey, Michigan",
+    "Died": "24 February 2001, Medford, Massachusetts",
+    "Nationality": "American",
+    "Fields": "Mathematics, electrical engineering, cryptography",
+    "Institutions": "Bell Labs; Massachusetts Institute of Technology",
+    "Known for": "Information theory; information entropy; the bit",
+    "Notable works": "\"A Symbolic Analysis of Relay and Switching Circuits\" (1937); \"A Mathematical Theory of Communication\" (1948)"
+  },
+  "lead": [
+    "**Claude Elwood Shannon** (1916 to 2001) was an American mathematician and electrical engineer who founded information theory with his 1948 paper \"A Mathematical Theory of Communication\".[1][2][3] He defined the information produced by a source as a precise quantity, its entropy, the average uncertainty that a message removes, and gave the unit the name bit.[3][4]",
+    "His theory supplied the idea of information that [[Cybernetics|cybernetics]] adopted, and he took part in the Macy conferences where cybernetics took shape; memetics later borrowed the same vocabulary when it redefined the [[Meme|meme]] as a unit of information.[6][12][15][5] He also insisted that the theory dealt with the statistics of signals, not with meaning, and that carrying it into psychology, biology or economics required experiment, not a change of vocabulary.[4][7]"
+  ],
+  "sections": [
+    {
+      "title": "Life",
+      "paras": [
+        "Shannon was born in Petoskey, Michigan, and grew up in nearby Gaylord.[1][2] He took bachelor's degrees in electrical engineering and mathematics at the University of Michigan in 1936.[2] His MIT master's thesis of 1937, \"A Symbolic Analysis of Relay and Switching Circuits\", showed that circuits of relays and switches could carry out the operations of Boolean algebra, the basis of digital circuit design.[2] His doctoral thesis, \"An Algebra for Theoretical Genetics\" (MIT, 1940), applied algebra to Mendelian population genetics; it went unpublished.[8][2]",
+        "During the Second World War he worked at Bell Labs on fire control and cryptography; a declassified version of his wartime cryptography was published in 1949 as \"Communication Theory of Secrecy Systems\".[2][9] He co-organised the 1956 Dartmouth workshop on artificial intelligence and taught at MIT from 1956 to 1978. He died in 2001.[2][1]"
+      ]
+    },
+    {
+      "title": "Information theory",
+      "paras": [
+        "\"A Mathematical Theory of Communication\" appeared in two parts in the Bell System Technical Journal in July and October 1948.[3][10] Shannon framed communication as the problem of reproducing at one point a message selected at another. Messages often have meaning, he wrote, but those semantic aspects are irrelevant to the engineering problem; what matters is that each message is one chosen from a set of possible messages.[4] From this he derived entropy as the measure of the information a source produces, and showed how far a message could be compressed and how fast it could be sent reliably over a noisy channel. He called the binary unit of information a bit, a word suggested by John Tukey.[4][2]",
+        "The 1949 book The Mathematical Theory of Communication reprinted the paper with an introduction by Warren Weaver, who stressed that information in this sense concerns what one could say, not what one does say: it measures freedom of choice in selecting a message.[2] In \"Prediction and Entropy of Printed English\" (1951) Shannon set upper and lower bounds on the entropy of written English, giving a statistical footing to the study of language.[11][2]"
+      ]
+    },
+    {
+      "title": "Cybernetics",
+      "paras": [
+        "Shannon was among the participants at the Macy conferences, held in New York from 1946 to 1953, which brought mathematicians, engineers and social scientists together to discuss feedback and circular causal systems and soon took the name Cybernetics.[6] Cybernetics took from him the idea that information is what reduces uncertainty among possible messages.[6][12] [[Norbert Wiener]], who named the field, had developed similar ideas about information independently.[13]"
+      ]
+    },
+    {
+      "title": "Relevance to memetics",
+      "paras": [
+        "Memetics describes culture as information copied from brain to brain: [[Richard Dawkins]] redefined the meme in 1982 as a unit of information residing in a brain, and [[Susan Blackmore]] called memes information because the same tune can be stored in neurons, on tape or on paper.[15][5] Shannon's own measure, however, is indifferent to content: it rates a message by how improbable it is among the alternatives, not by what it means.[4][2] The concept of [[Memetic entropy|memetic entropy]], introduced in 2018 as information entropy theory applied to memetics, borrows his word for a measure of how easily a meme passes between minds.[14]",
+        "In 1956 Shannon published a one-page editorial, \"The Bandwagon\", in the IRE Transactions on Information Theory. He observed that his ideas were being applied in biology, psychology, linguistics, physics and economics and that the subject had been oversold. Information theory proper, he wrote, was a branch of mathematics, and translating its concepts to another field was a slow matter of hypothesis and experimental verification, not of borrowing words.[7][2]"
+      ]
+    },
+    {
+      "title": "Selected works",
+      "paras": [
+        {
+          "list": [
+            "\"A Symbolic Analysis of Relay and Switching Circuits\" (MIT master's thesis, 1937; paper 1938).[2]",
+            "An Algebra for Theoretical Genetics (MIT PhD thesis, 1940).[8]",
+            "\"A Mathematical Theory of Communication\", Bell System Technical Journal 27 (1948): 379 to 423 and 623 to 656.[3][10]",
+            "\"Communication Theory of Secrecy Systems\", Bell System Technical Journal 28 (1949): 656 to 715.[9]",
+            "\"Prediction and Entropy of Printed English\", Bell System Technical Journal 30 (1951): 50 to 64.[11]",
+            "\"The Bandwagon\", IRE Transactions on Information Theory 2 (1956): 3.[7]"
+          ]
+        }
+      ]
+    }
+  ],
+  "see_also": [
+    "Cybernetics",
+    "Norbert Wiener",
+    "Memetic entropy",
+    "Hutter Prize",
+    "John von Neumann"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Claude Shannon (Q92760)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q92760"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Claude Shannon",
+      "url": "https://en.wikipedia.org/wiki/Claude_Shannon"
+    },
+    {
+      "kind": "paper",
+      "author": "Shannon, Claude E.",
+      "year": 1948,
+      "title": "A Mathematical Theory of Communication",
+      "journal": "Bell System Technical Journal",
+      "volume": "27",
+      "pages": "379-423",
+      "doi": "10.1002/j.1538-7305.1948.tb01338.x"
+    },
+    {
+      "kind": "web",
+      "author": "Shannon, C. E.",
+      "title": "A Mathematical Theory of Communication (reprint with corrections)",
+      "site": "Harvard University, Department of Mathematics",
+      "url": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf"
+    },
+    {
+      "kind": "paper",
+      "author": "Blackmore, Susan",
+      "year": 2000,
+      "title": "The Power of Memes",
+      "journal": "Scientific American",
+      "volume": "283",
+      "issue": "4",
+      "pages": "64-73",
+      "doi": "10.1038/scientificamerican1000-64",
+      "url": "https://www.susanblackmore.uk/articles/the-power-of-memes/"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Macy conferences",
+      "url": "https://en.wikipedia.org/wiki/Macy_conferences"
+    },
+    {
+      "kind": "paper",
+      "author": "Shannon, C. E.",
+      "year": 1956,
+      "title": "The Bandwagon",
+      "journal": "IRE Transactions on Information Theory",
+      "volume": "2",
+      "issue": "1",
+      "pages": "3",
+      "doi": "10.1109/TIT.1956.1056774",
+      "url": "https://fermatslibrary.com/s/the-bandwagon"
+    },
+    {
+      "kind": "thesis",
+      "author": "Shannon, Claude Elwood",
+      "year": 1940,
+      "title": "An Algebra for Theoretical Genetics",
+      "publisher": "Massachusetts Institute of Technology, Department of Mathematics",
+      "degree": "PhD thesis",
+      "url": "https://dspace.mit.edu/handle/1721.1/11174"
+    },
+    {
+      "kind": "paper",
+      "author": "Shannon, C. E.",
+      "year": 1949,
+      "title": "Communication Theory of Secrecy Systems",
+      "journal": "Bell System Technical Journal",
+      "volume": "28",
+      "issue": "4",
+      "pages": "656-715",
+      "doi": "10.1002/j.1538-7305.1949.tb00928.x"
+    },
+    {
+      "kind": "paper",
+      "author": "Shannon, C. E.",
+      "year": 1948,
+      "title": "A Mathematical Theory of Communication (part 2)",
+      "journal": "Bell System Technical Journal",
+      "volume": "27",
+      "issue": "4",
+      "pages": "623-656",
+      "doi": "10.1002/j.1538-7305.1948.tb00917.x"
+    },
+    {
+      "kind": "paper",
+      "author": "Shannon, C. E.",
+      "year": 1951,
+      "title": "Prediction and Entropy of Printed English",
+      "journal": "Bell System Technical Journal",
+      "volume": "30",
+      "issue": "1",
+      "pages": "50-64",
+      "doi": "10.1002/j.1538-7305.1951.tb01366.x"
+    },
+    {
+      "kind": "book",
+      "author": "Wiener, Norbert",
+      "year": 1948,
+      "title": "Cybernetics: Or Control and Communication in the Animal and the Machine",
+      "publisher": "Technology Press and John Wiley; Hermann",
+      "place": "Cambridge, Massachusetts, New York and Paris"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Norbert Wiener",
+      "url": "https://en.wikipedia.org/wiki/Norbert_Wiener"
+    },
+    {
+      "kind": "post",
+      "id": "1026832324661571585",
+      "q": "information entropy theory applied to memetics"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1999,
+      "title": "The Extended Phenotype: The Long Reach of the Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "pages": "109",
+      "edition": "revised edition (first published 1982)"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "title": "Stephen Metcalf (philosopher)",
+  "type": "person",
+  "short": "Philosopher and early member of the Cybernetic Culture Research Unit at Warwick, editor and translator of the Nietzsche collection Hammer of the Gods (1996).",
+  "aliases": [
+    "Steve Metcalf"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Cybernetics"
+  ],
+  "infobox": {
+    "Fields": "Philosophy",
+    "Known for": "Member of the Cybernetic Culture Research Unit",
+    "Notable works": "Hammer of the Gods: Apocalyptic Texts for the Criminally Insane (1996, ed. and trans.); \"Autogeddon\" (1998)"
+  },
+  "lead": [
+    "**Stephen Metcalf** is a philosopher who was a central figure in the founding of the [[Cybernetic Culture Research Unit]] (CCRU) in the Philosophy department of the University of Warwick in the 1990s.[1][2] With [[Kodwo Eshun]] and [[Iain Hamilton Grant]] he is counted among the group's major contributors after [[Sadie Plant]] and [[Nick Land]].[1]"
+  ],
+  "sections": [
+    {
+      "title": "Work",
+      "paras": [
+        "In 1996 Metcalf translated and edited a collection of texts by Friedrich Nietzsche, Hammer of the Gods: Apocalyptic Texts for the Criminally Insane, published by Creation Books and reissued by Solar Books in 2007.[1][3] The book both reflected and shaped the way Nietzsche was read by the people who formed the CCRU.[1]",
+        "His essay \"Autogeddon\" appeared in the book Virtual Futures, published by Routledge in 1998.[1] Another essay by him was included in the media theorist Matthew Fuller's anthology Unnatural: Techno-Theory for a Contaminated Culture, alongside Plant and Land's \"Cyberpositive\".[2] Writing on the unit in 1999, [[Simon Reynolds]] named him among its members.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cybernetic Culture Research Unit",
+    "Hyperstition"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Cybernetic Culture Research Unit",
+      "url": "https://en.wikipedia.org/wiki/Cybernetic_Culture_Research_Unit"
+    },
+    {
+      "kind": "web",
+      "author": "Reynolds, Simon",
+      "title": "Renegade Academia: The Cybernetic Culture Research Unit",
+      "site": "Energy Flash (director's cut of an unpublished 1999 feature for Lingua Franca)",
+      "url": "https://energyflashbysimonreynolds.blogspot.com/2009/11/renegade-academia-cybernetic-culture.html",
+      "date": "2009-11-03"
+    },
+    {
+      "kind": "web",
+      "title": "Hammer of the Gods: Apocalyptic Texts for the Criminally Insane",
+      "site": "Open Library",
+      "url": "https://openlibrary.org/works/OL98084W"
+    }
+  ]
+}

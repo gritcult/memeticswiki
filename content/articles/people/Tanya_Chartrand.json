@@ -1,0 +1,52 @@
+{
+  "title": "Tanya Chartrand",
+  "type": "person",
+  "short": "Social psychologist at Duke University who, with John Bargh, named the chameleon effect, the unconscious mimicry of a partner's behaviour.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Fields": "Social psychology",
+    "Known for": "The chameleon effect (1999, with John Bargh)"
+  },
+  "lead": [
+    "**Tanya Chartrand** is a social psychologist at Duke University, where she is the Roy J. Bostock Marketing Professor and Professor of Psychology and Neuroscience.[1] With her doctoral advisor [[John Bargh]] she named the \"chameleon effect\" in a 1999 paper, which is cited in discussions of [[Memetic chimerism]].[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "The chameleon effect",
+      "paras": [
+        "Chartrand and Bargh named the unconscious mimicry of a partner's posture, mannerisms and expressions the chameleon effect, and found that being mimicked made people like their partner more.[2] The paper appeared in the Journal of Personality and Social Psychology.[1][2]"
+      ]
+    },
+    {
+      "title": "Other research",
+      "paras": [
+        "Her research concerns non-conscious processes that shape emotion, cognition and behaviour, including consumer behaviour.[1] She also co-authored \"The unbearable automaticity of being\" in American Psychologist in 1999.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetic chimerism"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Tanya Chartrand",
+      "url": "https://en.wikipedia.org/wiki/Tanya_Chartrand"
+    },
+    {
+      "kind": "paper",
+      "author": "Chartrand, Tanya L.; Bargh, John A.",
+      "year": 1999,
+      "title": "The chameleon effect: The perception-behavior link and social interaction",
+      "journal": "Journal of Personality and Social Psychology",
+      "volume": "76",
+      "issue": "6",
+      "pages": "893-910",
+      "doi": "10.1037/0022-3514.76.6.893"
+    }
+  ]
+}

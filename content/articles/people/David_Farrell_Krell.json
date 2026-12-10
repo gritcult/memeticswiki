@@ -1,0 +1,56 @@
+{
+  "title": "David Farrell Krell",
+  "type": "person",
+  "short": "Philosopher and Heidegger scholar who supervised Nick Land's doctorate at the University of Essex.",
+  "aliases": [
+    "Krell"
+  ],
+  "categories": [
+    "People",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "1944",
+    "Fields": "Continental philosophy; phenomenology; Heidegger and Nietzsche studies"
+  },
+  "lead": [
+    "**David Farrell Krell** (born 1944) is a philosopher, professor emeritus at DePaul University, who specialises in Continental philosophy and phenomenology and is known for his work on Heidegger and Nietzsche.[1][2] He is named in the history of memetics as the supervisor of [[Nick Land]]'s doctorate at the University of Essex.[3][4]"
+  ],
+  "sections": [
+    {
+      "title": "Link to Nick Land",
+      "paras": [
+        "Land took a doctorate at the University of Essex in 1987, supervised by Krell, with a thesis on Martin Heidegger's essay on the poetry of [[Georg Trakl]].[3][4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Nick Land"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "David Farrell Krell (Q5233571)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5233571"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "David Farrell Krell",
+      "url": "https://en.wikipedia.org/wiki/David_Farrell_Krell"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Nick Land",
+      "url": "https://en.wikipedia.org/wiki/Nick_Land"
+    },
+    {
+      "kind": "web",
+      "author": "Lê, Vincent",
+      "title": "What is Nick Land's philosophy of accelerationism really?",
+      "site": "Aeon",
+      "url": "https://aeon.co/essays/what-is-nick-lands-philosophy-of-accelerationism-really",
+      "date": "2026-06-11"
+    }
+  ]
+}

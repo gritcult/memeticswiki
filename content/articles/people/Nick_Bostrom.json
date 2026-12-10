@@ -1,0 +1,61 @@
+{
+  "title": "Nick Bostrom",
+  "type": "person",
+  "short": "Swedish philosopher (born 1973) at the University of Oxford who defined information hazards in 2011.",
+  "aliases": [
+    "Bostrom"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Memetics"
+  ],
+  "infobox": {
+    "Born": "10 March 1973",
+    "Nationality": "Swedish",
+    "Fields": "Philosophy, global catastrophic risk",
+    "Known for": "[[Information hazard]] typology",
+    "Notable works": "\"Information Hazards: A Typology of Potential Harms from Knowledge\" (2011)"
+  },
+  "lead": [
+    "**Nick Bostrom** (born 1973) is a Swedish philosopher, born in Helsingborg, who has worked at the University of Oxford on global catastrophic risk and related questions.[1] Memetics cites him for the concept of the [[Information hazard]], which he set out in a 2011 paper.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Information hazards",
+      "paras": [
+        "Bostrom's 'Information Hazards: A Typology of Potential Harms from Knowledge' appeared in the Review of Contemporary Philosophy in 2011 and classified the ways in which true information can cause harm.[2] The writer Tim Tyler treated [[Memetic hazard|memetic hazards]], the harm done by especially damaging memes or clusters of memes, as a kind of information hazard in the sense Bostrom defined.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Information hazard",
+    "Memetic hazard"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Nick Bostrom (Q460475)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q460475"
+    },
+    {
+      "kind": "paper",
+      "author": "Bostrom, Nick",
+      "year": 2011,
+      "title": "Information Hazards: A Typology of Potential Harms from Knowledge",
+      "journal": "Review of Contemporary Philosophy",
+      "volume": "10",
+      "pages": "44-79",
+      "url": "https://nickbostrom.com/information-hazards.pdf"
+    },
+    {
+      "kind": "web",
+      "author": "Tyler, Tim",
+      "title": "Memetic hazard",
+      "site": "On Memetics",
+      "url": "https://on-memetics.blogspot.com/2013/10/memetic-hazard.html",
+      "date": "2013-10-27"
+    }
+  ]
+}

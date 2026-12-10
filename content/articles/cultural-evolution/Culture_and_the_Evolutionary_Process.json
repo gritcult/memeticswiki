@@ -1,0 +1,185 @@
+{
+  "title": "Culture and the Evolutionary Process",
+  "type": "work",
+  "short": "Robert Boyd and Peter Richerson's 1985 book that founded dual inheritance theory with population models of cultural transmission.",
+  "aliases": [
+    "Culture and the Evolutionary Process (book)"
+  ],
+  "categories": [
+    "Books",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Author": "[[Robert Boyd]] and [[Peter Richerson]]",
+    "Published": "1985",
+    "Publisher": "University of Chicago Press",
+    "Pages": "331",
+    "ISBN": "0-226-06931-1"
+  },
+  "lead": [
+    "**Culture and the Evolutionary Process** is a 1985 book by the anthropologist [[Robert Boyd]] and the ecologist [[Peter Richerson]], published by the University of Chicago Press.[1][2] It uses the mathematics of population genetics to model how culture, defined as information acquired from other people by social learning, changes over time, and it is the standard statement of [[Dual inheritance theory|dual inheritance theory]].[1][3]",
+    "With [[Cultural Transmission and Evolution]] (1981) by [[Luigi Luca Cavalli-Sforza]] and [[Marcus Feldman]], it is one of the two works from which the modern field of [[Cultural evolution|cultural evolution]] descends.[3] Its authors later used it as the basis for their critique of [[Memetics|memetics]], arguing that culture evolves in Darwinian fashion without needing discrete [[Meme|memes]].[4]"
+  ],
+  "sections": [
+    {
+      "title": "Background",
+      "paras": [
+        "Boyd and Richerson had been publishing models of cultural and genetic inheritance since the mid-1970s, under the name dual inheritance.[5][6] The book appeared while [[Sociobiology|sociobiology]] was still the dominant evolutionary approach to human behaviour. Against the view that culture is a thin layer over genetically determined behaviour, they argued that culture is a separate inheritance system with its own evolutionary dynamics, though one that interacts with genes.[1][7]"
+      ]
+    },
+    {
+      "title": "Contents",
+      "paras": [
+        "The book builds a series of models in which individuals acquire cultural variants from parents and other members of their group. Its main contribution is a classification of the processes that change the frequency of those variants, by analogy with the forces of population genetics: random variation and cultural drift, guided variation, several kinds of biased transmission, and natural selection acting on cultural variants.[1][8]",
+        "Biased transmission is divided into three kinds. In direct bias, people adopt a variant because of its own properties. In frequency-dependent bias, the chance of adopting a variant depends on how common it is; a preference for the majority variant is [[Conformist transmission|conformist transmission]]. In indirect bias, people choose whom to copy by some visible trait, such as success, and adopt that person's other traits along with it, an idea later developed as [[Prestige bias|prestige bias]].[1][8]",
+        "The book argues that social learning is favoured by natural selection when environments change at intermediate rates, and that biased transmission can make cultural evolution faster than genetic evolution.[1][9] It also shows that when people learn from others besides their parents, natural selection acting on cultural variants can favour traits that lower genetic fitness. As a possible example it discusses the fall in birth rates during the demographic transition, which it links to norms that value roles such as teacher and manager, roles that people with smaller families are better placed to attain.[1] Its final chapters model the evolution of symbolic traits, such as ethnic markers, and the conditions under which selection between culturally different groups could favour cooperation.[1][10]"
+      ]
+    },
+    {
+      "title": "Reception and influence",
+      "paras": [
+        "The book won the J. I. Staley Prize in 1989.[2] It set the agenda for the next three decades of mathematical work on cultural evolution, and many of its terms, including guided variation, conformist transmission and indirect bias, became standard in the field.[3][8] A paperback edition followed in 1988, and the authors restated the argument for general readers in [[Not by Genes Alone]] (2005).[11][7]",
+        "Critics from [[Cultural attraction theory|cultural attraction theory]], led by [[Dan Sperber]], later argued that the book's framework, like memetics, overstates how much of culture is copied rather than reconstructed by each learner.[12]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "The book appeared nine years after [[Richard Dawkins]] coined the word meme in [[The Selfish Gene]] (1976), and it shared his view that cultural variants can spread for reasons unrelated to the genetic fitness of their holders.[13][1] It differs in method and in its unit. It builds explicit population models rather than arguing from analogy, and its variants can be continuous and blended. In their 2000 chapter on memes, Boyd and Richerson used this framework to argue that memetics was right to treat culture as a Darwinian system and wrong to assume that it must be made of gene-like replicators.[4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Dual inheritance theory",
+    "Robert Boyd",
+    "Peter Richerson",
+    "Cultural Transmission and Evolution",
+    "Not by Genes Alone"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Boyd, Robert; Richerson, Peter J.",
+      "year": 1985,
+      "title": "Culture and the Evolutionary Process",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago",
+      "isbn": "0-226-06931-1"
+    },
+    {
+      "kind": "web",
+      "author": "Boyd, Robert",
+      "title": "Curriculum Vitae",
+      "site": "Arizona State University",
+      "url": "https://search.asu.edu/profile/1952328/cv"
+    },
+    {
+      "kind": "web",
+      "author": "Lewens, Tim; Buskell, Andrew",
+      "title": "Cultural Evolution",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/evolution-cultural/",
+      "date": "2023-05-22"
+    },
+    {
+      "kind": "chapter",
+      "author": "Boyd, Robert; Richerson, Peter J.",
+      "year": 2000,
+      "title": "Memes: universal acid or a better mousetrap?",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "editor": "Aunger, Robert",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "doi": "10.1093/acprof:oso/9780192632449.003.0007"
+    },
+    {
+      "kind": "paper",
+      "author": "Richerson, Peter J.; Boyd, Robert",
+      "year": 1978,
+      "title": "A dual inheritance model of the human evolutionary process I: basic postulates and a simple model",
+      "journal": "Journal of Social and Biological Structures",
+      "volume": "1",
+      "issue": "2",
+      "pages": "127-154",
+      "doi": "10.1016/S0140-1750(78)80002-5"
+    },
+    {
+      "kind": "paper",
+      "author": "Boyd, Robert; Richerson, Peter J.",
+      "year": 1976,
+      "title": "A simple dual inheritance model of the conflict between social and biological evolution",
+      "journal": "Zygon",
+      "volume": "11",
+      "issue": "3",
+      "doi": "10.1111/j.1467-9744.1976.tb00285.x"
+    },
+    {
+      "kind": "book",
+      "author": "Richerson, Peter J.; Boyd, Robert",
+      "year": 2005,
+      "title": "Not by Genes Alone: How Culture Transformed Human Evolution",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago",
+      "isbn": "0-226-71284-2"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph; McElreath, Richard",
+      "year": 2003,
+      "title": "The evolution of cultural evolution",
+      "journal": "Evolutionary Anthropology",
+      "volume": "12",
+      "issue": "3",
+      "pages": "123-135",
+      "doi": "10.1002/evan.10110"
+    },
+    {
+      "kind": "paper",
+      "author": "Boyd, Robert; Richerson, Peter J.",
+      "year": 1995,
+      "title": "Why does culture increase human adaptability?",
+      "journal": "Ethology and Sociobiology",
+      "volume": "16",
+      "issue": "2",
+      "pages": "125-143",
+      "doi": "10.1016/0162-3095(94)00073-G"
+    },
+    {
+      "kind": "paper",
+      "author": "Soltis, Joseph; Boyd, Robert; Richerson, Peter J.",
+      "year": 1995,
+      "title": "Can group-functional behaviors evolve by cultural group selection? An empirical test",
+      "journal": "Current Anthropology",
+      "volume": "36",
+      "issue": "3",
+      "pages": "473-494",
+      "doi": "10.1086/204381"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Culture and the Evolutionary Process (ISBN 0226069338)",
+      "site": "Open Library",
+      "url": "https://openlibrary.org/isbn/0226069338"
+    },
+    {
+      "kind": "paper",
+      "author": "Claidière, Nicolas; Sperber, Dan",
+      "year": 2007,
+      "title": "The role of attraction in cultural evolution",
+      "journal": "Journal of Cognition and Culture",
+      "volume": "7",
+      "issue": "1-2",
+      "pages": "89-111",
+      "doi": "10.1163/156853707X171829"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford"
+    }
+  ]
+}

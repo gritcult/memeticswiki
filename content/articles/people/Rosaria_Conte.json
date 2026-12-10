@@ -1,0 +1,70 @@
+{
+  "title": "Rosaria Conte",
+  "type": "person",
+  "short": "Italian social scientist (1952 to 2016) who argued that people are actors in cultural transmission, not passive carriers of memes.",
+  "aliases": [
+    "Conte"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Died": "5 July 2016",
+    "Nationality": "Italian",
+    "Fields": "Social science, agent-based modelling",
+    "Notable works": "\"Memes through (social) minds\" (2000)"
+  },
+  "lead": [
+    "**Rosaria Conte** (died 2016) was an Italian social scientist who died in Rome.[1][4] She held a postdoctoral fellowship at the University of California, San Diego in 1980 and a visiting appointment at Johns Hopkins University in 1985.[4] In memetics she is cited for her chapter 'Memes through (social) minds' and for the view that people are actors in cultural transmission.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Memes through (social) minds",
+      "paras": [
+        "Conte contributed 'Memes through (social) minds' (pp. 83 to 119) to *Darwinizing Culture: The Status of Memetics as a Science* (Oxford University Press, 2000).[2]",
+        "Limor Shifman, reviewing the meme concept for the study of internet culture in 2013, noted the criticism by [[Henry Jenkins]] and colleagues that the viral metaphor portrays people as helpless and passive. Following Conte, she treated people as actors in cultural transmission rather than as vectors.[3] See also [[Mind virus]]."
+      ]
+    }
+  ],
+  "see_also": [
+    "Darwinizing Culture",
+    "Mind virus",
+    "Henry Jenkins"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Rosaria Conte (Q7367365)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q7367365"
+    },
+    {
+      "kind": "chapter",
+      "author": "Conte, Rosaria",
+      "year": 2000,
+      "title": "Memes through (social) minds",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "publisher": "Oxford University Press",
+      "pages": "83-119",
+      "doi": "10.1093/acprof:oso/9780192632449.003.0005"
+    },
+    {
+      "kind": "paper",
+      "author": "Shifman, Limor",
+      "year": 2013,
+      "title": "Memes in a Digital World: Reconciling with a Conceptual Troublemaker",
+      "journal": "Journal of Computer-Mediated Communication",
+      "volume": "18",
+      "issue": "3",
+      "pages": "362-377",
+      "doi": "10.1111/jcc4.12013"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Rosaria Conte",
+      "url": "https://en.wikipedia.org/wiki/Rosaria_Conte"
+    }
+  ]
+}

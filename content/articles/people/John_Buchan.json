@@ -1,0 +1,58 @@
+{
+  "title": "John Buchan",
+  "type": "person",
+  "short": "Scottish novelist and politician (1875 to 1940) who was among the writers briefed on British propaganda aims in 1914 and later directed information policy.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "26 August 1875",
+    "Died": "11 February 1940",
+    "Nationality": "Scottish",
+    "Fields": "Fiction, history, politics",
+    "Known for": "The Thirty-Nine Steps (1915); First World War propaganda"
+  },
+  "lead": [
+    "**John Buchan**, 1st Baron Tweedsmuir (1875 to 1940), was a Scottish novelist, historian, army officer and Unionist politician.[1][2] In the history of [[Propaganda]] he is noted as one of the leading British writers whom the Liberal minister [[Charles Masterman]] addressed on 2 September 1914 about the aims of the War Propaganda Bureau.[3]"
+  ],
+  "sections": [
+    {
+      "title": "Role in British propaganda",
+      "paras": [
+        "Buchan was appointed Director of Information in 1917, where he was in effect leading Britain's propaganda effort, and in early 1918 he headed a Department of Intelligence within the Ministry of Information under Lord Beaverbrook.[1]"
+      ]
+    },
+    {
+      "title": "Other work",
+      "paras": [
+        "His novel The Thirty-Nine Steps appeared in 1915.[1] From 1935 until his death he was Governor General of Canada.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Propaganda"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "John Buchan",
+      "url": "https://en.wikipedia.org/wiki/John_Buchan"
+    },
+    {
+      "kind": "web",
+      "title": "John Buchan (Q333004)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q333004"
+    },
+    {
+      "kind": "archive",
+      "author": "",
+      "title": "Who's Who: Charles Masterman",
+      "site": "FirstWorldWar.com (archived by Library and Archives Canada)",
+      "url": "https://bac-lac.wayback.archive-it.org/web/20171107155659/http://firstworldwar.com/bio/masterman.htm",
+      "date": "2017-11-07"
+    }
+  ]
+}

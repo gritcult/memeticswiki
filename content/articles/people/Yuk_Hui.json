@@ -1,0 +1,45 @@
+{
+  "title": "Yuk Hui",
+  "type": "person",
+  "short": "Hong Kong philosopher of technology at Erasmus University Rotterdam, who coined cosmotechnics and criticised the universalism of accelerationism.",
+  "aliases": [
+    "Hui"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Nationality": "Hong Kong",
+    "Fields": "Philosophy of technology",
+    "Known for": "Cosmotechnics",
+    "Notable works": "On the Existence of Digital Objects (2016); The Question Concerning Technology in China (2016); Recursivity and Contingency (2019); Art and Cosmotechnics (2021)"
+  },
+  "lead": [
+    "**Yuk Hui** is a philosopher from Hong Kong and professor of philosophy at Erasmus University Rotterdam.[1] In debates over [[Accelerationism]] he argued that its Promethean universalism risks a subtler form of colonialism.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Work",
+      "paras": [
+        "Hui's books include On the Existence of Digital Objects (2016), The Question Concerning Technology in China: An Essay in Cosmotechnics (2016), Recursivity and Contingency (2019) and Art and Cosmotechnics (2021).[1] He coined the term cosmotechnics for the idea that cosmic and moral orders can be united through technical activity, with the aim of moving past the split between technology and nature.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Accelerationism"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Yuk Hui",
+      "url": "https://en.wikipedia.org/wiki/Yuk_Hui"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Accelerationism",
+      "url": "https://en.wikipedia.org/wiki/Accelerationism"
+    }
+  ]
+}

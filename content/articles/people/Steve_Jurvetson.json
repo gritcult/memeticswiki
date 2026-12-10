@@ -1,0 +1,52 @@
+{
+  "title": "Steve Jurvetson",
+  "type": "person",
+  "short": "American venture capitalist who, with Tim Draper, described Hotmail's growth as viral marketing in an essay for Draper Fisher Jurvetson.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Memes and markets"
+  ],
+  "infobox": {
+    "Born": "1 March 1967",
+    "Nationality": "American",
+    "Fields": "Venture capital",
+    "Known for": "Early investment in Hotmail; viral marketing essay with Tim Draper"
+  },
+  "lead": [
+    "**Steve Jurvetson** (born 1967) is an American businessman and venture capitalist, formerly a partner at Draper Fisher Jurvetson (DFJ).[1] He was an early investor in Hotmail, and with [[Tim Draper]] he wrote an essay naming the pattern of rapid adoption through word-of-mouth networks [[Viral marketing]].[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Viral marketing",
+      "paras": [
+        "In an essay on the firm's website, dated 1 January 1997 but in a version that quotes sources from as late as December 1998, Jurvetson and Draper said they called the pattern viral marketing \"not because any traditional viruses are involved, but because of the pattern of rapid adoption through word-of-mouth networks\".[2] Their central example was Hotmail, founded by [[Sabeer Bhatia]] and Jack Smith.[2]"
+      ]
+    },
+    {
+      "title": "Later career",
+      "paras": [
+        "In April 2018 Jurvetson co-founded Future Ventures with Maryanna Saenko.[1] He has served on the boards of SpaceX and Tesla.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Viral marketing",
+    "Seth Godin"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Steve Jurvetson",
+      "url": "https://en.wikipedia.org/wiki/Steve_Jurvetson"
+    },
+    {
+      "kind": "archive",
+      "author": "Jurvetson, Steve; Draper, Tim",
+      "title": "Viral Marketing: Viral Marketing phenomenon explained",
+      "site": "Draper Fisher Jurvetson",
+      "url": "http://web.archive.org/web/20160927102420/http://dfj.com/news/article_26.shtml",
+      "date": "1997-01-01"
+    }
+  ]
+}

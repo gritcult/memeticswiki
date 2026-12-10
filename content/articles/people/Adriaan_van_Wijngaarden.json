@@ -1,0 +1,50 @@
+{
+  "title": "Adriaan van Wijngaarden",
+  "type": "person",
+  "short": "Dutch computer scientist (1916 to 1987) who headed the computation department at the Mathematisch Centrum and hired Edsger Dijkstra.",
+  "aliases": [
+    "van Wijngaarden"
+  ],
+  "categories": [
+    "People",
+    "Computing",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "2 November 1916",
+    "Died": "7 February 1987",
+    "Nationality": "Dutch",
+    "Fields": "Computer science, programming languages",
+    "Known for": "ALGOL; Van Wijngaarden grammar"
+  },
+  "lead": [
+    "**Adriaan van Wijngaarden** (1916 to 1987) was a Dutch mathematician and computer scientist, born in Rotterdam and educated at Delft University of Technology, who worked at the Mathematisch Centrum in Amsterdam.[1] He is known for his work on ALGOL and the Van Wijngaarden grammar, and for giving [[Edsger W. Dijkstra]] his first job in computing.[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Dijkstra",
+      "paras": [
+        "As head of the computation department of the Mathematisch Centrum in Amsterdam, van Wijngaarden wrote a recommendation for Dijkstra and then offered him a job.[2] In March 1952 Dijkstra became, in the memorial resolution's phrase, the Netherlands' first official programmer.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Edsger W. Dijkstra"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Adriaan van Wijngaarden (Q93015)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q93015"
+    },
+    {
+      "kind": "web",
+      "author": "Misra, Jayadev; Richards, Hamilton",
+      "title": "In Memoriam: Edsger Wybe Dijkstra (1930-2002), Memorial Resolution",
+      "site": "The University of Texas at Austin",
+      "url": "https://www.cs.utexas.edu/~EWD/MemRes(USLtr).pdf",
+      "date": "2003-08-25"
+    }
+  ]
+}

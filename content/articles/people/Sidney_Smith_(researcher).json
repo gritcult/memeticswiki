@@ -1,0 +1,53 @@
+{
+  "title": "Sidney Smith (researcher)",
+  "type": "person",
+  "short": "Researcher whose 1954 experiment on recoding binary digits George A. Miller used in 1956 as his main demonstration of chunking.",
+  "aliases": [
+    "Sidney Smith"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Known for": "Recoding experiment on the span of memory for binary digits (reported 1954)"
+  },
+  "lead": [
+    "**Sidney Smith** was the researcher whose experiment on recoding binary digits [[George A. Miller]] presented as the main demonstration of [[Chunking (psychology)|chunking]] in \"The magical number seven, plus or minus two\" (1956).[1] Smith reported the experiment to the Eastern Psychological Association in 1954.[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "The recoding experiment",
+      "paras": [
+        "People can repeat back about eight decimal digits but only about nine binary digits, so a binary string carries far less information per item remembered.[1] Smith tested whether grouping binary digits and renaming the groups would raise the span.[1] Pairs of binary digits can be renamed as base-four digits, triples as octal digits, and groups of four or five as numbers from 0 to 15 or 0 to 31.[1]",
+        "He measured the spans of 20 subjects, which were 9 for binary and 7 for octal digits, and gave each recoding scheme to five of them for a few minutes of study.[1] Every scheme raised the binary span, but by less than their octal span predicted, which Miller and Smith put down to too little practice.[1] Smith then drilled himself on each scheme in turn. His span was 12 octal digits, and with the larger recodings he could repeat about 40 binary digits.[1][2]",
+        "Miller took the result as evidence that the span of immediate memory is a fixed number of chunks rather than a fixed amount of information, so that building larger chunks lets it hold more; he called the recoding that people do with language \"the very lifeblood of the thought processes\".[1][2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Chunking (psychology)",
+    "George A. Miller"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Miller, George A.",
+      "year": 1956,
+      "title": "The magical number seven, plus or minus two: Some limits on our capacity for processing information",
+      "journal": "Psychological Review",
+      "volume": "63",
+      "issue": "2",
+      "pages": "81-97",
+      "doi": "10.1037/h0043158"
+    },
+    {
+      "kind": "web",
+      "author": "Miller, George A.",
+      "title": "The Magical Number Seven, Plus or Minus Two (Classics in the History of Psychology text)",
+      "site": "Classics in the History of Psychology, York University",
+      "url": "http://psychclassics.yorku.ca/Miller/"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "title": "Gregory Bateson",
+  "type": "person",
+  "short": "English anthropologist and cyberneticist (1904 to 1980), author of Steps to an Ecology of Mind, who applied feedback thinking to culture, learning and mind.",
+  "aliases": [
+    "Bateson, Gregory",
+    "Bateson"
+  ],
+  "categories": [
+    "People",
+    "Cybernetics",
+    "Systems theory",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "9 May 1904, Grantchester, Cambridgeshire, England",
+    "Died": "4 July 1980, San Francisco, United States",
+    "Nationality": "British, naturalised American (1956)",
+    "Fields": "Anthropology, cybernetics, psychiatry, ecology",
+    "Known for": "Schismogenesis, the double bind, deutero-learning, 'ecology of mind'",
+    "Notable works": "Naven (1936); Steps to an Ecology of Mind (1972); Mind and Nature (1979)"
+  },
+  "lead": [
+    "**Gregory Bateson** (9 May 1904 to 4 July 1980) was an English-born anthropologist and cyberneticist whose work spread from anthropology into psychiatry, communication, evolution and ecology.[1] He was one of the regular participants in the Macy conferences on [[Cybernetics|cybernetics]] and spent much of his career applying ideas of feedback and information to human relationships, cultures and minds.[1][2]",
+    "His essay collection Steps to an Ecology of Mind (1972) and his later book Mind and Nature (1979) present mind as a property of systems of interacting parts rather than of individual brains, and define information as \"a difference which makes a difference\".[1][3] By treating ideas as parts of an evolving ecology, Bateson anticipated some of the concerns of [[Memetics|memetics]].[3][1]"
+  ],
+  "sections": [
+    {
+      "title": "Life",
+      "paras": [
+        "Bateson was born in Grantchester near Cambridge, the youngest son of the geneticist [[William Bateson]], and studied at St John's College, Cambridge.[1] In the years before the Second World War he did fieldwork in New Guinea and Bali.[1] He was married to the American anthropologist [[Margaret Mead]] from 1936 to 1950; their daughter, [[Mary Catherine Bateson]], also became an anthropologist.[1]",
+        "After the war he moved to the United States, becoming a citizen in 1956.[1] In Palo Alto, California, he led the research group that put forward the double-bind account of schizophrenia.[1][4] In the 1970s he taught in San Francisco and at the University of California, Santa Cruz, and [[Jerry Brown|Governor Jerry Brown]] appointed him a Regent of the University of California, a post he held until his death.[1] He died in San Francisco in 1980, while staying at the Zen Center's guest house.[1]"
+      ]
+    },
+    {
+      "title": "Work",
+      "paras": [
+        {
+          "list": [
+            "Schismogenesis: in Naven (1936), based on his fieldwork among the Iatmul of New Guinea, Bateson described how cumulative interaction between people or groups can drive their behaviour further and further apart, either symmetrically, as in rivalry, or complementarily, as in dominance and submission.[1] It is an early description of a positive feedback loop in social life.[1]",
+            "Cybernetics: as one of the regular participants in the Macy conferences, he spoke for the social and behavioural sciences and carried the conferences' ideas of feedback and circular causality into anthropology and psychiatry.[1][2]",
+            "The double bind: in a 1956 paper written with [[Don D. Jackson]], [[Jay Haley]] and [[John Weakland]], Bateson argued that schizophrenia could arise in families where a person repeatedly receives contradictory messages at different levels, such as a demand contradicted by tone or context, and cannot escape or comment on the contradiction.[4]",
+            "Levels of learning: he distinguished learning from learning to learn, which he called deutero-learning, and arranged kinds of learning in a hierarchy of logical types.[1]",
+            "Ecology of mind: in Steps to an Ecology of Mind he applied cybernetics to ecological anthropology and saw individuals, societies and ecosystems as nested systems containing both competition and dependency.[1][3]"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Information and mind",
+      "paras": [
+        "Bateson's definition of information as a difference which makes a difference became widely quoted, although the short form leaves out his further points that a difference needs energy to have an effect and may itself be abstract.[1] For Bateson, mind is not confined to the skull. Wherever there is a system of parts that responds to differences, processes information and corrects itself by feedback, there is a kind of mental process, so that a person, a family, a forest or an evolving species can be described in mental terms.[3][1] In his 1968 essay 'Effects of Conscious Purpose on Human Adaptation', reprinted in Steps, he warned that conscious purpose sees only part of a larger system and, acted on without regard for its circuits of feedback, can upset the balance of the whole.[3]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Bateson wrote before the meme was named, but his ecology of mind shares its core intuition: ideas, habits and patterns of communication form a system in which some persist and spread while others die out, and they shape the people who carry them.[3] His schismogenesis describes a social feedback loop in which each move provokes a stronger counter-move, a mechanism comparable to the escalating cycles of online polarisation and [[Memetic warfare|meme warfare]].[1] His double bind is a study of how contradictory messages at different levels can trap a mind, a theme close to memetic accounts of [[Mind virus|mind viruses]].[4]",
+        "Where memetics tends to follow individual replicators, Bateson insisted on looking at the whole system, the 'ecology', in which ideas, people and environment are coupled.[3] That emphasis connects his work to [[Second-order cybernetics|second-order cybernetics]], to the theory of [[Autopoiesis|autopoiesis]] and to later critics of the meme's-eye view who argue that ideas cannot be understood apart from the minds and societies that hold them.[5]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cybernetics",
+    "Second-order cybernetics",
+    "Norbert Wiener",
+    "Autopoiesis"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Gregory Bateson",
+      "url": "https://en.wikipedia.org/wiki/Gregory_Bateson"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Macy conferences",
+      "url": "https://en.wikipedia.org/wiki/Macy_conferences"
+    },
+    {
+      "kind": "book",
+      "author": "Bateson, Gregory",
+      "year": 1972,
+      "title": "Steps to an Ecology of Mind",
+      "publisher": "Chandler",
+      "place": "San Francisco"
+    },
+    {
+      "kind": "paper",
+      "author": "Bateson, Gregory; Jackson, Don D.; Haley, Jay; Weakland, John",
+      "year": 1956,
+      "title": "Toward a theory of schizophrenia",
+      "journal": "Behavioral Science",
+      "volume": "1",
+      "issue": "4",
+      "pages": "251-264",
+      "doi": "10.1002/bs.3830010402"
+    },
+    {
+      "kind": "paper",
+      "author": "Gabora, Liane",
+      "year": 2004,
+      "title": "Ideas are not replicators but minds are",
+      "journal": "Biology and Philosophy",
+      "volume": "19",
+      "issue": "1",
+      "pages": "127-143",
+      "doi": "10.1023/B:BIPH.0000013234.87103.76"
+    }
+  ]
+}

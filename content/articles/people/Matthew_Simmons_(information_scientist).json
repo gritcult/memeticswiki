@@ -1,0 +1,62 @@
+{
+  "title": "Matthew Simmons (information scientist)",
+  "type": "person",
+  "short": "Researcher at the University of Michigan School of Information who, with Lada Adamic and Eytan Adar, measured how quotations mutate as they are copied online (2011).",
+  "aliases": [
+    "Matthew Simmons",
+    "Matthew P. Simmons"
+  ],
+  "categories": [
+    "People",
+    "Internet memes",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Fields": "Information science; social media",
+    "Known for": "Study of quotation mutation in online media",
+    "Notable works": "\"Memes Online: Extracted, Subtracted, Injected, and Recollected\" (2011, with Lada Adamic and Eytan Adar)"
+  },
+  "lead": [
+    "**Matthew P. Simmons** is a researcher who, while at the University of Michigan School of Information, wrote with [[Lada Adamic]] and Eytan Adar one of the first large studies of how memes mutate online.[1][2] Their paper, \"Memes Online: Extracted, Subtracted, Injected, and Recollected\", was presented at the 2011 AAAI conference on weblogs and social media and drew on the [[Memetracker]] data gathered by [[Jure Leskovec]] and colleagues.[1][3]"
+  ],
+  "sections": [
+    {
+      "title": "Meme mutation",
+      "paras": [
+        "The paper studied quoted text, the kind of content that ought to change least as it is copied, drawn from the MemeTracker dataset and from blogs quoting New York Times articles.[1] The authors found that changes were nonetheless frequent, and that the chance of a change depended on how authoritative the source was and on the kind of site doing the copying.[1][2]",
+        "Mainstream media were more likely than blogs to change a quotation, usually by shortening or expanding it, while blogs mostly copied and, when they did change a quote, tended to alter it.[1] Shorter phrases were more likely to survive, and the average length of a phrase peaked around the time of peak activity.[1] The authors captured these patterns in a simple model of imperfect copying and concluded that information evolves as it is processed collectively in online social media.[1][2] They opened the paper with the example of \"Elementary, my dear Watson\", a line Sherlock Holmes never says in the stories, formed when two phrases he does use were joined.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetracker",
+    "Lada Adamic"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Simmons, Matthew; Adamic, Lada; Adar, Eytan",
+      "year": 2011,
+      "title": "Memes Online: Extracted, Subtracted, Injected, and Recollected",
+      "journal": "Proceedings of the International AAAI Conference on Web and Social Media",
+      "volume": "5",
+      "issue": "1",
+      "pages": "353-360",
+      "doi": "10.1609/icwsm.v5i1.14120"
+    },
+    {
+      "kind": "web",
+      "author": "Simmons, Matthew P.; Adamic, Lada A.; Adar, Eytan",
+      "title": "Memes Online: Extracted, Subtracted, Injected, and Recollected",
+      "site": "cond.org (Eytan Adar)",
+      "url": "https://cond.org/mememutation.html"
+    },
+    {
+      "kind": "web",
+      "author": "Leskovec, Jure",
+      "title": "MemeTracker data",
+      "site": "Stanford Network Analysis Project (SNAP)",
+      "url": "https://snap.stanford.edu/data/memetracker9.html"
+    }
+  ]
+}

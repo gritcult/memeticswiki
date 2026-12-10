@@ -1,0 +1,62 @@
+{
+  "title": "Stuart Ewen",
+  "type": "person",
+  "short": "American historian of advertising and public relations whose work is a source on Edward Bernays.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "1945",
+    "Nationality": "American",
+    "Fields": "Media and consumer culture history",
+    "Notable works": "Captains of Consciousness (1976); PR! A Social History of Spin (1996)"
+  },
+  "lead": [
+    "**Stuart Ewen** (born 1945) is an American writer and historian of media and consumer culture, and Distinguished Professor at Hunter College and the CUNY Graduate Center.[1] He is a source on [[Edward Bernays]], whose introduction to the 2011 edition of Crystallizing Public Opinion he wrote.[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Work",
+      "paras": [
+        "Captains of Consciousness (1976) examines advertising and consumer culture and coins the term \"commodity self\".[1] PR! A Social History of Spin (1996) traces the history of public relations.[1]"
+      ]
+    },
+    {
+      "title": "On Bernays",
+      "paras": [
+        "A story that [[Joseph Goebbels]] drew on Bernays's books circulates widely.[2][3] Bernays told it himself in his memoirs, Biography of an Idea (1965), and Ewen describes it as something that \"public relations folklore records\".[2][3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Edward Bernays"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Stuart Ewen",
+      "url": "https://en.wikipedia.org/wiki/Stuart_Ewen"
+    },
+    {
+      "kind": "chapter",
+      "author": "Ewen, Stuart",
+      "year": 1996,
+      "title": "Visiting Edward Bernays",
+      "book": "PR! A Social History of Spin",
+      "publisher": "Basic Books",
+      "place": "New York",
+      "url": "https://web.archive.org/web/2005/http://www.bway.net/~drstu/chapter.html"
+    },
+    {
+      "kind": "book",
+      "author": "Bernays, Edward L.",
+      "year": 1965,
+      "title": "Biography of an Idea: Memoirs of Public Relations Counsel Edward L. Bernays",
+      "publisher": "Simon and Schuster",
+      "place": "New York",
+      "url": "https://archive.org/details/biographyofideam00bern"
+    }
+  ]
+}

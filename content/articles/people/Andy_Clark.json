@@ -1,0 +1,57 @@
+{
+  "title": "Andy Clark",
+  "short": "British philosopher (born 1957) of mind and cognitive science, co-author with David Chalmers of 'The Extended Mind' (1998).",
+  "aliases": [],
+  "infobox": {
+    "Born": "1957",
+    "Nationality": "British",
+    "Fields": "Philosophy of mind, cognitive science",
+    "Known for": "The extended mind thesis",
+    "Notable works": "\"The Extended Mind\" (1998, with David Chalmers); Supersizing the Mind (2008)"
+  },
+  "lead": [
+    "**Andy Clark** (born 1957) is a British philosopher of mind and professor of cognitive philosophy at the University of Sussex, previously at the University of Edinburgh.[1][3] He is best known for the extended mind thesis, put forward with [[David Chalmers]], and he is listed among the key figures of [[Embodied cognition]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "The extended mind",
+      "paras": [
+        "In \"The Extended Mind\" (Analysis, 1998), Clark and Chalmers argued that a notebook used by a man with memory loss can play the role that biological memory plays for others, and so can count as part of his mind.[2] The paper is a standard statement of the view that cognition can reach beyond the skull into tools and the environment.[2]",
+        "Clark's later books include Supersizing the Mind (2008).[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Embodied cognition"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Andy Clark",
+      "url": "https://en.wikipedia.org/wiki/Andy_Clark"
+    },
+    {
+      "kind": "paper",
+      "author": "Clark, Andy; Chalmers, David",
+      "year": 1998,
+      "title": "The extended mind",
+      "journal": "Analysis",
+      "volume": "58",
+      "issue": "1",
+      "pages": "7-19",
+      "doi": "10.1093/analys/58.1.7"
+    },
+    {
+      "kind": "web",
+      "title": "Andy Clark",
+      "site": "University of Sussex",
+      "url": "https://profiles.sussex.ac.uk/p493-andy-clark"
+    }
+  ],
+  "type": "person",
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Philosophy"
+  ]
+}

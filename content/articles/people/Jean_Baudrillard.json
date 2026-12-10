@@ -1,0 +1,69 @@
+{
+  "title": "Jean Baudrillard",
+  "type": "person",
+  "short": "French sociologist and philosopher (1929 to 2007), theorist of simulacra and hyperreality.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Born": "27 July 1929",
+    "Died": "6 March 2007",
+    "Nationality": "French",
+    "Fields": "Sociology, philosophy, cultural theory",
+    "Known for": "Simulacra and Simulation (1981); hyperreality",
+    "Notable works": "The System of Objects (1968); Symbolic Exchange and Death (1976); Simulacra and Simulation (1981)"
+  },
+  "lead": [
+    "**Jean Baudrillard** (1929 to 2007) was a French sociologist and philosopher of culture, best known for his theory of simulation and hyperreality.[1][2] He is cited in discussions of [[Map and territory]] because Simulacra and Simulation (1981; English translation 1994) opens with Borges's fable of the map the size of the empire and reverses it: in a culture of media images, he argued, the map now comes first and produces the territory, which he called the precession of simulacra.[3]"
+  ],
+  "sections": [
+    {
+      "title": "Key ideas",
+      "paras": [
+        "Baudrillard held that meaning arises from differences within a system of signs, and that objects acquire sign value as well as function and exchange value.[1] He described a progression from the counterfeit to the industrial product to the model, and called the present stage simulation, made of references with no referents.[1] Hyperreality was his name for a condition in which reality is replaced by simulation.[1]"
+      ]
+    },
+    {
+      "title": "Career and works",
+      "paras": [
+        "He took a doctorate at the University of Paris in 1966 under Henri Lefebvre and taught at Paris X Nanterre.[1] His books include The System of Objects (1968), The Consumer Society (1970), Symbolic Exchange and Death (1976) and The Gulf War Did Not Take Place (1991).[1]"
+      ]
+    },
+    {
+      "title": "Reception",
+      "paras": [
+        "His account of the Gulf War drew the sharpest criticism, with Christopher Norris charging him with irrationalism, and Douglas Kellner argued that his work falls into technological determinism.[1] His ideas were widely taken up in popular culture, though Baudrillard disavowed claims that The Matrix drew on them.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Map and territory",
+    "Jorge Luis Borges"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Jean Baudrillard",
+      "url": "https://en.wikipedia.org/wiki/Jean_Baudrillard"
+    },
+    {
+      "kind": "web",
+      "title": "Jean Baudrillard (Q182847)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q182847"
+    },
+    {
+      "kind": "book",
+      "author": "Baudrillard, Jean",
+      "year": 1994,
+      "title": "Simulacra and Simulation",
+      "translator": "Sheila Faria Glaser",
+      "publisher": "University of Michigan Press",
+      "place": "Ann Arbor",
+      "isbn": "0-472-06521-1"
+    }
+  ]
+}

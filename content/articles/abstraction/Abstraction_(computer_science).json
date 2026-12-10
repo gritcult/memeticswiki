@@ -1,0 +1,249 @@
+{
+  "title": "Abstraction (computer science)",
+  "type": "concept",
+  "short": "In computing, the practice of hiding detail behind a simpler description, so programs and systems can be built and reasoned about in layers.",
+  "aliases": [
+    "Abstraction in computer science",
+    "Abstraction in computing",
+    "Software abstraction"
+  ],
+  "categories": [
+    "Abstraction",
+    "Computing"
+  ],
+  "infobox": {
+    "Field": "Computer science, software engineering",
+    "Key ideas": "Procedural abstraction, data abstraction, information hiding, levels and layers",
+    "Key figures": "[[Edsger W. Dijkstra]], [[David Parnas]], [[Barbara Liskov]]",
+    "Related": "[[Abstraction layer]], [[Leaky abstraction]], [[Abstract data type]]"
+  },
+  "lead": [
+    "In computer science, **abstraction** is the practice of describing a program, a piece of data or a whole machine in terms of what it does while hiding how it does it. A programmer who calls a sorting procedure, opens a file or sends a message over a network works with a simplified description, and the messy detail underneath is handled by code they do not need to read. Abstraction is generally treated as the main tool the discipline has for coping with complexity.[1][2]",
+    "The idea took its modern shape between the late 1960s and the mid 1970s, in [[Edsger W. Dijkstra]]'s layered operating system and his writing on programming method, in [[David Parnas]]'s principle of [[Information hiding|information hiding]] and in [[Barbara Liskov]] and Stephen Zilles's [[Abstract data type|abstract data types]].[3][4][5] Its limits are a standing theme too: [[Joel Spolsky]]'s [[Leaky abstraction|law of leaky abstractions]] holds that every non-trivial abstraction lets some of the hidden detail through.[6] Computing is one branch of the wider subject of [[Abstraction]], and the philosopher Timothy Colburn and the computer scientist Gary Shute have argued that it uses abstraction differently from mathematics.[7]"
+  ],
+  "sections": [
+    {
+      "title": "Meaning",
+      "paras": [
+        "Colburn and Shute set out the contrast in a 2007 paper. In their account, mathematics abstracts by neglecting information: a mathematician who reasons about a group ignores whatever the elements of the group happen to be. Computer science abstracts by hiding information: the detail still exists and still runs, but it is placed behind an interface so that the people and programs using it can rely on the interface alone. They trace this pattern through programming languages, operating systems, network architecture and design patterns, and argue that information hiding is central to why computing works at all.[7]",
+        "Dijkstra gave the best-known statement of the aim in his 1972 Turing Award lecture, \"The Humble Programmer\". He described abstraction as the only mental tool that lets a short piece of reasoning cover a vast number of cases, and added that \"the purpose of abstracting is not to be vague, but to create a new semantic level in which one can be absolutely precise.\"[1] The software engineer Jeff Kramer later asked why some engineers produce clear, elegant designs while others cannot, and argued that the answer turns largely on their ability to abstract, which raised the question of whether that ability can be taught and tested.[8]"
+      ]
+    },
+    {
+      "title": "History",
+      "paras": [
+        "Early programmers wrote directly for one machine, and their work had little meaning beyond it. Dijkstra's own account of the 1950s describes programs written for unique, short-lived machines, where cleverness in squeezing work into scarce memory was prized.[3] High-level languages such as Fortran and ALGOL 60 moved programs away from a particular machine, and Dijkstra, who with J. A. Zonneveld wrote one of the first ALGOL 60 compilers, came to see systematic design as a way of splitting a mass of detail into separate concerns.[3]",
+        "His THE multiprogramming system at the Technische Hogeschool Eindhoven, described in 1968, was organised as a stack of levels, each built only on the services of the levels below it. The University of Texas memorial resolution on Dijkstra lists levels of abstraction and programming in layers among the design principles that the system made part of every programmer's working vocabulary.[3][9] In 1971 [[Niklaus Wirth]] described program development as stepwise refinement, in which a task is stated abstractly and then broken down, step by step, into more concrete instructions.[10]",
+        "In 1972 Parnas argued that a system should be divided into modules according to the design decisions each one hides, rather than according to the steps of processing. A module that hides a decision likely to change, such as the format of a data structure, lets that decision change later without disturbing the rest of the system.[4] Two years later Liskov and Zilles proposed the abstract data type: a type defined by the operations that can be performed on it, with its representation hidden from the code that uses it.[5] Liskov's language CLU, described in 1977, built this idea into a working language through constructs called clusters, and her 2008 Turing Award was given largely for this work on data abstraction.[11][12] Liskov and Jeannette Wing's 1994 definition of behavioural subtyping, often called the Liskov substitution principle, set out when one abstraction can safely stand in for another.[13]"
+      ]
+    },
+    {
+      "title": "Kinds of abstraction",
+      "paras": [
+        "[[Hal Abelson|Harold Abelson]] and Gerald Jay Sussman's textbook Structure and Interpretation of Computer Programs organised a whole introductory course around abstraction. Its chapter titles name the main kinds.[14]",
+        {
+          "list": [
+            "**Procedural abstraction**: a procedure is used as a black box, known by what it computes rather than by the steps it takes (the book's first chapter, \"Building Abstractions with Procedures\").[14]",
+            "**Data abstraction**: compound data is reached only through constructors and selectors, so that its representation can change without affecting the programs that use it (\"Building Abstractions with Data\").[14][5]",
+            "**Metalinguistic abstraction**: a programmer designs a new language, or an interpreter for one, suited to a problem, and then solves the problem in that language (\"Metalinguistic Abstraction\").[14]"
+          ]
+        },
+        "The same pattern repeats at the scale of whole systems, where hardware, operating system, network and application are stacked as [[Abstraction layer|abstraction layers]], each offering a simpler machine to the layer above it.[9][7]"
+      ]
+    },
+    {
+      "title": "Limits and criticism",
+      "paras": [
+        "Hidden detail does not always stay hidden. [[Gregor Kiczales]] argued in 1996 that black-box abstractions conceal implementation choices, such as how memory or performance is handled, that clients sometimes need to control, and proposed open implementation as a remedy.[15] [[Jim Waldo]] and colleagues at Sun Microsystems argued in 1994 that systems which present remote objects as if they were local break down, because latency, partial failure and concurrency cannot be made to vanish behind an interface.[16] Spolsky generalised these complaints in 2002 into his law of leaky abstractions, and added that abstractions save time in working but not in learning, since a programmer still has to understand the layer below when it leaks.[6]"
+      ]
+    },
+    {
+      "title": "Abstraction as a way of thinking",
+      "paras": [
+        "Wing's 2006 essay \"Computational Thinking\" presented abstraction as a habit of mind that computing could teach far outside programming.[2] The MADRU wiki, the founding project of [[MADRU]], drew a similar analogy in the other direction: its page on abstraction noted that machine languages are built from levels of abstraction and suggested that a similar mechanism could be applied to [[Memetics|memetics]], treating [[Meme|memes]] as abstractions stacked on other abstractions.[17]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstraction",
+    "Abstraction layer",
+    "Leaky abstraction",
+    "Edsger W. Dijkstra",
+    "Category theory",
+    "Abstraction (philosophy)"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Dijkstra, Edsger W.",
+      "year": 1972,
+      "title": "The humble programmer",
+      "journal": "Communications of the ACM",
+      "volume": "15",
+      "issue": "10",
+      "pages": "859-866",
+      "doi": "10.1145/355604.361591",
+      "url": "https://www.cs.utexas.edu/users/EWD/transcriptions/EWD03xx/EWD340.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Wing, Jeannette M.",
+      "year": 2006,
+      "title": "Computational thinking",
+      "journal": "Communications of the ACM",
+      "volume": "49",
+      "issue": "3",
+      "pages": "33-35",
+      "doi": "10.1145/1118178.1118215"
+    },
+    {
+      "kind": "web",
+      "author": "Misra, Jayadev; Richards, Hamilton",
+      "title": "In Memoriam: Edsger Wybe Dijkstra (1930-2002), Memorial Resolution",
+      "site": "The University of Texas at Austin",
+      "url": "https://www.cs.utexas.edu/~EWD/MemRes(USLtr).pdf",
+      "date": "2003-08-25"
+    },
+    {
+      "kind": "paper",
+      "author": "Parnas, D. L.",
+      "year": 1972,
+      "title": "On the criteria to be used in decomposing systems into modules",
+      "journal": "Communications of the ACM",
+      "volume": "15",
+      "issue": "12",
+      "pages": "1053-1058",
+      "doi": "10.1145/361598.361623"
+    },
+    {
+      "kind": "paper",
+      "author": "Liskov, Barbara; Zilles, Stephen",
+      "year": 1974,
+      "title": "Programming with abstract data types",
+      "journal": "ACM SIGPLAN Notices",
+      "volume": "9",
+      "issue": "4",
+      "pages": "50-59",
+      "doi": "10.1145/942572.807045"
+    },
+    {
+      "kind": "web",
+      "author": "Spolsky, Joel",
+      "title": "The Law of Leaky Abstractions",
+      "site": "Joel on Software",
+      "url": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/",
+      "date": "2002-11-11"
+    },
+    {
+      "kind": "paper",
+      "author": "Colburn, Timothy; Shute, Gary",
+      "year": 2007,
+      "title": "Abstraction in Computer Science",
+      "journal": "Minds and Machines",
+      "volume": "17",
+      "issue": "2",
+      "pages": "169-184",
+      "doi": "10.1007/s11023-007-9061-7"
+    },
+    {
+      "kind": "paper",
+      "author": "Kramer, Jeff",
+      "year": 2007,
+      "title": "Is abstraction the key to computing?",
+      "journal": "Communications of the ACM",
+      "volume": "50",
+      "issue": "4",
+      "pages": "36-42",
+      "doi": "10.1145/1232743.1232745"
+    },
+    {
+      "kind": "paper",
+      "author": "Dijkstra, Edsger W.",
+      "year": 1968,
+      "title": "The structure of the \"THE\"-multiprogramming system",
+      "journal": "Communications of the ACM",
+      "volume": "11",
+      "issue": "5",
+      "pages": "341-346",
+      "doi": "10.1145/363095.363143"
+    },
+    {
+      "kind": "paper",
+      "author": "Wirth, Niklaus",
+      "year": 1971,
+      "title": "Program development by stepwise refinement",
+      "journal": "Communications of the ACM",
+      "volume": "14",
+      "issue": "4",
+      "pages": "221-227",
+      "doi": "10.1145/362575.362577"
+    },
+    {
+      "kind": "paper",
+      "author": "Liskov, Barbara; Snyder, Alan; Atkinson, Russell; Schaffert, Craig",
+      "year": 1977,
+      "title": "Abstraction mechanisms in CLU",
+      "journal": "Communications of the ACM",
+      "volume": "20",
+      "issue": "8",
+      "pages": "564-576",
+      "doi": "10.1145/359763.359789"
+    },
+    {
+      "kind": "web",
+      "author": "MIT News Office",
+      "title": "Barbara Liskov wins Turing Award",
+      "site": "MIT News",
+      "url": "https://news.mit.edu/2009/turing-liskov-0310",
+      "date": "2009-03-10"
+    },
+    {
+      "kind": "paper",
+      "author": "Liskov, Barbara H.; Wing, Jeannette M.",
+      "year": 1994,
+      "title": "A behavioral notion of subtyping",
+      "journal": "ACM Transactions on Programming Languages and Systems",
+      "volume": "16",
+      "issue": "6",
+      "pages": "1811-1841",
+      "doi": "10.1145/197320.197383"
+    },
+    {
+      "kind": "book",
+      "author": "Abelson, Harold; Sussman, Gerald Jay; Sussman, Julie",
+      "year": 1996,
+      "title": "Structure and Interpretation of Computer Programs",
+      "edition": "2nd",
+      "publisher": "MIT Press",
+      "place": "Cambridge, Massachusetts",
+      "isbn": "0-262-51087-1"
+    },
+    {
+      "kind": "paper",
+      "author": "Kiczales, Gregor",
+      "year": 1996,
+      "title": "Beyond the black box: open implementation",
+      "journal": "IEEE Software",
+      "volume": "13",
+      "issue": "1",
+      "pages": "8-11",
+      "doi": "10.1109/52.476280"
+    },
+    {
+      "kind": "chapter",
+      "author": "Waldo, Jim; Wyant, Geoff; Wollrath, Ann; Kendall, Sam",
+      "year": 1997,
+      "title": "A note on distributed computing",
+      "book": "Mobile Object Systems: Towards the Programmable Internet",
+      "series": "Lecture Notes in Computer Science 1222",
+      "publisher": "Springer",
+      "pages": "49-64",
+      "doi": "10.1007/3-540-62852-5_6",
+      "note": "First issued as Sun Microsystems Laboratories technical report SMLI TR-94-29, 1994"
+    },
+    {
+      "kind": "madru",
+      "page": "Abstraction"
+    }
+  ]
+}

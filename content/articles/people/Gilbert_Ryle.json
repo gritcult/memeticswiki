@@ -1,0 +1,61 @@
+{
+  "title": "Gilbert Ryle",
+  "type": "person",
+  "short": "British philosopher (1900 to 1976), author of The Concept of Mind (1949) and doctoral supervisor of Daniel Dennett.",
+  "aliases": [
+    "Ryle"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "19 August 1900, Brighton",
+    "Died": "6 October 1976, Whitby",
+    "Nationality": "British",
+    "Fields": "Philosophy of mind; ordinary language philosophy",
+    "Notable works": "The Concept of Mind (1949)"
+  },
+  "lead": [
+    "**Gilbert Ryle** (1900 to 1976) was a British philosopher at the University of Oxford, known for *The Concept of Mind* (1949) and for the phrase \"ghost in the machine\", which he used to mock Cartesian dualism.[1] Memetics meets him through [[Daniel Dennett]], who took his Oxford doctorate under Ryle in 1965; Dennett's work on the evolution of ideas is covered elsewhere in memetics.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Career and ideas",
+      "paras": [
+        "Ryle took a triple first at The Queen's College, Oxford, lectured in philosophy at Christ Church from 1924, and after the Second World War became Waynflete Professor of Metaphysical Philosophy at Magdalen College.[1] He edited the journal Mind from 1947 to 1971 and was president of the Aristotelian Society in 1945 to 1946.[1]",
+        "He argued that dualism rests on category mistakes, treating the mind as a thing of the same kind as the body. He also distinguished knowing how from knowing that, and in 1968 introduced the contrast between thick and thin description, which influenced the anthropologist Clifford Geertz.[1]"
+      ]
+    },
+    {
+      "title": "Students",
+      "paras": [
+        "Among his students were A. J. Ayer, Antony Flew, Bernard Williams and Dennett.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Daniel Dennett"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Gilbert Ryle",
+      "url": "https://en.wikipedia.org/wiki/Gilbert_Ryle"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Daniel Dennett",
+      "url": "https://en.wikipedia.org/wiki/Daniel_Dennett"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Daniel C. Dennett, philosopher and evolution enthusiast, dies at 82",
+      "site": "National Center for Science Education",
+      "url": "https://ncse.ngo/daniel-c-dennett-philosopher-and-evolution-enthusiast-dies-82",
+      "date": "2024-04-22"
+    }
+  ]
+}

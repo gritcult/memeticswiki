@@ -1,0 +1,131 @@
+{
+  "title": "Jonah Berger",
+  "type": "person",
+  "short": "American marketing scholar at Wharton who studies word of mouth, virality and why ideas catch on; author of Contagious (2013).",
+  "aliases": [
+    "Jonah A. Berger",
+    "Berger"
+  ],
+  "categories": [
+    "People",
+    "Internet culture",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Nationality": "American",
+    "Fields": "Marketing, consumer psychology, social influence",
+    "Institutions": "Wharton School, University of Pennsylvania",
+    "Education": "Stanford University (BA 2002); Stanford Graduate School of Business (PhD 2007)",
+    "Known for": "Research on [[Virality|virality]] and word of mouth; the STEPPS framework; idea habitats",
+    "Notable works": "Contagious: Why Things Catch On (2013); Invisible Influence (2016); The Catalyst (2020); Magic Words (2023)"
+  },
+  "lead": [
+    "**Jonah Berger** is an American marketing scholar at the Wharton School of the University of Pennsylvania who studies word of mouth, social influence and why some ideas, products and pieces of content spread while others do not.[1][2] His 2012 study with Katherine Milkman of which New York Times articles were most shared found that content evoking high-arousal emotions such as awe, anger or anxiety travels furthest, and his book Contagious: Why Things Catch On (2013) turned such findings into a popular six-part framework.[3][4]",
+    "Several of his papers treat the success of ideas as a problem of [[Cultural evolution|cultural evolution]], asking which features of a catchphrase, a name or a metaphor make people more likely to remember and repeat it, the same question that [[Memetics|memetics]] poses about [[Memetic selection|memetic selection]].[5][6][7]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Berger was born in Washington, D.C., and grew up in Chevy Chase, Maryland.[1] He took a BA in human judgment and decision making at Stanford University in 2002 and a PhD in marketing at the Stanford Graduate School of Business in 2007.[1] He teaches marketing at Wharton, lists his research interests as digital marketing, influence, word of mouth, natural language processing and viral marketing, and has published almost 100 articles in academic journals.[2] Contagious won the Berry-AMA Book Prize for the best book in marketing in 2014.[2]"
+      ]
+    },
+    {
+      "title": "What makes content viral",
+      "paras": [
+        "In \"What Makes Online Content Viral?\" (2012), Berger and Milkman examined all the New York Times articles published over three months and how often each was shared.[3] Positive content was more viral than negative content, but arousal mattered more than valence: articles evoking awe, anger or anxiety were shared more, and those evoking sadness, a low-arousal emotion, were shared less.[3] The results held when they controlled for how surprising, interesting or useful the articles were and for how prominently they were featured, and experiments supported a causal effect of emotional arousal on sharing.[3] The authors presented the work as an account of why people share content and how to design more effective [[Viral marketing|viral marketing]] campaigns.[3]"
+      ]
+    },
+    {
+      "title": "Contagious",
+      "paras": [
+        "Contagious set out six principles, abbreviated STEPPS, that make people talk about and pass on products and ideas: social currency, since people share what makes them look good; triggers, cues in the environment that keep an idea in mind; emotion; public visibility, since behaviour that others can see gets imitated; practical value; and stories, which carry ideas inside narratives.[4] Berger argued that advertising builds awareness but persuades little, that people trust what their friends say far more than they trust adverts, and that much more word of mouth happens offline than online.[4]"
+      ]
+    },
+    {
+      "title": "The cultural success of ideas",
+      "paras": [
+        "With [[Chip Heath]], Berger proposed in 2005 that ideas have habitats, sets of cues in the environment that prompt people to recall and pass them on.[5] They predicted that an idea's success should rise and fall with the prevalence of its habitat and that ideas with more common habitats should beat their rivals, and found support in newspaper data and in experiments with catchphrases, proverbs and slang.[5]",
+        "Later studies took the same approach to other cultural items. Using more than a century of data on first names, Berger and colleagues found in 2012 that names become more popular when names with similar sounds have recently been popular, though too much popularity hurts; in a natural experiment, prominent hurricanes boosted names sharing their sounds.[6] In 2015 Berger and Ezgi Akpinar showed, using five million books spanning two hundred years, that sensory metaphors such as \"cold person\" grow more common over time than their literal equivalents such as \"unfriendly person\", because they relate to the senses and have more associative cues that make them memorable.[7]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Berger's studies measure in real data the kind of claim that memetics makes in theory: that the spread of a cultural item depends on properties of the item and of the minds and settings it meets.[5][6][7] The arousal findings bear directly on [[Memetic selection|memetic selection]], the question of which variants win attention and get passed on, and the habitat idea gives a concrete mechanism, environmental cues that trigger recall, for why some catchphrases and proverbs outcompete others.[3][5]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Virality",
+    "Viral marketing",
+    "Memetic selection",
+    "Chip Heath",
+    "Cultural evolution"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Jonah Berger",
+      "url": "https://en.wikipedia.org/wiki/Jonah_Berger"
+    },
+    {
+      "kind": "web",
+      "title": "Jonah Berger",
+      "site": "Wharton School, University of Pennsylvania",
+      "url": "https://marketing.wharton.upenn.edu/profile/jberger/"
+    },
+    {
+      "kind": "paper",
+      "author": "Berger, Jonah; Milkman, Katherine L.",
+      "year": 2012,
+      "title": "What Makes Online Content Viral?",
+      "journal": "Journal of Marketing Research",
+      "volume": "49",
+      "issue": "2",
+      "pages": "192-205",
+      "doi": "10.1509/jmr.10.0353"
+    },
+    {
+      "kind": "web",
+      "author": "Knowledge at Wharton Staff",
+      "title": "'Contagious': Jonah Berger on Why Things Catch On",
+      "site": "Knowledge at Wharton",
+      "url": "https://knowledge.wharton.upenn.edu/article/contagious-jonah-berger-on-why-things-catch-on/",
+      "date": "2013-03-13"
+    },
+    {
+      "kind": "paper",
+      "author": "Berger, Jonah A.; Heath, Chip",
+      "year": 2005,
+      "title": "Idea habitats: How the prevalence of environmental cues influences the success of ideas",
+      "journal": "Cognitive Science",
+      "volume": "29",
+      "issue": "2",
+      "pages": "195-221",
+      "doi": "10.1207/s15516709cog0000_10"
+    },
+    {
+      "kind": "paper",
+      "author": "Berger, Jonah; Bradlow, Eric T.; Braunstein, Alex; Zhang, Yao",
+      "year": 2012,
+      "title": "From Karen to Katie: Using baby names to understand cultural evolution",
+      "journal": "Psychological Science",
+      "volume": "23",
+      "issue": "10",
+      "pages": "1067-1073",
+      "doi": "10.1177/0956797612443371"
+    },
+    {
+      "kind": "paper",
+      "author": "Akpinar, Ezgi; Berger, Jonah",
+      "year": 2015,
+      "title": "Drivers of cultural success: The case of sensory metaphors",
+      "journal": "Journal of Personality and Social Psychology",
+      "volume": "109",
+      "issue": "1",
+      "pages": "20-34",
+      "doi": "10.1037/pspa0000025"
+    }
+  ]
+}

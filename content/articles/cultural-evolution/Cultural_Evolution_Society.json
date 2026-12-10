@@ -1,0 +1,139 @@
+{
+  "title": "Cultural Evolution Society",
+  "type": "organisation",
+  "short": "International scholarly society founded in 2016 to advance research on cultural evolution, holding its first conference in Jena in 2017.",
+  "aliases": [
+    "CES"
+  ],
+  "categories": [
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Founded": "2016",
+    "Origin": "2015 Evolution Institute workshop organised by Michele Gelfand and David Sloan Wilson",
+    "First conference": "Jena, Germany, 13 to 15 September 2017",
+    "Mission": "To advance research into cultural evolution and its applications",
+    "Website": "culturalevolutionsociety.org"
+  },
+  "lead": [
+    "The **Cultural Evolution Society** (CES) is an international scholarly society for researchers who study culture with the tools of evolutionary theory. It was founded in 2016, grew out of a workshop held the year before, and held its first conference in Jena, Germany, in 2017.[1][2][3] Its stated mission is to advance research into cultural evolution and its applications, and membership is open to anyone interested in applying evolutionary theory to human and nonhuman culture.[4]",
+    "The society marks the point at which [[Cultural evolution|cultural evolution]] became an organised discipline. Its own history of the field treats [[Richard Dawkins]]'s [[Meme|meme]] as an isolated proposal that had only modest influence on academic research, and places the field's foundations in the mathematical models of [[Luigi Luca Cavalli-Sforza]], [[Marcus Feldman]], [[Robert Boyd]] and [[Peter Richerson]] instead.[1] The main academic journal of [[Memetics|memetics]], the [[Journal of Memetics]], had published its last volume in 2005, eleven years before the society was founded.[5]"
+  ],
+  "sections": [
+    {
+      "title": "Founding",
+      "paras": [
+        "The society grew out of a 2015 workshop of the Evolution Institute titled \"Advancing the Study of Cultural Evolution: Academic Integration and Policy Applications\", organised by the cultural psychologist [[Michele J. Gelfand|Michele Gelfand]] and the biologist [[David Sloan Wilson]]. The participants strongly endorsed the need for a society to carry its aims forward.[2] One of the society's first projects was to identify grand challenges for the field; the resulting paper, by Jeremy Brewer, Gelfand, Richerson, [[Peter Turchin]], [[Harvey Whitehouse]], Wilson and others, appeared in Nature Ecology and Evolution in 2017.[2][6]"
+      ]
+    },
+    {
+      "title": "Conferences",
+      "paras": [
+        "The society holds a regular conference:[3]",
+        {
+          "list": [
+            "2017: Jena, Germany, hosted by the Max Planck Institute for the Science of Human History.",
+            "2018: Tempe, Arizona, hosted by Arizona State University.",
+            "2021: online, hosted from Sapporo, Japan, with Masanori Takezawa of Hokkaido University as chair.",
+            "2022: Aarhus, Denmark, hosted by Aarhus University.",
+            "2024: Durham, United Kingdom, hosted by the Durham Cultural Evolution Research Centre.",
+            "2026: Rabat, Morocco, hosted by Mohammed VI Polytechnic University."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Organisation and activities",
+      "paras": [
+        "The society is run by an elected executive committee. Its past presidents include Peter Richerson, Rachel Kendal, Kevin Lala (who previously published as [[Kevin Lala|Kevin Laland]]), [[Sarah Mathew]] and [[Alex Mesoudi]], and as of December 2026 its president is Fiona Jordan.[7][8] It gives the Richerson Award for Outstanding Doctoral Thesis and a New Investigator Award, runs grant schemes, supports applied working groups and an online learning series, and maintains a jobs board.[4] One of its grant schemes, the Transformation Fund, supported a project led by Mesoudi in 2023 and 2024.[8]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "The society's members share the core idea of memetics, that culture changes by a Darwinian process of variation, inheritance and selection, but most do not use the word meme. Its account of the history of the field describes Dawkins's proposal of the meme as a cultural replicator as having had only modest influence on academic research, alongside the earlier selectionist ideas of [[Donald T. Campbell]].[1] The same account names [[Dan Sperber]]'s work on the reconstructive nature of transmission, which grew into [[Cultural attraction theory|cultural attraction theory]], as one of the field's main strands, a strand that developed partly as a critique of the memetic picture of faithful copying.[1][9]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cultural evolution",
+    "Journal of Memetics",
+    "Dual inheritance theory",
+    "Alex Mesoudi",
+    "Peter Richerson"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "",
+      "title": "History of cultural evolution",
+      "site": "Cultural Evolution Society",
+      "url": "https://culturalevolutionsociety.org/about-cultural-evolution/history-of-cultural-evolution/"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "About us",
+      "site": "Cultural Evolution Society",
+      "url": "https://culturalevolutionsociety.org/about-us/"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Conference",
+      "site": "Cultural Evolution Society",
+      "url": "https://culturalevolutionsociety.org/conference/"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Cultural Evolution Society",
+      "site": "Cultural Evolution Society",
+      "url": "https://culturalevolutionsociety.org/"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "JoM-EMIT, 2005, Volume 9: Retrospectives and Prospectives on 8 years of JoM-EMIT and Memetics",
+      "site": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "url": "http://cfpm.org/jom-emit/2005/vol9/index.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Brewer, J.; Gelfand, M.; Jackson, J. C.; MacDonald, I. F.; Peregrine, P. N.; Richerson, P. J.; Turchin, P.; Whitehouse, H.; Wilson, D. S.",
+      "year": 2017,
+      "title": "Grand challenges for the study of cultural evolution",
+      "journal": "Nature Ecology and Evolution",
+      "volume": "1",
+      "issue": "3",
+      "pages": "0070",
+      "doi": "10.1038/s41559-017-0070"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "People",
+      "site": "Cultural Evolution Society",
+      "url": "https://culturalevolutionsociety.org/about-us/people/"
+    },
+    {
+      "kind": "web",
+      "author": "Mesoudi, Alex",
+      "title": "Curriculum Vitae",
+      "site": "alexmesoudi.com",
+      "url": "https://alexmesoudi.com/uploads/alex_mesoudi_cv.pdf"
+    },
+    {
+      "kind": "chapter",
+      "author": "Sperber, Dan",
+      "year": 2000,
+      "title": "An objection to the memetic approach to culture",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "editor": "Aunger, Robert",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "pages": "163-173",
+      "doi": "10.1093/acprof:oso/9780192632449.003.0008"
+    }
+  ]
+}

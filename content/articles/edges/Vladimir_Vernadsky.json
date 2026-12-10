@@ -1,0 +1,96 @@
+{
+  "title": "Vladimir Vernadsky",
+  "type": "person",
+  "short": "Russian and Ukrainian geochemist (1863 to 1945), founder of biogeochemistry, who described life as a geological force and developed the idea of the noosphere.",
+  "aliases": [
+    "Vladimir Ivanovich Vernadsky",
+    "V. I. Vernadsky",
+    "Vernadsky",
+    "W. I. Vernadsky"
+  ],
+  "categories": [
+    "People",
+    "Systems theory"
+  ],
+  "infobox": {
+    "Born": "12 March 1863 (28 February Old Style), Saint Petersburg",
+    "Died": "6 January 1945, Moscow",
+    "Nationality": "Russian",
+    "Fields": "Mineralogy, geochemistry, biogeochemistry",
+    "Known for": "The biosphere as a geological system, the [[Noosphere|noosphere]]",
+    "Notable works": "Geochemistry (1924); The Biosphere (1926)"
+  },
+  "lead": [
+    "**Vladimir Ivanovich Vernadsky** (12 March 1863 to 6 January 1945) was a Russian mineralogist and geochemist, one of the founders of geochemistry and biogeochemistry.[1] In The Biosphere (1926) he argued that living matter is a geological force that shapes the chemistry of the Earth's surface, and he popularised the term 'biosphere', coined by the Austrian geologist [[Eduard Suess]].[1][2]",
+    "Vernadsky also developed the idea of the [[Noosphere|noosphere]], a new stage of Earth's history in which human thought and scientific work become the main force transforming the planet.[1][3] With [[Pierre Teilhard de Chardin]] and Édouard Le Roy he is counted among the authors of the concept, which later fed into ideas of the [[Global brain|global brain]].[4]"
+  ],
+  "sections": [
+    {
+      "title": "Life",
+      "paras": [
+        "Vernadsky was born in Saint Petersburg and finished his studies at the university there in 1885; his graduating thesis dealt with isomorphous mixtures in minerals.[1] From 1888 to 1890 he studied and worked in several European countries, including periods in Munich and Paris.[1] In 1898 he moved to Moscow University, where he became a professor and vice-rector; he resigned in 1911 in protest against government policies.[1] The Russian Academy of Sciences elected him a full member in 1912.[1]",
+        "He was active in liberal politics, joining the Constitutional Democratic Party, and after the February Revolution of 1917 served the Provisional Government as an assistant minister of education.[1] In 1918 he co-founded the Ukrainian Academy of Sciences and became its first president.[1] Under Soviet rule fission research was carried out at his Radium Institute, and he advised the early Soviet atomic project.[1] He received the Stalin Prize in 1943 and died in Moscow in January 1945.[1] His son [[George Vernadsky]] emigrated to the United States and became a historian of Russia.[1]"
+      ]
+    },
+    {
+      "title": "The biosphere",
+      "paras": [
+        "Vernadsky's best-known book, The Biosphere, was published in Russian in 1926; English translations appeared in 1986 and, in a complete annotated edition, in 1998.[1][2] Its argument is that life is not a passenger on a passive planet. Living organisms move and transform matter on a scale comparable to geological processes, and the gases of the atmosphere, including its oxygen, nitrogen and carbon dioxide, are largely products of life.[1][2] The book treats the Earth's surface as a single system of flows of matter and energy in which life plays a central part.[2]"
+      ]
+    },
+    {
+      "title": "The noosphere",
+      "paras": [
+        "In the 1920s Vernadsky lectured in Paris, where he met Le Roy and Teilhard; in his 1945 article he credited Le Roy with introducing the noosphere in lectures at the Collège de France in 1927, adding that Le Roy had arrived at the notion together with Teilhard, and the historian Kendall Bailes concludes that he and Teilhard influenced each other.[3][4] Vernadsky gave the idea his own, materialist meaning. The noosphere is the third phase of the Earth's development, after the geosphere and the biosphere, in which human reason, organised as science and technology, becomes a geological force in its own right.[1][3] He set out this view in essays written during the Second World War; one, translated by his son George, appeared in American Scientist in January 1945 as 'The Biosphere and the Noösphere', where he wrote that in the noosphere humanity for the first time becomes a large-scale geological force.[3]"
+      ]
+    },
+    {
+      "title": "Legacy and relation to memetics",
+      "paras": [
+        "Vernadsky is remembered in the names of a lunar crater and of the Vernadsky Medal of the International Association of GeoChemistry, and his portrait appears on the Ukrainian 1,000 hryvnia banknote introduced in 2019.[1] His noosphere had a long afterlife in Soviet and post-Soviet thought and is a reference point for later ideas of planetary mind.[4]",
+        "For [[Memetics|memetics]], Vernadsky's significance lies in the analogy he made explicit: if life is a geological force, so is thought, and the products of thought can reshape the planet as surely as organisms reshaped the atmosphere.[3] Memetics adds a mechanism he did not supply, the replication and selection of ideas themselves, but shares his picture of a layer of information-driven processes built on top of biology, which memetic writers call the ideosphere or [[Meme pool|meme pool]].[5]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Noosphere",
+    "Pierre Teilhard de Chardin",
+    "Global brain"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Vladimir Vernadsky",
+      "url": "https://en.wikipedia.org/wiki/Vladimir_Vernadsky"
+    },
+    {
+      "kind": "book",
+      "author": "Vernadsky, Vladimir I.",
+      "year": 1998,
+      "title": "The Biosphere (complete annotated edition, translated by David B. Langmuir)",
+      "publisher": "Copernicus / Springer",
+      "place": "New York",
+      "doi": "10.1007/978-1-4612-1750-3"
+    },
+    {
+      "kind": "paper",
+      "author": "Vernadsky, W. I.",
+      "year": 1945,
+      "title": "The Biosphere and the Noösphere",
+      "journal": "American Scientist",
+      "volume": "33",
+      "issue": "1",
+      "pages": "1-12",
+      "url": "https://monoskop.org/images/5/59/Vernadsky_WI_1945_The_Biosphere_and_the_Noosphere.pdf"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Noosphere",
+      "url": "https://en.wikipedia.org/wiki/Noosphere"
+    },
+    {
+      "kind": "madru",
+      "page": "Ideosphere"
+    }
+  ]
+}

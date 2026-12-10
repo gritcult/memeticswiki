@@ -1,0 +1,61 @@
+{
+  "title": "John S. Wilkins",
+  "type": "person",
+  "short": "Historian and philosopher of science, working on biology, who co-wrote the Stanford Encyclopedia entry on replication and reproduction and wrote a critical paper on Aunger's meme theory.",
+  "aliases": [
+    "John Wilkins"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Fields": "Philosophy of biology",
+    "Notable works": "\"Is 'Meme' a New 'Idea'? Reflections on Aunger\" (2005); \"Replication and Reproduction\" (Stanford Encyclopedia of Philosophy, with Pierrick Bourrat, 2022)"
+  },
+  "lead": [
+    "**John S. Wilkins** is a historian and philosopher of science who works mainly on the philosophy of biology.[3] His writing on memetics includes a paper in Biology and Philosophy on Robert Aunger's [[The Electric Meme]], and the Stanford Encyclopedia of Philosophy entry on replication and reproduction, which he wrote with Pierrick Bourrat.[1][2]",
+    "He is a different person from the seventeenth-century bishop and natural philosopher of the same name."
+  ],
+  "sections": [
+    {
+      "title": "Work relevant to memetics",
+      "paras": [
+        "In 2005 Wilkins devoted the paper \"Is 'Meme' a New 'Idea'? Reflections on Aunger\" to Aunger's book, asking in its title whether \"meme\" is a new \"idea\".[2]",
+        "The 2022 Stanford Encyclopedia entry, written with Bourrat, covers the [[Replicator]] concept and its alternatives. It concludes that the memetic approach has by and large been abandoned, with some of its insights absorbed into other evolutionary approaches to culture, above all [[Dual inheritance theory]].[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "The Electric Meme",
+    "Replicator"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Wilkins, John S.; Bourrat, Pierrick",
+      "title": "Replication and Reproduction",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/replication/",
+      "date": "2022-10-27"
+    },
+    {
+      "kind": "paper",
+      "author": "Wilkins, John S.",
+      "year": 2005,
+      "title": "Is \"Meme\" a New \"Idea\"? Reflections on Aunger",
+      "journal": "Biology and Philosophy",
+      "volume": "20",
+      "issue": "2-3",
+      "pages": "585-598",
+      "doi": "10.1007/s10539-005-5590-8"
+    },
+    {
+      "kind": "web",
+      "title": "About",
+      "site": "Evolving Thoughts",
+      "url": "https://evolvingthoughts.net/about-2/"
+    }
+  ]
+}

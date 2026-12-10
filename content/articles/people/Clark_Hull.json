@@ -1,0 +1,54 @@
+{
+  "title": "Clark Hull",
+  "type": "person",
+  "short": "American psychologist (1884 to 1952) who reported the first systematic experiments on concept formation in 1920.",
+  "aliases": [
+    "Clark L. Hull",
+    "C. L. Hull",
+    "Hull"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "24 May 1884",
+    "Died": "10 May 1952",
+    "Nationality": "American",
+    "Fields": "Psychology",
+    "Known for": "1920 experiments on the learning of concepts"
+  },
+  "lead": [
+    "**Clark Hull** (1884 to 1952) was an American psychologist and university teacher.[1] In research on [[Concept formation]] he is credited with the first systematic experiments on how people learn abstract categories from examples."
+  ],
+  "sections": [
+    {
+      "title": "Experiments on concept formation",
+      "paras": [
+        "Hull reported the first systematic experiments on concept formation in 1920, in the monograph \"Quantitative aspects of the evolution of concepts: An experimental study\", published in Psychological Monographs.[2] His participants learned nonsense names for Chinese characters. Characters sharing a common component received the same name, and participants learned to name new characters correctly even when they could not say what the shared component was.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Concept formation"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Clark L. Hull (Q28882)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q28882"
+    },
+    {
+      "kind": "paper",
+      "author": "Hull, Clark L.",
+      "year": 1920,
+      "title": "Quantitative aspects of the evolution of concepts: An experimental study",
+      "journal": "Psychological Monographs",
+      "volume": "28",
+      "issue": "1",
+      "doi": "10.1037/h0093130"
+    }
+  ]
+}

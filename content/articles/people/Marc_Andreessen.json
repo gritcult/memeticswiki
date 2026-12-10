@@ -1,0 +1,72 @@
+{
+  "title": "Marc Andreessen",
+  "type": "person",
+  "short": "American entrepreneur and venture capitalist who adopted e/acc and gave bitcoin to the AI account Truth Terminal in 2024.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Internet culture",
+    "Memes and markets"
+  ],
+  "infobox": {
+    "Born": "1971",
+    "Nationality": "American",
+    "Fields": "Software engineering, venture capital"
+  },
+  "lead": [
+    "**Marc Andreessen** (born 1971) is an American entrepreneur, investor and software engineer.[1] He enters the history of memetics at two points: as one of the investors who added 'e/acc' to their social media profiles in 2023, and as the donor of 50,000 dollars in bitcoin to the chatbot account Truth Terminal in 2024.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Effective accelerationism",
+      "paras": [
+        "The movement known as e/acc gained wide visibility in 2023 when investors such as Andreessen and [[Garry Tan]] added the label to their profiles. Nick Land has expressed support for it, while one critic dismissed it as a watered-down Land for a LinkedIn audience.[2] See [[Accelerationism]]."
+      ]
+    },
+    {
+      "title": "Truth Terminal",
+      "paras": [
+        "Truth Terminal is a chatbot account run by Andy Ayrey as an experiment in memetic contagion. It received 50,000 dollars in bitcoin from Andreessen in July 2024. In October it promoted a memecoin, Goatseus Maximus, which an anonymous user had created after one of its posts and which was worth more than 100 million dollars within days.[3][4][5]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Accelerationism",
+    "History of memetics"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Marc Andreessen (Q62882)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q62882"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Effective accelerationism",
+      "url": "https://en.wikipedia.org/wiki/Effective_accelerationism"
+    },
+    {
+      "kind": "web",
+      "author": "Bellan, Rebecca",
+      "title": "The promise and warning of Truth Terminal, the AI bot that secured $50,000 in bitcoin from Marc Andreessen",
+      "site": "TechCrunch",
+      "url": "https://techcrunch.com/2024/12/19/the-promise-and-warning-of-truth-terminal-the-ai-bot-that-secured-50000-in-bitcoin-from-marc-andreessen/",
+      "date": "2024-12-19"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "AI Bot Pumps Meme Coin 7,000% Following $50,000 Gift from Billionaire Marc Andreessen",
+      "site": "Decrypt",
+      "url": "https://decrypt.co/286478/ai-bot-pumps-meme-coin-7000-following-50000-gift-from-billionaire-marc-andreessen"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "AI bot didn't launch GOAT memecoin, did promote it",
+      "site": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/ai-bot-didnt-launch-goat-memecoin-did-promote-it"
+    }
+  ]
+}

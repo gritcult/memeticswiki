@@ -1,0 +1,65 @@
+{
+  "title": "Hilary Putnam",
+  "type": "person",
+  "short": "American philosopher and mathematician (1926 to 2016) who, with Quine, argued that mathematics is indispensable to science, and who also reformulated mathematics in modal logic.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "31 July 1926",
+    "Died": "13 March 2016",
+    "Nationality": "American",
+    "Fields": "Philosophy of mathematics, philosophy of mind, philosophy of language"
+  },
+  "lead": [
+    "**Hilary Putnam** (1926 to 2016) was an American philosopher and mathematician.[1] He appears in the study of abstraction through the debate over [[Abstract object|abstract objects]] and [[Nominalism]]: he is linked with the indispensability argument for the reality of mathematical objects, and he also separately reconstructed mathematics in modal logic to avoid asserting that such objects exist.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Role in the nominalism debate",
+      "paras": [
+        "Some nominalists accepted the challenge of doing without abstract objects and reconstructed mathematics without them. Putnam and [[Geoffrey Hellman]] did so separately, each using modal logic.[2][3] Their approach reformulated mathematical theories so that they no longer asserted that mathematical objects exist.[3]",
+        "[[John P. Burgess|John Burgess]] and Gideon Rosen's A Subject with No Object (1997) later sorted such strategies into hermeneutic nominalism, which claims to state what scientific theories really meant, and revolutionary nominalism, which proposes to replace them.[3][4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Nominalism",
+    "Abstract object"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Hilary Putnam (Q221697)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q221697"
+    },
+    {
+      "kind": "web",
+      "author": "Falguera, José L.; Martínez-Vidal, Concha; Rosen, Gideon",
+      "title": "Abstract Objects",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/abstract-objects/",
+      "date": "2001-07-19"
+    },
+    {
+      "kind": "web",
+      "author": "Falguera, José L.; Martínez-Vidal, Concha; Rosen, Gideon",
+      "title": "Abstract Objects",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/abstract-objects/",
+      "date": "2001-07-19"
+    },
+    {
+      "kind": "book",
+      "author": "Burgess, John P.; Rosen, Gideon",
+      "year": 1997,
+      "title": "A Subject with No Object: Strategies for Nominalistic Interpretation of Mathematics",
+      "publisher": "Oxford University Press",
+      "place": "Oxford"
+    }
+  ]
+}

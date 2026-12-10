@@ -1,0 +1,116 @@
+{
+  "title": "Fifth-generation warfare",
+  "type": "concept",
+  "short": "A loosely defined label for conflict waged through networks, information and perception rather than armies, proposed as a successor to fourth-generation warfare.",
+  "aliases": [
+    "5GW",
+    "Fifth generation warfare",
+    "Fifth-generation war"
+  ],
+  "categories": [
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Also called": "5GW",
+    "First use": "2000s, as an extension of the 1989 four-generation model",
+    "Field": "Military theory, information warfare",
+    "Related": "[[Information warfare]], [[Memetic warfare]], [[Psychological operations]], [[Disinformation]]"
+  },
+  "lead": [
+    "**Fifth-generation warfare** (5GW) is a term for a proposed next stage in a model of the \"generations\" of modern war. It has no settled definition. Military writers in the 2000s used it for conflict waged by small networks or even individuals bound by a cause rather than a nation, while in later public use, especially in Pakistan, it came to mean a war fought over the perceptions and opinions of a population through [[Propaganda|propaganda]], [[Disinformation|disinformation]] and social media.[2][6]",
+    "Critics regard the term as vague and as a rebranding of old ideas, and note that it is little used in academic security studies; some also argue that it has been used to cast domestic critics as agents of foreign enemies.[5][6]"
+  ],
+  "sections": [
+    {
+      "title": "The generations model",
+      "paras": [
+        "The framework comes from \"The Changing Face of War: Into the Fourth Generation\", an article by [[William S. Lind]] and four US Army and Marine Corps officers, Keith Nightengale, John F. Schmitt, Joseph W. Sutton and Gary I. Wilson, published in the *Marine Corps Gazette* in October 1989.[1] It described modern war as moving through generations, from massed manpower to massed firepower to manoeuvre, and predicted a fourth generation in which the lines between war and politics, and between soldiers and civilians, would blur.[1]",
+        "The idea of fourth-generation warfare drew wide interest after the attacks of 11 September 2001 and the insurgencies in Afghanistan and Iraq, as Hammes later recalled, but also sharp criticism.[2] In a 2005 monograph for the US Army's Strategic Studies Institute, Antulio J. Echevarria II argued that the theory had fundamental flaws and should be abandoned.[4]"
+      ]
+    },
+    {
+      "title": "Proposals for a fifth generation",
+      "paras": [
+        "In \"Fourth Generation Warfare Evolves, Fifth Emerges\", published in *Military Review* in May and June 2007, the retired Marine colonel T. X. Hammes argued that a fifth generation would come from the continued shift of political and social loyalties from nations to causes. It would be fought by super-empowered individuals or small groups using networks to share information, find material and recruit, and emerging technologies such as biotechnology to cause damage once possible only for states. He suggested that the anthrax letters sent to the United States Congress in October 2001 might have been the first fifth-generation attack.[2]",
+        "Other writers took the idea in different directions. *The Handbook of Fifth-Generation Warfare*, a collection of essays edited by Daniel H. Abbott and published by Nimble Books in 2010, gathered contributors who debated what a fifth generation might be.[3] A 2009 *Wired* article quoting two US officers, Shannon Beebe and Stanton Coerr, framed fifth-generation war in terms of winning over populations through development and communication rather than force, and was later widely drawn on in Pakistan.[5]"
+      ]
+    },
+    {
+      "title": "Use in Pakistan",
+      "paras": [
+        "From the late 2010s the term became common in Pakistani media, both print and television, and on social media. The columnist [[Bina Shah]], writing in *Dawn* in 2019, described how commentators presented fifth-generation and hybrid war as urgent threats, in which the enemies were said to include militants, aid workers, ethnic rights activists and secularists paid by hostile foreign governments and using online propaganda.[5] She noted that the military sense of \"fifth generation\" had first been used by arms makers for new stealth fighter aircraft around 2005, and argued that the concept repackaged old features of war such as propaganda and non-state actors.[5]",
+        "In a 2021 opinion piece for Al Jazeera, the political scientist [[Ahsan I. Butt]] described the idea as the claim that modern wars are fought over perception and public opinion as much as by armies, a struggle that its Pakistani proponents described as running \"from bombs to bots\". He found no use of the term in five leading peer-reviewed journals over the previous five years, argued that it exaggerated threats by treating political competition as war, and warned that it could be used to justify restrictions on journalists, opposition parties and rights activists.[6]"
+      ]
+    },
+    {
+      "title": "Relation to memetic warfare",
+      "paras": [
+        "In its later, popular sense fifth-generation warfare covers much the same ground as [[Memetic warfare|memetic warfare]], [[Information warfare|information warfare]] and Russian ideas of [[Reflexive control|reflexive control]]: contests in which the target is a population's beliefs and the weapons are stories, images and social media posts.[6] Where memetic warfare borrows its vocabulary from [[Memetics|memetics]], the fifth-generation label borrows from the generational model of military history, and critics of both note the risk of calling every political argument a war.[4][6]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetic warfare",
+    "Information warfare",
+    "Psychological operations",
+    "Reflexive control",
+    "Disinformation",
+    "Propaganda"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Lind, William S.; Nightengale, Keith; Schmitt, John F.; Sutton, Joseph W.; Wilson, Gary I.",
+      "year": 1989,
+      "title": "The Changing Face of War: Into the Fourth Generation",
+      "journal": "Marine Corps Gazette",
+      "volume": "73",
+      "issue": "10",
+      "pages": "22 to 26",
+      "url": "https://ia802503.us.archive.org/6/items/the-fourth-generation-warfare/The%20Changing%20Face%20of%20War%20-%20Into%20the%20Fourth%20Generation.pdf"
+    },
+    {
+      "kind": "paper",
+      "author": "Hammes, T. X.",
+      "year": 2007,
+      "title": "Fourth Generation Warfare Evolves, Fifth Emerges",
+      "journal": "Military Review",
+      "issue": "May to June 2007",
+      "pages": "14 to 23",
+      "url": "https://geopolitica.iiec.unam.mx/sites/default/files/2018-08/MilitaryReview_fourth%20generation%20evolves%20fifth%20emerges.pdf"
+    },
+    {
+      "kind": "book",
+      "author": "Abbott, Daniel H. (ed.)",
+      "year": 2010,
+      "title": "The Handbook of Fifth-Generation Warfare (5GW)",
+      "publisher": "Nimble Books",
+      "isbn": "978-1-934840-17-7"
+    },
+    {
+      "kind": "book",
+      "author": "Echevarria, Antulio J., II",
+      "year": 2005,
+      "title": "Fourth-Generation War and Other Myths",
+      "publisher": "Strategic Studies Institute, US Army War College",
+      "place": "Carlisle, Pennsylvania",
+      "url": "https://press.armywarcollege.edu/monographs/730/"
+    },
+    {
+      "kind": "web",
+      "author": "Shah, Bina",
+      "title": "A 'unique' brand of warfare?",
+      "site": "Dawn",
+      "url": "https://www.dawn.com/news/1461712",
+      "date": "2019-02-04"
+    },
+    {
+      "kind": "web",
+      "author": "Butt, Ahsan I.",
+      "title": "Has a 'fifth generation war' started between India and Pakistan?",
+      "site": "Al Jazeera",
+      "url": "https://www.aljazeera.com/opinions/2021/1/4/are-india-and-pakistan-in-a-fifth-generation-war",
+      "date": "2021-01-04"
+    }
+  ]
+}

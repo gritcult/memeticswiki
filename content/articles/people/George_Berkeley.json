@@ -1,0 +1,139 @@
+{
+  "title": "George Berkeley",
+  "type": "person",
+  "short": "Irish philosopher and bishop (1685-1753) whose attack on Locke's abstract ideas made the case that general thinking works through particular signs.",
+  "aliases": [
+    "Berkeley",
+    "Bishop Berkeley"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "12 March 1685, Dysart Castle, near Kilkenny, Ireland",
+    "Died": "14 January 1753, Oxford, England",
+    "Nationality": "Irish",
+    "Fields": "Philosophy, theory of vision, philosophy of mathematics",
+    "Known for": "Immaterialism; the critique of [[Abstract ideas|abstract ideas]]; the theory of vision",
+    "Notable works": "An Essay Towards a New Theory of Vision (1709); A Treatise Concerning the Principles of Human Knowledge (1710); Three Dialogues between Hylas and Philonous (1713)"
+  },
+  "lead": [
+    "**George Berkeley** (1685 to 1753) was an Irish philosopher and Anglican bishop of Cloyne, best known for his idealism, the view that reality consists only of minds and their ideas.[1][2]",
+    "His place in [[Memetics|memetics]] comes through the introduction to A Treatise Concerning the Principles of Human Knowledge (1710), which attacked [[John Locke]]'s doctrine of [[Abstract ideas|abstract ideas]]. Berkeley argued that no one can frame a general idea stripped of all particulars, and that a particular idea becomes general by being used as a sign for others of its sort.[3] [[David Hume]] called this one of the greatest and most valuable discoveries of recent years,[5] and the dispute became a standard episode in the history of [[Abstraction (philosophy)|abstraction]].[6] The same introduction argued that passing on ideas is not the only end of language, since words can raise passions and move people to act without any idea coming between.[3]"
+  ],
+  "sections": [
+    {
+      "title": "Life",
+      "paras": [
+        "Berkeley was born near Kilkenny, entered Trinity College, Dublin, at fifteen and became a fellow there in 1707, soon after being ordained in the Anglican Church.[2] In his twenties he published An Essay Towards a New Theory of Vision (1709), the Principles (1710) and the Three Dialogues between Hylas and Philonous (1713).[2] From 1728 to 1731 he lived in Newport, Rhode Island, waiting for promised funds for a college in Bermuda that never came, and there he wrote Alciphron, a defence of Christianity that is also a main source for his views on language.[2] He later wrote The Analyst, an influential critique of the foundations of Newton's calculus, became Bishop of Cloyne in 1734, and in Siris (1744) promoted tar-water as a cure-all.[2] He died in Oxford in 1753.[2]"
+      ]
+    },
+    {
+      "title": "Critique of abstract ideas",
+      "paras": [
+        "Locke had written that the general idea of a triangle must be neither oblique nor rectangle, neither equilateral nor scalene, \"but all and none of these at once\".[4] Berkeley quoted the passage and treated it as a confession.[3] He granted that he could imagine a man with two heads, or consider a hand or an eye apart from the body, but any hand he imagined had some shape and colour, and he could form no idea of motion that was neither swift nor slow.[3] He allowed abstraction in the sense of considering separately qualities that can exist separately, and denied it in the two senses that mattered: conceiving apart qualities that cannot exist apart, and framing a general notion by abstracting from particulars.[3]",
+        "He did not deny that there are general ideas. A geometer who draws a black line an inch long to show how to bisect a line reasons about that particular line, but what he proves holds of all lines, because the line is used as a sign for them.[3] One may likewise consider a figure merely as triangular, or Peter merely as a man, without forming an abstract idea of triangle or man.[3] Whether his attack was fair depends partly on whether Locke, like Berkeley, thought of ideas as images, a question interpreters still dispute.[7]",
+        "The critique was not a side issue. Berkeley argued that the notions a materialist needs, such as bare existence or extension apart from every other quality, are just such abstractions, so his rejection of abstract ideas supported his immaterialism.[2] He urged readers to clear away the words that cloud their ideas, saying that we \"need only draw the curtain of words\" to reach the tree of knowledge.[3]"
+      ]
+    },
+    {
+      "title": "Language",
+      "paras": [
+        "In section 20 of the introduction Berkeley denied that communicating ideas is \"the chief and only end of language\". Words also serve to raise a passion, to prompt or deter an action, or to put the mind in a particular disposition, and he asked readers to notice how fear, love, hatred or admiration can arise on hearing certain words with no idea in between.[3] On this account words act directly on the people who hear them, and the transfer of ideas is often secondary or absent.[3]"
+      ]
+    },
+    {
+      "title": "Reception",
+      "paras": [
+        "Hume adopted Berkeley's view in A Treatise of Human Nature (1739), crediting \"a great philosopher\" with showing that all general ideas are particular ones annexed to a term, and added an account of how custom lets one word call up a whole set of resembling ideas.[5] [[Bertrand Russell]] granted in 1912 that Berkeley and Hume described much of our actual thinking correctly but argued that the resemblance on which they relied must itself be a universal.[6] Berkeley's theory of perception was one of the sources of [[Ernst von Glasersfeld]]'s radical constructivism, which holds that knowledge is built by the knower to fit experience.[8]"
+      ]
+    },
+    {
+      "title": "Selected works",
+      "paras": [
+        {
+          "list": [
+            "An Essay Towards a New Theory of Vision (1709).[2]",
+            "A Treatise Concerning the Principles of Human Knowledge (1710).[2][3]",
+            "Three Dialogues between Hylas and Philonous (1713).[2]",
+            "Alciphron, written in Rhode Island.[2]",
+            "The Analyst, a critique of Newton's calculus.[2]",
+            "Siris (1744).[2]"
+          ]
+        }
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstract ideas",
+    "John Locke",
+    "David Hume",
+    "Abstraction (philosophy)",
+    "Nominalism"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "George Berkeley (Q82049)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q82049"
+    },
+    {
+      "kind": "web",
+      "author": "Downing, Lisa; Hilbert, David",
+      "title": "George Berkeley",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/berkeley/",
+      "date": "2004-09-10"
+    },
+    {
+      "kind": "archive",
+      "author": "Berkeley, George",
+      "year": 1710,
+      "title": "A Treatise Concerning the Principles of Human Knowledge, Introduction, sections 6-24",
+      "site": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/4723"
+    },
+    {
+      "kind": "archive",
+      "author": "Locke, John",
+      "year": 1689,
+      "title": "An Essay Concerning Human Understanding (II.xi.9-10, III.iii.6-11, IV.vii.9), Project Gutenberg volumes 1 and 2",
+      "site": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10615"
+    },
+    {
+      "kind": "archive",
+      "author": "Hume, David",
+      "year": 1739,
+      "title": "A Treatise of Human Nature, Book I, Part I, Section VII: Of Abstract Ideas",
+      "site": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/4705"
+    },
+    {
+      "kind": "book",
+      "author": "Russell, Bertrand",
+      "year": 1912,
+      "title": "The Problems of Philosophy",
+      "publisher": "Williams and Norgate",
+      "place": "London",
+      "pages": "chapter 9",
+      "url": "https://www.gutenberg.org/ebooks/5827"
+    },
+    {
+      "kind": "web",
+      "author": "Uzgalis, William",
+      "title": "John Locke",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/locke/",
+      "date": "2001-09-02"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Ernst von Glasersfeld",
+      "url": "https://en.wikipedia.org/wiki/Ernst_von_Glasersfeld"
+    }
+  ]
+}

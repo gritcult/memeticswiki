@@ -1,0 +1,58 @@
+{
+  "title": "Umberto Eco",
+  "type": "person",
+  "short": "Italian semiotician, philosopher and novelist (1932 to 2016) whose idea of a semiological guerrilla warfare is cited in the history of culture jamming.",
+  "aliases": [
+    "Eco"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda",
+    "Linguistics"
+  ],
+  "infobox": {
+    "Born": "5 January 1932",
+    "Died": "19 February 2016",
+    "Nationality": "Italian",
+    "Fields": "Semiotics; philosophy; literary criticism; fiction",
+    "Known for": "Semiotics; The Name of the Rose; Towards a Semiological Guerrilla Warfare",
+    "Notable works": "The Open Work (1962); A Theory of Semiotics (1975); The Name of the Rose (1980)"
+  },
+  "lead": [
+    "**Umberto Eco** (1932 to 2016) was an Italian medievalist, philosopher, semiotician, novelist and cultural critic.[1] He is cited in memetics and [[Culture jamming]] for the lecture \"Towards a Semiological Guerrilla Warfare\", which he gave while teaching at the University of Florence between 1965 and 1969 and which is credited with coining that phrase.[1]"
+  ],
+  "sections": [
+    {
+      "title": "Semiological guerrilla warfare",
+      "paras": [
+        "The lecture influenced later guerrilla tactics against mass-media culture, such as culture jamming.[1] In 1993 [[Mark Dery]] presented jamming as resistance to a technoculture \"whose operant mode is the manufacture of consent through the manipulation of symbols\", and linked it to the \"semiological guerrilla warfare\" that Eco had imagined.[2]"
+      ]
+    },
+    {
+      "title": "Other work",
+      "paras": [
+        "Eco's best-known scholarly books include The Open Work (1962), which treats literary texts as open fields of meaning, and A Theory of Semiotics (1975).[1] His novels include The Name of the Rose (1980) and Foucault's Pendulum (1988), the latter about editors who invent a conspiracy theory that becomes dangerously real.[1] In the essay Eternal Fascism (1995) he listed fourteen features of what he called Ur-Fascism.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Culture jamming",
+    "Situationist International"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Umberto Eco",
+      "url": "https://en.wikipedia.org/wiki/Umberto_Eco"
+    },
+    {
+      "kind": "book",
+      "author": "Dery, Mark",
+      "year": 1993,
+      "title": "Culture Jamming: Hacking, Slashing, and Sniping in the Empire of Signs",
+      "publisher": "Open Magazine Pamphlet Series",
+      "place": "Westfield, NJ",
+      "url": "https://markdery.com/books/culture-jamming-hacking-slashing-and-sniping-in-the-empire-of-signs-2/"
+    }
+  ]
+}

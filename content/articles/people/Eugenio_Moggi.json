@@ -1,0 +1,53 @@
+{
+  "title": "Eugenio Moggi",
+  "type": "person",
+  "short": "Italian computer scientist who showed in 1991 that monads give a uniform account of computational effects.",
+  "aliases": [
+    "Eugenio Moggi"
+  ],
+  "categories": [
+    "People",
+    "Computing",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Nationality": "Italian",
+    "Fields": "Computer science",
+    "Known for": "Monads as a model of computational effects",
+    "Notable works": "\"Notions of Computation and Monads\" (1991)"
+  },
+  "lead": [
+    "**Eugenio Moggi** is an Italian computer scientist, a professor of computer science at the University of Genoa, whose 1991 paper \"Notions of Computation and Monads\" showed that the monad from [[Category theory]] gives a uniform way to model computational effects such as state, exceptions and input and output.[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Monads and computation",
+      "paras": [
+        "Moggi's paper appeared in *Information and Computation* (volume 93, issue 1, pages 55 to 92).[2][1] He is credited with first describing the general use of monads to structure programs.[1]",
+        "Moggi was born in Florence, took his diploma and laurea at Pisa in 1983, and earned his PhD at the University of Edinburgh in 1988 under Gordon Plotkin.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Category theory",
+    "Abstraction layer"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Eugenio Moggi",
+      "url": "https://en.wikipedia.org/wiki/Eugenio_Moggi"
+    },
+    {
+      "kind": "paper",
+      "author": "Moggi, Eugenio",
+      "year": 1991,
+      "title": "Notions of computation and monads",
+      "journal": "Information and Computation",
+      "volume": "93",
+      "issue": "1",
+      "pages": "55-92",
+      "doi": "10.1016/0890-5401(91)90052-4"
+    }
+  ]
+}

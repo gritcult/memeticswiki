@@ -1,0 +1,65 @@
+{
+  "title": "Anna Borghi",
+  "short": "Cognitive scientist who, with Ferdinand Binkofski, proposed the 'words as social tools' account of how abstract concepts are learned.",
+  "aliases": [],
+  "infobox": {
+    "Fields": "Cognitive science, psychology",
+    "Known for": "Words as social tools view of abstract concepts",
+    "Notable works": "Words as Social Tools (2014, with Ferdinand Binkofski)"
+  },
+  "lead": [
+    "**Anna Borghi** is an Italian cognitive psychologist, professor of psychology at Sapienza University of Rome, who studies how people form and use concepts, especially abstract ones.[1][2][4] With Ferdinand Binkofski she proposed the \"words as social tools\" view, a leading account in work on [[Abstract and concrete concepts]].[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Words as social tools",
+      "paras": [
+        "Borghi and Binkofski's view holds that abstract concepts are learned and used more through language and social interaction than concrete ones, because they lack an object to point to.[3][2] Other people and their words help bind together the varied situations to which an abstract word applies.[3][2]",
+        "They set out the view in Words as Social Tools: An Embodied View on Abstract Concepts (Springer, 2014).[3] A later review, \"The challenge of abstract concepts\" (2017), with Binkofski, Cristiano Castelfranchi, Felice Cimatti, Claudia Scorolli and Luca Tummolini, surveyed the main theories of abstract concepts.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstract and concrete concepts",
+    "Allan Paivio"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Anna Borghi (Q56923585)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q56923585"
+    },
+    {
+      "kind": "paper",
+      "author": "Borghi, Anna M.; Binkofski, Ferdinand; Castelfranchi, Cristiano; Cimatti, Felice; Scorolli, Claudia; Tummolini, Luca",
+      "year": 2017,
+      "title": "The challenge of abstract concepts",
+      "journal": "Psychological Bulletin",
+      "volume": "143",
+      "issue": "3",
+      "pages": "263-292",
+      "doi": "10.1037/bul0000089"
+    },
+    {
+      "kind": "book",
+      "author": "Borghi, Anna M.; Binkofski, Ferdinand",
+      "year": 2014,
+      "title": "Words as Social Tools: An Embodied View on Abstract Concepts",
+      "publisher": "Springer",
+      "place": "New York",
+      "doi": "10.1007/978-1-4614-9539-0"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Anna Borghi",
+      "url": "https://en.wikipedia.org/wiki/Anna_Borghi"
+    }
+  ],
+  "type": "person",
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Abstraction"
+  ]
+}

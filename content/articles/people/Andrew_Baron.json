@@ -1,0 +1,45 @@
+{
+  "title": "Andrew Baron",
+  "short": "American video-blog entrepreneur, founder of Rocketboom, where Know Your Meme was created.",
+  "aliases": [],
+  "infobox": {
+    "Nationality": "American",
+    "Occupation": "Vlogger",
+    "Known for": "Founding Rocketboom; co-founding Know Your Meme"
+  },
+  "lead": [
+    "**Andrew Baron** is an American vlogger who founded Rocketboom, a daily video blog.[1] He is counted among the founders of [[Know Your Meme]], the reference site for internet memes, which began at Rocketboom.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Rocketboom and Know Your Meme",
+      "paras": [
+        "Know Your Meme was created at Rocketboom by the staff members [[Kenyatta Cheese]], Elspeth Rountree and [[Jamie Wilkinson]] together with Baron.[2] The site documents the origins and spread of individual internet memes.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Know Your Meme"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Andrew Baron (Q4756288)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4756288"
+    },
+    {
+      "kind": "web",
+      "author": "Wilkinson, Jamie",
+      "title": "Know Your Meme",
+      "site": "jamiedubs.com",
+      "url": "https://jamiedubs.com/know-your-meme"
+    }
+  ],
+  "type": "person",
+  "categories": [
+    "People",
+    "Internet culture",
+    "Internet memes"
+  ]
+}

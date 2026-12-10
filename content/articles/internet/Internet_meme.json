@@ -1,0 +1,381 @@
+{
+  "title": "Internet meme",
+  "type": "concept",
+  "short": "A joke, image, phrase, video or practice that internet users copy, vary and pass on; the online sense of Dawkins's 1976 word 'meme'.",
+  "aliases": [
+    "Internet memes",
+    "Meme (internet)",
+    "Online meme",
+    "Memes (internet culture)",
+    "Meme culture"
+  ],
+  "categories": [
+    "Internet memes",
+    "Internet culture",
+    "Memetics"
+  ],
+  "madru": "Internet",
+  "infobox": {
+    "Origin of term": "[[Meme]], coined by [[Richard Dawkins]] in [[The Selfish Gene]] (1976)",
+    "Online use": "From the 1990s; common from the mid-2000s",
+    "Key scholars": "Patrick Davison, [[Limor Shifman]], Ryan Milner, Bradley Wiggins, Andrew Peck",
+    "Typical forms": "[[Image macro|Image macros]], reaction images, [[Copypasta|copypasta]], video remixes, challenges, catchphrases",
+    "Related": "[[Memetics]], [[Virality]], [[History of internet memes]], [[Know Your Meme]], [[Shitposting]]"
+  },
+  "lead": [
+    "An **internet meme** is a piece of culture, typically a joke, that spreads online as users copy it, vary it and pass it on: an image with a caption, a phrase, a video format, a drawing of a character, or a practice such as a prank or a dance. Most internet memes exist as families of related versions rather than as single objects, and taking part in one usually means making a new version of a recognisable template.[2][3][4]",
+    "The term is borrowed from [[Richard Dawkins]], who coined the word [[Meme|meme]] in 1976 for \"a unit of cultural transmission, or a unit of imitation\", and the internet sense remains related to his. Both describe culture spreading by copying, and Dawkins himself said in 2013 that the internet meaning was not far from his original one.[1][8] The two senses differ, however, in what they emphasise. In Dawkins's account, and in the research programme of [[Memetics|memetics]] that followed, memes copy themselves and change by accident; internet memes are altered on purpose, and scholars of digital culture have redefined them around human creativity, variation and shared practice.[3][7][8]"
+  ],
+  "sections": [
+    {
+      "title": "From Dawkins's meme to the internet meme",
+      "paras": [
+        "Dawkins introduced the meme in the last chapter of [[The Selfish Gene]] as a cultural counterpart of the gene. His examples were \"tunes, ideas, catch-phrases, clothes fashions, ways of making pots or of building arches\", and he wrote that memes spread by leaping from brain to brain through a process that can broadly be called imitation.[1] In the following decades the idea was developed into memetics, a would-be science of cultural evolution with its own Journal of Memetics, which ran from 1997 to 2005 (see [[Journal of Memetics]]).[7]",
+        "The online use of the word grew alongside, and then away from, this academic project. In 1994 the lawyer [[Mike Godwin]] wrote in Wired about deliberately launching a \"counter-meme\" on [[Usenet]], the rule now known as [[Godwin's law]].[20] By the time the Journal of Memetics closed, internet users had adopted \"meme\" as their own word for recurring jokes and formats, a use that [[Andrew Peck (media scholar)|Andrew Peck]] describes as rising distinctly in the years after the journal's final issue.[7]",
+        "Dawkins commented on the change in 2013, when he took part in a performance about memes at the Cannes advertising festival. He described the internet meme as a hijacking of his original idea: instead of mutating by random change and spreading by a form of Darwinian selection, internet memes are altered deliberately by human creativity.[8] In an interview at the time he was more relaxed, saying the meaning was close to his own and that it covers whatever spreads virally, since he had used the metaphor of a virus when introducing the word.[8]"
+      ]
+    },
+    {
+      "title": "Precursors",
+      "paras": [
+        "Many features of internet memes are older than the internet. Shifman's book traces them back to copied jokes and to graffiti such as the Second World War doodle \"Kilroy was here\", which was drawn again and again in new places.[4][23] Chain letters, which promise luck to those who pass them on and threaten misfortune to those who break the chain, were an early test case for memetics. In 1994 Oliver Goodenough and Dawkins described one in Nature as a parasitic piece of information that persuades its hosts to copy it, and Charles Bennett, [[Ming Li]] and Bin Ma later reconstructed the family tree of 33 versions of a chain letter that circulated between 1980 and 1995, showing how its text mutated as it was retyped.[24][25]",
+        "Chain letters moved online with email. Tracing massively forwarded internet chain letters person by person, David Liben-Nowell and [[Jon Kleinberg]] found in 2008 that they spread not in a broad, shallow burst but in narrow, very deep trees that ran for hundreds of steps.[26] Digital copying, however, is close to perfect, so that online memes change mainly through deliberate alteration rather than copying errors.[2][8]"
+      ]
+    },
+    {
+      "title": "Definitions",
+      "paras": [
+        "Several scholars have proposed definitions suited to online culture.",
+        {
+          "list": [
+            "The media researcher Patrick Davison, in 2012, defined an internet meme as \"a piece of culture, typically a joke, which gains influence through online transmission\". He argued that what sets internet memes apart from offline jokes is the speed of their transmission and the fidelity of their form, since digital media are at once perfectly replicable and perfectly malleable.[2]",
+            "The communication scholar [[Limor Shifman]] described internet memes in 2013 as \"units of popular culture that are circulated, imitated, and transformed by individual Internet users\".[3] In [[Memes in Digital Culture]] she defined an internet meme as a group of digital items that share characteristics of content, form or stance, that were created with awareness of each other, and that were circulated, imitated or transformed online by many users.[4][7]",
+            "[[Ryan M. Milner|Ryan Milner]]'s The World Made Meme (2016) treats internet memes as linguistic, image, audio and video texts created, circulated and transformed by countless participants, and identifies five logics behind them: multimodality, reappropriation, resonance, collectivism and spread. He reports a student's definition of an internet meme as a \"nationwide inside joke\".[5]",
+            "[[Bradley E. Wiggins|Bradley Wiggins]] and Bret Bowers describe memes as \"remixed, iterated messages\" spread rapidly by members of participatory digital culture in order to continue a conversation, and distinguish three stages: spreadable media (an original message), the emergent meme (an altered or remixed version) and the meme proper.[6]",
+            "Andrew Peck, building on Shifman, defines internet memes as recurring practices in networked communication that show variation and play as they circulate informally between users, shifting the focus from texts to what people do with them.[7]"
+          ]
+        },
+        "Shifman also distinguishes memes from virals. A viral, in her words, \"mostly comprises a single cultural unit that propagates in many copies\", such as a video forwarded unchanged, whereas \"an internet meme is always a collection of texts\". Many memes begin as virals and become memes when people start to alter them.[9] The distinction separates how widely an item spreads, its [[Virality|virality]], from whether people imitate and vary it.[9]"
+      ]
+    },
+    {
+      "title": "Anatomy",
+      "paras": [
+        "Davison divided a meme into three parts. The manifestation is its observable trace, such as an image file; the behaviour is what a person does in service of the meme, such as photographing a cat and editing the picture; and the ideal is the concept conveyed, such as \"cats are funny\". In his account, a meme goes on replicating as long as any one of the three is passed on, even while the others mutate.[2] Shifman's scheme analyses each family of items by content (the ideas conveyed), form (the physical shape of the message) and stance (how the sender positions herself towards the text, its tone and its audience).[3]",
+        "Davison illustrated the range of the concept with two early examples. The emoticon :-), proposed in 1982 by [[Scott Fahlman]] on a Carnegie Mellon bulletin board to mark jokes, spread by being used and varied in countless places, while the Hamster Dance web page of 1998 spread by being viewed: many more people visited the one page than ever made their own. He described this as a difference between distributed and centralised influence, and between memes that spread through transformation and through transmission.[2]",
+        "Shifman's study of much-imitated YouTube videos identified features that make content likely to be copied: a focus on ordinary people, flawed masculinity, humour, simplicity, repetitiveness and whimsical content. She argued that each marks a video as incomplete or flawed and so invites others to respond with versions of their own.[10] A fixed, recognisable form carrying changing content also marks [[Image macro|image macro]] genres such as the advice animals, whose captions in Impact type at the top and bottom of a static picture made it obvious at once what kind of joke was being made while leaving room for endless personal variation.[7]"
+      ]
+    },
+    {
+      "title": "Forms",
+      "paras": [
+        "Internet memes take many forms, and a single meme often moves between them:",
+        {
+          "list": [
+            "Image macros and captioned templates, from [[Lolcats|lolcats]] and the advice animals to the [[Doge (meme)|Doge]] picture with its colourful Comic Sans captions.[4][7]",
+            "Characters and stock faces, such as [[Pepe the Frog]], [[Wojak]] and the [[NPC (meme)|NPC]], which users redraw to stand for types of people or feelings.[7][19]",
+            "Text memes, including adages such as [[Godwin's law]] and blocks of text that are copied and spread widely, known as [[Copypasta|copypasta]].[20][22]",
+            "Pranks and procedures, such as [[Rickrolling|rickrolling]], in which what is copied is a trick rather than an image.[11]",
+            "Video formats, remixes and challenges, which on TikTok are built into the platform: Diana Zulli and David James Zulli argue that the app's design, from its sign-up process to its editing features and creation norms, encourages imitation and replication, producing what they call imitation publics.[17]"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Where memes come from",
+      "paras": [
+        "Many memes have come from anonymous or semi-anonymous communities. A 2011 study of the /b/ board of [[4chan]] by Michael Bernstein and colleagues found that threads typically disappeared within minutes and that over 90 per cent of posts were anonymous. The authors argued that this ephemerality pushed users to iterate quickly, and noted that the board had originated memes including lolcats, Advice Dog and rickrolling.[11] Davison suggested that anonymity helps memes by removing attribution: with no documented authors there is no intellectual property, so memes can be copied and transformed without regard to rights, citation or licences.[2]",
+        "Within such communities memes also mark membership. Asaf Nissenbaum and Shifman found that on /b/ memes work as contested cultural capital: knowing them marks an insider, their correct use is constantly argued over, and they are used as weapons in disputes.[12] Formats such as the advice animals then passed to larger sites such as [[Reddit]] and Tumblr.[7] Measurement studies support the picture of a flow from fringe to mainstream. Tracking 160 million images across Twitter, Reddit, Gab and 4chan's /pol/ board, Savvas Zannettou and colleagues found that /pol/ strongly influenced the meme ecosystem through the number of memes it produced, while the subreddit The_Donald was more successful at pushing memes to other communities; racist memes were extremely common on the fringe sites.[13]"
+      ]
+    },
+    {
+      "title": "Rise and fall",
+      "paras": [
+        "Most internet memes are short-lived. Christian Bauckhage examined the popularity of 150 well-known memes over time and found that differential equation models from epidemiology, and simple log-normal distributions, gave a good account of their growth and decline.[14] A later study by Bauckhage, [[Kristian Kersting]] and Fabian Hadiji fitted models of fads to Google Trends data for more than 200 memes and concluded that internet memes \"are nothing but fads\".[15] A model by Lilian Weng and colleagues showed that competition for limited attention, combined with the structure of social networks, is enough to make a few memes spread widely while most fade, without any being intrinsically better (see [[Attention economy]]).[16]",
+        "Mainstream attention often marks the turning point. In their study of the NPC meme, Rob Gallagher and Robert Topinka found that news coverage first amplified the meme and then weakened its appeal to the subculture that had made it.[19]"
+      ]
+    },
+    {
+      "title": "Uses",
+      "paras": [
+        "Most internet memes are humorous, but the form is used for many purposes. Milner describes memetic media as means both of connecting people across distance and of excluding and dehumanising others.[5] Memes are used in political campaigning and protest, as Shifman's examples of the \"We are the 99 percent\" posts of 2011 and of Chinese users evading censorship show, and in harassment and hate, as measurement studies of fringe sites have found.[4][13] Their political uses are covered under [[Memetic warfare]] and the [[Great Meme War]], their commercial uses under [[Viral marketing]], [[Meme stock]] and [[Memecoin]], and their ironic styles under [[Shitposting]] and [[Post-irony]]."
+      ]
+    },
+    {
+      "title": "Study",
+      "paras": [
+        "Internet memes have become an established subject in communication, media studies and folklore, led by work such as Shifman's, Milner's and Peck's, and of large-scale computational research, for which the community-written database [[Know Your Meme]] has been used to label data.[4][5][7][13] Researchers in computer science adopted the language of memes early: the [[Memetracker]] project of 2009 tracked quoted phrases through the news as the analogue of genetic signatures.[21]",
+        "Internet memes matter to memetics in two ways. They make the copying, variation and selection of culture visible and measurable on a large scale, which the memetics of the 1990s, criticised for lacking a practical method of observation, could not do.[3][7][14] But they also show human choice at every step, which is why leading scholars of internet memes have kept Dawkins's word while setting aside his picture of memes as autonomous replicators.[7][8] The preserved MADRU wiki treated the internet simply as another medium through which memes reach new hosts, notable for its efficiency, reach and scale.[18]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Meme",
+    "Memetics",
+    "History of internet memes",
+    "Virality",
+    "Know Your Meme",
+    "Memes in Digital Culture",
+    "Image macro",
+    "Memetic warfare"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "chapter": "11, Memes: the new replicators"
+    },
+    {
+      "kind": "chapter",
+      "author": "Davison, Patrick",
+      "year": 2012,
+      "title": "The Language of Internet Memes",
+      "book": "The Social Media Reader",
+      "editor": "Mandiberg, Michael",
+      "publisher": "New York University Press",
+      "place": "New York",
+      "pages": "120-134",
+      "doi": "10.18574/nyu/9780814764077.003.0013",
+      "url": "https://archive.org/details/TheSocialMediaReader"
+    },
+    {
+      "kind": "paper",
+      "author": "Shifman, Limor",
+      "year": 2013,
+      "title": "Memes in a Digital World: Reconciling with a Conceptual Troublemaker",
+      "journal": "Journal of Computer-Mediated Communication",
+      "volume": "18",
+      "issue": "3",
+      "pages": "362-377",
+      "doi": "10.1111/jcc4.12013"
+    },
+    {
+      "kind": "book",
+      "author": "Shifman, Limor",
+      "year": 2013,
+      "title": "Memes in Digital Culture",
+      "publisher": "MIT Press",
+      "place": "Cambridge, MA",
+      "series": "MIT Press Essential Knowledge",
+      "isbn": "978-0-262-52543-5"
+    },
+    {
+      "kind": "book",
+      "author": "Milner, Ryan M.",
+      "year": 2016,
+      "title": "The World Made Meme: Public Conversations and Participatory Media",
+      "publisher": "MIT Press",
+      "place": "Cambridge, MA",
+      "isbn": "978-0-262-03499-9",
+      "doi": "10.7551/mitpress/9780262034999.001.0001"
+    },
+    {
+      "kind": "paper",
+      "author": "Wiggins, Bradley E.; Bowers, G. Bret",
+      "year": 2015,
+      "title": "Memes as genre: A structurational analysis of the memescape",
+      "journal": "New Media & Society",
+      "volume": "17",
+      "issue": "11",
+      "pages": "1886-1906",
+      "doi": "10.1177/1461444814535194"
+    },
+    {
+      "kind": "thesis",
+      "author": "Peck, Andrew",
+      "year": 2017,
+      "title": "The Memetic Vernacular: Everyday Argument in the Digital Age",
+      "publisher": "University of Wisconsin-Madison",
+      "degree": "PhD dissertation",
+      "pages": "35-39, 67-71",
+      "url": "https://asset.library.wisc.edu/1711.dl/ZPZFB6YGYWVDS8I/R/file-5655b.pdf"
+    },
+    {
+      "kind": "web",
+      "author": "Solon, Olivia",
+      "title": "Richard Dawkins on the internet's hijacking of the word 'meme'",
+      "site": "Wired UK",
+      "url": "https://www.wired.co.uk/article/richard-dawkins-memes",
+      "date": "2013-06-20"
+    },
+    {
+      "kind": "web",
+      "author": "Jenkins, Henry",
+      "title": "A Meme Is a Terrible Thing to Waste: An Interview with Limor Shifman (Part Two)",
+      "site": "Confessions of an Aca-Fan",
+      "url": "https://www.henryjenkins.org/blog/2014/02/a-meme-is-a-terrible-thing-to-waste-an-interview-with-limor-shifman-part-two.html",
+      "date": "2014-02-19"
+    },
+    {
+      "kind": "paper",
+      "author": "Shifman, Limor",
+      "year": 2012,
+      "title": "An anatomy of a YouTube meme",
+      "journal": "New Media & Society",
+      "volume": "14",
+      "issue": "2",
+      "pages": "187-203",
+      "doi": "10.1177/1461444811412160"
+    },
+    {
+      "kind": "paper",
+      "author": "Bernstein, Michael S.; Monroy-Hernández, Andrés; Harry, Drew; André, Paul; Panovich, Katrina; Vargas, Greg",
+      "year": 2011,
+      "title": "4chan and /b/: An Analysis of Anonymity and Ephemerality in a Large Online Community",
+      "journal": "Proceedings of the International AAAI Conference on Web and Social Media",
+      "volume": "5",
+      "pages": "50-57",
+      "doi": "10.1609/icwsm.v5i1.14134",
+      "url": "https://people.csail.mit.edu/msbernst/papers/4chan-icwsm2011.pdf"
+    },
+    {
+      "kind": "paper",
+      "author": "Nissenbaum, Asaf; Shifman, Limor",
+      "year": 2017,
+      "title": "Internet memes as contested cultural capital: The case of 4chan's /b/ board",
+      "journal": "New Media & Society",
+      "volume": "19",
+      "issue": "4",
+      "pages": "483-501",
+      "doi": "10.1177/1461444815609313"
+    },
+    {
+      "kind": "paper",
+      "author": "Zannettou, Savvas; Caulfield, Tristan; Blackburn, Jeremy; De Cristofaro, Emiliano; Sirivianos, Michael; Stringhini, Gianluca; Suarez-Tangil, Guillermo",
+      "year": 2018,
+      "title": "On the Origins of Memes by Means of Fringe Web Communities",
+      "journal": "Proceedings of the Internet Measurement Conference 2018",
+      "pages": "188-202",
+      "doi": "10.1145/3278532.3278550",
+      "url": "https://arxiv.org/abs/1805.12512"
+    },
+    {
+      "kind": "paper",
+      "author": "Bauckhage, Christian",
+      "year": 2011,
+      "title": "Insights into Internet Memes",
+      "journal": "Proceedings of the International AAAI Conference on Web and Social Media",
+      "volume": "5",
+      "issue": "1",
+      "pages": "42-49",
+      "doi": "10.1609/icwsm.v5i1.14097"
+    },
+    {
+      "kind": "paper",
+      "author": "Bauckhage, Christian; Kersting, Kristian; Hadiji, Fabian",
+      "year": 2013,
+      "title": "Mathematical Models of Fads Explain the Temporal Dynamics of Internet Memes",
+      "journal": "Proceedings of the International AAAI Conference on Web and Social Media",
+      "volume": "7",
+      "issue": "1",
+      "pages": "22-30",
+      "doi": "10.1609/icwsm.v7i1.14392"
+    },
+    {
+      "kind": "paper",
+      "author": "Weng, Lilian; Flammini, Alessandro; Vespignani, Alessandro; Menczer, Filippo",
+      "year": 2012,
+      "title": "Competition among memes in a world with limited attention",
+      "journal": "Scientific Reports",
+      "volume": "2",
+      "pages": "335",
+      "doi": "10.1038/srep00335"
+    },
+    {
+      "kind": "paper",
+      "author": "Zulli, Diana; Zulli, David James",
+      "year": 2022,
+      "title": "Extending the Internet meme: Conceptualizing technological mimesis and imitation publics on the TikTok platform",
+      "journal": "New Media & Society",
+      "volume": "24",
+      "issue": "8",
+      "pages": "1872-1890",
+      "doi": "10.1177/1461444820983603"
+    },
+    {
+      "kind": "madru",
+      "page": "Internet"
+    },
+    {
+      "kind": "paper",
+      "author": "Gallagher, Rob; Topinka, Robert",
+      "year": 2023,
+      "title": "The politics of the NPC meme: Reactionary subcultural practice and vernacular theory",
+      "journal": "Big Data & Society",
+      "volume": "10",
+      "issue": "1",
+      "doi": "10.1177/20539517231172422"
+    },
+    {
+      "kind": "paper",
+      "author": "Godwin, Mike",
+      "year": 1994,
+      "title": "Meme, Counter-meme",
+      "journal": "Wired",
+      "volume": "2",
+      "issue": "10",
+      "url": "https://www.wired.com/1994/10/godwin-if-2/"
+    },
+    {
+      "kind": "paper",
+      "author": "Leskovec, Jure; Backstrom, Lars; Kleinberg, Jon",
+      "year": 2009,
+      "title": "Meme-tracking and the dynamics of the news cycle",
+      "journal": "Proceedings of the 15th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+      "pages": "497-506",
+      "doi": "10.1145/1557019.1557077"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "copypasta",
+      "site": "Merriam-Webster",
+      "url": "https://www.merriam-webster.com/dictionary/copypasta"
+    },
+    {
+      "kind": "web",
+      "author": "Miller, Jennifer Roth",
+      "title": "Review of Memes in Digital Culture by Limor Shifman",
+      "site": "Enculturation",
+      "url": "https://www.enculturation.net/memes-in-digital-culture",
+      "date": "2016-02-04"
+    },
+    {
+      "kind": "paper",
+      "author": "Goodenough, Oliver R.; Dawkins, Richard",
+      "year": 1994,
+      "title": "The 'St Jude' mind virus",
+      "journal": "Nature",
+      "volume": "371",
+      "issue": "6492",
+      "pages": "23-24",
+      "doi": "10.1038/371023a0"
+    },
+    {
+      "kind": "paper",
+      "author": "Bennett, Charles H.; Li, Ming; Ma, Bin",
+      "year": 2003,
+      "title": "Chain Letters and Evolutionary Histories",
+      "journal": "Scientific American",
+      "volume": "288",
+      "issue": "6",
+      "pages": "76-81",
+      "doi": "10.1038/scientificamerican0603-76"
+    },
+    {
+      "kind": "paper",
+      "author": "Liben-Nowell, David; Kleinberg, Jon",
+      "year": 2008,
+      "title": "Tracing information flow on a global scale using Internet chain-letter data",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "105",
+      "issue": "12",
+      "pages": "4633-4638",
+      "doi": "10.1073/pnas.0708471105"
+    }
+  ]
+}

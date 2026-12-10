@@ -1,0 +1,266 @@
+{
+  "title": "Cultural group selection",
+  "type": "theory",
+  "short": "The hypothesis that competition between groups with different cultural norms spread the norms behind large-scale human cooperation.",
+  "aliases": [
+    "CGS",
+    "Cultural multilevel selection",
+    "Group selection (cultural)"
+  ],
+  "categories": [
+    "Cultural evolution",
+    "Criticism"
+  ],
+  "infobox": {
+    "Proposed by": "[[Robert Boyd]], [[Peter Richerson]], [[Joseph Henrich]] and others, from the 1980s",
+    "Forerunners": "Charles Darwin (1871), [[Donald T. Campbell]] (1965, 1975)",
+    "Field": "Cultural evolution, evolutionary anthropology",
+    "Related": "[[Dual inheritance theory]], [[Conformist transmission]], [[Cultural evolution]]"
+  },
+  "lead": [
+    "**Cultural group selection** is the hypothesis that some cultural traits spread because they help the groups that hold them to outcompete other groups, rather than because they benefit the individuals who hold them. It requires that groups differ in their culture, that these differences are stable, and that they affect how well groups survive, grow or are imitated.[1][2] Its main proponents, [[Robert Boyd]], [[Peter Richerson]] and [[Joseph Henrich]], have used it to explain why humans cooperate in large groups of unrelated strangers, which they argue other theories of cooperation cannot fully account for.[1]",
+    "The idea sits uneasily with [[Memetics|memetics]], which took over [[Richard Dawkins]]'s view that selection acts on replicators, not on groups. Cultural group selection treats groups with shared norms as units that compete, a level of selection that the [[Meme's-eye view|meme's-eye view]] does not easily accommodate.[3][1]"
+  ],
+  "sections": [
+    {
+      "title": "Background",
+      "paras": [
+        "[[Charles Darwin]] suggested in The Descent of Man (1871) that a tribe whose members were courageous, sympathetic and loyal to each other would tend to defeat a tribe whose members were not, and used this to explain how moral qualities could spread.[2][4] In biology, group selection fell out of favour in the 1960s and 1970s, when theorists argued that selection between groups is usually too weak to overcome selection between individuals within them.[2][3]",
+        "The psychologist [[Donald T. Campbell]] argued in 1965 that cultural evolution works by variation and selective retention, and in 1975 that moral traditions carry socially useful knowledge that restrains selfish impulses shaped by genetic evolution.[5][6] Boyd and Richerson developed this into a formal theory from the 1980s onwards. Their key claim was that culture changes the balance between levels of selection: [[Conformist transmission|conformist transmission]] and the punishment of people who break norms can keep groups culturally distinct even when people move between them, which gives selection between groups much more variation to work on than genes alone would provide.[7][8][9]"
+      ]
+    },
+    {
+      "title": "Mechanisms",
+      "paras": [
+        "In a 2016 target article in Behavioral and Brain Sciences, Richerson and colleagues distinguished three ways in which differences between groups can drive cultural change:[1][2]",
+        {
+          "list": [
+            "Competition: groups with more effective norms defeat, displace or absorb others, through warfare or through faster growth.[1]",
+            "Selective imitation: people copy the norms and institutions of groups they see as more successful.[1][10]",
+            "Selective migration: people move from less successful to more successful groups and adopt the customs of their new home.[1]"
+          ]
+        },
+        "Henrich argued in 2004 that this framework, combined with gene-culture coevolution, can explain large-scale cooperation, and that genes may then have adapted to life in culturally defined groups with enforced norms.[10][1] Richerson and Boyd called the resulting psychology the tribal social instincts.[2][11]"
+      ]
+    },
+    {
+      "title": "Evidence",
+      "paras": [
+        "An early test by Joseph Soltis, Boyd and Richerson in 1995 used ethnographic data from New Guinea on how often local groups, such as clans, were defeated and dispersed by their neighbours; among the Mae Enga about 18 per cent of clans disappeared each generation.[12][20] From such rates they estimated that group selection by this route would need at least 500 to 1,000 years to spread a new group-beneficial trait, so it could explain slow cultural change but not changes that happen within a few generations.[12][13]",
+        "Later work has applied the idea to large-scale history. [[Peter Turchin]] and colleagues modelled the rise of states in Afro-Eurasia between 1500 BCE and 1500 CE on the premise that costly institutions holding large societies together evolved through intense warfare; their model explained about 65 per cent of the variation in where and when large states appeared.[14] Ara Norenzayan, Henrich and colleagues argued that religions with moralising gods spread in the last ten to twelve thousand years partly because they fostered cooperation and high fertility, helping their groups compete and leading others to copy them.[15]"
+      ]
+    },
+    {
+      "title": "Criticism",
+      "paras": [
+        "Cultural group selection is one of the most contested ideas in cultural evolution.[2] The psychologist [[Steven Pinker]] argued in 2012 that it is not a faithful application of natural selection: groups succeed by growing in size, wealth or power rather than by leaving copies, their variation is often designed rather than blind, and the term adds little to what is ordinarily called history.[17] Olivier Morin argued that the three mechanisms have little in common and that two of them, migration and imitation, lack the defining features of group selection, such as selection pressures at the group level that oppose those on individuals.[18][2] Others accept that cultural differences between groups matter but question whether the evidence requires group-level selection rather than ordinary individual learning.[2]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Dawkins wrote The Selfish Gene partly against group selection, and memetics inherited his focus on replicators that compete for copying.[3] On a strictly memetic view, a norm spreads when it is good at getting itself copied, whether or not it benefits the group. Cultural group selection does not deny this but adds a second level: a [[Memeplex|memeplex]] of norms and institutions can spread because the groups that hold it expand, win wars or are imitated.[1][15] Proponents also rely on mechanisms, such as conformity and punishment, that keep groups culturally uniform without needing faithful copying of individual memes.[7][9][19][16]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Dual inheritance theory",
+    "Conformist transmission",
+    "Memeplex",
+    "Meme's-eye view",
+    "Donald T. Campbell"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Richerson, Peter; Baldini, Ryan; Bell, Adrian V.; Demps, Kathryn; Frost, Karl; Hillis, Vicken; et al.",
+      "year": 2016,
+      "title": "Cultural group selection plays an essential role in explaining human cooperation: a sketch of the evidence",
+      "journal": "Behavioral and Brain Sciences",
+      "volume": "39",
+      "pages": "e30",
+      "doi": "10.1017/S0140525X1400106X"
+    },
+    {
+      "kind": "web",
+      "author": "Lewens, Tim; Buskell, Andrew",
+      "title": "Cultural Evolution",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/evolution-cultural/",
+      "date": "2023-05-22"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford"
+    },
+    {
+      "kind": "book",
+      "author": "Darwin, Charles",
+      "year": 1871,
+      "title": "The Descent of Man, and Selection in Relation to Sex",
+      "publisher": "John Murray",
+      "place": "London",
+      "pages": "vol. 1, 162"
+    },
+    {
+      "kind": "chapter",
+      "author": "Campbell, Donald T.",
+      "year": 1965,
+      "title": "Variation and selective retention in socio-cultural evolution",
+      "book": "Social Change in Developing Areas: A Reinterpretation of Evolutionary Theory",
+      "editor": "Barringer, Herbert R.; Blanksten, George I.; Mack, Raymond W.",
+      "publisher": "Schenkman",
+      "place": "Cambridge, MA"
+    },
+    {
+      "kind": "paper",
+      "author": "Campbell, Donald T.",
+      "year": 1975,
+      "title": "On the conflicts between biological and social evolution and between psychology and moral tradition",
+      "journal": "American Psychologist",
+      "volume": "30",
+      "issue": "12",
+      "pages": "1103-1126",
+      "doi": "10.1037/0003-066X.30.12.1103"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph; Boyd, Robert",
+      "year": 1998,
+      "title": "The evolution of conformist transmission and the emergence of between-group differences",
+      "journal": "Evolution and Human Behavior",
+      "volume": "19",
+      "issue": "4",
+      "pages": "215-241",
+      "doi": "10.1016/S1090-5138(98)00018-X"
+    },
+    {
+      "kind": "book",
+      "author": "Boyd, Robert; Richerson, Peter J.",
+      "year": 1985,
+      "title": "Culture and the Evolutionary Process",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago",
+      "isbn": "0-226-06931-1"
+    },
+    {
+      "kind": "paper",
+      "author": "Boyd, Robert; Richerson, Peter J.",
+      "year": 1992,
+      "title": "Punishment allows the evolution of cooperation (or anything else) in sizable groups",
+      "journal": "Ethology and Sociobiology",
+      "volume": "13",
+      "issue": "3",
+      "pages": "171-195",
+      "doi": "10.1016/0162-3095(92)90032-Y"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph",
+      "year": 2004,
+      "title": "Cultural group selection, coevolutionary processes and large-scale cooperation",
+      "journal": "Journal of Economic Behavior and Organization",
+      "volume": "53",
+      "issue": "1",
+      "pages": "3-35",
+      "doi": "10.1016/S0167-2681(03)00094-5"
+    },
+    {
+      "kind": "book",
+      "author": "Richerson, Peter J.; Boyd, Robert",
+      "year": 2005,
+      "title": "Not by Genes Alone: How Culture Transformed Human Evolution",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago",
+      "isbn": "0-226-71284-2"
+    },
+    {
+      "kind": "paper",
+      "author": "Soltis, Joseph; Boyd, Robert; Richerson, Peter J.",
+      "year": 1995,
+      "title": "Can group-functional behaviors evolve by cultural group selection? An empirical test",
+      "journal": "Current Anthropology",
+      "volume": "36",
+      "issue": "3",
+      "pages": "473-494",
+      "doi": "10.1086/204381"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Cultural group selection",
+      "url": "https://en.wikipedia.org/wiki/Cultural_group_selection"
+    },
+    {
+      "kind": "paper",
+      "author": "Turchin, Peter; Currie, Thomas E.; Turner, Edward A. L.; Gavrilets, Sergey",
+      "year": 2013,
+      "title": "War, space, and the evolution of Old World complex societies",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "110",
+      "issue": "41",
+      "pages": "16384-16389",
+      "doi": "10.1073/pnas.1308825110"
+    },
+    {
+      "kind": "paper",
+      "author": "Norenzayan, Ara; Shariff, Azim F.; Gervais, Will M.; Willard, Aiyana K.; McNamara, Rita A.; Slingerland, Edward; Henrich, Joseph",
+      "year": 2016,
+      "title": "The cultural evolution of prosocial religions",
+      "journal": "Behavioral and Brain Sciences",
+      "volume": "39",
+      "pages": "e1",
+      "doi": "10.1017/S0140525X14001356"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph; Boyd, Robert; Richerson, Peter J.",
+      "year": 2008,
+      "title": "Five misunderstandings about cultural evolution",
+      "journal": "Human Nature",
+      "volume": "19",
+      "issue": "2",
+      "pages": "119-137",
+      "doi": "10.1007/s12110-008-9037-1"
+    },
+    {
+      "kind": "web",
+      "author": "Pinker, Steven",
+      "title": "The false allure of group selection",
+      "site": "Edge",
+      "url": "https://www.edge.org/conversation/steven_pinker-the-false-allure-of-group-selection",
+      "date": "2012-06-18"
+    },
+    {
+      "kind": "paper",
+      "author": "Morin, Olivier",
+      "year": 2016,
+      "title": "The disunity of cultural group selection",
+      "journal": "Behavioral and Brain Sciences",
+      "volume": "39",
+      "pages": "e46",
+      "doi": "10.1017/S0140525X15000199"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph; Boyd, Robert",
+      "year": 2002,
+      "title": "On modeling cognition and culture: why cultural evolution does not require replication of representations",
+      "journal": "Journal of Cognition and Culture",
+      "volume": "2",
+      "issue": "2",
+      "pages": "87-112",
+      "doi": "10.1163/156853702320281836"
+    },
+    {
+      "kind": "web",
+      "author": "Turchin, Peter",
+      "title": "The New Guinea Puzzle",
+      "site": "peterturchin.com",
+      "url": "https://peterturchin.com/the-new-guinea-puzzle/"
+    }
+  ]
+}

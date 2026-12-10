@@ -1,0 +1,58 @@
+{
+  "title": "Gil J. Wolman",
+  "type": "person",
+  "short": "French artist, poet and filmmaker (1929 to 1995) who co-wrote the 1956 User's Guide to Detournement with Guy Debord.",
+  "categories": [
+    "People",
+    "Meme warfare and propaganda",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "7 September 1929",
+    "Died": "3 July 1995",
+    "Nationality": "French",
+    "Occupation": "Poet, filmmaker, visual artist",
+    "Known for": "\"A User's Guide to Detournement\" (1956, with Guy Debord)"
+  },
+  "lead": [
+    "**Gil J. Wolman** (1929 to 1995) was a French poet, filmmaker and visual artist.[1] With [[Guy Debord]] he set out the rules of [[Détournement]] in 1956, in an article first published in Les Lèvres nues.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Role in détournement",
+      "paras": [
+        "Debord and Wolman's \"A User's Guide to Détournement\" appeared in Les Lèvres nues no. 8 in May 1956.[2] Détournement is the Situationist technique of lifting existing images, texts or films and placing them in a new setting that turns their meaning against itself.[3]",
+        "It is the most direct ancestor of [[Culture jamming]], the practice of subverting advertising and media images, which [[Mark Dery]] described in a 1993 pamphlet.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Détournement",
+    "Culture jamming",
+    "Guy Debord"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Gil J. Wolman (Q3105539)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3105539"
+    },
+    {
+      "kind": "web",
+      "author": "Debord, Guy; Wolman, Gil J.",
+      "title": "A User's Guide to Détournement (translated by Ken Knabb; first published in Les Lèvres nues no. 8, May 1956)",
+      "site": "Bureau of Public Secrets",
+      "url": "https://www.bopsecrets.org/SI/detourn.htm"
+    },
+    {
+      "kind": "book",
+      "author": "Dery, Mark",
+      "year": 1993,
+      "title": "Culture Jamming: Hacking, Slashing, and Sniping in the Empire of Signs",
+      "publisher": "Open Magazine Pamphlet Series",
+      "place": "Westfield, NJ",
+      "url": "https://markdery.com/books/culture-jamming-hacking-slashing-and-sniping-in-the-empire-of-signs-2/"
+    }
+  ]
+}

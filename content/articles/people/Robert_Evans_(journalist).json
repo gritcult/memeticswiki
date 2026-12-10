@@ -1,0 +1,50 @@
+{
+  "title": "Robert Evans (journalist)",
+  "type": "person",
+  "short": "American journalist and podcaster who wrote on shitposting and online extremism for Bellingcat in 2019.",
+  "aliases": [
+    "Robert Evans",
+    "Robert Evans of Bellingcat"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Born": "1988",
+    "Nationality": "American",
+    "Fields": "Journalism, online extremism",
+    "Known for": "Bellingcat reporting on shitposting and the Christchurch attack; the podcast Behind the Bastards"
+  },
+  "lead": [
+    "**Robert Evans** (born 1988) is an American journalist, author and podcast host, formerly an editor at Cracked.com, who reported for the investigative outlet Bellingcat from 2018 to 2021.[1] Writing about the 2019 Christchurch attack, he gave one of the most quoted descriptions of [[Shitposting]] and its link to extremist propaganda.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Shitposting and post-irony",
+      "paras": [
+        "In a March 2019 Bellingcat article, Evans described shitposting as 'the act of throwing out huge amounts of content', most of it ironic and low-grade, in order to provoke an emotional reaction.[2] He described the Christchurch attacker's manifesto as sincere beliefs buried under layers of trolling and in-jokes, written partly to bait journalists into spreading it, an example of the blurred line in [[Post-irony]].[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Shitposting",
+    "Post-irony"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Robert Evans (journalist)",
+      "url": "https://en.wikipedia.org/wiki/Robert_Evans_(journalist)"
+    },
+    {
+      "kind": "web",
+      "author": "Evans, Robert",
+      "title": "Shitposting, Inspirational Terrorism, and the Christchurch Mosque Massacre",
+      "site": "Bellingcat",
+      "url": "https://www.bellingcat.com/news/rest-of-world/2019/03/15/shitposting-inspirational-terrorism-and-the-christchurch-mosque-massacre/",
+      "date": "2019-03-15"
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "title": "Meme pool",
+  "type": "term",
+  "short": "The whole stock of memes available to a culture or a person, the memetic counterpart of the gene pool, in which memes compete for copying.",
+  "aliases": [
+    "Meme-pool",
+    "Memepool",
+    "Ideosphere",
+    "Memespace",
+    "Belief-space"
+  ],
+  "categories": [
+    "Memetics",
+    "Core concepts"
+  ],
+  "madru": "Memespace",
+  "infobox": {
+    "Introduced by": "[[Richard Dawkins]], The Selfish Gene (1976)",
+    "Modelled on": "The gene pool of population genetics",
+    "Related terms": "Ideosphere ([[Douglas Hofstadter]]), belief-space (Keith Henson), memespace",
+    "Field": "[[Memetics]]"
+  },
+  "lead": [
+    "The **meme pool** is the full set of [[Meme|memes]] present in a population or available to a person, the cultural counterpart of the gene pool. [[Richard Dawkins]] introduced the term in [[The Selfish Gene]] (1976): he compared the movement of genes between bodies through sperm and eggs with memes passing \"from brain to brain via a process which, in the broad sense, can be called imitation\".[1]",
+    "In [[Memetics|memetics]] the meme pool is the arena of competition. A meme's chance of being copied depends on the other memes already common in it, so that memes, like genes, can form co-adapted groups.[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Dawkins",
+      "paras": [
+        "Dawkins used the gene pool as his model throughout the meme chapter of The Selfish Gene. Genes compete with their alleles for places in the gene pool, and Dawkins argued that memes compete in a similar way, chiefly for the limited time and attention of human brains. He conjectured that co-adapted meme complexes evolve in the same way as co-adapted gene complexes, an idea later named the [[Memeplex|memeplex]].[1]",
+        "In The Extended Phenotype (1982) he made the point more exact. The success of a meme depends on the social and biological climate, which is shaped in part by genes, but also on the memes that are already numerous in the meme pool, just as the success of an allele can depend on which genes dominate the rest of the gene pool.[2]"
+      ]
+    },
+    {
+      "title": "In the Memetic Lexicon",
+      "paras": [
+        "Glenn Grant's [[Memetic Lexicon]] (1990) defined the meme pool as \"the full diversity of memes accessible to a culture or individual\", and noted that learning languages and travelling are ways to expand one's own.[3] The lexicon added several related terms:",
+        {
+          "list": [
+            "Ideosphere: the sphere in which memetic evolution takes place, as the biosphere is for biological evolution; the whole memetic ecology. The term came from [[Douglas Hofstadter]], and the lexicon held that the health of an ideosphere can be measured by its memetic diversity.[3] Hofstadter wrote that he and Aaron Lynch had coined it independently.[4]",
+            "Belief-space: because a person can carry and pass on only a limited number of memes, there is a limit to their belief space, and memes compete for niches in the belief-space of individuals and societies. Grant credited the idea to [[Keith Henson]].[3]",
+            "Dormant: a meme or scheme with no living hosts. Grant's examples were the ancient Egyptian hieroglyphic system and the Gnostic Gospels, which lay dormant in hidden or unreadable texts until archaeologists revived them.[3]"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Later uses",
+      "paras": [
+        "[[Derek Gatherer]] argued in 1998 that Dawkins's meme pool is essentially equivalent to [[Karl Popper]]'s World 3, the world of the products of the human mind, and compared it to what the medieval philosopher Averroës called the active intellect. He drew from this a case for seeing science as a communal enterprise that enriches the meme pool, and for memetic conservation in the face of vanishing cultures.[5]",
+        "[[Francis Heylighen]] described how memes are selected within the pool. A meme must pass four stages, assimilation by a new host, retention in memory, expression and transmission, and at each stage some memes are eliminated, so that a meme's fitness can be estimated only relative to its competitors.[6] Population models of cultural evolution, such as those of dual inheritance theory, formalise a similar idea as changes in the frequencies of cultural traits in a population over time, without assuming that those traits are memes.[7]"
+      ]
+    },
+    {
+      "title": "In the MADRU wiki",
+      "paras": [
+        "The preserved MADRU wiki had a short page on the memespace, which it described as memes grouped into sets and subsets.[8]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Meme",
+    "Memeplex",
+    "Memetic selection",
+    "Memetic drift",
+    "Host (memetics)"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "chapter": "11, Memes: the new replicators"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1999,
+      "title": "The Extended Phenotype: The Long Reach of the Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "edition": "revised edition (first published 1982)",
+      "chapter": "6, Organisms, groups and memes: replicators or vehicles?"
+    },
+    {
+      "kind": "web",
+      "author": "Grant, Glenn",
+      "title": "Memetic Lexicon",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/MEMLEX.html",
+      "date": "1990"
+    },
+    {
+      "kind": "chapter",
+      "author": "Hofstadter, Douglas R.",
+      "year": 1985,
+      "title": "On Viral Sentences and Self-Replicating Structures",
+      "book": "Metamagical Themas: Questing for the Essence of Mind and Pattern",
+      "publisher": "Basic Books",
+      "place": "New York",
+      "chapter": "3"
+    },
+    {
+      "kind": "paper",
+      "author": "Gatherer, Derek",
+      "year": 1998,
+      "title": "Meme Pools, World 3, and Averroës's Vision of Immortality",
+      "journal": "Zygon: Journal of Religion and Science",
+      "volume": "33",
+      "issue": "2",
+      "doi": "10.1111/0591-2385.00141"
+    },
+    {
+      "kind": "paper",
+      "author": "Heylighen, Francis",
+      "year": 1998,
+      "title": "What makes a meme successful? Selection criteria for cultural evolution",
+      "journal": "Proceedings of the 15th International Congress on Cybernetics, Namur",
+      "url": "https://pespmc1.vub.ac.be/Papers/MemeticsNamur.html"
+    },
+    {
+      "kind": "web",
+      "author": "Lewens, Tim; Buskell, Andrew",
+      "title": "Cultural Evolution",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/evolution-cultural/",
+      "date": "2023-05-22"
+    },
+    {
+      "kind": "madru",
+      "page": "Memespace"
+    }
+  ]
+}

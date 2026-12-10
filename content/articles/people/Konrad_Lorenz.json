@@ -1,0 +1,53 @@
+{
+  "title": "Konrad Lorenz",
+  "type": "person",
+  "short": "Austrian zoologist and ethologist (1903 to 1989), Nobel laureate, who read Kant's a priori categories as evolved adaptations.",
+  "aliases": [
+    "Konrad Zacharias Lorenz",
+    "Lorenz"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "7 November 1903",
+    "Died": "27 February 1989",
+    "Nationality": "Austrian",
+    "Fields": "Zoology; ethology",
+    "Known for": "Imprinting; founding modern ethology; evolutionary epistemology"
+  },
+  "lead": [
+    "**Konrad Zacharias Lorenz** (1903 to 1989) was an Austrian zoologist, ethologist and ornithologist who shared the 1973 Nobel Prize in Physiology or Medicine with [[Nikolaas Tinbergen]] and Karl von Frisch.[1] He is regarded as one of the founders of modern ethology, the study of animal behaviour.[1]",
+    "In [[Evolutionary epistemology]] he is credited with a 1941 paper that reinterpreted Kant's a priori categories as adaptations: forms of perception and thought that are prior to individual experience but were shaped by the experience of the species.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Ethology",
+      "paras": [
+        "Lorenz studied instinctive behaviour, especially in greylag geese and jackdaws. His work with geese on imprinting, the instinctive bond that some birds form with the first moving object they see after hatching, made him widely known.[1] In 1936 he met Tinbergen and the two collaborated in developing ethology as a separate branch of biology.[1] A 2002 survey in the Review of General Psychology ranked him the 65th most cited scholar of the twentieth century in technical psychology journals.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Evolutionary epistemology",
+    "Cultural evolution"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Konrad Lorenz",
+      "url": "https://en.wikipedia.org/wiki/Konrad_Lorenz"
+    },
+    {
+      "kind": "paper",
+      "author": "Lorenz, Konrad",
+      "year": 1941,
+      "title": "Kants Lehre vom Apriorischen im Lichte gegenwärtiger Biologie",
+      "journal": "Blätter für Deutsche Philosophie",
+      "volume": "15",
+      "pages": "94-125"
+    }
+  ]
+}

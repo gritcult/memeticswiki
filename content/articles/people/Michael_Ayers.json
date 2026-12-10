@@ -1,0 +1,54 @@
+{
+  "title": "Michael Ayers",
+  "type": "person",
+  "short": "British philosopher, Locke scholar and emeritus professor at Oxford, who read Locke as an imagist about abstract ideas.",
+  "aliases": [
+    "Michael R. Ayers"
+  ],
+  "categories": [
+    "People",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "27 June 1935",
+    "Nationality": "British",
+    "Fields": "Early modern philosophy",
+    "Notable works": "Locke: Epistemology and Ontology (1991)"
+  },
+  "lead": [
+    "**Michael Ayers** (born 1935) is a British philosopher and emeritus professor of philosophy at the University of Oxford, a leading interpreter of [[John Locke]].[1] In the history of [[Abstract ideas|abstract ideas]] he is known for arguing that Locke was an imagist about ideas, which would make Berkeley's criticism of Locke apt, though his reading has been disputed.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Life",
+      "paras": [
+        "Ayers was born in London and educated at St John's College, Cambridge. He was a fellow of Wadham College, Oxford, from 1965 until 2002.[1] He is a Fellow of the British Academy and a member of Academia Europaea.[1]"
+      ]
+    },
+    {
+      "title": "Work on Locke",
+      "paras": [
+        "His main book is Locke: Epistemology and Ontology, first published in two volumes in 1991 and reissued by Routledge in 1993.[1] On the question of how Locke's abstract ideas are formed and what they are, Ayers argued that Locke held an image-based view, so that Berkeley's attack on the doctrine was well aimed. Other scholars have disputed this reading.[2]",
+        "He was also subject editor of the Routledge Encyclopedia of Philosophy and co-editor of The Cambridge History of Seventeenth-Century Philosophy.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstract ideas"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Michael R. Ayers",
+      "url": "https://en.wikipedia.org/wiki/Michael_R._Ayers"
+    },
+    {
+      "kind": "web",
+      "author": "Uzgalis, William",
+      "title": "John Locke",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/locke/",
+      "date": "2001-09-02"
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "title": "Cliff Joslyn",
+  "type": "person",
+  "short": "American systems scientist and cybernetician (born 1963), co-founder of the Principia Cybernetica Project and co-author of the Cybernetic Manifesto.",
+  "aliases": [
+    "Cliff A. Joslyn",
+    "C. Joslyn",
+    "Joslyn"
+  ],
+  "categories": [
+    "People",
+    "Cybernetics",
+    "Systems theory"
+  ],
+  "infobox": {
+    "Born": "1963",
+    "Nationality": "American",
+    "Fields": "Systems science, cybernetics, information science, mathematics",
+    "Education": "Oberlin College (BA 1985); State University of New York at Binghamton (PhD, systems science, 1994)",
+    "Institutions": "NASA Goddard Space Flight Center; Los Alamos National Laboratory; Pacific Northwest National Laboratory",
+    "Known for": "Co-founding the [[Principia Cybernetica Project]]; The Cybernetic Manifesto (with Valentin Turchin)",
+    "Notable works": "\"The Cybernetic Manifesto\" (1989, with Turchin); \"Semantic control systems\" (1995); \"Cybernetics and Second-Order Cybernetics\" (2003, with Heylighen)"
+  },
+  "lead": [
+    "**Cliff Joslyn** (born 1963) is an American systems scientist and cybernetician, Chief Knowledge Scientist at the Pacific Northwest National Laboratory and a visiting professor of systems science at Binghamton University.[1][2][3] With [[Valentin Turchin]] he founded the [[Principia Cybernetica Project]] in 1989, and with Turchin and [[Francis Heylighen]] he edited it through the 1990s, when it was one of the main homes of [[Memetics|memetics]] on the early web.[4][5]",
+    "His role in memetics was as an organiser and builder more than as a meme theorist. He proposed the hypertext and electronic mail methods by which the project was run, co-wrote its founding Cybernetic Manifesto, and co-edited the work on the [[Metasystem transition|metasystem transition]], the project's theory of evolutionary levels, within which its memetics pages were set.[4][6][7]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Joslyn took a BA in cognitive science and mathematics at Oberlin College in 1985, then studied systems science under George Klir at the State University of New York at Binghamton, earning an MS in 1989 and a PhD in 1994 with a thesis on possibilistic processes for modelling complex systems.[2] He was a research associate at NASA's Goddard Space Flight Center from 1994 to 1996, led a knowledge and information systems team at Los Alamos National Laboratory from 1996 to 2007, and then moved to the Pacific Northwest National Laboratory.[2] His later research applies order theory, category theory, hypergraphs and computational topology to complex information systems, and his work includes the HyperNetX hypergraph analytics library for Python.[3]"
+      ]
+    },
+    {
+      "title": "Principia Cybernetica",
+      "paras": [
+        "According to the project's own history, Turchin met Joslyn, then a systems theorist, software engineer and proponent of Turchin's philosophy, in 1987. When Turchin described his plan for a philosophical system written by many authors and organised as a hierarchy, Joslyn suggested building it as a semantic network using hypertext, electronic mail and electronic publishing.[4] The two formed the first editorial board, wrote a general proposal and a deliberately provocative Cybernetic Manifesto, and in the autumn of 1989 Joslyn posted the documents to the CYBSYS-L mailing list. Heylighen's detailed reply led to his joining them as the third editor in the spring of 1990.[4]",
+        "The Cybernetic Manifesto, dated October 1989, sets out the project's positions in numbered theses. It defines knowledge as a model of part of reality held by a cybernetic system, describes evolution as a series of metasystem transitions in which systems integrate under a new level of control, presents human culture as a new stage at which variation and selection take place in the human brain, and treats God in the spirit of pantheism as the highest level of control in the universe.[6][8] It also looks ahead to the integration of individual people into larger human super-beings and to what it calls cybernetic immortality.[6] For its theology see [[Cybernetic god]]; for its view of knowledge see [[Second-order cybernetics]].[8]"
+      ]
+    },
+    {
+      "title": "Contribution to memetics",
+      "paras": [
+        "Within the project, memes were treated as the units of cultural variation and selection in the same evolutionary scheme as genes, and Heylighen's memetics pages and the Principia Cybernetica Web's material on the [[Global brain|global brain]] both grew from this framework.[5][9] Joslyn was a member of the Global Brain Group, the discussion circle Heylighen and [[Ben Goertzel]] set up in 1996.[10]",
+        "In 1995 Heylighen and Joslyn introduced a special issue of the journal World Futures on the theory of metasystem transitions, also published as the book The Quantum of Evolution, edited with Turchin.[7][2] Joslyn's own contribution, \"Semantic control systems\", argued that control requires semantic relations within the controlling system and called for support of the new field of biosemiotics.[11] The same issue carried Elan Moritz's paper on metasystem transitions, memes and cybernetic immortality, which drew together the project's memetics and the immortality theme of the Manifesto.[12] With Heylighen he also wrote the encyclopedia article \"Cybernetics and Second-Order Cybernetics\", which presents the evolutionary cybernetics that framed the project's memetics.[13]"
+      ]
+    },
+    {
+      "title": "Selected works",
+      "paras": [
+        {
+          "list": [
+            "With V. Turchin, \"The Cybernetic Manifesto\" (1989), Principia Cybernetica Web.[6]",
+            "Possibilistic Processes for Complex Systems Modeling, PhD dissertation, SUNY Binghamton (1994).[2]",
+            "With F. Heylighen, \"Towards a theory of metasystem transitions: introduction to the special issue\", World Futures 45 (1995), pp. 1 to 4.[7]",
+            "\"Semantic control systems\", World Futures 45 (1995), pp. 87 to 123.[11]",
+            "With F. Heylighen, \"Cybernetics and Second-Order Cybernetics\", in Encyclopedia of Physical Science and Technology, 3rd edition (2003), pp. 155 to 169.[13]"
+          ]
+        }
+      ]
+    }
+  ],
+  "see_also": [
+    "Principia Cybernetica Project",
+    "Valentin Turchin",
+    "Francis Heylighen",
+    "Metasystem transition",
+    "Cybernetic god"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Cliff Joslyn (Q5132653)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5132653"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Cliff Joslyn",
+      "url": "https://en.wikipedia.org/wiki/Cliff_Joslyn"
+    },
+    {
+      "kind": "web",
+      "author": "Joslyn, Cliff",
+      "title": "Cliff Joslyn",
+      "site": "cliffjoslyn.github.io",
+      "url": "https://cliffjoslyn.github.io/"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis; Joslyn, Cliff; Turchin, Valentin",
+      "title": "History of the Principia Cybernetica Project",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/HISTORY.html",
+      "date": "1998-06-19"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis",
+      "title": "Memetics",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/MEMES.html"
+    },
+    {
+      "kind": "web",
+      "author": "Turchin, Valentin; Joslyn, Cliff",
+      "title": "The Cybernetic Manifesto",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/MANIFESTO.html",
+      "date": "1989-10"
+    },
+    {
+      "kind": "paper",
+      "author": "Heylighen, Francis; Joslyn, Cliff",
+      "year": 1995,
+      "title": "Towards a theory of metasystem transitions: Introduction to the special issue",
+      "journal": "World Futures",
+      "volume": "45",
+      "issue": "1-4",
+      "pages": "1-4",
+      "doi": "10.1080/02604027.1995.9972552"
+    },
+    {
+      "kind": "madru",
+      "page": "Cybernetic manifesto"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis",
+      "title": "The Social Superorganism and its Global Brain",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/SUPORGLI.html"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis",
+      "title": "The Global Brain Group",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/GBRAIN-L.html",
+      "date": "2012-07-23"
+    },
+    {
+      "kind": "paper",
+      "author": "Joslyn, Cliff",
+      "year": 1995,
+      "title": "Semantic control systems",
+      "journal": "World Futures",
+      "volume": "45",
+      "issue": "1-4",
+      "pages": "87-123",
+      "doi": "10.1080/02604027.1995.9972555"
+    },
+    {
+      "kind": "paper",
+      "author": "Moritz, Elan",
+      "year": 1995,
+      "title": "Metasystem transitions, memes, and cybernetic immortality",
+      "journal": "World Futures",
+      "volume": "45",
+      "issue": "1-4",
+      "pages": "155-171",
+      "doi": "10.1080/02604027.1995.9972558"
+    },
+    {
+      "kind": "chapter",
+      "author": "Heylighen, Francis; Joslyn, Cliff",
+      "year": 2003,
+      "title": "Cybernetics and Second-Order Cybernetics",
+      "book": "Encyclopedia of Physical Science and Technology (3rd edition)",
+      "publisher": "Academic Press",
+      "pages": "155-169",
+      "doi": "10.1016/B0-12-227410-5/00161-7"
+    }
+  ]
+}

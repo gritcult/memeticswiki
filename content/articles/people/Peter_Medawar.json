@@ -1,0 +1,70 @@
+{
+  "title": "Peter Medawar",
+  "type": "person",
+  "short": "British biologist (1915 to 1987) and Nobel laureate who criticised Teilhard de Chardin and an early gene-culture book.",
+  "aliases": [
+    "Medawar",
+    "P. B. Medawar"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "Criticism"
+  ],
+  "infobox": {
+    "Born": "28 February 1915",
+    "Died": "2 October 1987",
+    "Nationality": "British",
+    "Fields": "Zoology, immunology",
+    "Known for": "Critical reviews of The Phenomenon of Man and Genes, Mind, and Culture"
+  },
+  "lead": [
+    "**Peter Medawar** (1915 to 1987) was a British biologist, born in Brazil, who worked at Oxford, Birmingham and University College London.[1] He appears in the history of memetics as a critic: he reviewed [[Pierre Teilhard de Chardin]]'s *The Phenomenon of Man* in 1961 and Lumsden and Wilson's *Genes, Mind, and Culture* in 1981.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Criticism of Teilhard",
+      "paras": [
+        "In a 1961 notice in the journal Mind, Medawar attacked Teilhard de Chardin's work as mystical rather than scientific.[2]"
+      ]
+    },
+    {
+      "title": "Review of Genes, Mind, and Culture",
+      "paras": [
+        "Reviewing the book in The New York Review of Books, Medawar called its prose obscure and its mathematics a display. He faulted it for ignoring earlier ideas such as [[Ewald Hering]]'s mneme (see [[Mneme]]) and argued that culture often governs how genes are expressed rather than the other way round.[3] The book introduced the term [[Culturgen]].[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Culturgen",
+    "Pierre Teilhard de Chardin",
+    "Mneme"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Peter Medawar (Q214209)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q214209"
+    },
+    {
+      "kind": "paper",
+      "author": "Medawar, P. B.",
+      "year": 1961,
+      "title": "Critical Notice: The Phenomenon of Man",
+      "journal": "Mind",
+      "volume": "70",
+      "issue": "277",
+      "pages": "99-106",
+      "doi": "10.1093/mind/LXX.277.99"
+    },
+    {
+      "kind": "web",
+      "author": "Medawar, P. B.",
+      "title": "Stretch Genes",
+      "site": "The New York Review of Books",
+      "url": "https://www.nybooks.com/articles/1981/07/16/stretch-genes/",
+      "date": "1981-07-16"
+    }
+  ]
+}

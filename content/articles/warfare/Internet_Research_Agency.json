@@ -1,0 +1,206 @@
+{
+  "title": "Internet Research Agency",
+  "type": "organisation",
+  "short": "A St Petersburg company funded by Yevgeny Prigozhin that ran fake American social media accounts to influence US politics, including the 2016 election.",
+  "aliases": [
+    "IRA (troll farm)",
+    "Russian troll farm",
+    "Internet Research Agency LLC"
+  ],
+  "categories": [
+    "Meme warfare and propaganda",
+    "Organisations"
+  ],
+  "infobox": {
+    "Based in": "St Petersburg, Russia",
+    "Funded by": "Yevgeny Prigozhin and his Concord companies",
+    "Active against the US": "from 2014",
+    "Known for": "Fake US personas, pages and rallies in the 2016 US election",
+    "Indicted": "16 February 2018 (US federal court)",
+    "Related": "[[Computational propaganda]], [[Disinformation]], [[Social bot]]"
+  },
+  "lead": [
+    "The **Internet Research Agency** (IRA) was a company in St Petersburg, Russia, that ran covert online influence operations and is often called a \"troll farm\" or \"troll factory\". It was funded by the businessman [[Yevgeny Prigozhin]] and companies he controlled, chiefly Concord Management and Consulting and Concord Catering.[1] Working through invented American personas, pages and groups on Facebook, Instagram, Twitter, YouTube and other platforms, it posted [[Internet meme|memes]], advertisements and commentary on divisive social and political issues, and by early 2016 its work favoured [[Donald Trump]] and attacked [[Hillary Clinton]] in the United States presidential election.[1]",
+    "The agency was charged in a US federal indictment in February 2018, and its operations were set out in the report of Special Counsel Robert Mueller (2019) and in research commissioned by the US Senate Select Committee on Intelligence.[1][2][5] The Oxford researchers who analysed its accounts for the Senate described its work as [[Computational propaganda|computational propaganda]].[2] In 2023 Prigozhin said that he had founded and run it.[9]"
+  ],
+  "sections": [
+    {
+      "title": "Organisation and funding",
+      "paras": [
+        "The Mueller report describes the IRA as a Russian organisation funded until at least February 2018 by Prigozhin and two Concord companies, and notes that Prigozhin was widely reported to have ties to [[Vladimir Putin|President Vladimir Putin]].[1] It names the agency's general director as Mikhail Bystrov and its executive director as Mikhail Burchik, and places its American work within a larger set of linked operations known as \"Project Lakhta\".[1] From the spring of 2014 the agency began to hide its funding and activities, and the US Treasury sanctioned Prigozhin in December 2016.[1]",
+        "By the spring of 2014 the IRA had gathered its work on the United States into one department, called internally the \"Translator\" department, which was divided into teams for different social media platforms, analytics, graphics and IT.[1] Staff who ran the fake accounts were known as \"specialists\".[1] In June 2015 the journalist [[Adrian Chen]] described the agency's office building at 55 Savushkina Street in St Petersburg for The New York Times Magazine, and linked the agency to a September 2014 hoax that falsely reported a chemical plant explosion in Louisiana.[12]"
+      ]
+    },
+    {
+      "title": "Operations against the United States",
+      "paras": [
+        "According to the Mueller report, IRA operations aimed at the United States began as early as 2014, when two employees, Anna Bogacheva and Aleksandra Krylova, travelled to the country on an intelligence-gathering trip after giving a false account of its purpose to obtain visas.[1] At first the agency ran accounts posing as individual Americans. By early 2015 it was building large pages and groups that claimed to be American grassroots organisations, and in some cases it imitated real ones: the Twitter account @TEN_GOP presented itself as the unofficial voice of the Tennessee Republican Party.[1]",
+        "Its Facebook groups covered the political spectrum. Conservative and anti-immigration pages included \"Being Patriotic\", \"Stop All Immigrants\", \"Secured Borders\" and \"Tea Party News\"; Black social justice pages included \"Blacktivist\", \"Black Matters\" and \"Don't Shoot Us\"; others were aimed at LGBT and Muslim audiences, such as \"LGBT United\" and \"United Muslims of America\".[1] When Facebook deactivated them in mid-2017, United Muslims of America had over 300,000 followers and Being Patriotic over 200,000.[1]",
+        "By February 2016 internal IRA documents told operators to criticise Clinton and other candidates while sparing Trump and [[Bernie Sanders]].[1] The first known IRA advertisement explicitly backing Trump was bought on 19 April 2016, and in total the agency bought more than 3,500 Facebook advertisements for about US$100,000.[1]"
+      ]
+    },
+    {
+      "title": "Reach",
+      "level": 3,
+      "paras": [
+        "Facebook told the Senate in November 2017 that 470 IRA accounts had made about 80,000 posts between January 2015 and August 2017, that about 29 million people had been served this content directly, and that as many as 126 million may have seen it at some point. It also identified 170 Instagram accounts that had posted about 120,000 items.[1] In January 2018 Twitter said it had found 3,814 IRA accounts, which posted about 176,000 tweets in the ten weeks before the election, and it notified about 1.4 million users who may have interacted with them. Twitter separately reported 50,258 automated accounts linked to the Russian government.[1]",
+        "Some IRA personas became well known. The Twitter accounts @jenn_abrams and @Pamela_Moore13 each had about 70,000 followers, and their posts were retweeted by public figures including [[Roger Stone]], [[Sean Hannity]] and Michael Flynn Jr.; members of the Trump campaign also shared IRA content, and US news outlets quoted IRA tweets as if they were the views of ordinary Americans.[1]"
+      ]
+    },
+    {
+      "title": "Rallies",
+      "level": 3,
+      "paras": [
+        "The IRA also organised dozens of political rallies inside the United States while posing as local activists. Its operators announced events through their pages, messaged followers and recruited an American to act as coordinator on the ground, explaining that they could not attend in person. The earliest rally the Special Counsel found was a \"confederate rally\" planned for November 2015.[1] On 21 May 2016 two IRA pages set people against each other in Houston: \"Heart of Texas\" advertised a rally against the \"Islamification\" of Texas outside an Islamic centre, while \"United Muslims of America\" called a counter-rally at the same place and time. The case was made public by [[Richard Burr|Senator Richard Burr]] at a Senate Intelligence Committee hearing in November 2017.[4]",
+        "The Mueller report found no evidence that any American knowingly or intentionally coordinated with the IRA's operation.[1]"
+      ]
+    },
+    {
+      "title": "Themes and memes",
+      "paras": [
+        "Most of the agency's reach came from unpaid posts rather than advertisements. The report prepared for the Senate by the Oxford Computational Propaganda Project and the network analysis firm Graphika found that more than 30 million users shared the IRA's Facebook and Instagram posts between 2015 and 2017.[2] Its authors concluded that the campaign aimed to polarise American voters by urging African American voters to boycott the election or follow the wrong voting procedures, by encouraging extreme right-wing voters to be more confrontational, and by spreading sensational and conspiratorial junk news and [[Disinformation|disinformation]] across the political spectrum.[2] Some of the memes aimed at Black audiences told followers to withhold their votes or gave them wrong voting instructions.[3]",
+        "A second report, by the firm New Knowledge, counted 1,108 YouTube videos uploaded by IRA-linked accounts, nearly all of them about police brutality and Black Lives Matter.[3] The Oxford report found that IRA activity did not stop once the operation was exposed: posting rose after the 2016 election, most sharply on Instagram.[2] The Senate Intelligence Committee's own report on social media, published in October 2019, concluded that \"no single group of Americans was targeted by [Internet Research Agency] information operatives more than African-Americans\".[5]"
+      ]
+    },
+    {
+      "title": "Legal and government action",
+      "paras": [
+        "On 16 February 2018 a federal grand jury in Washington, D.C. indicted the IRA, two other Russian entities and 13 Russian nationals, chiefly for conspiracy to defraud the United States.[1] Most of the defendants were beyond the reach of US courts. Concord Management and Consulting contested the charges, but they were dropped in March 2020, when prosecutors argued that the company was using the case to seek sensitive information and that a trial would not serve the interests of justice or national security.[6]",
+        "On the day of the 2018 midterm elections, US Cyber Command reportedly disrupted the IRA's internet access, according to officials who spoke to The Washington Post.[7]"
+      ]
+    },
+    {
+      "title": "Prigozhin's admissions and dissolution",
+      "paras": [
+        "On 7 November 2022, the day before the US midterm elections, his Concord press service published his remark that he had interfered in American elections and would continue to do so.[8] In February 2023 he went further, saying in a written answer to journalists that he had conceived, created and long run the Internet Research Agency, which he said was meant to defend the Russian information space.[9]",
+        "In late June 2023 Russian media reported that Prigozhin was dissolving Patriot Media Group, the holding company that had housed his \"troll factory\" since 2019.[10] Prigozhin was killed when his plane crashed on 23 August 2023; Russia's Investigative Committee confirmed his death four days later.[11]"
+      ]
+    },
+    {
+      "title": "Assessment",
+      "paras": [
+        "The IRA's methods, fake grassroots accounts and pages rather than openly labelled state media, are a form of [[Astroturfing|astroturfing]], and the Mueller report records that the agency itself called its campaign \"information warfare\" (see [[Information warfare]]).[1] How much it changed opinions or votes is less clear. A 2023 study in Nature Communications that linked survey data to respondents' Twitter feeds found that exposure to IRA accounts in 2016 was highly concentrated (1 per cent of users accounted for 70 per cent of exposures), mostly among strongly Republican users, and dwarfed by content from domestic media and politicians. It found no evidence of a meaningful relationship between exposure and changes in attitudes, polarisation or voting.[13]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Computational propaganda",
+    "Social bot",
+    "Astroturfing",
+    "Disinformation",
+    "Memetic warfare",
+    "Great Meme War",
+    "Reflexive control"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Mueller, Robert S., III",
+      "title": "Report on the Investigation into Russian Interference in the 2016 Presidential Election, Volume I",
+      "site": "U.S. Department of Justice",
+      "url": "https://www.justice.gov/archives/sco/file/1373816/dl",
+      "date": "2019-03",
+      "pages": "4, 14 to 29"
+    },
+    {
+      "kind": "web",
+      "author": "Howard, Philip N.; Ganesh, Bharath; Liotsiou, Dimitra; Kelly, John; François, Camille",
+      "year": 2018,
+      "title": "The IRA, Social Media and Political Polarization in the United States, 2012-2018",
+      "site": "Computational Propaganda Research Project, University of Oxford, for the US Senate Select Committee on Intelligence",
+      "url": "https://www.intelligence.senate.gov/sites/default/files/documents/The-IRA-Social-Media-and-Political-Polarization.pdf",
+      "date": "2018-12-17",
+      "pages": "3"
+    },
+    {
+      "kind": "web",
+      "author": "Coldewey, Devin",
+      "title": "How Russia's online influence campaign engaged with millions for years",
+      "site": "TechCrunch",
+      "url": "https://techcrunch.com/2018/12/17/how-russias-online-influence-campaign-engaged-with-millions-for-years",
+      "date": "2018-12-17"
+    },
+    {
+      "kind": "web",
+      "author": "Allbright, Claire",
+      "title": "A Russian Facebook page organized a protest in Texas. A different Russian page launched the counterprotest.",
+      "site": "The Texas Tribune",
+      "url": "https://www.texastribune.org/2017/11/01/russian-facebook-page-organized-protest-texas-different-russian-page-l/",
+      "date": "2017-11-01"
+    },
+    {
+      "kind": "web",
+      "author": "Lesniewski, Niels",
+      "title": "African Americans top targets of 2016 Russian info warfare, Senate panel finds",
+      "site": "Roll Call",
+      "url": "https://rollcall.com/2019/10/08/african-americans-top-targets-of-2016-russian-info-warfare-senate-panel-finds/",
+      "date": "2019-10-08"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "US drops case against Russian firm accused of 2016 vote meddling",
+      "site": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2020/03/17/us-drops-case-against-russian-firm-accused-of-2016-vote-meddling/",
+      "date": "2020-03-17"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "US disrupted Russian trolls on day of November election: report",
+      "site": "Al Jazeera (Reuters)",
+      "url": "https://www.aljazeera.com/news/2019/2/26/us-disrupted-russian-trolls-on-day-of-november-election-report",
+      "date": "2019-02-26"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Russia's Wagner Group founder admits to US election interference",
+      "site": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2022/11/7/wagner-group-founder-admits-to-us-election-interference",
+      "date": "2022-11-07"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Kremlin-Linked Leader Of Wagner Mercenary Group Acknowledges Ownership Of 'Troll Factory'",
+      "site": "Radio Free Europe/Radio Liberty",
+      "url": "https://www.rferl.org/a/russia-progozhin-troll-factory/32271276.html",
+      "date": "2023-02-14"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Yevgeny Prigozhin reportedly dissolving Patriot Media Group, home of his 'troll factory'",
+      "site": "Meduza",
+      "url": "https://meduza.io/en/news/2023/06/30/prigozhin-reportedly-dissolving-patriot-media-group-home-of-his-troll-factory",
+      "date": "2023-06-30"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Russia confirms death of Wagner chief Prigozhin after genetic tests",
+      "site": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2023/8/27/russia-confirms-death-of-wagner-chief-prigozhin-after-genetic-tests",
+      "date": "2023-08-27"
+    },
+    {
+      "kind": "web",
+      "author": "Chen, Adrian",
+      "title": "The Agency",
+      "site": "The New York Times Magazine",
+      "url": "https://www.nytimes.com/2015/06/07/magazine/the-agency.html",
+      "date": "2015-06-02"
+    },
+    {
+      "kind": "paper",
+      "author": "Eady, Gregory; Paskhalis, Tom; Zilinsky, Jan; Bonneau, Richard; Nagler, Jonathan; Tucker, Joshua A.",
+      "year": 2023,
+      "title": "Exposure to the Russian Internet Research Agency foreign influence campaign on Twitter in the 2016 US election and its relationship to attitudes and voting behavior",
+      "journal": "Nature Communications",
+      "volume": "14",
+      "pages": "62",
+      "doi": "10.1038/s41467-022-35576-9"
+    }
+  ]
+}

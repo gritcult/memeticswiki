@@ -1,0 +1,51 @@
+{
+  "title": "Andrew C. Thomas",
+  "short": "Statistician at Carnegie Mellon University, co-author with Cosma Shalizi of a 2011 paper showing that homophily and contagion are confounded in network data.",
+  "aliases": [
+    "Andrew Thomas"
+  ],
+  "infobox": {
+    "Fields": "Statistics, social network analysis",
+    "Known for": "Shalizi and Thomas (2011), on homophily and contagion"
+  },
+  "lead": [
+    "**Andrew C. Thomas** is a statistician who was in the Department of Statistics at Carnegie Mellon University when he wrote this paper.[2] He is known in the study of [[Social contagion]] as co-author, with [[Cosma Shalizi]], of a 2011 paper on why the spread of behaviour through a network is hard to tell apart from clustering by similarity.[1]"
+  ],
+  "sections": [
+    {
+      "title": "Homophily and contagion",
+      "paras": [
+        "In \"Homophily and Contagion Are Generically Confounded in Observational Social Network Studies\", published in Sociological Methods and Research in 2011, Shalizi and Thomas showed that in observational network data contagion is generically confounded with homophily, the tendency to form ties with similar people, and with the effects of individual traits.[1] Separating these causes therefore requires strong assumptions.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Social contagion"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Shalizi, Cosma Rohilla; Thomas, Andrew C.",
+      "year": 2011,
+      "title": "Homophily and Contagion Are Generically Confounded in Observational Social Network Studies",
+      "journal": "Sociological Methods & Research",
+      "volume": "40",
+      "issue": "2",
+      "pages": "211-239",
+      "doi": "10.1177/0049124111404820"
+    },
+    {
+      "kind": "web",
+      "author": "Shalizi, Cosma Rohilla; Thomas, Andrew C.",
+      "title": "Homophily and Contagion Are Generically Confounded in Observational Social Network Studies",
+      "site": "arXiv",
+      "url": "https://arxiv.org/abs/1004.4704"
+    }
+  ],
+  "type": "person",
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "Memetics"
+  ]
+}

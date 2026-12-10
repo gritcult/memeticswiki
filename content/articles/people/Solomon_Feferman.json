@@ -1,0 +1,52 @@
+{
+  "title": "Solomon Feferman",
+  "type": "person",
+  "short": "American philosopher and mathematician (1928 to 2016), a logician at Stanford who argued that category theory presupposes set-theoretic notions.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "13 December 1928",
+    "Died": "26 July 2016",
+    "Nationality": "American",
+    "Fields": "Mathematical logic; philosophy of mathematics",
+    "Known for": "Predicativism; the Feferman-Schutte ordinal; editing Godel's Collected Works"
+  },
+  "lead": [
+    "**Solomon Feferman** (1928 to 2016) was an American philosopher and mathematician and a leading logician at Stanford University.[1] Discussion of [[Category theory]] cites him as a critic of the claim that it can replace set theory as a foundation for mathematics, on the ground that it presupposes set-theoretic notions.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Feferman took his PhD at the University of California, Berkeley, in 1957 under Alfred Tarski and spent most of his career at Stanford, where he held the Patrick Suppes chair in humanities and sciences.[1] He contributed to proof theory, computability theory and set theory, and wrote historical studies of [[Kurt Gödel]] and Tarski.[1] He was editor-in-chief of the five-volume Collected Works of Gödel, published by Oxford University Press between 2001 and 2013.[1]"
+      ]
+    },
+    {
+      "title": "Philosophy of mathematics",
+      "paras": [
+        "Feferman was a proponent of predicativism from an anti-platonist stance, influenced by Hermann Weyl.[1] On the foundations of category theory, he wrote a 2011 paper on stratified systems for that purpose.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Category theory"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Solomon Feferman",
+      "url": "https://en.wikipedia.org/wiki/Solomon_Feferman"
+    },
+    {
+      "kind": "web",
+      "author": "Marquis, Jean-Pierre",
+      "title": "Category Theory",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/category-theory/",
+      "date": "2019-08-29"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "title": "Henry Dunning Macleod",
+  "type": "person",
+  "short": "Scottish economist and lawyer (1821 to 1902) who gave Gresham's law its name in 1858.",
+  "aliases": [
+    "Macleod"
+  ],
+  "categories": [
+    "People",
+    "Memes and markets"
+  ],
+  "infobox": {
+    "Born": "31 March 1821, Edinburgh",
+    "Died": "16 July 1902, London",
+    "Nationality": "Scottish",
+    "Occupation": "Economist; barrister",
+    "Known for": "Naming Gresham's law",
+    "Notable works": "The Elements of Political Economy (1858)"
+  },
+  "lead": [
+    "**Henry Dunning Macleod** (1821 to 1902) was a Scottish economist and lawyer who gave Gresham's law its name in his *The Elements of Political Economy* (1858), after the Tudor financier [[Thomas Gresham|Sir Thomas Gresham]].[1][2] The law, in the form that bad money drives out good, is the model for [[Blackmore's law]] in memetics.[3]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Macleod was called to the English bar in 1849. He worked on Scottish poor-law reform, and from 1868 to 1870 he worked on the government's codification of the law of bills of exchange.[2] His books include *Theory and Practice of Banking* (1855 to 1856), *A Dictionary of Political Economy* (1859), *Principles of Economical Philosophy* (1873), *The Theory of Credit* (1889) and *The History of Economics* (1896).[2]"
+      ]
+    },
+    {
+      "title": "Gresham's law",
+      "paras": [
+        "In *The Elements of Political Economy* (1858) Macleod named the principle after Gresham.[1] Its short form is that bad money drives out good.[2] The same pattern, applied to memes with higher or lower value to their hosts, is the idea behind Blackmore's law.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Blackmore's law"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Macleod, Henry Dunning",
+      "year": 1858,
+      "title": "The Elements of Political Economy",
+      "publisher": "Longman, Brown, Green, Longmans and Roberts",
+      "place": "London",
+      "pages": "476 to 477",
+      "url": "https://archive.org/details/elementspolitic01maclgoog"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Henry Dunning Macleod",
+      "url": "https://en.wikipedia.org/wiki/Henry_Dunning_Macleod"
+    },
+    {
+      "kind": "post",
+      "id": "1095492489513967616",
+      "q": "an application of greshams law to memetics. \"blackmores law\" after susan blackmore memes with higher \"value\" => drive(outcompete) out those with lower \"value\" value = utility to host"
+    }
+  ]
+}

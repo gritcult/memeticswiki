@@ -1,0 +1,81 @@
+{
+  "title": "David Armstrong (philosopher)",
+  "type": "person",
+  "short": "Australian philosopher (1926 to 2014) who defended an immanent realism about universals.",
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "8 July 1926",
+    "Died": "13 May 2014",
+    "Nationality": "Australian",
+    "Fields": "Metaphysics, philosophy of mind",
+    "Notable works": "Universals and Scientific Realism (1978)"
+  },
+  "lead": [
+    "**David Malet Armstrong** (1926 to 2014) was an Australian philosopher who held the Challis chair of philosophy at the University of Sydney.[1][2] His work on universals is central to the modern [[Problem of universals]].[3] His other books include A Materialist Theory of the Mind (1968), What Is a Law of Nature? (1983), A World of States of Affairs (1997) and Truth and Truthmakers (2004).[1]"
+  ],
+  "sections": [
+    {
+      "title": "Role in the problem of universals",
+      "paras": [
+        "Armstrong's Universals and Scientific Realism (1978), published by Cambridge University Press, defended an immanent realism, the leading modern version of [[Aristotle]]'s view, on which universals exist only if something instantiates them.[3][4] The nickname ostrich nominalism for one form of nominalism began as a jibe by Armstrong in 1978.[5]",
+        "[[Michael Devitt]] answered the charge in 1980 in a paper titled \"'Ostrich Nominalism' or 'Mirage Realism'?\".[6] The twentieth-century revival of the [[Problem of universals]], to which Armstrong contributed alongside [[Bertrand Russell]] and David Lewis, bears on [[Abstraction (philosophy)|abstraction]] and on how a mind could group things into kinds.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Problem of universals",
+    "Nominalism",
+    "Abstraction (philosophy)"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "David Malet Armstrong",
+      "url": "https://en.wikipedia.org/wiki/David_Malet_Armstrong"
+    },
+    {
+      "kind": "web",
+      "title": "David Armstrong (Q1173590)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1173590"
+    },
+    {
+      "kind": "web",
+      "author": "Orilia, Francesco; Paolini Paoletti, Michele",
+      "title": "Properties",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/properties/",
+      "date": "1999-09-23"
+    },
+    {
+      "kind": "book",
+      "author": "Armstrong, David M.",
+      "year": 1978,
+      "title": "Universals and Scientific Realism, Volume I: Nominalism and Realism",
+      "publisher": "Cambridge University Press",
+      "place": "Cambridge"
+    },
+    {
+      "kind": "web",
+      "author": "Cowling, Sam; Giberman, Daniel",
+      "title": "Nominalism in Metaphysics",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/nominalism-metaphysics/",
+      "date": "2025-04-21"
+    },
+    {
+      "kind": "paper",
+      "author": "Devitt, Michael",
+      "year": 1980,
+      "title": "'Ostrich Nominalism' or 'Mirage Realism'?",
+      "journal": "Pacific Philosophical Quarterly",
+      "volume": "61",
+      "pages": "433-439",
+      "doi": "10.1111/j.1468-0114.1980.tb00031.x"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "title": "Félix Alcan",
+  "type": "person",
+  "short": "French publisher and editor (1841 to 1925) whose firm issued Tarde's Laws of Imitation and Le Bon's Psychologie des foules.",
+  "categories": [
+    "People",
+    "Books",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "18 March 1841",
+    "Died": "18 February 1925",
+    "Nationality": "French",
+    "Occupation": "Publisher"
+  },
+  "lead": [
+    "**Félix Alcan** (1841 to 1925) was a French publisher who headed the Paris publishing house Germer-Baillière from 1883.[1] His Paris firm published two founding works of the study of imitation and crowds: [[Gabriel Tarde]]'s [[The Laws of Imitation]] (1890) and [[Gustave Le Bon]]'s Psychologie des foules (1895).[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Publisher of imitation theory",
+      "paras": [
+        "Tarde's Les lois de l'imitation was first published in Paris by Alcan in 1890.[5] Le Bon's Psychologie des foules followed from the same house in 1895, a year after his Lois psychologiques de l'évolution des peuples.[3][6][7] Le Bon's book reached English readers in 1896 as The Crowd: A Study of the Popular Mind, from T. Fisher Unwin in London.[4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "The Laws of Imitation",
+    "The Crowd: A Study of the Popular Mind"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Félix Alcan",
+      "url": "https://en.wikipedia.org/wiki/F%C3%A9lix_Alcan"
+    },
+    {
+      "kind": "web",
+      "author": "Clark, Terry N.",
+      "title": "Tarde, Gabriel",
+      "site": "International Encyclopedia of the Social Sciences, via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/tarde-gabriel"
+    },
+    {
+      "kind": "book",
+      "author": "Le Bon, Gustave",
+      "year": 1895,
+      "title": "Psychologie des foules",
+      "publisher": "Félix Alcan",
+      "place": "Paris"
+    },
+    {
+      "kind": "book",
+      "author": "Le Bon, Gustave",
+      "year": 1896,
+      "title": "The Crowd: A Study of the Popular Mind",
+      "publisher": "T. Fisher Unwin",
+      "place": "London",
+      "url": "https://www.gutenberg.org/ebooks/445"
+    },
+    {
+      "kind": "web",
+      "title": "Gabriel Tarde",
+      "site": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Gabriel_Tarde"
+    },
+    {
+      "kind": "web",
+      "title": "Psychologie des foules",
+      "site": "Wikisource",
+      "url": "https://fr.wikisource.org/wiki/Psychologie_des_foules"
+    },
+    {
+      "kind": "web",
+      "title": "Gustave Le Bon",
+      "site": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Gustave_Le_Bon"
+    }
+  ]
+}

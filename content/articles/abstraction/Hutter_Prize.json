@@ -1,0 +1,116 @@
+{
+  "title": "Hutter Prize",
+  "type": "event",
+  "short": "A cash prize, founded by Marcus Hutter in 2006, for losslessly compressing a fixed extract of Wikipedia, on the view that compression measures intelligence.",
+  "aliases": [
+    "Prize for Compressing Human Knowledge",
+    "500,000 euro Prize for Compressing Human Knowledge",
+    "HKCP"
+  ],
+  "categories": [
+    "Abstraction",
+    "Artificial intelligence",
+    "Computing"
+  ],
+  "infobox": {
+    "Founded by": "[[Marcus Hutter]]",
+    "First use": "2006 (50,000 euro fund on enwik8); enlarged in 2020",
+    "Task": "Losslessly compress enwik9, the first 10^9 bytes of an English Wikipedia dump",
+    "Prize fund": "500,000 euros, paid in proportion to each improvement",
+    "Related": "[[Kolmogorov complexity]], [[AIXI]], [[Abstraction and Reasoning Corpus]]"
+  },
+  "lead": [
+    "The **Hutter Prize**, formally the Prize for Compressing Human Knowledge, is a standing competition for lossless data compression of a fixed sample of English Wikipedia, funded by the computer scientist [[Marcus Hutter]].[1] It was launched in 2006 with a 50,000 euro fund for compressing the 100 MB file enwik8, and was enlarged in 2020 to a 500,000 euro fund for the 1 GB file enwik9.[1] Awards are paid in proportion to how far a new entry beats the previous record, with a minimum improvement of one per cent.[1]",
+    "The prize rests on the claim that compressing data well and acting intelligently are closely related: to compress a text one must find its regularities, and the best possible compressor of a large body of human knowledge would have to understand it.[1] It is one of the clearest practical expressions of the idea that [[Abstraction|abstraction]] is compression, that a good concept or theory is a short description of many observations.[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Rules",
+      "paras": [
+        "A competitor must submit a compressor and a self-extracting archive. The archive must reproduce enwik9, exactly 10^9 bytes, with no input from other sources, and the sizes of the compressor and the archive are added together, so that knowledge cannot be hidden in a large decompression program.[1] Entries must run within limits on time, memory and disk, on a single CPU core of the organisers' test machine; GPUs are excluded.[1] Hutter has explained the limits as a way to hold compute and memory to an amount generally available, and has said that GPUs are excluded mainly because they stifle new ideas, while restricting entries to CPUs levels the field for algorithms that cannot easily be vectorised.[3] A winning entry earns 500,000 euros multiplied by its fractional improvement on the record.[1]",
+        "The prize is run by a committee of three: Hutter as arbiter and sponsor, [[Matt Mahoney]] running the competition, and Jim Bowery handling verification and publicity.[1]"
+      ]
+    },
+    {
+      "title": "History",
+      "paras": [
+        "The prize site traces the idea from [[William of Ockham]]'s razor through [[Ray Solomonoff]]'s introduction of algorithmic probability in 1964 and Hutter's own compression-based model of a universal intelligent agent in 2000, which became the [[AIXI]] model of his book Universal Artificial Intelligence (2005).[1][4] Bowery proposed a large compression contest on a Wikipedia corpus in 2005, and Mahoney benchmarked existing compressors on Wikipedia text in 2006, the year Hutter launched the 50,000 euro prize.[1]",
+        "Hutter chose the 100 MB enwik8 at first because a 1 GB file was then a hardship for ordinary home computers and because smart compressors could take a very long time even on small files.[3] Between 2006 and 2017 Alexander Rhatushnyak won four awards on enwik8 with programs built on the PAQ compressors, reducing the record from about 17.1 million to about 15.3 million bytes.[1]",
+        "In 2020 Hutter multiplied the file size, prize fund, time limit, memory and disk allowance by ten, citing improved hardware and the success of language processing trained on billions of words; he argued that enwik9 holds roughly as much non-visual information as a typical adult has absorbed.[3] Artemiy Margaritov won the first enwik9 award in 2021, followed by [[Saurabh Kumar (programmer)|Saurabh Kumar]] in 2023, Kaido Orav in 2024 (alone and then with Byron Knoll), and three entries in 2026, the last of which, by [[Vladimir Ivanov (programmer)|Vladimir Ivanov]] in July 2026, reduced the record to 100,424,672 bytes, an improvement of 7.46 per cent and the largest in the prize's history.[1] As of December 2026 the prize had paid out 85,485 euros in total.[1]"
+      ]
+    },
+    {
+      "title": "Compression and intelligence",
+      "paras": [
+        "The theory behind the prize comes from algorithmic information theory. The [[Kolmogorov complexity]] of a string is the length of the shortest program that produces it, and Solomonoff showed that predictions weighted towards short programs give an ideal, though uncomputable, method of induction.[4] Hutter's AIXI combines this with decision theory to define an optimal agent in any computable environment, and on this view a better compressor of real-world data embodies a better model of the world.[4] Since predicting the next symbol well is what lets a compressor encode it in few bits, the prize treats file size as a hard number standing in for the \"slippery\" concept of intelligence.[1]",
+        "The link has gained attention with large language models, which are trained to predict the next token and so can be used as compressors. Researchers at Google DeepMind argued in 2023 that language modelling is compression and showed that large models can compress images and audio as well as text.[5] Such models are far too large to win the Hutter Prize, because the size of the decompressor counts and the rules forbid GPUs; every winning entry so far has used neural-network-based arithmetic coding on a single core.[1]",
+        "Matt Mahoney, who runs the competition, set out the case in his rationale for the underlying benchmark: compression is modelling plus coding, coding is easy for computers, and modelling natural language well enough to compress it ideally would require human-level knowledge of language, so that the task is \"AI-hard\".[2] Asked whether the benchmark will lead to artificial intelligence, he answered that this is not known.[2] Other researchers define intelligence differently. [[François Chollet]] argued in 2019 that intelligence is the efficiency with which a system acquires new skills, and designed the [[Abstraction and Reasoning Corpus]] to measure the ability to form new abstractions from a few examples rather than to model a large body of existing data.[6]"
+      ]
+    },
+    {
+      "title": "Relevance to memetics",
+      "paras": [
+        "The compression view of intelligence has a parallel in [[Memetics|memetics]]. A [[Meme|meme]] that survives copying is often a compressed form of something larger, a slogan for an argument or an image for a mood, and the MADRU wiki's page \"Abstract\" described abstraction as a process that reduces the resolution of a phenomenon while remaining efficient, so that speed selects for it until accumulated errors force a correction.[7] On this view the Hutter Prize measures, for machines, the same trade-off between brevity and fidelity that governs which ideas spread between minds."
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstraction and Reasoning Corpus",
+    "Chunking (psychology)",
+    "Abstraction",
+    "Abstraction (computer science)",
+    "François Chollet"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Hutter, Marcus",
+      "title": "500'000 euro Prize for Compressing Human Knowledge",
+      "site": "Hutter Prize",
+      "url": "http://prize.hutter1.net/"
+    },
+    {
+      "kind": "web",
+      "author": "Mahoney, Matt",
+      "title": "Rationale for a Large Text Compression Benchmark",
+      "site": "mattmahoney.net",
+      "url": "http://mattmahoney.net/dc/rationale.html",
+      "date": "2009-07-23"
+    },
+    {
+      "kind": "web",
+      "author": "Hutter, Marcus",
+      "title": "Human Knowledge Compression Contest: Frequently Asked Questions and Answers",
+      "site": "Hutter Prize",
+      "url": "http://prize.hutter1.net/hfaq.htm"
+    },
+    {
+      "kind": "book",
+      "author": "Hutter, Marcus",
+      "year": 2005,
+      "title": "Universal Artificial Intelligence: Sequential Decisions Based on Algorithmic Probability",
+      "publisher": "Springer",
+      "place": "Berlin",
+      "doi": "10.1007/b138233"
+    },
+    {
+      "kind": "web",
+      "author": "Delétang, Grégoire; Ruoss, Anian; Duquenne, Paul-Ambroise; and others",
+      "title": "Language Modeling Is Compression",
+      "site": "arXiv",
+      "url": "https://arxiv.org/abs/2309.10668"
+    },
+    {
+      "kind": "web",
+      "author": "Chollet, François",
+      "title": "On the Measure of Intelligence",
+      "site": "arXiv",
+      "url": "https://arxiv.org/abs/1911.01547",
+      "date": "2019-11-05"
+    },
+    {
+      "kind": "madru",
+      "page": "Abstract"
+    }
+  ]
+}

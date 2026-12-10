@@ -1,0 +1,57 @@
+{
+  "title": "Derek E. Lyons",
+  "type": "person",
+  "short": "Psychologist, lead author of the 2007 paper that introduced the term overimitation.",
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Memetics"
+  ],
+  "infobox": {
+    "Fields": "Developmental and cognitive psychology",
+    "Known for": "Naming and explaining overimitation (2007)"
+  },
+  "lead": [
+    "**Derek E. Lyons** is a psychologist and the lead author of \"The hidden structure of overimitation\" (2007), written with [[Andrew G. Young]] and Frank Keil.[1] The paper introduced the term overimitation for children's tendency to copy an adult's unnecessary actions.[1]",
+    "He is a different person from the American attorney of the same name."
+  ],
+  "sections": [
+    {
+      "title": "Contribution to memetics",
+      "paras": [
+        "Lyons, Young and Keil worked at Yale's Department of Psychology, and Lyons was the corresponding author.[1] In their experiments children automatically treated an adult's deliberate actions on a new object as causally meaningful.[2] That let them learn quickly about opaque systems, but it also led them to copy actions that were plainly useless.[2] They argued that the habit is therefore not purely a social one.[2]",
+        "The result is used in discussions of [[Imitation (memetics)]] and [[Social learning]] as evidence of how faithfully, and how uncritically, humans copy what others do."
+      ]
+    }
+  ],
+  "see_also": [
+    "Imitation (memetics)",
+    "Social learning",
+    "Andrew G. Young"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Lyons, Derek E.; Young, Andrew G.; Keil, Frank C.",
+      "year": 2007,
+      "title": "The hidden structure of overimitation",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "104",
+      "issue": "50",
+      "pages": "19751-19756",
+      "doi": "10.1073/pnas.0704452104",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2148370"
+    },
+    {
+      "kind": "paper",
+      "author": "Lyons, Derek E.; Young, Andrew G.; Keil, Frank C.",
+      "year": 2007,
+      "title": "The hidden structure of overimitation",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "104",
+      "issue": "50",
+      "pages": "19751-19756",
+      "doi": "10.1073/pnas.0704452104"
+    }
+  ]
+}

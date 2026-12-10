@@ -1,0 +1,62 @@
+{
+  "title": "Steven Lalley",
+  "type": "person",
+  "short": "American mathematician at the University of Chicago and co-author, with E. Glen Weyl, of the quadratic voting scheme.",
+  "aliases": [
+    "Steven P. Lalley"
+  ],
+  "categories": [
+    "People",
+    "Computing"
+  ],
+  "infobox": {
+    "Nationality": "American",
+    "Fields": "Probability; statistics",
+    "Known for": "Quadratic voting (with E. Glen Weyl)"
+  },
+  "lead": [
+    "**Steven Lalley** is an American mathematician, professor of statistics at the University of Chicago since 1998, who works in probability.[1] With E. Glen Weyl he set out quadratic voting, which is discussed in connection with [[Proof of weight]].[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Quadratic voting",
+      "paras": [
+        "Quadratic voting lets people buy votes at a cost that rises with the square of the number bought, so that strength of preference can be expressed.[2] Lalley and Weyl presented it in the paper \"Quadratic Voting: How Mechanism Design Can Radicalize Democracy\".[2]"
+      ]
+    },
+    {
+      "title": "Career",
+      "paras": [
+        "Lalley took his PhD at Stanford in 1981, chaired Chicago's statistics department from 2001 to 2005, and was editor-in-chief of the Annals of Probability from 2003 to 2005.[1] He became a fellow of the American Mathematical Society in 2012.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Proof of weight"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Steven Lalley",
+      "url": "https://en.wikipedia.org/wiki/Steven_Lalley"
+    },
+    {
+      "kind": "paper",
+      "author": "Lalley, Steven P.; Weyl, E. Glen",
+      "year": 2018,
+      "title": "Quadratic Voting: How Mechanism Design Can Radicalize Democracy",
+      "journal": "AEA Papers and Proceedings",
+      "volume": "108",
+      "pages": "33-37",
+      "doi": "10.1257/pandp.20181002"
+    },
+    {
+      "kind": "paper",
+      "author": "Lalley, Steven P.; Weyl, E. Glen",
+      "year": 2014,
+      "title": "Nash Equilibria for Quadratic Voting",
+      "journal": "arXiv preprint 1409.0264",
+      "url": "https://arxiv.org/abs/1409.0264"
+    }
+  ]
+}

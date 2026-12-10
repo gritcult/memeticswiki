@@ -1,0 +1,55 @@
+{
+  "title": "Paul E. Griffiths",
+  "type": "person",
+  "short": "British-Australian philosopher of biology who argued that James Mark Baldwin's social heredity deserves more attention than the Baldwin effect.",
+  "aliases": [
+    "Paul Griffiths",
+    "Paul E. Griffiths (philosopher)"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "1962, England",
+    "Fields": "Philosophy of science; philosophy of biology",
+    "Known for": "Developmental systems theory",
+    "Notable works": "Sex and Death (1999, with Kim Sterelny)"
+  },
+  "lead": [
+    "**Paul E. Griffiths** (born 1962) is a philosopher of science, and especially of biology, who is Emeritus Professor of Philosophy at the University of Sydney.[1] With Russell Gray he developed developmental systems theory, a perspective on development, heredity and evolution.[1]",
+    "In 2003 he argued that [[James Mark Baldwin]]'s social heredity deserves more attention than the Baldwin effect, because it describes the transmission of behaviour by learning in a way close to modern ideas of non-genetic inheritance and niche construction.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Griffiths was born in England, took a BA at the University of Cambridge in 1984 and a PhD at the Australian National University in 1989 under [[Kim Sterelny]].[1] He has taught at the University of Pittsburgh, the University of Queensland and the University of Otago.[1] In 1999 he published Sex and Death with Sterelny, a treatment of problems and rival positions in the philosophy of biology, and in 2013 a book on the philosophy of genetics with Karola Stotz.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "James Mark Baldwin"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Paul E. Griffiths",
+      "url": "https://en.wikipedia.org/wiki/Paul_E._Griffiths"
+    },
+    {
+      "kind": "chapter",
+      "author": "Griffiths, Paul E.",
+      "year": 2003,
+      "title": "Beyond the Baldwin Effect: James Mark Baldwin's 'Social Heredity', Epigenetic Inheritance, and Niche Construction",
+      "book": "Evolution and Learning: The Baldwin Effect Reconsidered",
+      "editor": "Weber, Bruce H.; Depew, David J.",
+      "publisher": "MIT Press",
+      "place": "Cambridge, Massachusetts",
+      "pages": "193 to 215",
+      "doi": "10.7551/mitpress/2871.003.0014",
+      "url": "https://philsci-archive.pitt.edu/446/"
+    }
+  ]
+}

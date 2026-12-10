@@ -1,0 +1,76 @@
+{
+  "title": "Benjamin Noys",
+  "type": "person",
+  "short": "British academic (born 1969) who gave accelerationism its name in 2010.",
+  "categories": [
+    "People",
+    "Philosophy",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Born": "1969",
+    "Occupation": "Critical theorist; professor at the University of Chichester",
+    "Known for": "Naming accelerationism (2010)",
+    "Notable works": "The Persistence of the Negative (2010)"
+  },
+  "lead": [
+    "**Benjamin Noys** (born 1969) is a British critical theorist and professor at the University of Chichester.[6] He is credited with giving [[Accelerationism]] its name, in his book The Persistence of the Negative (2010), where he used the word as a critic of the tendency.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Role in the naming of accelerationism",
+      "paras": [
+        "Noys coined the term in 2010 as a critic of the tendency it describes.[2][3] The book was published by Edinburgh University Press, and its subtitle is A Critique of Contemporary Continental Theory.[3]",
+        "The label was later applied in retrospect to the work of [[Nick Land]], whose texts were central to the 2014 anthology #Accelerate: The Accelerationist Reader.[4][5] Noys is therefore the namer of the tendency and one of its critics."
+      ]
+    }
+  ],
+  "see_also": [
+    "Accelerationism",
+    "Nick Land"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Benjamin Noys (Q117038413)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q117038413"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Accelerationism",
+      "url": "https://en.wikipedia.org/wiki/Accelerationism"
+    },
+    {
+      "kind": "book",
+      "author": "Noys, Benjamin",
+      "year": 2010,
+      "title": "The Persistence of the Negative: A Critique of Contemporary Continental Theory",
+      "publisher": "Edinburgh University Press",
+      "place": "Edinburgh",
+      "isbn": "978-0-7486-3863-5"
+    },
+    {
+      "kind": "web",
+      "author": "Lê, Vincent",
+      "title": "What is Nick Land's philosophy of accelerationism really?",
+      "site": "Aeon",
+      "url": "https://aeon.co/essays/what-is-nick-lands-philosophy-of-accelerationism-really",
+      "date": "2026-06-11"
+    },
+    {
+      "kind": "book",
+      "author": "Mackay, Robin; Avanessian, Armen (eds)",
+      "year": 2014,
+      "title": "#Accelerate: The Accelerationist Reader",
+      "publisher": "Urbanomic",
+      "place": "Falmouth",
+      "isbn": "978-0-9575295-5-7"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Benjamin Noys",
+      "url": "https://en.wikipedia.org/wiki/Benjamin_Noys"
+    }
+  ]
+}

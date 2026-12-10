@@ -1,0 +1,61 @@
+{
+  "title": "James R. Griesemer",
+  "type": "person",
+  "short": "American philosopher of biology who proposed the reproducer as a more basic unit of evolution than the replicator.",
+  "aliases": [
+    "James Griesemer"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Nationality": "American",
+    "Fields": "Philosophy of biology",
+    "Known for": "The reproducer concept"
+  },
+  "lead": [
+    "**James R. Griesemer** is an American philosopher of biology.[1] In debates over the units of selection he proposed the reproducer, an entity that develops and shares material with its offspring, as a more basic unit of evolution than the [[Replicator]].[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "The reproducer",
+      "paras": [
+        "Griesemer's reproducer answers the replicator concept associated with [[Richard Dawkins]], which asks what is copied. A reproducer instead stresses material overlap and development between parent and offspring.[2] The extended replicator of [[Kim Sterelny]], [[Kelly C. Smith|Kelly Smith]] and Michael Dickison, which includes some non-genetic resources, was proposed as another amendment to the replicator concept.[2][3]",
+        "[[John S. Wilkins|John Wilkins]] and Pierrick Bourrat conclude in the Stanford Encyclopedia of Philosophy that the memetic approach has by and large been abandoned, with some of its insights absorbed into other evolutionary approaches to culture, above all [[Dual inheritance theory]].[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Replicator",
+    "Replicator and vehicle"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "James R. Griesemer (Q6141630)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q6141630"
+    },
+    {
+      "kind": "web",
+      "author": "Wilkins, John S.; Bourrat, Pierrick",
+      "title": "Replication and Reproduction",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/replication/",
+      "date": "2022-10-27"
+    },
+    {
+      "kind": "paper",
+      "author": "Sterelny, Kim; Smith, Kelly C.; Dickison, Michael",
+      "year": 1996,
+      "title": "The extended replicator",
+      "journal": "Biology and Philosophy",
+      "volume": "11",
+      "issue": "3",
+      "pages": "377-403",
+      "doi": "10.1007/BF00128788"
+    }
+  ]
+}

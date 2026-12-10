@@ -1,0 +1,65 @@
+{
+  "title": "John Dewey",
+  "type": "person",
+  "short": "American philosopher, psychologist and educational reformer (1859 to 1952) who answered Walter Lippmann in The Public and Its Problems (1927).",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "1859",
+    "Died": "1952",
+    "Nationality": "American",
+    "Fields": "Pragmatism, philosophy of education, political philosophy",
+    "Known for": "Democracy and Education (1916); The Public and Its Problems (1927)"
+  },
+  "lead": [
+    "**John Dewey** (1859 to 1952) was an American philosopher, psychologist and educational reformer, a leading figure of pragmatism.[1][2] In writing on public opinion he is cited for his reply to [[Walter Lippmann]]: The Public and Its Problems (1927) took up Lippmann's arguments, agreeing with much of his diagnosis of the public's limits but rejecting his reliance on a class of experts.[3][4]"
+  ],
+  "sections": [
+    {
+      "title": "Debate with Lippmann",
+      "paras": [
+        "The Public and Its Problems responded to Lippmann's The Phantom Public (1925). Dewey held that informed public communication is essential to democracy and that thought and action should not be left to experts and elites.[1]"
+      ]
+    },
+    {
+      "title": "Career and works",
+      "paras": [
+        "Dewey taught at the University of Michigan, the University of Chicago, where he founded the Laboratory Schools, and Teachers College at Columbia University, and he co-founded The New School.[1] His works include \"The Reflex Arc Concept in Psychology\" (1896), Democracy and Education (1916), Experience and Nature (1925) and Art as Experience (1934).[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Walter Lippmann",
+    "Public opinion"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "John Dewey",
+      "url": "https://en.wikipedia.org/wiki/John_Dewey"
+    },
+    {
+      "kind": "web",
+      "title": "John Dewey (Q131805)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q131805"
+    },
+    {
+      "kind": "book",
+      "author": "Dewey, John",
+      "year": 1927,
+      "title": "The Public and Its Problems",
+      "publisher": "Henry Holt and Company",
+      "place": "New York",
+      "url": "https://archive.org/details/publicitsproblem00dewe"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Walter Lippmann",
+      "url": "https://en.wikipedia.org/wiki/Walter_Lippmann"
+    }
+  ]
+}

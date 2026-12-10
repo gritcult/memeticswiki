@@ -1,0 +1,162 @@
+{
+  "title": "Abstraction and Reasoning Corpus",
+  "type": "work",
+  "short": "A benchmark of abstract visual puzzles, created by François Chollet in 2019, that tests whether AI systems can learn new rules from a few examples.",
+  "aliases": [
+    "ARC",
+    "ARC-AGI",
+    "ARC-AGI-1",
+    "ARC-AGI-2",
+    "ARC-AGI-3",
+    "Abstraction and Reasoning Corpus for Artificial General Intelligence",
+    "ARC Prize"
+  ],
+  "categories": [
+    "Abstraction",
+    "Artificial intelligence",
+    "Computing"
+  ],
+  "infobox": {
+    "Author": "[[François Chollet]]",
+    "Published": "November 2019",
+    "Versions": "ARC-AGI-1 (2019), ARC-AGI-2 (2025), ARC-AGI-3 (2026)",
+    "Competitions": "Kaggle (2020), ARCathon (2022, 2023), ARC Prize (2024 to 2026)",
+    "Steward": "ARC Prize Foundation"
+  },
+  "lead": [
+    "The **Abstraction and Reasoning Corpus** (**ARC**, later **ARC-AGI**) is a benchmark for artificial intelligence made of small visual puzzles. Each task shows a few pairs of coloured grids in which an input is turned into an output by some hidden rule, and the solver must infer the rule and apply it to a new input. [[François Chollet]] introduced it in his 2019 paper \"On the Measure of Intelligence\" as a test of how efficiently a system acquires new skills, rather than of skills it was trained for in advance.[1][2]",
+    "For five years the benchmark resisted both hand-written program search and large language models. Scores rose sharply from late 2024, and new versions followed: ARC-AGI-2 in 2025 and the interactive ARC-AGI-3 in 2026. The annual ARC Prize competitions, run by Chollet and [[Mike Knoop]] and later by the non-profit ARC Prize Foundation, have made it a standard test of [[Abstraction|abstraction]] in machines, and by 2025 several frontier AI labs were reporting ARC-AGI scores in their model cards.[2][3][4][5][7]"
+  ],
+  "sections": [
+    {
+      "title": "Origin and purpose",
+      "paras": [
+        "Chollet's paper argued that the AI field had mostly measured skill at particular tasks, such as board games and video games, and that skill alone says little about intelligence, because unlimited prior knowledge or training data can buy any level of skill. He proposed instead to define intelligence as skill-acquisition efficiency, grounded in algorithmic information theory, and to account explicitly for a system's priors, its experience and how far a task requires it to generalise. ARC was offered as a benchmark built on that definition.[1]",
+        "The tasks assume only what Chollet called Core Knowledge, a set of priors such as the idea of objects, basic topology and elementary counting, drawing on the developmental psychology of [[Elizabeth Spelke]] and colleagues. They need no language and no learned facts about the world. Each task gives a few demonstration pairs, with a median of three, and grids of up to 30 by 30 cells in ten colours.[2] The aim is to test what a system can do with very little data on a problem it has never seen, which is close to what the [[Abstraction (philosophy)|philosophy of abstraction]] and the psychology of [[Concept formation|concept formation]] describe in humans."
+      ]
+    },
+    {
+      "title": "ARC-AGI-1",
+      "paras": [
+        "The original corpus has 1,000 tasks: 400 public training tasks, 400 harder public evaluation tasks, 100 semi-private evaluation tasks used to test commercial systems and 100 private evaluation tasks held back for competitions.[2] A first Kaggle competition in 2020 offered $20,000 in prizes. Its winner, known as icecuber, scored 20% on the private set using brute-force program search, and no deep-learning entry scored above 1%. Two ARCathon competitions followed in 2022 and 2023, run with the Davos-based non-profit Lab42.[2]",
+        "Chollet and Knoop launched ARC Prize on 11 June 2024, with a $600,000 grand prize for the first open-source solution to reach 85% on the private set. During the competition the best private score rose from 33% to 55.5%, the latter reached by the team MindsAI, which did not release its code and so could not win. The winning open-source team, the ARChitects, scored 53.5%. The organisers credited the jump to two techniques: deep learning used to guide program search, and test-time training, in which a model is fine-tuned on each new task's examples. The grand prize was not claimed.[2]",
+        "On 20 December 2024 the ARC Prize team reported that a preview of OpenAI's o3 reasoning model had scored 75.7% on the semi-private set within the public leaderboard's compute budget, and 87.5% with about 172 times more compute. Chollet called it a surprising step-function increase in AI capability, but added that passing the benchmark did not mean the system was an artificial general intelligence.[6]"
+      ]
+    },
+    {
+      "title": "ARC-AGI-2",
+      "paras": [
+        "ARC-AGI-2, released with ARC Prize 2025 on 24 March 2025, kept the grid format but used new tasks aimed at compositional reasoning: applying several rules at once, applying rules that depend on context, and working out what symbols mean within a single task.[3] Its designers had found two weaknesses in the first version. Although the best single entry in the 2020 competition scored 20%, a later analysis found that 49% of the private tasks had been solved by at least one entry, mostly by brute-force search. The same hidden tasks had also been scored thousands of times across the competitions, which risked leaking information about them.[3] A task was kept only if at least two independent human testers solved at least part of it within their first two attempts.[3]",
+        "ARC Prize 2025 drew 1,455 teams and 15,154 entries. The top private score was 24%, and the organisers described the year's main theme as the refinement loop, an iterative search over programs guided by feedback, including evolutionary methods and very small networks of about 7 million parameters trained from scratch. The same report noted that Anthropic, Google DeepMind, OpenAI and xAI had all begun reporting ARC-AGI results in their model cards.[7]"
+      ]
+    },
+    {
+      "title": "ARC-AGI-3",
+      "paras": [
+        "ARC-AGI-3, launched on 25 March 2026, abandoned static puzzles for hundreds of turn-based game environments with no instructions, rules or stated goals. An agent must explore, work out what the environment does and what counts as winning, and carry what it learns from level to level. Scores are based on how efficiently agents act compared with human players. At launch the organisers reported that human testers solved every environment while frontier AI systems scored below 1%.[4][8]"
+      ]
+    },
+    {
+      "title": "ARC Prize 2026",
+      "paras": [
+        "The 2026 competition ran both benchmarks on Kaggle, with a guaranteed grand prize for the best open-source ARC-AGI-2 solution and a $700,000 grand prize for the first agent to reach 100% on ARC-AGI-3.[8][9] Results published on 4 December 2026 reported that four teams had passed 85% on the private ARC-AGI-2 set under Kaggle's compute limits. The winner, Yi-Chia Chen of Fields Model, scored 91.25% and took the $275,000 ARC-AGI-2 grand prize. On ARC-AGI-3 the top score was 72.56%, by Tufa Labs, and that grand prize remained unclaimed. The two competitions drew 3,543 and 4,923 teams.[5]",
+        "The same report stated that three frontier models had reached near-perfect scores on all three versions, observed that each version had been saturated quickly once models gained the ability it was designed to test, and announced that 2026 was the last year of the ARC-AGI-1 and ARC-AGI-2 format on Kaggle. An ARC-AGI-4, aimed at open-ended invention and at the gap between AI alone and humans working with AI, was planned for the first quarter of 2027.[5]"
+      ]
+    },
+    {
+      "title": "Reception and criticism",
+      "paras": [
+        "ARC was designed to test generalisation rather than memorised skill,[1] and it has been criticised on grounds its own makers acknowledged. The ARC-AGI-2 paper conceded that much of the first version could be solved by exhaustive search, which rewards computing power more than the efficient abstraction the benchmark was meant to measure.[3] The o3 result raised questions of cost, since the higher score needed far more computation per task than the competition rules allowed.[6] The speed with which each version has been saturated has also fed a wider debate about whether any fixed benchmark can measure general intelligence, a point the organisers addressed by moving to interactive environments and, for ARC-AGI-4, to invention.[5]",
+        "The benchmark connects machine learning to older questions about [[Abstraction|abstraction]]: how a mind extracts a general rule from a few particular cases.[1] A related approach to measuring machine intelligence, the [[Hutter Prize]], rests on the claim that intelligence is closely related to compression.[10]"
+      ]
+    }
+  ],
+  "see_also": [
+    "François Chollet",
+    "Hutter Prize",
+    "Abstraction",
+    "Concept formation",
+    "Surfaces and Essences",
+    "Chunking (psychology)"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Chollet, François",
+      "year": 2019,
+      "title": "On the Measure of Intelligence",
+      "journal": "arXiv preprint 1911.01547",
+      "url": "https://arxiv.org/abs/1911.01547"
+    },
+    {
+      "kind": "paper",
+      "author": "Chollet, François; Knoop, Mike; Kamradt, Gregory; Landers, Bryan",
+      "year": 2024,
+      "title": "ARC Prize 2024: Technical Report",
+      "journal": "arXiv preprint 2412.04604",
+      "url": "https://arxiv.org/abs/2412.04604"
+    },
+    {
+      "kind": "paper",
+      "author": "Chollet, Francois; Knoop, Mike; Kamradt, Gregory; Landers, Bryan; Pinkard, Henry",
+      "year": 2025,
+      "title": "ARC-AGI-2: A New Challenge for Frontier AI Reasoning Systems",
+      "journal": "arXiv preprint 2505.11831",
+      "url": "https://arxiv.org/abs/2505.11831"
+    },
+    {
+      "kind": "paper",
+      "author": "ARC Prize Foundation",
+      "year": 2026,
+      "title": "ARC-AGI-3: A New Challenge for Frontier Agentic Intelligence",
+      "journal": "arXiv preprint 2603.24621",
+      "url": "https://arxiv.org/abs/2603.24621"
+    },
+    {
+      "kind": "web",
+      "author": "Knoop, Mike",
+      "title": "ARC Prize 2026 Results & Analysis",
+      "site": "ARC Prize",
+      "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+      "date": "2026-12-04"
+    },
+    {
+      "kind": "web",
+      "author": "Chollet, François",
+      "title": "OpenAI o3 Breakthrough High Score on ARC-AGI-Pub",
+      "site": "ARC Prize",
+      "url": "https://arcprize.org/blog/oai-o3-pub-breakthrough",
+      "date": "2024-12-20"
+    },
+    {
+      "kind": "paper",
+      "author": "Chollet, François; Knoop, Mike; Kamradt, Gregory; Landers, Bryan",
+      "year": 2026,
+      "title": "ARC Prize 2025: Technical Report",
+      "journal": "arXiv preprint 2601.10904",
+      "url": "https://arxiv.org/abs/2601.10904"
+    },
+    {
+      "kind": "web",
+      "author": "Kamradt, Greg",
+      "title": "ARC-AGI-3 launch",
+      "site": "ARC Prize",
+      "url": "https://arcprize.org/blog/arc-agi-3-launch",
+      "date": "2026-03-25"
+    },
+    {
+      "kind": "web",
+      "author": "ARC Prize",
+      "title": "ARC-AGI-3 Competition (ARC Prize 2026)",
+      "site": "ARC Prize",
+      "url": "https://arcprize.org/competitions/2026/arc-agi-3"
+    },
+    {
+      "kind": "web",
+      "author": "Hutter, Marcus",
+      "title": "500'000€ Prize for Compressing Human Knowledge",
+      "site": "prize.hutter1.net",
+      "url": "http://prize.hutter1.net/"
+    }
+  ]
+}

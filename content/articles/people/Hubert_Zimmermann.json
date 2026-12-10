@@ -1,0 +1,43 @@
+{
+  "title": "Hubert Zimmermann",
+  "type": "person",
+  "short": "French computer networking engineer (1941 to 2012) who worked on CYCLADES and described the OSI reference model in 1980.",
+  "aliases": [
+    "Zimmermann"
+  ],
+  "categories": [
+    "People",
+    "Computing",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "15 November 1941, Saint-Étienne",
+    "Died": "9 November 2012, Rambouillet",
+    "Nationality": "French",
+    "Fields": "Computer networking; operating systems; standardisation",
+    "Known for": "OSI reference model; Chorus"
+  },
+  "lead": [
+    "**Hubert Zimmermann** (1941 to 2012) was a French software engineer and pioneer of computer networking.[1] In 1980 he published a paper on the Open Systems Interconnection (OSI) reference model, which he helped develop and promote and which divides communication into seven layers, a standard example of an [[Abstraction layer]].[1]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Zimmermann studied at the École Polytechnique and the École Nationale Supérieure des Télécommunications.[1] At INRIA at Rocquencourt from 1972 to 1979 he led research that became the Chorus distributed operating system, and he worked on the CYCLADES network under Louis Pouzin.[1]",
+        "In 1977 he joined the International Organization for Standardization early in its work on OSI protocols, and in 1983 he co-wrote a paper on the OSI reference model with John Day.[1] Vint Cerf and Bob Kahn acknowledged him in their 1974 paper on packet network intercommunication.[1]",
+        "He worked at France Télécom from 1980 to 1986 and in 1986 co-founded Chorus Systèmes, which Sun Microsystems acquired in 1997.[1] In 1991 he received the SIGCOMM Award for his work in networking and international standardisation.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstraction layer"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Hubert Zimmermann",
+      "url": "https://en.wikipedia.org/wiki/Hubert_Zimmermann"
+    }
+  ]
+}

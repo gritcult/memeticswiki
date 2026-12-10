@@ -1,0 +1,215 @@
+{
+  "title": "Charles J. Lumsden",
+  "type": "person",
+  "short": "Canadian theoretical biologist (born 1949) who, with E. O. Wilson, proposed the culturgen and an early mathematical theory of gene-culture coevolution.",
+  "aliases": [
+    "Charles Lumsden",
+    "Lumsden",
+    "C. J. Lumsden"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "1949",
+    "Nationality": "Canadian",
+    "Fields": "Theoretical and mathematical biology, sociobiology, gene-culture coevolution",
+    "Institutions": "Harvard University (Museum of Comparative Zoology); University of Toronto",
+    "Known for": "[[Culturgen]]; epigenetic rules; Lumsden and Wilson theory of gene-culture coevolution",
+    "Notable works": "Genes, Mind, and Culture (1981, with E. O. Wilson); Promethean Fire (1983, with E. O. Wilson)"
+  },
+  "lead": [
+    "**Charles J. Lumsden** (born 1949) is a Canadian theoretical biologist at the Department of Medicine and Institute of Medical Science of the University of Toronto.[1][2] With the sociobiologist [[E. O. Wilson]] he wrote Genes, Mind, and Culture (1981), one of the first formal theories of [[Gene-culture coevolution|gene-culture coevolution]], which named its unit of culture the [[Culturgen|culturgen]].[3][4]",
+    "In the history of [[Memetics|memetics]] the culturgen is the best-known rival to [[Richard Dawkins]]'s [[Meme|meme]], proposed five years later for much the same purpose. The two differed on the central question of the field: Dawkins's meme could spread against the interests of its carriers' genes, while Lumsden and Wilson's culturgens were chosen under the bias of genetically based rules of the mind.[5][6]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Lumsden came to the collaboration from physics; a 1981 review of the book called him a young physicist teamed with Wilson, the founder of [[Sociobiology|sociobiology]].[7] In 1980, when the two began publishing their joint model, both gave their address as the Museum of Comparative Zoology Laboratories at Harvard.[8] He later worked at the University of Toronto, where his research has covered complex adaptive systems, mathematical models of cell biology and disease, the evolution of creativity, and the mathematical and philosophical foundations of physical theory in biology.[2][9]"
+      ]
+    },
+    {
+      "title": "Contribution to memetics",
+      "paras": [
+        "Lumsden and Wilson's first joint paper, in the Proceedings of the National Academy of Sciences in 1980, showed how small biases in individual development could add up to large differences between the ethnographic patterns of whole societies.[8] The full theory appeared in Genes, Mind, and Culture: The Coevolutionary Process (Harvard University Press, 1981) and was summarised for open peer commentary in Behavioral and Brain Sciences in 1982.[3][4]",
+        "The theory rested on two terms. A culturgen was a unit of culture: a behaviour, artefact or mental construct that a person could adopt or not, illustrated with sets of alternatives such as food items, tools and marriage customs. An epigenetic rule was a genetically shaped regularity in the development of the mind, such as a bias in perception or learning, that made some culturgens more likely to be adopted than others.[4][5] Summed over a population, these biases produced predictable distributions of cultural traits, which the authors called ethnographic curves; natural selection then favoured some epigenetic rules over others according to their cultural results, and the change in gene frequencies fed back into culture, so that genes and culture formed one evolving circuit.[4]",
+        "A popular account, Promethean Fire: Reflections on the Origin of Mind, followed in 1983 and argued that, with culture as an accelerator, genetic change could matter even over the short span of recent human history.[10] In 2005 World Scientific reissued Genes, Mind, and Culture in a 25th anniversary edition.[11]",
+        "Lumsden later turned the same evolutionary approach to creativity, in a long target article with C. Scott Findlay on an evolutionary theory of discovery and innovation (1988) and a chapter on evolving creative minds in a 1998 handbook of creativity.[12][13]"
+      ]
+    },
+    {
+      "title": "Reception",
+      "paras": [
+        "The theory drew sharp criticism. [[Peter Medawar]], reviewing Genes, Mind, and Culture, called its prose obscure and its mathematics a display, and argued that culture often governs how genes are expressed, not the other way round.[5] [[Stephen Jay Gould]], reviewing Promethean Fire, argued that human behaviour cannot be broken down into single traits as an ant's can, and that the genetic universals the authors cited held culture only on a loose leash.[10] In setting out his [[Epidemiology of representations|epidemiology of representations]] in 1985, [[Dan Sperber]] criticised their models, like those of Dawkins and of [[Luigi Luca Cavalli-Sforza]] and [[Marcus Feldman]], for treating the acquisition of ideas too much like catching a disease.[14]",
+        "The approach that came to dominate [[Cultural evolution|cultural evolution]] research, the [[Dual inheritance theory|dual inheritance theory]] of [[Robert Boyd]] and [[Peter Richerson]] (1985), gave cultural transmission more independence, allowing cultural variants to spread even when they lower genetic fitness.[6] Meme won out over culturgen as the everyday word, and the culturgen now appears mainly in histories of the field; see [[History of memetics]] and [[Meme-gene coevolution]].[15]"
+      ]
+    },
+    {
+      "title": "Selected works",
+      "paras": [
+        {
+          "list": [
+            "With E. O. Wilson, \"Translation of epigenetic rules of individual behavior into ethnographic patterns\", Proceedings of the National Academy of Sciences 77, no. 7 (1980), pp. 4382 to 4386.[8]",
+            "With E. O. Wilson, Genes, Mind, and Culture: The Coevolutionary Process (Harvard University Press, 1981; 25th anniversary edition, World Scientific, 2005).[3][11]",
+            "With E. O. Wilson, \"Précis of Genes, Mind, and Culture\", Behavioral and Brain Sciences 5, no. 1 (1982), pp. 1 to 7.[4]",
+            "With E. O. Wilson, Promethean Fire: Reflections on the Origin of Mind (Harvard University Press, 1983).[10]",
+            "With C. Scott Findlay, \"The creative mind: Toward an evolutionary theory of discovery and innovation\", Journal of Social and Biological Structures 11 (1988), pp. 3 to 55.[12]",
+            "Edited with W. A. Brandts and L. E. H. Trainor, Physical Theory in Biology: Foundations and Explorations (World Scientific, 1997).[16]"
+          ]
+        }
+      ]
+    }
+  ],
+  "see_also": [
+    "Culturgen",
+    "Gene-culture coevolution",
+    "E. O. Wilson",
+    "Sociobiology",
+    "Meme-gene coevolution"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Charles J. Lumsden (Q5079359)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5079359"
+    },
+    {
+      "kind": "archive",
+      "title": "KLI Theory Lab, Authors: Charles J. Lumsden",
+      "site": "Konrad Lorenz Institute, Wayback Machine capture of 11 March 2007",
+      "url": "https://web.archive.org/web/20070311013729/http://www.kli.ac.at/theorylab/AuthPage/L/LumsdenCJ.html"
+    },
+    {
+      "kind": "book",
+      "author": "Lumsden, Charles J.; Wilson, Edward O.",
+      "year": 1981,
+      "title": "Genes, Mind, and Culture: The Coevolutionary Process",
+      "publisher": "Harvard University Press",
+      "place": "Cambridge, MA",
+      "isbn": "0-674-34475-8"
+    },
+    {
+      "kind": "paper",
+      "author": "Lumsden, Charles J.; Wilson, Edward O.",
+      "year": 1982,
+      "title": "Précis of Genes, Mind, and Culture",
+      "journal": "Behavioral and Brain Sciences",
+      "volume": "5",
+      "issue": "1",
+      "pages": "1-7",
+      "doi": "10.1017/S0140525X00010128"
+    },
+    {
+      "kind": "web",
+      "author": "Medawar, P. B.",
+      "title": "Stretch Genes",
+      "site": "The New York Review of Books",
+      "url": "https://www.nybooks.com/articles/1981/07/16/stretch-genes/",
+      "date": "1981-07-16"
+    },
+    {
+      "kind": "book",
+      "author": "Boyd, Robert; Richerson, Peter J.",
+      "year": 1985,
+      "title": "Culture and the Evolutionary Process",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago",
+      "isbn": "0-226-06931-1"
+    },
+    {
+      "kind": "web",
+      "title": "Genes, Mind, and Culture: The Co-evolutionary Process (review)",
+      "site": "Kirkus Reviews",
+      "url": "https://www.kirkusreviews.com/book-reviews/charles-j-edward-o-wilson-lumsden-3/genes-mind-and-culture-the-co-evolutionary-proc/"
+    },
+    {
+      "kind": "paper",
+      "author": "Lumsden, Charles J.; Wilson, Edward O.",
+      "year": 1980,
+      "title": "Translation of epigenetic rules of individual behavior into ethnographic patterns",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "volume": "77",
+      "issue": "7",
+      "pages": "4382-4386",
+      "doi": "10.1073/pnas.77.7.4382",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC349839"
+    },
+    {
+      "kind": "archive",
+      "title": "Some Recent Publications (Charles Lumsden, University of Toronto)",
+      "site": "cellmath.med.utoronto.ca, Wayback Machine capture of 11 August 2006",
+      "url": "https://web.archive.org/web/20060811210658/http://cellmath.med.utoronto.ca/publications.html"
+    },
+    {
+      "kind": "web",
+      "author": "Gould, Stephen Jay",
+      "title": "Genes on the Brain",
+      "site": "The New York Review of Books",
+      "url": "https://www.nybooks.com/articles/1983/06/30/genes-on-the-brain",
+      "date": "1983-06-30"
+    },
+    {
+      "kind": "book",
+      "author": "Lumsden, Charles J.; Wilson, Edward O.",
+      "year": 2005,
+      "title": "Genes, Mind, and Culture: The Coevolutionary Process",
+      "publisher": "World Scientific",
+      "place": "Singapore",
+      "edition": "25th anniversary edition",
+      "isbn": "978-981-256-274-6",
+      "doi": "10.1142/5786"
+    },
+    {
+      "kind": "paper",
+      "author": "Findlay, C. Scott; Lumsden, Charles J.",
+      "year": 1988,
+      "title": "The creative mind: Toward an evolutionary theory of discovery and innovation",
+      "journal": "Journal of Social and Biological Structures",
+      "volume": "11",
+      "issue": "1",
+      "pages": "3-55",
+      "doi": "10.1016/0140-1750(88)90025-5"
+    },
+    {
+      "kind": "chapter",
+      "author": "Lumsden, Charles J.",
+      "year": 1998,
+      "title": "Evolving Creative Minds: Stories and Mechanisms",
+      "book": "Handbook of Creativity",
+      "editor": "Sternberg, Robert J.",
+      "publisher": "Cambridge University Press",
+      "pages": "153-168",
+      "doi": "10.1017/CBO9780511807916.010"
+    },
+    {
+      "kind": "paper",
+      "author": "Sperber, Dan",
+      "year": 1985,
+      "title": "Anthropology and psychology: towards an epidemiology of representations",
+      "journal": "Man (New Series)",
+      "volume": "20",
+      "issue": "1",
+      "pages": "73-89",
+      "doi": "10.2307/2802222",
+      "url": "http://www.dan.sperber.fr/wp-content/uploads/1985_anthropology-and-psychology.pdf"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Culturgen",
+      "url": "https://en.wikipedia.org/wiki/Culturgen"
+    },
+    {
+      "kind": "book",
+      "author": "Lumsden, Charles J.; Brandts, W. A.; Trainor, L. E. H.",
+      "year": 1997,
+      "title": "Physical Theory in Biology: Foundations and Explorations",
+      "publisher": "World Scientific",
+      "place": "Singapore",
+      "doi": "10.1142/3425"
+    }
+  ]
+}

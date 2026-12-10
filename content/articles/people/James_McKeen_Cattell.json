@@ -1,0 +1,56 @@
+{
+  "title": "James McKeen Cattell",
+  "type": "person",
+  "short": "American psychologist (1860 to 1944), an early professor of psychology, editor of Science and co-founder with James Mark Baldwin of Psychological Review.",
+  "aliases": [
+    "Cattell",
+    "J. McKeen Cattell"
+  ],
+  "categories": [
+    "People",
+    "History of memetics",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "25 May 1860",
+    "Died": "20 January 1944",
+    "Nationality": "American",
+    "Fields": "Psychology",
+    "Known for": "Mental tests; American Men of Science; editing Science"
+  },
+  "lead": [
+    "**James McKeen Cattell** (1860 to 1944) was an American psychologist and editor, described as the first professor of psychology in the United States.[1] In 1894 he and [[James Mark Baldwin]] founded *Psychological Review*.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Cattell took his Ph.D. under [[Wilhelm Wundt]] at Leipzig, and held a chair of psychology at the University of Pennsylvania from 1889 before moving to Columbia University in 1891.[1] He was president of the American Psychological Association in 1895, acquired the journal *Science* and edited it for nearly fifty years, and in 1906 compiled the first edition of *American Men of Science*.[1] He lost his Columbia post in 1917 over his opposition to conscription in the First World War.[1]"
+      ]
+    },
+    {
+      "title": "Mental tests",
+      "paras": [
+        "Cattell studied individual differences and introduced the term \"mental tests\".[1] His tests were later challenged when Clark Wissler found in 1901 that they did not correlate with academic performance.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "James Mark Baldwin",
+    "Wilhelm Wundt"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "James McKeen Cattell",
+      "url": "https://en.wikipedia.org/wiki/James_McKeen_Cattell"
+    },
+    {
+      "kind": "web",
+      "author": "Boring, Edwin G.",
+      "title": "Baldwin, James Mark",
+      "site": "International Encyclopedia of the Social Sciences, via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/baldwin-james-mark"
+    }
+  ]
+}

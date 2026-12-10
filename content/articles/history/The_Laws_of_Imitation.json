@@ -1,0 +1,121 @@
+{
+  "title": "The Laws of Imitation",
+  "type": "work",
+  "short": "Gabriel Tarde's 1890 book arguing that society is made of inventions spread by imitation; the main forerunner of memetics.",
+  "aliases": [
+    "Les lois de l'imitation",
+    "Laws of Imitation"
+  ],
+  "categories": [
+    "Books",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Author": "[[Gabriel Tarde]]",
+    "Original title": "Les lois de l'imitation: étude sociologique",
+    "Published": "1890 (French); 1903 (English)",
+    "Publisher": "Félix Alcan, Paris; Henry Holt, New York (English)",
+    "Translator": "Elsie Clews Parsons",
+    "Related": "[[Imitation (memetics)]], [[Social contagion]], [[Memetics]]"
+  },
+  "lead": [
+    "**The Laws of Imitation** (French: Les lois de l'imitation: étude sociologique) is a book by the French sociologist [[Gabriel Tarde]], first published in Paris by [[Félix Alcan]] in 1890.[1][2] It argues that the basic social fact is imitation, the copying of an invention from one mind to another, and that social science should study how inventions spread, combine and compete.[3] An English translation by [[Elsie Clews Parsons]] appeared in 1903.[3]",
+    "Because it makes the copied idea, rather than the person or the group, the unit of social explanation, the book has been read as an early anticipation of [[Memetics|memetics]], most fully by [[Paul Marsden (psychologist)|Paul Marsden]].[4]"
+  ],
+  "sections": [
+    {
+      "title": "Publication",
+      "paras": [
+        "The first edition appeared in 1890, the same year as Tarde's La philosophie pénale.[1][2] A second edition followed in 1895 with a new preface dated May 1895, in which Tarde answered critics, and a third, revised and enlarged, followed in 1900.[3][4] The English version, The Laws of Imitation, was translated from the second French edition by Elsie Clews Parsons, then a lecturer in sociology at Barnard College, with an introduction by the Columbia sociologist [[Franklin Henry Giddings|Franklin H. Giddings]]; Henry Holt published it in New York in September 1903.[3] Peter Smith of Gloucester, Massachusetts reprinted the translation in 1962.[4]"
+      ]
+    },
+    {
+      "title": "Contents",
+      "paras": [
+        "The English edition has eight chapters.[3]",
+        {
+          "list": [
+            "Universal Repetition: the physical, biological and social worlds each advance by a form of repetition, namely undulation, generation and imitation, and each form tends to spread in a geometrical progression.[3]",
+            "Social Resemblances and Imitation: likeness between societies is mostly the result of copying, which Tarde maps as genealogical trees of inventions descended from master inventions.[3]",
+            "What is a Society?: a society is defined as a group of beings who are apt to imitate one another, or who share traits copied long ago from the same model, and the imitative state is compared to hypnotic suggestion.[3]",
+            "What is History? Archaeology and Statistics: archaeologists and statisticians both, in effect, count the copies of inventions, and statistical curves record their rise, plateau and fall.[3]",
+            "The Logical Laws of Imitation: what is imitated is always a belief or a desire, and inventions meet in logical duels, where one replaces another, or logical unions, where they accumulate.[3]",
+            "Extra-logical Influences: imitation runs from the inner to the outer person (ideas before expressions, ends before means) and from social superiors to inferiors.[3]",
+            "Extra-logical Influences (continued): Custom and Fashion: societies alternate between ages that copy old, local models and ages that copy new, foreign ones, with examples from language, religion, government, law, economics, morals and art.[3]",
+            "Remarks and Corollaries: a summing up, including the drift from one-sided relations, such as command, to reciprocal ones, such as contract.[3]"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Main ideas",
+      "paras": [
+        "Tarde treats every social phenomenon as either an invention or an imitation. Inventions are rare individual events in which two earlier imitations meet and combine in one mind; imitation is the far commoner process by which an invention is copied, at first slowly, then rapidly, until it meets a rival or exhausts its public.[3][4] Because each invention carries a belief or a desire, competition between inventions takes the form of logical opposition, and history becomes a record of these duels and unions.[3]",
+        "Tarde summed up his third chapter, \"What is a Society?\", in one sentence: \"Society is imitation and imitation is a kind of somnambulism.\"[3] He asked the reader's indulgence for any exaggeration in the second half but kept the comparison with the hypnotised subject, who copies a model without knowing why.[3]"
+      ]
+    },
+    {
+      "title": "Reception and influence",
+      "paras": [
+        "The book made Tarde's name in 1890 and was read widely in France and the United States.[2][1] Marsden notes that its model of how innovations spread underlies much diffusion research in marketing.[4] Its stress on imitation as the cement of society also set Tarde against Émile Durkheim, who saw social facts as external constraints rather than copied habits.[1]",
+        "Within memetics the book was taken up by Paul Marsden, whose 2000 article \"Forefathers of Memetics: Gabriel Tarde and the Laws of Imitation\" read it as an early selectionist theory of culture.[4] Marsden matched Tarde's logical laws to selection, his inventions to new variants and his focus on the thing copied to the [[Meme's-eye view|meme's-eye view]], while noting that Tarde's imitation covers any social reproduction, much more than the observational copying meant by most meme theorists.[4] [[Bruno Latour]], reviving Tarde for social theory, complained that [[The Meme Machine]] did not cite him.[5]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Gabriel Tarde",
+    "Imitation (memetics)",
+    "History of memetics",
+    "Social contagion",
+    "The Crowd: A Study of the Popular Mind"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Clark, Terry N.",
+      "title": "Tarde, Gabriel",
+      "site": "International Encyclopedia of the Social Sciences, via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/tarde-gabriel"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Gabriel Tarde (1843-1904)",
+      "site": "Histoire et patrimoine pénitentiaire, École nationale d'administration pénitentiaire",
+      "url": "https://www.enap.justice.fr/histoire/gabriel-tarde-1843-1904"
+    },
+    {
+      "kind": "book",
+      "author": "Tarde, Gabriel",
+      "year": 1903,
+      "title": "The Laws of Imitation",
+      "publisher": "Henry Holt and Company",
+      "place": "New York",
+      "pages": "87",
+      "url": "https://archive.org/details/lawsofimitation00tard",
+      "note": "Translated from the second French edition by Elsie Clews Parsons, with an introduction by Franklin H. Giddings"
+    },
+    {
+      "kind": "paper",
+      "author": "Marsden, Paul",
+      "year": 2000,
+      "title": "Forefathers of Memetics: Gabriel Tarde and the Laws of Imitation",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "4",
+      "issue": "1",
+      "url": "http://cfpm.org/jom-emit/2000/vol4/marsden_p.html"
+    },
+    {
+      "kind": "chapter",
+      "author": "Latour, Bruno",
+      "year": 2002,
+      "title": "Gabriel Tarde and the End of the Social",
+      "book": "The Social in Question: New Bearings in History and the Social Sciences",
+      "editor": "Joyce, Patrick",
+      "publisher": "Routledge",
+      "place": "London",
+      "pages": "117 to 132",
+      "url": "https://www.bruno-latour.fr/node/181.html"
+    }
+  ]
+}

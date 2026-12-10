@@ -1,0 +1,46 @@
+{
+  "title": "Richard Rapson",
+  "type": "person",
+  "short": "American historian (born 1937) and co-author of Emotional Contagion with Elaine Hatfield and John Cacioppo.",
+  "aliases": [
+    "Richard L. Rapson"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "8 March 1937",
+    "Nationality": "American",
+    "Fields": "History",
+    "Notable works": "Emotional Contagion (with Elaine Hatfield and John T. Cacioppo)"
+  },
+  "lead": [
+    "**Richard L. Rapson** (born 1937) is an American writer and historian who has worked at Stanford University and the University of Hawaii system.[1]",
+    "With [[Elaine Hatfield]] and [[John T. Cacioppo]] he studied emotional contagion, the tendency to mimic and synchronise with other people's expressions and so to converge emotionally.[2] The idea is a narrower psychological counterpart to the broad notion of contagion in [[Crowd psychology|crowd psychology]].[2]"
+  ],
+  "sections": [],
+  "see_also": [
+    "Crowd psychology",
+    "Elaine Hatfield"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Richard Rapson (Q7328598)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q7328598"
+    },
+    {
+      "kind": "paper",
+      "author": "Hatfield, Elaine; Cacioppo, John T.; Rapson, Richard L.",
+      "year": 1993,
+      "title": "Emotional Contagion",
+      "journal": "Current Directions in Psychological Science",
+      "volume": "2",
+      "issue": "3",
+      "pages": "96 to 100",
+      "doi": "10.1111/1467-8721.ep10770953"
+    }
+  ]
+}

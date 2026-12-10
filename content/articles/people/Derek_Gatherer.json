@@ -1,0 +1,211 @@
+{
+  "title": "Derek Gatherer",
+  "type": "person",
+  "short": "Biologist and bioinformatician at Lancaster University, the leading externalist in 1990s memetics, who defined memes as observable behaviours and artefacts.",
+  "aliases": [
+    "Gatherer",
+    "D. Gatherer"
+  ],
+  "categories": [
+    "People",
+    "Memetics",
+    "Criticism"
+  ],
+  "infobox": {
+    "Fields": "Molecular biology, bioinformatics, virus evolution, memetics",
+    "Institutions": "Liverpool John Moores University (1990s); Lancaster University",
+    "Known for": "Behaviourist (externalist) definition of the meme; critique of the thought contagion metaphor",
+    "Notable works": "\"Why the 'Thought Contagion' Metaphor is Retarding the Progress of Memetics\" (1998); \"Finding a Niche for Memetics in the 21st Century\" (2005)"
+  },
+  "lead": [
+    "**Derek Gatherer** is a biologist and bioinformatician, now a lecturer at Lancaster University in England, whose research covers RNA virus evolution, the genomes of parasites and the history of vaccine hesitancy.[1] In memetics he is best known as the leading externalist of the 1990s: in a 1998 paper in the [[Journal of Memetics]] he argued that the \"thought contagion\" and [[Mind virus|mind virus]] picture was holding the field back, and that memes should be defined as observable behaviours and artefacts, not as information stored in brains.[2]",
+    "The paper became one of the journal's set pieces, drawing published commentaries from [[Aaron Lynch]], [[Francis Heylighen]], Paul Marsden, [[Hans-Cees Speel]] and others, and Gatherer went on to argue that memetics could survive only as a data-driven branch of social simulation.[3][4][13]"
+  ],
+  "sections": [
+    {
+      "title": "Contribution to memetics",
+      "paras": [
+        "Gatherer's first paper in the Journal of Memetics, \"Macromemetics\" (1997), written while he was at the School of Biomolecular Sciences of Liverpool John Moores University, extended a survey of the philosophical background of memetics to twentieth-century philosophy and compared the hierarchy of the [[Meme pool|meme pool]] with [[Karl Popper]]'s World 3.[8] In a paper in Zygon the following year he argued that Dawkins's meme pool is essentially Popper's World 3, the world of the products of the human mind, likened it to the active intellect of the medieval philosopher Averroës, and drew from this a case for science as a communal enterprise and for preserving the cultures that feed the pool. In the same paper he described religious memes as mind symbionts, which spread by benefiting most of those who carry them, not as mind viruses.[7][2]",
+        "He was listed among the additional reviewers of the Journal of Memetics, and he contributed to it from its first volume in 1997 to its last in 2005, with target articles, commentaries, a meeting report and letters.[14][3][13]"
+      ]
+    },
+    {
+      "title": "Key ideas",
+      "paras": [
+        "His 1998 paper, \"Why the 'Thought Contagion' Metaphor is Retarding the Progress of Memetics\", separated two definitions of the meme in [[Richard Dawkins]]'s work. He called the broad 1976 usage, a unit of cultural transmission or imitation, \"Dawkins A\", and the narrower 1982 usage, a unit of information residing in a brain, \"Dawkins B\". Dawkins B had become orthodox, he argued, but it set up a split between the meme and its [[Host (memetics)|host]], and the idea of a transmitted belief, as distinct from transmitted information, was highly problematic.[2] The critique of religion and other beliefs as mind viruses, which rested on that split, therefore stood on weak ground. The paper also withdrew his own mind symbiont view: the whole virus or symbiont dispute, he now wrote, rested on a mistaken duality, and the memes of a religion were its observable parts, such as prayers, rituals, artefacts, liturgies and dogmas, not the beliefs of its followers.[2]",
+        "In its place he proposed that a meme is an observable cultural phenomenon, such as a behaviour, an artefact or an objective piece of information, that is copied, imitated or learned, and that memes do not belong to or parasitise individuals. He said this was essentially the definition William Benzon had given in 1996.[2] The proposal put Gatherer at the head of the externalist camp, opposed to internalists such as Aaron Lynch and [[Richard Brodie]] who treated memes as information in minds.[15][2]",
+        "In the 2000s he applied this position to data. A 2002 paper used agent-based simulation to study how irrational behaviours spread by contagion, and a paper in the Journal of Artificial Societies and Social Simulation the same year predicted that contagious, horizontally transmitted traits should rarely be found in geographical isolation, then tested this against 17 kinds of cultural trait across 863 societies in an ethnographic data set.[9][10] In 2004 he answered Bruce Edmonds's challenge to produce a convincing case study with a letter on collusive voting in the Eurovision Song Contest, finding reciprocal voting blocs that waxed and waned in response to earlier votes, and the same year used a genetic algorithm to study the instability of memetic simulations.[11][12]",
+        "His contribution to the journal's final, retrospective issue in 2005 recommended a method for the field: take a problem that already has a good body of quantitative data, build an agent model of it, and compare the model's output with the data. Because a model that fails to match the data counts against a theory more strongly than a match counts for it, he called the method Popperian, and concluded that memetics could survive as a data-oriented branch of social simulation whose work would mostly be negative.[13]"
+      ]
+    },
+    {
+      "title": "Reception",
+      "paras": [
+        "The 1998 paper was run with open peer commentary, and the commentators included [[Aaron Lynch]], [[Francis Heylighen]], David Hales, Paul Marsden, Hans-Cees Speel and [[John S. Wilkins|John Wilkins]]; Gatherer replied to them in 1999.[3][4] Heylighen answered that every established science relies on unobservable theoretical constructs and that behaviourism had long been abandoned in psychology.[6] Lynch read the paper as driven by a wish to shield religion from a militant atheist use of memes, and insisted that thought contagion theory was neutral between religious and secular ideas.[5] The internalist and externalist split that the exchange made explicit is now a standard part of accounts of the field's history; see [[Memetics]] and [[Criticism of memetics]].[15]"
+      ]
+    },
+    {
+      "title": "Selected works",
+      "paras": [
+        {
+          "list": [
+            "\"Macromemetics: Towards a Framework for the Re-unification of Philosophy\", Journal of Memetics 1 (1997).[8]",
+            "\"Why the 'Thought Contagion' Metaphor is Retarding the Progress of Memetics\", Journal of Memetics 2 (1998), pp. 135 to 158.[2]",
+            "\"Meme Pools, World 3, and Averroës's Vision of Immortality\", Zygon 33, no. 2 (1998).[7]",
+            "\"The Spread of Irrational Behaviours by Contagion: An Agent Micro-Simulation\", Journal of Memetics 6 (2002).[9]",
+            "\"Identifying cases of social contagion using memetic isolation\", Journal of Artificial Societies and Social Simulation 5, no. 4 (2002).[10]",
+            "\"Birth of a Meme: the Origin and Evolution of Collusive Voting Patterns in the Eurovision Song Contest\", Journal of Memetics 8 (2004).[11]",
+            "\"Finding a Niche for Memetics in the 21st Century\", Journal of Memetics 9 (2005).[13]",
+            "\"Cultural Evolution: The Biological Perspective\", Parallax 12, no. 1 (2006), pp. 57 to 68.[16]"
+          ]
+        }
+      ]
+    }
+  ],
+  "see_also": [
+    "Journal of Memetics",
+    "Thought Contagion",
+    "Criticism of memetics",
+    "Memotype",
+    "Host (memetics)"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Dr Derek Gatherer",
+      "site": "Lancaster University, Faculty of Health and Medicine",
+      "url": "https://www.lancaster.ac.uk/health-and-medicine/about-us/people/derek-gatherer"
+    },
+    {
+      "kind": "paper",
+      "author": "Gatherer, Derek",
+      "year": 1998,
+      "title": "Why the 'Thought Contagion' Metaphor is Retarding the Progress of Memetics",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "2",
+      "pages": "135-158",
+      "url": "http://cfpm.org/jom-emit/1998/vol2/gatherer_d.html"
+    },
+    {
+      "kind": "web",
+      "title": "JoM-Emit, 1998, Volume 2",
+      "site": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "url": "http://cfpm.org/jom-emit/1998/vol2/index.html"
+    },
+    {
+      "kind": "web",
+      "title": "JoM-Emit, 1999, Volume 3",
+      "site": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "url": "http://cfpm.org/jom-emit/1999/vol3/index.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Lynch, Aaron",
+      "year": 1999,
+      "title": "Misleading Mix of Religion and Science",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "3",
+      "pages": "38-41",
+      "url": "http://cfpm.org/jom-emit/1999/vol3/lynch_a.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Heylighen, Francis",
+      "year": 1999,
+      "title": "The necessity of theoretical constructs: a rebuttal of the behaviourist approach to memetics",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "3",
+      "pages": "33-37",
+      "url": "http://cfpm.org/jom-emit/1999/vol3/heylighen_f.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Gatherer, Derek",
+      "year": 1998,
+      "title": "Meme Pools, World 3, and Averroës's Vision of Immortality",
+      "journal": "Zygon: Journal of Religion and Science",
+      "volume": "33",
+      "issue": "2",
+      "doi": "10.1111/0591-2385.00141",
+      "pages": "203-219"
+    },
+    {
+      "kind": "paper",
+      "author": "Gatherer, Derek",
+      "year": 1997,
+      "title": "Macromemetics: Towards a Framework for the Re-unification of Philosophy",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "1",
+      "pages": "58-74",
+      "url": "http://cfpm.org/jom-emit/1997/vol1/gatherer_dg.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Gatherer, Derek",
+      "year": 2002,
+      "title": "The Spread of Irrational Behaviours by Contagion: An Agent Micro-Simulation",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "6",
+      "url": "http://cfpm.org/jom-emit/2002/vol6/gatherer_d.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Gatherer, Derek",
+      "year": 2002,
+      "title": "Identifying cases of social contagion using memetic isolation: comparison of the dynamics of a multisociety simulation with an ethnographic data set",
+      "journal": "Journal of Artificial Societies and Social Simulation",
+      "volume": "5",
+      "issue": "4",
+      "url": "https://www.jasss.org/5/4/5.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Gatherer, Derek",
+      "year": 2004,
+      "title": "Birth of a Meme: the Origin and Evolution of Collusive Voting Patterns in the Eurovision Song Contest",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "8",
+      "url": "http://cfpm.org/jom-emit/2004/vol8/gatherer_d_letter.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Gatherer, Derek",
+      "year": 2004,
+      "title": "The Inherent Instability of Memetic Systems: Use of a Genetic Algorithm to Solve a Parameter Optimisation Problem in a Memetic Simulation",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "8",
+      "url": "http://cfpm.org/jom-emit/2004/vol8/gatherer_d.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Gatherer, Derek",
+      "year": 2005,
+      "title": "Finding a Niche for Memetics in the 21st Century",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "9",
+      "url": "http://cfpm.org/jom-emit/2005/vol9/gatherer_d.html"
+    },
+    {
+      "kind": "web",
+      "title": "Information about JoM-EMIT",
+      "site": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "url": "http://cfpm.org/jom-emit/about.html"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Memetics",
+      "url": "https://en.wikipedia.org/wiki/Memetics"
+    },
+    {
+      "kind": "paper",
+      "author": "Gatherer, Derek",
+      "year": 2006,
+      "title": "Cultural Evolution: The Biological Perspective",
+      "journal": "Parallax",
+      "volume": "12",
+      "issue": "1",
+      "pages": "57-68",
+      "doi": "10.1080/13534640500448742"
+    }
+  ]
+}

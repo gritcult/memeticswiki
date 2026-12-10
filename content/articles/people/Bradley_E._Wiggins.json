@@ -1,0 +1,48 @@
+{
+  "title": "Bradley E. Wiggins",
+  "type": "person",
+  "short": "Media scholar who, with G. Bret Bowers, described internet memes as a genre in a 2015 paper in New Media & Society.",
+  "aliases": [
+    "Bradley Wiggins",
+    "Wiggins"
+  ],
+  "categories": [
+    "People",
+    "Internet memes",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Fields": "Media and communication studies",
+    "Known for": "\"Memes as genre\" (2015, with G. Bret Bowers)",
+    "Notable works": "\"Memes as genre: A structurational analysis of the memescape\" (2015)"
+  },
+  "lead": [
+    "**Bradley E. Wiggins** is a scholar of digital media who writes on the [[Internet meme]]. He is not the cyclist of the same name. With G. Bret Bowers he wrote \"Memes as genre: A structurational analysis of the memescape\" (2015), which defines memes through the way people use them to carry on a conversation.[1]"
+  ],
+  "sections": [
+    {
+      "title": "Memes as genre",
+      "paras": [
+        "Wiggins and Bowers describe memes as \"remixed, iterated messages\" spread rapidly by members of participatory digital culture in order to continue a conversation.[1] They distinguish three stages: spreadable media, meaning an original message; the emergent meme, an altered or remixed version of it; and the meme proper.[1]",
+        "The paper appeared in New Media & Society in 2015.[1] Its title frames the meme as a genre, a recognisable form of communication that members of a community learn to produce and read."
+      ]
+    }
+  ],
+  "see_also": [
+    "Internet meme",
+    "Limor Shifman"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Wiggins, Bradley E.; Bowers, G. Bret",
+      "year": 2015,
+      "title": "Memes as genre: A structurational analysis of the memescape",
+      "journal": "New Media & Society",
+      "volume": "17",
+      "issue": "11",
+      "pages": "1886-1906",
+      "doi": "10.1177/1461444814535194"
+    }
+  ]
+}

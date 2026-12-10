@@ -1,0 +1,129 @@
+{
+  "title": "Cosma Shalizi",
+  "type": "person",
+  "short": "American statistician at Carnegie Mellon University, a critical reviewer of memetics and co-author of a key result on separating social contagion from homophily.",
+  "aliases": [
+    "Cosma Rohilla Shalizi",
+    "Shalizi"
+  ],
+  "categories": [
+    "People",
+    "Criticism"
+  ],
+  "infobox": {
+    "Born": "28 February 1974, Boston, Massachusetts",
+    "Nationality": "American",
+    "Fields": "Statistics, physics, complex systems",
+    "Institutions": "Carnegie Mellon University; Santa Fe Institute (external faculty)",
+    "Education": "University of California, Berkeley (bachelor's degree in physics); University of Wisconsin-Madison (PhD physics, 2001)",
+    "Known for": "Reviews of memetics books; \"Homophily and Contagion Are Generically Confounded\" (2011, with Andrew C. Thomas)"
+  },
+  "lead": [
+    "**Cosma Rohilla Shalizi** (born 1974) is an American statistician, trained as a physicist, who is an associate professor of statistics at Carnegie Mellon University and external faculty at the Santa Fe Institute.[1][2][3] He matters to memetics in two ways: as one of its most careful early reviewers, whose 1996 review of Aaron Lynch's [[Thought Contagion]] weighed the book's insights against its lack of numbers, and as the co-author, with [[Andrew C. Thomas]], of a 2011 proof that in observational network data [[Social contagion|social contagion]] cannot in general be told apart from homophily.[4][5]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Shalizi was born in Boston and took a bachelor's degree in physics at the University of California, Berkeley, and a doctorate in physics at the University of Wisconsin-Madison in 2001.[2][1] From 1998 to 2002 he worked at the Santa Fe Institute, and from 2002 to 2005 at the Center for the Study of Complex Systems at the University of Michigan, before joining the statistics department at Carnegie Mellon in 2006.[2] His research covers statistical inference for complex systems, prediction for stochastic processes, causal inference, and networks and information flow in the neural, economic and social sciences.[3] He is co-author of the CSSR algorithm, which uses properties of entropy to build Markov models from time series without assuming a parametric form.[2]",
+        "Since the 1990s he has published long annotated reading notes and book reviews on his website, Bactra, and he writes the blog Three-Toed Sloth.[2][6]"
+      ]
+    },
+    {
+      "title": "Writing on memetics",
+      "paras": [
+        "Shalizi reviewed Thought Contagion in The Bactra Review in December 1996, revising it for release in 1998.[4] He found the book clear, short and free of hype, and praised it for trying to explain the cases where memetics says more than that whatever spreads, spreads; some of its analyses, such as those of AIDS and of talk radio, struck him as insightful and testable. Against this he set its near absence of quantitative work, its lack of notes and citations, its neglect of official sources of belief such as churches, schools, governments and journalists, and its unexamined assumption that ideas replicate stably.[4] He judged the book largely speculative but, on balance, worthwhile.[4]",
+        "His reading notes on memes and the evolution of culture, kept since 1999, are sceptical of the loose use of the word. He observed that most people who use the idea care more about ideology than about how ordinary practices, such as laying a table, get passed on, and he recommended [[Bruce Edmonds]]'s paper on \"the revealed poverty of the gene-meme analogy\".[6] He preferred formal and evidence-based work on cultural selection, citing [[Stephen Toulmin]], [[Garry Runciman, 3rd Viscount Runciman of Doxford|W. G. Runciman]], Daley and Kendall's stochastic model of rumours and the attraction studies of Nicolas Claidière and [[Dan Sperber]], and he called Sperber's Explaining Culture one of the two best books on memetics, while noting that Sperber would reject the label.[6]"
+      ]
+    },
+    {
+      "title": "Contagion and homophily",
+      "paras": [
+        "In 2007 [[Nicholas Christakis]] and [[James H. Fowler]] reported that obesity appeared to spread through social ties in the Framingham Heart Study network, work that drew wide interest and strong methodological criticism.[7][5] Shalizi and Thomas showed in 2011 that three processes are generically confounded in such data: homophily, the tendency of similar people to form ties; contagion or influence along those ties; and the direct effect of each person's own traits on behaviour.[5][8] Separating them requires strong assumptions about the form of the social process or about whether the measured covariates are adequate, and even simple imitation models can produce strong correlations between stable traits and choices.[8]",
+        "For any study that tries to show an idea or behaviour passing from person to person, including the empirical tests that memetics has sought, the result means that correlation between connected people is not by itself evidence of transmission, since similar people may simply have sought each other out.[5][8]"
+      ]
+    },
+    {
+      "title": "Selected works",
+      "paras": [
+        {
+          "list": [
+            "\"Thought Contagion\", The Bactra Review no. 61 (1996, released 1998).[4]",
+            "\"Memes, and Related Ideas about the Evolution of Culture\", reading notebook (from 1999).[6]",
+            "Shalizi, C. R. and Thomas, A. C. (2011). \"Homophily and Contagion Are Generically Confounded in Observational Social Network Studies\". Sociological Methods & Research 40 (2): 211 to 239.[5]"
+          ]
+        }
+      ]
+    }
+  ],
+  "see_also": [
+    "Thought Contagion",
+    "Social contagion",
+    "Criticism of memetics",
+    "Aaron Lynch",
+    "Cultural attraction theory"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Cosma Shalizi (Q5173969)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5173969"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Cosma Shalizi",
+      "url": "https://en.wikipedia.org/wiki/Cosma_Shalizi"
+    },
+    {
+      "kind": "web",
+      "title": "Cosma Shalizi",
+      "site": "Department of Statistics and Data Science, Carnegie Mellon University",
+      "url": "https://www.cmu.edu/dietrich/statistics-datascience/people/faculty/cosma-shalizi.html"
+    },
+    {
+      "kind": "web",
+      "author": "Shalizi, Cosma Rohilla",
+      "title": "Thought Contagion (The Bactra Review, no. 61)",
+      "site": "The Bactra Review",
+      "url": "https://bactra.org/reviews/thought-contagion/",
+      "date": "1996-12-08"
+    },
+    {
+      "kind": "paper",
+      "author": "Shalizi, Cosma Rohilla; Thomas, Andrew C.",
+      "year": 2011,
+      "title": "Homophily and Contagion Are Generically Confounded in Observational Social Network Studies",
+      "journal": "Sociological Methods & Research",
+      "volume": "40",
+      "issue": "2",
+      "pages": "211-239",
+      "doi": "10.1177/0049124111404820"
+    },
+    {
+      "kind": "web",
+      "author": "Shalizi, Cosma Rohilla",
+      "title": "Memes, and Related Ideas about the Evolution of Culture",
+      "site": "Bactra (notebooks)",
+      "url": "http://bactra.org/notebooks/memes.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Christakis, Nicholas A.; Fowler, James H.",
+      "year": 2007,
+      "title": "The Spread of Obesity in a Large Social Network over 32 Years",
+      "journal": "New England Journal of Medicine",
+      "volume": "357",
+      "issue": "4",
+      "pages": "370-379",
+      "doi": "10.1056/NEJMsa066082"
+    },
+    {
+      "kind": "web",
+      "author": "Shalizi, Cosma Rohilla; Thomas, Andrew C.",
+      "title": "Homophily and Contagion Are Generically Confounded in Observational Social Network Studies (arXiv:1004.4704)",
+      "site": "arXiv",
+      "url": "https://arxiv.org/abs/1004.4704"
+    }
+  ]
+}

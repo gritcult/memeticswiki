@@ -1,0 +1,50 @@
+{
+  "title": "Charles Babbage",
+  "type": "person",
+  "short": "English mathematician, inventor and engineer (1791 to 1871), whose work with Ada Lovelace is the starting point of Sadie Plant's history of computing and weaving.",
+  "aliases": [
+    "Babbage"
+  ],
+  "categories": [
+    "People",
+    "Computing",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "26 December 1791",
+    "Died": "18 October 1871",
+    "Nationality": "British",
+    "Fields": "Mathematics, engineering, economics",
+    "Known for": "Mechanical calculating engines"
+  },
+  "lead": [
+    "**Charles Babbage** (1791 to 1871) was an English mathematician, philosopher, inventor and engineer, whose career also took in economics and astronomy.[1] He appears in writing on cyber-culture as the collaborator of Ada Lovelace in the account of computing given by [[Sadie Plant]]."
+  ],
+  "sections": [
+    {
+      "title": "Place in Sadie Plant's argument",
+      "paras": [
+        "Plant's book Zeros and Ones takes as its starting point Ada Lovelace's work with Babbage.[2] Its claim is that computing descends from weaving: the punched cards of the Jacquard loom, which programmed patterns in cloth, became the model for programming numbers.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Sadie Plant"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Charles Babbage (Q46633)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q46633"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "A loom with a view",
+      "site": "The Irish Times",
+      "url": "https://www.irishtimes.com/culture/a-loom-with-a-view-1.113972",
+      "date": "1997-10-09"
+    }
+  ]
+}

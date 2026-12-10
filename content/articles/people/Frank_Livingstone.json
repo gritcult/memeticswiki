@@ -1,0 +1,59 @@
+{
+  "title": "Frank Livingstone",
+  "type": "person",
+  "short": "American biological anthropologist (1928 to 2005) whose 1958 paper linked West African yam farming to the spread of the sickle cell allele.",
+  "aliases": [
+    "Frank Livingstone",
+    "Frank B. Livingstone"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "8 December 1928, Winchester, Massachusetts",
+    "Died": "21 March 2005",
+    "Nationality": "American",
+    "Fields": "Biological anthropology",
+    "Notable works": "\"Anthropological implications of sickle cell gene distribution in West Africa\" (1958); Abnormal Hemoglobin in Human Populations (1967)"
+  },
+  "lead": [
+    "**Frank B. Livingstone** (1928 to 2005) was an American biological anthropologist at the University of Michigan who studied genetic variation in human populations.[1] [[Gene-culture coevolution]] cites him for a 1958 argument that a farming practice changed the selection pressures on a human gene.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Sickle cell and farming",
+      "paras": [
+        "In \"Anthropological implications of sickle cell gene distribution in West Africa\" (*American Anthropologist*, 1958) Livingstone argued that the clearing of West African forest for yam farming created conditions for malaria-carrying mosquitoes, which favoured the sickle cell allele that gives some protection against malaria.[2] The case is treated as a classic example of culture altering genetic selection.[2]"
+      ]
+    },
+    {
+      "title": "Career",
+      "paras": [
+        "Livingstone took a BA in mathematics at Harvard in 1950 and joined the University of Michigan anthropology faculty in 1959, later becoming professor emeritus.[1] His books include *Abnormal Hemoglobin in Human Populations* (1967) and *Frequencies of Hemoglobin Variants* (1985).[1] He received the Charles R. Darwin Award for Lifetime Achievement from the American Association of Physical Anthropologists.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Gene-culture coevolution",
+    "Niche construction"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Frank B. Livingstone",
+      "url": "https://en.wikipedia.org/wiki/Frank_B._Livingstone"
+    },
+    {
+      "kind": "paper",
+      "author": "Livingstone, Frank B.",
+      "year": 1958,
+      "title": "Anthropological implications of sickle cell gene distribution in West Africa",
+      "journal": "American Anthropologist",
+      "volume": "60",
+      "issue": "3",
+      "pages": "533-562",
+      "doi": "10.1525/aa.1958.60.3.02a00110"
+    }
+  ]
+}

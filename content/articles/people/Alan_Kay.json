@@ -1,0 +1,58 @@
+{
+  "title": "Alan Kay",
+  "short": "American computer scientist (born 1940), pioneer of object-oriented programming and personal computing, named by Bret Victor as an inspiration.",
+  "aliases": [],
+  "infobox": {
+    "Born": "17 May 1940",
+    "Nationality": "American",
+    "Fields": "Computer science",
+    "Known for": "Smalltalk; the Dynabook concept; object-oriented programming"
+  },
+  "lead": [
+    "**Alan Kay** (born 1940) is an American computer scientist known for his work on object-oriented programming and the design of personal computers.[1][2] He matters to the study of abstraction because [[Bret Victor]], in his essay [[Up and Down the Ladder of Abstraction]] (2011), names him among the people who shaped his thinking.[3]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Kay joined the Palo Alto Research Center in 1970, where he led the development of the Smalltalk language and conceived the Dynabook, a design for a portable personal computer meant for learners.[2] He became an Apple Fellow in 1984, founded the Viewpoints Research Institute in 2001, and has held adjunct or visiting posts at the Massachusetts Institute of Technology, the University of California, Los Angeles and Kyoto University.[2]"
+      ]
+    },
+    {
+      "title": "Place in the study of abstraction",
+      "paras": [
+        "Victor's essay takes the computing idea of abstracting over a variable as its model for each step up a ladder of abstraction, from a single concrete case to a general rule, and lists Kay alongside [[Richard Hamming]] and Oliver Steele as inspirations.[3] Kay's own work on object-oriented languages, in which programs are built from objects that hide their internal detail behind a defined interface, is a standard example of abstraction in software design.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Up and Down the Ladder of Abstraction"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Alan Kay (Q92742)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q92742"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Alan Kay",
+      "url": "https://en.wikipedia.org/wiki/Alan_Kay"
+    },
+    {
+      "kind": "web",
+      "author": "Victor, Bret",
+      "title": "Up and Down the Ladder of Abstraction: A Systematic Approach to Interactive Visualization",
+      "site": "worrydream.com",
+      "url": "https://worrydream.com/LadderOfAbstraction/",
+      "date": "2011-10"
+    }
+  ],
+  "type": "person",
+  "categories": [
+    "People",
+    "Computing",
+    "Abstraction"
+  ]
+}

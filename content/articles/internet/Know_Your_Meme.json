@@ -1,0 +1,128 @@
+{
+  "title": "Know Your Meme",
+  "type": "organisation",
+  "short": "Website and former web series, launched in 2007, that researches and documents the origins and spread of internet memes; the most used reference on the subject.",
+  "aliases": [
+    "KYM",
+    "knowyourmeme.com"
+  ],
+  "categories": [
+    "Organisations",
+    "Internet culture",
+    "Internet memes"
+  ],
+  "infobox": {
+    "Founded": "2007, as a Rocketboom web series",
+    "Founders": "Kenyatta Cheese, Elspeth Rountree, Jamie Wilkinson, Andrew Baron",
+    "Owner": "Literally Media (since 2016); Cheezburger (2011 to 2016)",
+    "Website": "knowyourmeme.com"
+  },
+  "lead": [
+    "**Know Your Meme** (KYM) is a website that researches and documents [[Internet meme|internet memes]] and other viral phenomena: where they started, how they spread and how they changed. It began in 2007 as a web video series made by the video blog Rocketboom and grew a companion database that became the best-known reference work on internet memes.[1][2] It was sold to the Cheezburger network in 2011 and passed with Cheezburger to Literally Media in 2016.[3][4]",
+    "Journalists, the public and academic researchers rely on KYM for dates and origin stories, and researchers have used its entries as labelled data for large-scale studies of meme spread.[5][6][7] Its own editors describe it as a historical record of viral culture, while noting that some sources, such as [[4chan]], are hard to document because their posts disappear.[5]"
+  ],
+  "sections": [
+    {
+      "title": "History",
+      "paras": [
+        "Know Your Meme was created at Rocketboom, a daily video blog founded by [[Andrew Baron]], by the Rocketboom staff [[Kenyatta Cheese]], Elspeth Rountree and [[Jamie Wilkinson]] together with Baron.[2] The show started in December 2007.[2] Its presenters played staff of the fictional \"Rocketboom Institute for Internet Studies\" and explained the history of a notable meme in each episode; later cast members included Mike Rugnetta and Patrick Davison.[2] In 2008 a personal list of memes that Wilkinson had kept as a reference became the show's online companion database, which he built.[2] TIME named the site one of its 50 best websites of 2009.[2]",
+        "On 28 March 2011 Baron announced the sale of the site, its staff and the web series to the Cheezburger Network, the Seattle publisher best known for [[Lolcats|LOLcats]]. He described it as a \"super seven figure deal\" without giving the price. At the time KYM had about 3 million unique visitors and 20 million page views a month.[3][8]",
+        "In April 2016 Cheezburger was itself acquired by Literally Media, a company founded in 2015 that already owned the humour site eBaum's World; the release announcing the deal listed Cheezburger and Know Your Meme together as one network.[4]"
+      ]
+    },
+    {
+      "title": "Editorial process",
+      "paras": [
+        "Registered users can submit entries, but submissions stay in a separate pool until a staff member has fact-checked and edited them, at which point they are marked as confirmed. In the words of editor-in-chief Don Caldwell in 2022, \"nothing gets put on our front page until it's been fact checked and fully edited by a staff member.\"[5] Entries that do not show evidence of real spread, or that look like attempts to force a meme into existence, are moved to a section called the Deadpool.[5]",
+        "In 2022 the site had ten full-time editorial staff and around thirty volunteer moderators. Caldwell described origin research as the core of the work, using reverse image search, social media monitoring tools and the timestamps in page code, and said that for image memes the staff generally look for about twenty reasonably viral iterations before writing an entry.[5] Under his editorship the site broadened its scope from captioned images to people, sites, events and subcultures with a large online presence.[9]"
+      ]
+    },
+    {
+      "title": "Use in research",
+      "paras": [
+        "Scholars of internet culture have used KYM as a corpus. [[Limor Shifman]]'s work on what makes a meme successful drew a sample of photo memes from the site.[6] In a 2018 study of about 160 million images posted to Twitter, Reddit, 4chan's /pol/ board and Gab, Savvas Zannettou and colleagues grouped images into clusters and labelled them with KYM's meme metadata; they found that /pol/ produced a large share of memes and that the The_Donald subreddit was the most successful at pushing memes into other communities.[7]",
+        "Using KYM in this way has limits that its editors acknowledge. The site reflects what its staff and users notice and judge significant, its threshold for inclusion has loosened over time, and its origin dates for memes from short-lived forums depend on incomplete archives.[5][9]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Internet meme",
+    "History of internet memes",
+    "Limor Shifman",
+    "Lolcats",
+    "4chan",
+    "Virality"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Know Your Meme",
+      "url": "https://en.wikipedia.org/wiki/Know_Your_Meme"
+    },
+    {
+      "kind": "web",
+      "author": "Wilkinson, Jamie",
+      "title": "Know Your Meme",
+      "site": "jamiedubs.com",
+      "url": "https://jamiedubs.com/know-your-meme"
+    },
+    {
+      "kind": "web",
+      "author": "Tsotsis, Alexia",
+      "title": "When LOLs Collide: Cheezburger Network Buys Know Your Meme",
+      "site": "TechCrunch",
+      "url": "https://techcrunch.com/2011/03/28/when-lols-collide-cheezburger-network-buys-know-your-meme/",
+      "date": "2011-03-28"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Cheezburger Acquired by Literally Media, Joining eBaum's World as the Destination for Reaching Millennial and Generation Z Audiences",
+      "site": "PR Newswire",
+      "url": "https://prnewswire.com/news-releases/cheezburger-acquired-by-literally-media-joining-ebaums-world-as-the-destination-for-reaching-millennial-and-generation-z-audiences-and-the-5-entertainment---humor-destination-according-to-comscore-data-576567001.html",
+      "date": "2016-04-21"
+    },
+    {
+      "kind": "web",
+      "author": "Adegbuyi, Fadeke",
+      "title": "The Internet Encyclopedia of Memes: An Interview with Don Caldwell, the Editor-in-Chief of Know Your Meme",
+      "site": "Every (Cybernaut)",
+      "url": "https://every.to/cybernaut/unpacking-the-internet-encyclopedia-of-memes",
+      "date": "2022-05-30"
+    },
+    {
+      "kind": "web",
+      "author": "Miller, Jennifer Roth",
+      "title": "Review of Memes in Digital Culture by Limor Shifman",
+      "site": "Enculturation",
+      "url": "https://www.enculturation.net/memes-in-digital-culture",
+      "date": "2016-02-04"
+    },
+    {
+      "kind": "paper",
+      "author": "Zannettou, Savvas; Caulfield, Tristan; Blackburn, Jeremy; De Cristofaro, Emiliano; Sirivianos, Michael; Stringhini, Gianluca; Suarez-Tangil, Guillermo",
+      "year": 2018,
+      "title": "On the Origins of Memes by Means of Fringe Web Communities",
+      "journal": "Proceedings of the Internet Measurement Conference 2018",
+      "pages": "188-202",
+      "doi": "10.1145/3278532.3278550",
+      "url": "https://arxiv.org/abs/1805.12512"
+    },
+    {
+      "kind": "web",
+      "author": "Beale, Scott",
+      "title": "Know Your Meme Acquired by Cheezburger Network",
+      "site": "Laughing Squid",
+      "url": "https://laughingsquid.com/know-your-meme-acquired-by-cheezburger/",
+      "date": "2011-03-28"
+    },
+    {
+      "kind": "web",
+      "author": "Myers, Quinn",
+      "title": "What Makes a Good Meme, According to the Editor of 'Know Your Meme'",
+      "site": "MEL Magazine",
+      "url": "https://melmagazine.com/en-us/story/don-caldwell-know-your-meme",
+      "date": "2022-04-05"
+    }
+  ]
+}

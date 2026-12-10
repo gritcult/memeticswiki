@@ -1,0 +1,50 @@
+{
+  "title": "John Paul Scott",
+  "type": "person",
+  "short": "American behaviour geneticist (1909 to 2000) credited with coining the term sociobiology at a 1948 conference.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "17 December 1909",
+    "Died": "26 March 2000",
+    "Nationality": "American",
+    "Fields": "Behaviour genetics, comparative psychology",
+    "Known for": "Coining the term sociobiology"
+  },
+  "lead": [
+    "**John Paul Scott** (1909 to 2000) was an American behaviour geneticist and comparative psychologist who studied social behaviour and aggression, often in dogs.[1] He is credited with coining the term [[Sociobiology]] at a conference in 1948, long before [[E. O. Wilson]] popularised the field.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Scott took a doctorate in psychology at the University of Chicago under Sewall Wright, after a degree at the University of Wyoming and study at Oxford as a Rhodes Scholar.[1] He chaired the division of behavior studies at the Jackson Laboratory in Bar Harbor, Maine, and later was Regents Professor of Psychology at Bowling Green State University, where he founded the Center for the Study of Social Behavior.[1]"
+      ]
+    },
+    {
+      "title": "Selected works",
+      "paras": [
+        "His books include Animal Behavior (1958), Aggression (1958) and Genetics and the Social Behavior of the Dog (1965).[1] He received the Dobzhansky Award of the Behavior Genetics Association, and the Fuller-Scott prize is named after him and John L. Fuller.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Sociobiology",
+    "E. O. Wilson"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "John Paul Scott (geneticist)",
+      "url": "https://en.wikipedia.org/wiki/John_Paul_Scott_(geneticist)"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Sociobiology",
+      "url": "https://en.wikipedia.org/wiki/Sociobiology"
+    }
+  ]
+}

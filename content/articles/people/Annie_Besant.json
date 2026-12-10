@@ -1,0 +1,55 @@
+{
+  "title": "Annie Besant",
+  "type": "person",
+  "short": "English socialist, theosophist and writer (1847 to 1933), co-author of Thought-Forms (1905).",
+  "categories": [
+    "People",
+    "Occult and esoteric"
+  ],
+  "infobox": {
+    "Born": "1 October 1847",
+    "Died": "20 September 1933",
+    "Nationality": "English",
+    "Fields": "Theosophy, journalism, politics",
+    "Known for": "Thought-Forms (1905, with C. W. Leadbeater)"
+  },
+  "lead": [
+    "**Annie Besant** (1847 to 1933) was an English socialist, theosophist, women's rights activist, writer and orator.[1] Memetics encounters her as co-author, with [[Charles Webster Leadbeater]], of the illustrated book Thought-Forms (1905), the fullest statement of the idea of the [[Thoughtform]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "Role in the history of thoughtforms",
+      "paras": [
+        "Thought-Forms: A Record of Clairvoyant Investigation was published in London by the Theosophical Publishing Society in 1905.[3] Its authors claimed to record what they saw clairvoyantly: mental and emotional states appearing as coloured shapes.[2] The notion that a thought can take an independent form belongs to the same family of occult ideas as the [[Egregore]] and the [[Tulpa]], and Besant and Leadbeater are named as the popularisers of the thoughtform idea.[2]",
+        "The book records the authors' own claimed clairvoyant observations. It is a historical source for an esoteric idea, not scientific evidence."
+      ]
+    }
+  ],
+  "see_also": [
+    "Thoughtform",
+    "Tulpa",
+    "Egregore"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Annie Besant (Q464318)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q464318"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Thought-Forms",
+      "url": "https://en.wikipedia.org/wiki/Thought-Forms"
+    },
+    {
+      "kind": "book",
+      "author": "Besant, Annie; Leadbeater, C. W.",
+      "year": 1905,
+      "title": "Thought-Forms: A Record of Clairvoyant Investigation",
+      "publisher": "Theosophical Publishing Society",
+      "place": "London",
+      "url": "https://www.gutenberg.org/files/16269/16269-h/16269-h.htm"
+    }
+  ]
+}

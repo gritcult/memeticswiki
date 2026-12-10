@@ -1,0 +1,57 @@
+{
+  "title": "Donald C. Williams",
+  "type": "person",
+  "short": "American philosopher (1899 to 1983) credited with the trope theory of properties.",
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "1899",
+    "Died": "1983",
+    "Nationality": "American",
+    "Fields": "Metaphysics",
+    "Known for": "Trope theory (1953)"
+  },
+  "lead": [
+    "**Donald Cary Williams** (1899 to 1983) was an American philosopher.[1] He is credited with developing trope theory in 1953, one of the main positions on the [[Problem of universals]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "Role in the problem of universals",
+      "paras": [
+        "Trope theory holds that properties are real but particular: the redness of this tomato is a different entity from the redness of that one, and similarity is explained by resemblance between tropes.[2] Williams, in 1953, and Keith Campbell, in 1990, are the names attached to its development.[2][3]",
+        "The theory sits beside resemblance nominalism, defended by [[Gonzalo Rodriguez-Pereyra]] in 2002, and beside the immanent realism of [[David Armstrong (philosopher)|David Armstrong]], whose 1978 book defended it.[2] It is one of several rival answers to the problem of universals alongside realism and the various forms of [[Nominalism|nominalism]].[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Problem of universals",
+    "Nominalism"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "D. C. Williams (Q11855641)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11855641"
+    },
+    {
+      "kind": "web",
+      "author": "Orilia, Francesco; Paolini Paoletti, Michele",
+      "title": "Properties",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/properties/",
+      "date": "1999-09-23"
+    },
+    {
+      "kind": "web",
+      "author": "Cowling, Sam; Giberman, Daniel",
+      "title": "Nominalism in Metaphysics",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/nominalism-metaphysics/",
+      "date": "2025-04-21"
+    }
+  ]
+}

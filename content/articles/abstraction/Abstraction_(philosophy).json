@@ -1,0 +1,229 @@
+{
+  "title": "Abstraction (philosophy)",
+  "type": "concept",
+  "short": "The mental operation, and the theories of it, by which general ideas are drawn from particular things, from Aristotle to Frege's abstraction principles.",
+  "aliases": [
+    "Philosophical abstraction",
+    "Aphairesis",
+    "Abstractionism"
+  ],
+  "categories": [
+    "Abstraction",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Greek": "aphairesis ('removal')",
+    "Latin": "abstractio, from abstrahere ('to drag away')",
+    "Field": "Metaphysics, epistemology, philosophy of mathematics",
+    "Related": "[[Abstract ideas]], [[Abstract object]], [[Problem of universals]], [[Nominalism]]"
+  },
+  "lead": [
+    "In philosophy, **abstraction** is the operation by which the mind is said to reach general ideas or concepts by attending to some features of particular things and setting the others aside, together with the theories that try to explain how such general thought is possible.[1][4][7] The idea runs from [[Aristotle]]'s *aphairesis* ('removal'), through the medieval doctrine that an active intellect abstracts natures from sense images, to the 'abstract ideas' of the early modern empiricists.[1][5][7]",
+    "Abstraction has been attacked almost as often as it has been defended. [[William of Ockham]] judged the medieval machinery of abstraction unnecessary, [[George Berkeley]] denied that anyone could frame an abstract general idea, and twentieth-century philosophers largely gave up the psychological picture.[6][8][12] The word survived in logic and the philosophy of mathematics, where an abstraction principle introduces a new kind of object, such as directions or numbers, through an equivalence between more familiar things.[12][13]"
+  ],
+  "sections": [
+    {
+      "title": "Terminology",
+      "paras": [
+        "The Greek term *aphairesis*, used by Aristotle, means removal, subtraction or taking away.[1] The English 'abstract' and 'abstraction' come from the Latin verb *abstrahere*, built from *ab* or *abs* ('away from') and *trahere* ('to drag or haul'), whose first senses were physical: to pull something away or withdraw it.[3]",
+        "Philosophers use the word in two linked ways. It names a process, the act of abstracting, and it names the product, an abstraction or abstract idea. The adjective 'abstract' first marked a distinction between kinds of words, abstract nouns such as 'whiteness' against concrete ones such as 'white', before [[John Locke]] applied it to ideas and later writers applied it to a class of objects.[12] That last use is the subject of [[Abstract object]]; the general survey across philosophy, language, cognition and computing is at [[Abstraction]]."
+      ]
+    },
+    {
+      "title": "Aristotle",
+      "paras": [
+        "Aristotle calls the objects of mathematics 'things from removal' (*ta ex aphaireseos* and related phrases).[1] The starting point is a perceptible magnitude, such as a particular drawn figure; removing its particular and perceptible features leaves what the mathematician studies.[1] His characteristic device is the word 'qua': a bronze triangle studied qua triangle is examined only for what follows from its being a triangle, so the bronze drops out of view. Mathematical objects are then treated as if they were separate substances, although Aristotle holds that they are not, which the historian Henry Mendell describes as a kind of fictionalism.[1]",
+        "The main texts are in the *Posterior Analytics*, *Physics* ii.2, *De Anima* iii and books iii, vi, vii and xiii of the *Metaphysics*.[1] Aristotle also ties removal to precision: a science that removes more properties from its objects is in a sense more exact.[1] John Cleary's 1985 study examined Aristotle's terminology of abstraction across these works.[2] How to read the doctrine is disputed. Ancient and medieval commentators, Proclus among them, took the abstracted object to be a thinned-out mental representation, while most modern readers take it to be the ordinary perceptible object considered in a restricted way, so that abstraction is no more psychological than inference.[1]"
+      ]
+    },
+    {
+      "title": "Late antiquity and the Middle Ages",
+      "paras": [
+        "The medieval debate began with three questions that [[Porphyry]] (c. 234 to 305) raised and set aside in his *Isagoge*: whether genera and species are real or only in thought, whether if real they are bodily, and whether they exist apart from sensible things or in them.[4] [[Boethius]] (c. 480 to 524) answered that nothing real can be common to many things wholly, at once and as their substance, so universals exist in the mind. He met the objection that such universals must then be false by arguing that abstraction separates in thought what cannot be separated in reality, and that a simple act of understanding, unlike a judgement, asserts nothing that could be false.[4]",
+        "[[Thomas Aquinas]] (c. 1225 to 1274) built the fullest theory. The senses deliver images, called phantasms; the agent intellect, which he describes as \"a power on the side of intellect to actualize intelligible things by abstracting the species from material conditions\", draws an intelligible species from them; the possible intellect, a blank slate at birth, receives it.[5] Aquinas rejects innate ideas, so on his view every concept has its origin in sense experience.[5] The nature abstracted, considered in itself, is neither in individual things nor in the mind, yet it can be recognised as one and the same only through abstraction.[4]",
+        "[[William of Ockham]] (c. 1287 to 1347) cut this apparatus down. He rejected intelligible species as unnecessary and denied that common natures exist in things at all; a universal concept is a single act of thinking about several things at once.[6] When Ockham speaks of 'abstractive cognition' he means cognition that abstracts from whether its object exists, in contrast with intuitive cognition, and not the forming of general concepts from individuals.[6] On the nominalist *via moderna* that followed him there was no common nature to extract, because a concept that represents each of many things indifferently already does the work.[4] See [[Nominalism]] and [[Problem of universals]]."
+      ]
+    },
+    {
+      "title": "Locke, Berkeley and Hume",
+      "paras": [
+        "In *An Essay Concerning Human Understanding* (1689) Locke argued that if every particular idea needed its own name, names would be endless. The mind therefore considers ideas apart from time, place and other attendant circumstances, and so makes them general: \"This is called ABSTRACTION\".[7] Having seen the same colour in chalk, snow and milk, it keeps that appearance alone, names it whiteness and uses it to sort new cases.[7] Locke thought this power was what separated human beings from animals, and he held that generality belongs to words and ideas, not to things, which are all particular.[7] He also admitted the difficulty of the result: the general idea of a triangle must be \"neither oblique nor rectangle\", of no particular kind, \"but all and none of these at once\".[7]",
+        "Berkeley seized on that admission in the introduction to his *Principles of Human Knowledge* (1710). He could imagine a man with two heads, or consider a hand apart from the body, but every man he pictured had some colour and size, and he could form no idea of motion that was neither swift nor slow.[8] He did not deny general ideas: a particular idea becomes general when it is used to stand for all other ideas of the same sort, as a geometer's one-inch black line stands for every line.[8] He allowed that one can attend to a figure merely as triangular without heeding its angles, while denying that this yields an abstract, inconsistent triangle.[8] His attack on abstraction also supported his immaterialism, since he argued that the notions a materialist needs to describe matter, such as bare being or extension, are objectionable abstractions.[9]",
+        "[[David Hume]] called Berkeley's view one of the greatest and most valuable discoveries of recent years.[10] In the *Treatise of Human Nature* (1739) he explained it by custom: a general word calls up one particular idea together with a habit that can produce any other resembling idea when it is needed.[10] His 'distinction of reason' explained how we can consider the shape of a white marble globe apart from its colour without separating them, by noticing its resemblance to a black globe.[10] The dispute is treated in detail at [[Abstract ideas]]."
+      ]
+    },
+    {
+      "title": "Russell's objection",
+      "paras": [
+        "In *The Problems of Philosophy* (1912) [[Bertrand Russell]] accepted that Berkeley and Hume described much of our actual thinking correctly but denied that they had escaped universals. Anyone who explains whiteness as resemblance to a chosen white particular needs the same resemblance to hold between many pairs of things, so resemblance itself becomes a universal; once that is admitted, there is no point avoiding whiteness. Berkeley and Hume missed this, he said, because they thought only of qualities and ignored relations.[11]"
+      ]
+    },
+    {
+      "title": "Frege and abstraction principles",
+      "paras": [
+        "[[Gottlob Frege]] gave the word its main modern sense. In *Die Grundlagen der Arithmetik* (1884) he noted that expressions such as 'the direction of line a' are governed by equivalences: the direction of a is the direction of b just in case a is parallel to b.[12] The parallel principle for numbers, now called Hume's Principle, says that the number of Fs equals the number of Gs just in case the Fs and the Gs can be put in one-to-one correspondence.[13] Frege did not rest on it. He defined numbers through extensions of concepts and, in the *Grundgesetze der Arithmetik* (1893 and 1903), adopted Basic Law V about extensions, which Russell's paradox showed to be inconsistent.[13]",
+        "Later work found that the Dedekind and Peano axioms of arithmetic follow in second-order logic from Hume's Principle alone, a result known as Frege's theorem. [[Charles Parsons (philosopher)|Charles Parsons]] noted this in 1965, [[Crispin Wright]] carried out most of the derivation in 1983, and [[Richard Kimberly Heck|Richard Heck]] showed in 1993 that Frege's own proofs did not depend essentially on Basic Law V.[13] Wright's *Frege's Conception of Numbers as Objects* and [[Bob Hale]]'s *Abstract Objects* (1987) made such principles the basis of a revived, neo-Fregean account of mathematical objects.[12][14][15] The chief worry is that principles of the same form can be inconsistent, as Basic Law V is, so some test is needed to separate acceptable abstractions from bad ones; Kit Fine's *The Limits of Abstraction* (2002) set out a general theory of the subject.[12][16]"
+      ]
+    },
+    {
+      "title": "Abstraction and abstract objects",
+      "paras": [
+        "Abstraction is also one of the ways philosophers have tried to say what makes an object abstract. On what [[David Lewis (philosopher)|David Lewis]] called the way of abstraction, abstract entities are those reached by ignoring the distinguishing features of concrete ones.[12] The Stanford Encyclopedia of Philosophy treats this account as bound up with an outdated philosophy of mind, though it notes an echo of it in Richard Dedekind's structuralism, and the abstraction-principle approach is now the more common way of linking the two ideas.[12] The wider debate over whether abstract objects exist is covered at [[Abstract object]] and [[Nominalism]]."
+      ]
+    },
+    {
+      "title": "In memetics",
+      "paras": [
+        "The MADRU wiki, which set out to join [[Memetics|memetics]] and abstraction in one research programme, used the term more loosely than the philosophical tradition. It described abstraction as a process of representation carried out by an 'abstraction node', and called its end product \"an abstraction, or a meme\".[17] On that framing see [[Abstraction]] and [[Abstraction theory of mind]]."
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstraction",
+    "Abstract ideas",
+    "Abstract object",
+    "Problem of universals",
+    "Nominalism",
+    "Concept formation",
+    "Ladder of abstraction"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Mendell, Henry",
+      "title": "Aristotle and Mathematics",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/aristotle-mathematics/",
+      "date": "2004-03-26"
+    },
+    {
+      "kind": "paper",
+      "author": "Cleary, John J.",
+      "year": 1985,
+      "title": "On the Terminology of 'Abstraction' in Aristotle",
+      "journal": "Phronesis",
+      "volume": "30",
+      "issue": "1",
+      "pages": "13-45",
+      "doi": "10.1163/156852885x00165"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "abstraho",
+      "site": "Wiktionary",
+      "url": "https://en.wiktionary.org/wiki/abstraho"
+    },
+    {
+      "kind": "web",
+      "author": "Klima, Gyula",
+      "title": "The Medieval Problem of Universals",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/universals-medieval/",
+      "date": "2000-09-10"
+    },
+    {
+      "kind": "web",
+      "author": "Pasnau, Robert",
+      "title": "Thomas Aquinas",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/aquinas/",
+      "date": "2022-12-07"
+    },
+    {
+      "kind": "web",
+      "author": "Spade, Paul Vincent; Panaccio, Claude; Pelletier, Jenny",
+      "title": "William of Ockham",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/ockham/",
+      "date": "2002-08-16"
+    },
+    {
+      "kind": "archive",
+      "author": "Locke, John",
+      "year": 1689,
+      "title": "An Essay Concerning Human Understanding (II.xi.9-10, III.iii.6-11, IV.vii.9), Project Gutenberg volumes 1 and 2",
+      "site": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10615"
+    },
+    {
+      "kind": "archive",
+      "author": "Berkeley, George",
+      "year": 1710,
+      "title": "A Treatise Concerning the Principles of Human Knowledge, Introduction, sections 10-16",
+      "site": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/4723"
+    },
+    {
+      "kind": "web",
+      "author": "Downing, Lisa; Hilbert, David",
+      "title": "George Berkeley",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/berkeley/",
+      "date": "2004-09-10"
+    },
+    {
+      "kind": "archive",
+      "author": "Hume, David",
+      "year": 1739,
+      "title": "A Treatise of Human Nature, Book I, Part I, Section VII: Of Abstract Ideas",
+      "site": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/4705"
+    },
+    {
+      "kind": "book",
+      "author": "Russell, Bertrand",
+      "year": 1912,
+      "title": "The Problems of Philosophy",
+      "publisher": "Williams and Norgate",
+      "place": "London",
+      "pages": "chapter 9",
+      "url": "https://www.gutenberg.org/ebooks/5827"
+    },
+    {
+      "kind": "web",
+      "author": "Falguera, José L.; Martínez-Vidal, Concha; Rosen, Gideon",
+      "title": "Abstract Objects",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/abstract-objects/",
+      "date": "2001-07-19"
+    },
+    {
+      "kind": "web",
+      "author": "Zalta, Edward N.",
+      "title": "Frege's Theorem and Foundations for Arithmetic",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/frege-theorem/",
+      "date": "1998-06-10"
+    },
+    {
+      "kind": "book",
+      "author": "Wright, Crispin",
+      "year": 1983,
+      "title": "Frege's Conception of Numbers as Objects",
+      "publisher": "Aberdeen University Press",
+      "place": "Aberdeen"
+    },
+    {
+      "kind": "book",
+      "author": "Hale, Bob",
+      "year": 1987,
+      "title": "Abstract Objects",
+      "publisher": "Blackwell",
+      "place": "Oxford"
+    },
+    {
+      "kind": "book",
+      "author": "Fine, Kit",
+      "year": 2002,
+      "title": "The Limits of Abstraction",
+      "publisher": "Clarendon Press",
+      "place": "Oxford",
+      "doi": "10.1093/oso/9780199246182.001.0001"
+    },
+    {
+      "kind": "madru",
+      "page": "Abstraction"
+    }
+  ]
+}

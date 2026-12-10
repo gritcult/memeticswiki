@@ -1,0 +1,62 @@
+{
+  "title": "Jorge Luis Borges",
+  "type": "person",
+  "short": "Argentine writer (1899 to 1986) whose one-paragraph story \"On Exactitude in Science\" (1946) is the standard literary image of a map as large as its territory.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "24 August 1899",
+    "Died": "14 June 1986",
+    "Nationality": "Argentine",
+    "Fields": "Fiction, essays, poetry, translation",
+    "Known for": "Ficciones (1944); The Aleph (1949)"
+  },
+  "lead": [
+    "**Jorge Luis Borges** (1899 to 1986) was an Argentine short-story writer, essayist, poet, translator and librarian.[1][2] He appears in discussions of [[Map and territory]] for \"On Exactitude in Science\" (1946), a one-paragraph story about an empire whose cartographers draw a map the size of the empire, which later generations abandon to rot in the desert.[3]"
+  ],
+  "sections": [
+    {
+      "title": "Works",
+      "paras": [
+        "His major works include A Universal History of Infamy (1935), the collection The Garden of Forking Paths (1941), Ficciones (1944) and El Aleph (1949), and the English-language anthology Labyrinths (1962).[2]"
+      ]
+    },
+    {
+      "title": "Career",
+      "paras": [
+        "After the coup that toppled Juan Perón in 1955 he was appointed director of the National Library of Argentina, and he also held a professorship of English literature at the University of Buenos Aires.[2] He was completely blind by the age of 55.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Map and territory",
+    "Jean Baudrillard"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Jorge Luis Borges",
+      "url": "https://en.wikipedia.org/wiki/Jorge_Luis_Borges"
+    },
+    {
+      "kind": "web",
+      "title": "Jorge Luis Borges (Q909)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q909"
+    },
+    {
+      "kind": "book",
+      "author": "Borges, Jorge Luis",
+      "year": 1998,
+      "title": "Collected Fictions",
+      "translator": "Andrew Hurley",
+      "publisher": "Viking",
+      "place": "New York",
+      "note": "Contains \"On Exactitude in Science\" (first published 1946)"
+    }
+  ]
+}

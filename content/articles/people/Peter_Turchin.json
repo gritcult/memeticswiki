@@ -1,0 +1,156 @@
+{
+  "title": "Peter Turchin",
+  "type": "person",
+  "short": "Russian-born American complexity scientist (born 1957), founder of cliodynamics, who models how states and cooperation evolved through competition between societies.",
+  "aliases": [
+    "Turchin",
+    "P. Turchin"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "22 May 1957, Soviet Union",
+    "Nationality": "American",
+    "Fields": "Cliodynamics, cultural evolution, population ecology",
+    "Education": "New York University (BA biology, 1980); Duke University (PhD zoology, 1985)",
+    "Institutions": "University of Connecticut; Complexity Science Hub Vienna; University of Oxford",
+    "Known for": "Cliodynamics; Seshat: Global History Databank; models of war and state formation; elite overproduction",
+    "Notable works": "Historical Dynamics (2003); War and Peace and War (2006); Ultrasociety (2015); End Times (2023)"
+  },
+  "lead": [
+    "**Peter Turchin** (born 1957) is a Russian-born American complexity scientist, trained in population ecology, who founded cliodynamics, the use of historical data, statistics and mathematical models to study long-term social change.[1][2][3] He is an emeritus professor at the University of Connecticut, a project leader at the Complexity Science Hub Vienna and chair of the board of Seshat: Global History Databank.[3]",
+    "In [[Cultural evolution|cultural evolution]] he is known for applying [[Cultural group selection|cultural group selection]] to history. His models treat the institutions that hold large societies together as cultural traits that spread because societies compete, above all in war, and in 2013 one such model explained most of the variation in where and when large states arose in Afro-Eurasia.[4][7]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Turchin was born in the Soviet Union; his father, [[Valentin Turchin]], was a Soviet dissident who was exiled in 1977.[2] He took a BA in biology at New York University in 1980 and a PhD in zoology at Duke University in 1985, and worked first as a theoretical biologist on the dynamics of animal populations.[2][3] He later turned the same methods to human history, coining the word cliodynamics in 2003 and founding the journal Cliodynamics: The Journal of Quantitative History and Cultural Evolution, which he edited.[3][2] In 2011 he co-founded Seshat, an international project that collects systematic comparative data on the social and political organisation of past societies.[3][5] He has also been a research associate of the School of Anthropology at the University of Oxford and a director of the Evolution Institute.[2][3]"
+      ]
+    },
+    {
+      "title": "Contribution to cultural evolution",
+      "paras": [
+        "**War and cooperation.** In Historical Dynamics: Why States Rise and Fall (2003) and War and Peace and War (2006) Turchin applied mathematical models to the rise and fall of states.[3][6] Ultrasociety (2015) asked how humans became the most cooperative species on earth in the last 10,000 years, faster than genetic evolution could explain, and answered, as its subtitle puts it, that ten thousand years of war had made humans the greatest cooperators on earth.[7]",
+        "**The 2013 model.** With Thomas Currie, Edward Turner and Sergey Gavrilets he built a cultural evolutionary model of the Afro-Eurasian landmass between 1500 BCE and 1500 CE. Its central premise was that costly institutions which allow large groups to function without splitting up evolved through competition between societies, chiefly warfare, whose intensity depended on the spread of military technologies such as chariots and cavalry and on geography.[4] The model reproduced the observed spread of large-scale societies and explained 65 per cent of the variation in the data, against 16 per cent for a version without the spread of military technology.[4]",
+        "**The field.** Turchin was among the authors of \"Grand challenges for the study of cultural evolution\" (2017), the paper that came out of one of the first projects of the [[Cultural Evolution Society]], with Jeremy Brewer, [[Michele J. Gelfand|Michele Gelfand]], [[Peter Richerson]], [[Harvey Whitehouse]], [[David Sloan Wilson]] and others.[8][9]",
+        "**Elite overproduction.** In a 2010 letter to Nature he warned that the coming decade was likely to bring growing political instability in the United States and western Europe, a forecast based on indicators including what he calls elite overproduction, an excess of aspirants to elite positions over the positions available.[2][10] He developed the argument in Ages of Discord (2016) and End Times (2023).[2]"
+      ]
+    },
+    {
+      "title": "Selected works",
+      "paras": [
+        {
+          "list": [
+            "Historical Dynamics: Why States Rise and Fall (Princeton University Press, 2003).[6]",
+            "War and Peace and War: The Life Cycles of Imperial Nations (Pi Press, 2006).[11]",
+            "With S. A. Nefedov, Secular Cycles (2009).[2]",
+            "With T. E. Currie, E. A. L. Turner and S. Gavrilets, \"War, space, and the evolution of Old World complex societies\", Proceedings of the National Academy of Sciences 110, no. 41 (2013), pp. 16384 to 16389.[4]",
+            "Ultrasociety: How 10,000 Years of War Made Humans the Greatest Cooperators on Earth (Beresta Books, 2015).[7]",
+            "End Times ([[Allen Lane]], 2023).[2]"
+          ]
+        }
+      ]
+    }
+  ],
+  "see_also": [
+    "Cultural group selection",
+    "Cultural Evolution Society",
+    "Valentin Turchin",
+    "Cultural evolution"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Peter Turchin (Q2896108)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2896108"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Peter Turchin",
+      "url": "https://en.wikipedia.org/wiki/Peter_Turchin"
+    },
+    {
+      "kind": "web",
+      "author": "Turchin, Peter",
+      "title": "About",
+      "site": "peterturchin.com",
+      "url": "https://peterturchin.com/about/"
+    },
+    {
+      "kind": "paper",
+      "author": "Turchin, Peter; Currie, Thomas E.; Turner, Edward A. L.; Gavrilets, Sergey",
+      "year": 2013,
+      "title": "War, space, and the evolution of Old World complex societies",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "110",
+      "issue": "41",
+      "pages": "16384-16389",
+      "doi": "10.1073/pnas.1308825110"
+    },
+    {
+      "kind": "web",
+      "title": "Seshat: Global History Databank",
+      "site": "Seshat",
+      "url": "https://seshatdatabank.info/"
+    },
+    {
+      "kind": "book",
+      "author": "Turchin, Peter",
+      "year": 2003,
+      "title": "Historical Dynamics: Why States Rise and Fall",
+      "publisher": "Princeton University Press",
+      "place": "Princeton",
+      "isbn": "0-691-11669-5"
+    },
+    {
+      "kind": "book",
+      "author": "Turchin, Peter",
+      "year": 2015,
+      "title": "Ultrasociety: How 10,000 Years of War Made Humans the Greatest Cooperators on Earth",
+      "publisher": "Beresta Books",
+      "isbn": "0-9961395-1-6"
+    },
+    {
+      "kind": "paper",
+      "author": "Brewer, J.; Gelfand, M.; Jackson, J. C.; MacDonald, I. F.; Peregrine, P. N.; Richerson, P. J.; Turchin, P.; Whitehouse, H.; Wilson, D. S.",
+      "year": 2017,
+      "title": "Grand challenges for the study of cultural evolution",
+      "journal": "Nature Ecology and Evolution",
+      "volume": "1",
+      "issue": "3",
+      "pages": "0070",
+      "doi": "10.1038/s41559-017-0070"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "About us",
+      "site": "Cultural Evolution Society",
+      "url": "https://culturalevolutionsociety.org/about-us/"
+    },
+    {
+      "kind": "paper",
+      "author": "Turchin, Peter",
+      "year": 2010,
+      "title": "Political instability may be a contributor in the coming decade",
+      "journal": "Nature",
+      "volume": "463",
+      "issue": "7281",
+      "pages": "608",
+      "doi": "10.1038/463608a"
+    },
+    {
+      "kind": "book",
+      "author": "Turchin, Peter",
+      "year": 2006,
+      "title": "War and Peace and War: The Life Cycles of Imperial Nations",
+      "publisher": "Pi Press",
+      "place": "New York",
+      "isbn": "0-13-149996-3"
+    }
+  ]
+}

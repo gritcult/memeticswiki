@@ -1,0 +1,55 @@
+{
+  "title": "Woodrow Wilson",
+  "type": "person",
+  "short": "28th president of the United States (1913 to 1921), who created the Committee on Public Information after the country entered the First World War.",
+  "aliases": [
+    "President Woodrow Wilson",
+    "Wilson"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "28 December 1856",
+    "Died": "3 February 1924",
+    "Nationality": "American",
+    "Fields": "Politics; academia",
+    "Known for": "President of the United States, 1913 to 1921"
+  },
+  "lead": [
+    "**Woodrow Wilson** (1856 to 1924) was the 28th president of the United States, serving from 1913 to 1921, after being president of Princeton University and governor of New Jersey.[1] In the history of [[Propaganda]] he is the president who established the Committee on Public Information, the US government's First World War propaganda agency.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Offices",
+      "paras": [
+        "Wilson was president of Princeton from 1902 to 1910 and governor of New Jersey from 1911 to 1913.[1] In April 1917 he asked Congress to declare war on Germany, in response to its unrestricted submarine warfare against American merchant ships.[1]"
+      ]
+    },
+    {
+      "title": "Committee on Public Information",
+      "paras": [
+        "After the United States entered the war, Wilson established the Committee on Public Information by executive order on 13 April 1917, with the journalist [[George Creel]] as chairman.[2] It released government news, worked to sustain morale and administered a voluntary system of press censorship, and it was abolished in August 1919.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Propaganda",
+    "Walter Lippmann"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Woodrow Wilson",
+      "url": "https://en.wikipedia.org/wiki/Woodrow_Wilson"
+    },
+    {
+      "kind": "web",
+      "author": "National Archives and Records Administration",
+      "title": "Records of the Committee on Public Information (Record Group 63)",
+      "site": "archives.gov",
+      "url": "https://www.archives.gov/research/guide-fed-records/groups/063.html"
+    }
+  ]
+}

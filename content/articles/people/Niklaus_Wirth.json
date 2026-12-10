@@ -1,0 +1,63 @@
+{
+  "title": "Niklaus Wirth",
+  "type": "person",
+  "short": "Swiss computer scientist (1934 to 2024), designer of Pascal, who described program development as stepwise refinement.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Computing",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "15 February 1934",
+    "Died": "1 January 2024",
+    "Nationality": "Swiss",
+    "Fields": "Computer science; programming languages",
+    "Known for": "Pascal; Modula-2; Oberon; stepwise refinement",
+    "Notable works": "Algorithms + Data Structures = Programs (1976)"
+  },
+  "lead": [
+    "**Niklaus Wirth** (1934 to 2024) was a Swiss computer scientist who designed the programming languages Pascal, Modula-2 and Oberon and received the Turing Award in 1984.[1][2] In the history of abstraction in computing he is cited for his 1971 paper on program development by stepwise refinement.[3]"
+  ],
+  "sections": [
+    {
+      "title": "Stepwise refinement",
+      "paras": [
+        "In \"Program development by stepwise refinement\" (Communications of the ACM, 1971), Wirth described building a program by stating a task abstractly and then breaking it down, step by step, into more concrete instructions.[3] The paper and his book Algorithms + Data Structures = Programs (1976) became classic texts.[2]"
+      ]
+    },
+    {
+      "title": "Career",
+      "paras": [
+        "Wirth studied electrical engineering at ETH Zurich and took his doctorate at the University of California, Berkeley, in 1963.[2] He taught at Stanford until 1967 and was a professor at ETH Zurich from 1968 until he retired in 1999.[2] He argued throughout his career that software and hardware should be as simple as possible, and his essay \"A Plea for Lean Software\" (1995) popularised the adage known as Wirth's law.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstraction (computer science)"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Niklaus Wirth (Q92604)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q92604"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Niklaus Wirth",
+      "url": "https://en.wikipedia.org/wiki/Niklaus_Wirth"
+    },
+    {
+      "kind": "paper",
+      "author": "Wirth, Niklaus",
+      "year": 1971,
+      "title": "Program development by stepwise refinement",
+      "journal": "Communications of the ACM",
+      "volume": "14",
+      "issue": "4",
+      "pages": "221-227",
+      "doi": "10.1145/362575.362577"
+    }
+  ]
+}

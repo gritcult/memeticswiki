@@ -1,0 +1,93 @@
+{
+  "title": "Viral sentence",
+  "type": "term",
+  "short": "A sentence or text that gets its readers to copy it, such as a chain letter; the idea Hofstadter's 1983 column used to bring memes to a wide audience.",
+  "aliases": [
+    "Viral sentences",
+    "Viral text",
+    "Virus-like sentence",
+    "Self-replicating sentence"
+  ],
+  "categories": [
+    "Core concepts",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Coined by": "Stephen Walton (reported by [[Douglas Hofstadter]])",
+    "First use": "1983, Scientific American",
+    "Field": "Memetics, self-reference",
+    "Related": "[[Meme]], [[Mind virus]], chain letter"
+  },
+  "lead": [
+    "A **viral sentence** is a sentence, or a longer text, that obtains copies of itself by getting its readers to reproduce it. The term comes from the January 1983 \"Metamagical Themas\" column by [[Douglas Hofstadter]] in Scientific American, where he reported letters from two readers, Stephen Walton and Donald R. Going, who had independently compared self-replicating sentences to viruses. According to Hofstadter, Walton called them viral sentences.[1][2]",
+    "The column introduced many readers to [[Richard Dawkins]]'s idea of the [[Meme|meme]], and the analysis of viral sentences into a \"bait\" and a \"hook\" passed into the early vocabulary of [[Memetics|memetics]].[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "The 1983 column",
+      "paras": [
+        "Hofstadter's column appeared in Scientific American volume 248, number 1, under the subtitle \"Virus-like sentences and self-replicating structures\".[1] It followed two earlier columns on self-reference that had drawn a large postbag, and was reprinted, with a postscript, as chapter 3 of his collection [[Metamagical Themas]] (1985), titled \"On Viral Sentences and Self-Replicating Structures\".[2]",
+        "Walton and Going, as Hofstadter summarised them, saw self-replicating sentences as small objects that take over larger and more capable hosts and get them to carry out the work of making new copies. Walton described viral sentences as ones that try to get themselves reproduced by taking over the machinery of more complex entities.[2]",
+        "Walton's simplest examples were bare commands to say or to copy the sentence. He then added inducements, such as a promise of three wishes for anyone who copies the sentence, and threats, such as a curse on anyone who does not, noting that neither promise could be kept but that this might not matter, since the only test of a replicator is whether it survives.[2] Hofstadter observed that few people over the age of five would fall for such sentences as they stand, but that moving the promised reward into the afterlife would catch many more.[2] Walton's other example was the chain letter, a viral text that promises wealth to those who copy it and misfortune to those who break the chain.[2]"
+      ]
+    },
+    {
+      "title": "Bait and hook",
+      "paras": [
+        "Going extended the idea from single sentences to belief systems. He imagined a System S made of ninety-nine statements forming a coherent body of belief, followed by a hundredth telling the believer that it is their duty to convince others that System S is true. If the system as a whole is convincing, it is self-replicating.[2] Hofstadter named the hundredth statement the hook, and noted that a hook on its own, a sentence that in effect just asks to be believed, cannot spread; it needs the rest of the system to carry it, as a kite needs a tail. The hook and the other statements are symbiotes that help each other survive.[2]",
+        "Going's own image was of fishing: the ninety-nine attractive statements are the bait that hides the hook, and a fish that swallows it becomes a factory for more baited hooks.[2] Hofstadter connected this to Dawkins's discussion of religious doctrine, quoted in the same column, in which the threat of hell fire helps a co-adapted set of memes enforce its own observance.[2]"
+      ]
+    },
+    {
+      "title": "From viral sentences to memes",
+      "paras": [
+        "Hofstadter presented the viral sentence as a special case of a larger idea, the evolutionary struggle among self-replicating ideas. He traced it through the neuroscientist [[Roger Sperry]] (1965) and the molecular biologist [[Jacques Monod]]'s Chance and Necessity (1970), proposed the name \"ideosphere\" for the space of ideas, by analogy with the biosphere, and then summarised Dawkins's meme at length, including the passage in which memes leap from brain to brain through the [[Meme pool|meme pool]].[2] He suggested the word \"scheme\" for what Dawkins called a meme complex, borrowing it from the psychiatrist and novelist [[Allen Wheelis]].[2]",
+        "In the postscript written for the 1985 book, Hofstadter reported that the column had brought a large response from readers, and recorded Arel Lucas's suggestion that the study of memes be called memetics.[2]"
+      ]
+    },
+    {
+      "title": "Legacy",
+      "paras": [
+        "Glenn Grant's [[Memetic Lexicon]] (1990), one of the first glossaries of the field, took over the column's terms: it defined the bait as the part of a [[Memeplex|meme complex]] that promises benefits to the host in return for replication, credited the hook and the threat to Hofstadter, and listed \"scheme\" as a synonym for meme complex.[3] It also kept the column's parasitic picture, defining the meme itself as a contagious information pattern that replicates by infecting human minds, the image later developed in writing on the [[Mind virus|mind virus]].[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Mind virus",
+    "Memeplex",
+    "Host (memetics)",
+    "Meme",
+    "Metamagical Themas"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Hofstadter, Douglas R.",
+      "year": 1983,
+      "title": "Metamagical Themas: Virus-like sentences and self-replicating structures",
+      "journal": "Scientific American",
+      "volume": "248",
+      "issue": "1",
+      "pages": "14-22",
+      "doi": "10.1038/scientificamerican0183-14"
+    },
+    {
+      "kind": "chapter",
+      "author": "Hofstadter, Douglas R.",
+      "year": 1985,
+      "title": "On Viral Sentences and Self-Replicating Structures",
+      "book": "Metamagical Themas: Questing for the Essence of Mind and Pattern",
+      "publisher": "Basic Books",
+      "place": "New York",
+      "chapter": "3"
+    },
+    {
+      "kind": "web",
+      "author": "Grant, Glenn",
+      "title": "Memetic Lexicon",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/MEMLEX.html",
+      "date": "1990"
+    }
+  ]
+}

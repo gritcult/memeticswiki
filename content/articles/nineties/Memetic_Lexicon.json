@@ -1,0 +1,162 @@
+{
+  "title": "Memetic Lexicon",
+  "type": "work",
+  "short": "Glenn Grant's 1990 glossary of memetics terms (host, vaccime, membot, memeoid), long hosted on Principia Cybernetica Web and widely copied.",
+  "aliases": [
+    "Memetic lexicon",
+    "MEMLEX",
+    "Glenn Grant's Memetic Lexicon"
+  ],
+  "categories": [
+    "History of memetics",
+    "Memetics",
+    "Core concepts"
+  ],
+  "infobox": {
+    "Compiler": "Glenn Grant",
+    "Date": "1990",
+    "Licence": "\"Share-Right\": copying allowed if unchanged and with the notice",
+    "Hosted by": "[[Principia Cybernetica Project|Principia Cybernetica Web]]",
+    "Sources credited": "[[Douglas Hofstadter]], [[Keith Henson]], Allen Wheelis, Howard Rheingold"
+  },
+  "lead": [
+    "The **Memetic Lexicon** is a glossary of about forty terms for describing how ideas spread, compiled by Glenn Grant and dated 1990; its closing notice gives a Montreal address.[1] It defines a [[Meme|meme]] as a contagious information pattern that copies itself by parasitically infecting human minds, and builds on that picture a vocabulary of hosts, infections, vectors, immunity and toxic memes.[1] The best-known copy is the node on Principia Cybernetica Web, the site of the [[Principia Cybernetica Project]], where it sits under the project's memetics pages and was the lexicon linked from the home page of the [[Journal of Memetics]].[1][2][3]",
+    "Many of its definitions were carried into later glossaries. In the preserved pages of the MADRU [[Memetics Wiki]], at least fifteen entries end with the marker \"(GMG)\", which in the lexicon appears to mark the compiler's own definitions, because their text was taken from Grant's list.[1][4][5]"
+  ],
+  "sections": [
+    {
+      "title": "Origin and publication",
+      "paras": [
+        "The lexicon closes with a \"Share-Right\" notice dated 1990 under Grant's name, giving a Montreal postal address. It allows anyone to reproduce the text as long as their own recipients may also reproduce it, the text is not changed and the notice is kept; it asks anyone who publishes it to send the compiler a copy.[1] The notice itself points to the lexicon's own entry for the threat, a joke on the idea that every successful meme complex contains a part that discourages faulty copying.[1]",
+        "Principia Cybernetica Web lists Grant as author and 1990 as the date of the node.[1] The site allowed readers to attach comments to its pages, and the lexicon collected annotations, among them one from July 1994 in which Richard Pocklington proposed extra terms such as primary and secondary memes, and one from January 2000.[6][7] The Principia Cybernetica memetics page by [[Francis Heylighen]] lists the lexicon among its subpages.[3]"
+      ]
+    },
+    {
+      "title": "Sources and attributions",
+      "paras": [
+        "Most entries end with a name in brackets showing where the term or wording came from. Several are credited to [[Douglas Hofstadter]], including scheme for a meme complex, the hook, the threat, the ideosphere and the \"villain vs. victim\" strategy; some of these are given as quotations by Hofstadter from the psychoanalyst [[Allen Wheelis]] or from Donald Going.[1] [[Keith Henson]] is credited with belief-space, the idea that a person can hold and pass on only a limited number of memes, with the memeoid, and with observations on cults, memetic drift and tolerance.[1] The word earworm, for a tune that spreads quickly through a population, is credited to [[Howard Rheingold]].[1]",
+        "Entries with no outside source carry the tag \"(GMG)\". The lexicon never explains the tag, but since every other tag names the person the wording came from, it appears to mark the compiler's own coinages and definitions. They include co-meme (also called symmeme), cult, immuno-depressant, infection, membot, meme-allergy, memetic engineer, memotype, retromeme, sociotype, vaccime and vector.[1]"
+      ]
+    },
+    {
+      "title": "Contents",
+      "paras": [
+        "The lexicon treats memes almost entirely through the language of epidemiology. Its main groups of terms are these.",
+        {
+          "list": [
+            "The meme itself: an information pattern is not a meme until it causes someone to repeat it to someone else, and all transmitted knowledge is memetic.[1]",
+            "The meme complex, or scheme: a set of mutually supporting memes such as a religion, an ideology or a chain letter, built from co-memes called the bait (the promised reward), the hook (the urge to spread it), the threat (the penalty for leaving or mis-copying) and the vaccime (protection against rival memes).[1]",
+            "Hosts: a host is anyone successfully infected; a membot is a person whose life is given over to spreading a meme; a memeoid is someone so strongly driven by a meme that their own survival stops mattering to them.[1]",
+            "Toxicity: auto-toxic memes harm their own hosts and tend to limit themselves, while exo-toxic memes promote harm to others, especially carriers of rival memes.[1]",
+            "Immunity: meme-allergy names extreme reactions to particular symbols; immuno-depressants such as exhaustion, isolation and culture shock lower a person's resistance; vaccimes such as faith, loyalty, scepticism and tolerance raise it.[1]",
+            "Structure and transmission: the memotype is the information content of a meme, the sociotype its social expression (as a church is to a scripture), and a vector is any medium that carries memes between people.[1]"
+          ]
+        },
+        "A short list under vaccime sets out how different schemes defend themselves: conservatism resists all new memes, orthodoxy rejects them, science tests them and accepts any scheme only provisionally, radicalism embraces one new scheme and rejects the rest, and nihilism rejects every scheme.[1]"
+      ]
+    },
+    {
+      "title": "Reception",
+      "paras": [
+        "Comments posted on the Principia Cybernetica node show early objections. One reader, Lee Borkman, argued that requiring a meme to change behaviour and cause its own copying was too restrictive, since genes can be neutral and a meme might simply be unsuccessful; he proposed defining a meme as any information pattern that can inhabit minds and may be passed between them.[8] Another, writing in 2000, complained that the lexicon framed memes as if they were diseases.[7]",
+        "The same objection was made in academic memetics. In the Journal of Memetics in 1998, [[Derek Gatherer]] argued that the \"thought contagion\" and \"mind virus\" picture, which rests on a split between memes and their hosts, was holding the field back, and proposed treating memes as observable behaviours and artefacts instead.[9] The lexicon is one of the clearest statements of the contagion picture that Gatherer was criticising.[1][9]"
+      ]
+    },
+    {
+      "title": "In the MADRU wiki",
+      "paras": [
+        "When the MADRU Memetics Wiki was built, mostly in 2019, many of its short entries were taken from the lexicon. Fifteen preserved pages keep the \"(GMG)\" tag, among them Auto-toxic meme, Co-meme, Cult, Exo-toxic, Immuno-depressant, Memebot, Memecry, Memetic engineering, Memotype, Retromeme and Vector.[4][5][10][11] Others reuse lexicon wording without the tag, including the pages on Bait, Threat, Tolerance and Memeoid, the last of which keeps the credit to Henson.[12][13]",
+        "Some definitions changed on the way. The lexicon's entry for mimicry, a meme imitating the signs of another successful meme, appears in the MADRU wiki under the headword memecry, and the lexicon's \"memory of a human being\" in the definition of infection became \"memory of a host\".[1][5][10]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Mind virus",
+    "Memeplex",
+    "Memetic immunity",
+    "Vaccime",
+    "Keith Henson",
+    "Principia Cybernetica Project"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Grant, Glenn",
+      "title": "Memetic Lexicon",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/MEMLEX.html",
+      "date": "1990"
+    },
+    {
+      "kind": "web",
+      "title": "Journal of Memetics: Evolutionary Models of Information Transmission (home page)",
+      "site": "Centre for Policy Modelling",
+      "url": "http://cfpm.org/jom-emit/"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis",
+      "title": "Memetics",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/MEMES.html",
+      "date": "2001-11-23"
+    },
+    {
+      "kind": "madru",
+      "page": "Auto-toxic meme"
+    },
+    {
+      "kind": "madru",
+      "page": "Infection, memetic"
+    },
+    {
+      "kind": "web",
+      "author": "Pocklington, Richard",
+      "title": "Memetic Lexicon Expansion",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/Annotations/MEMLEX.00.html",
+      "date": "1994-07-29"
+    },
+    {
+      "kind": "web",
+      "author": "LaPierre, Kevin",
+      "title": "Pessimistic view of mimetics",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/Annotations/MEMLEX.7.html",
+      "date": "2000-01-14"
+    },
+    {
+      "kind": "web",
+      "author": "Borkman, Lee",
+      "title": "Meme Definition Far Too Restrictive",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/Annotations/MEMLEX.0.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Gatherer, Derek",
+      "year": 1998,
+      "title": "Why the 'Thought Contagion' Metaphor is Retarding the Progress of Memetics",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "2",
+      "pages": "135-158",
+      "url": "http://cfpm.org/jom-emit/1998/vol2/gatherer_d.html"
+    },
+    {
+      "kind": "madru",
+      "page": "Memecry"
+    },
+    {
+      "kind": "madru",
+      "page": "Memotype"
+    },
+    {
+      "kind": "madru",
+      "page": "Memeoid"
+    },
+    {
+      "kind": "madru",
+      "page": "Tolerance"
+    }
+  ]
+}

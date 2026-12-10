@@ -1,0 +1,136 @@
+{
+  "title": "George A. Miller",
+  "type": "person",
+  "short": "American psychologist (1920 to 2012), a founder of cognitive psychology, who described the limit of short-term memory and coined the chunk.",
+  "aliases": [
+    "George Armitage Miller",
+    "George Miller"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "3 February 1920, Charleston, West Virginia, United States",
+    "Died": "22 July 2012, Plainsboro, New Jersey, United States",
+    "Nationality": "American",
+    "Fields": "Psychology, psycholinguistics, cognitive science",
+    "Institutions": "Harvard University; Massachusetts Institute of Technology; Rockefeller University; Princeton University",
+    "Education": "University of Alabama (BA 1940, MA 1941); Harvard University (PhD 1946)",
+    "Known for": "\"The magical number seven, plus or minus two\"; [[Chunking (psychology)|chunking]]; WordNet; the cognitive revolution",
+    "Notable works": "Language and Communication (1951); \"The magical number seven, plus or minus two\" (1956); Plans and the Structure of Behavior (1960, with Eugene Galanter and Karl Pribram)"
+  },
+  "lead": [
+    "**George Armitage Miller** (1920 to 2012) was an American psychologist who was one of the founders of cognitive psychology, of psycholinguistics and of the wider field of cognitive science.[1][2] His 1956 paper \"The magical number seven, plus or minus two\" argued that short-term memory is limited by the number of units it holds, which he called chunks, rather than by the amount of information they carry, and that people get round the limit by recoding many items into fewer, larger ones.[3]",
+    "Miller's early work applied [[Claude Shannon]]'s [[Information theory|information theory]] to psychology, and he coined the term chunk for the familiar units into which a limited mind packs information, the idea now known as [[Chunking (psychology)|chunking]].[4][2][3] Late in his career he directed WordNet, a large machine-readable database of English words and the relations between their meanings.[2][5]"
+  ],
+  "sections": [
+    {
+      "title": "Life and career",
+      "paras": [
+        "Miller was born in Charleston, West Virginia, and studied history and speech at the University of Alabama, where he took a BA in 1940 and an MA in 1941.[2][1] He then moved to Harvard University, taking a PhD in psychology in 1946 after wartime work in the Psycho-Acoustic Laboratory under Stanley Smith Stevens on voice communication for the Army Signal Corps.[2]",
+        "He taught at Harvard and, from 1951, at the Massachusetts Institute of Technology, returning to Harvard in 1955. In 1960 he and [[Jerome Bruner]] founded the Harvard Center for Cognitive Studies.[2][4] He was a professor at Rockefeller University from 1968 to 1979 and then moved to Princeton University, where he helped to found the Cognitive Science Laboratory in 1986.[2] He was president of the American Psychological Association in 1969 and received the National Medal of Science in 1991. He died at his home in Plainsboro, New Jersey, in 2012.[2]"
+      ]
+    },
+    {
+      "title": "The magical number seven",
+      "paras": [
+        "Miller's best-known paper, published in Psychological Review in 1956, opens with the complaint that he had been persecuted by an integer.[3] Reviewing experiments on absolute judgment and on the span of immediate memory, he found that people could handle about seven categories or items across very different kinds of material. In absolute judgment the limit was set in bits of information, but the span of immediate memory was roughly constant in items whether those items were binary digits, decimal digits or words, which carry very different amounts of information.[3]",
+        "He concluded that memory span is fixed in chunks, not bits, and that a person can hold far more information by recoding it into larger chunks. His main example was a demonstration by Sidney Smith, who taught himself to rename groups of binary digits with single labels and so raised his span to about forty binary digits.[3] Miller called linguistic recoding \"the very lifeblood of the thought processes\".[3] He ended by suspecting that the recurring seven was only a coincidence, and later research has put the true capacity of short-term memory lower, at about four chunks.[3][6]",
+        {
+          "quote": "But I suspect that it is only a pernicious, Pythagorean coincidence.",
+          "cite": 3,
+          "by": "George A. Miller, 1956"
+        }
+      ]
+    },
+    {
+      "title": "Information theory and the cognitive revolution",
+      "paras": [
+        "Miller's first book, Language and Communication (1951), built on Shannon's mathematical theory of communication.[2] In a 2003 memoir he wrote that he became frustrated in trying to apply Shannon's theory to psychology: he could not take it beyond Shannon's own analysis of letter sequences, and the probabilities it measured threw little light on the mental processes behind them. [[Noam Chomsky]]'s syntactic theory convinced him that the Markov processes in Shannon's analysis could not account for natural language.[4]",
+        "Miller dated the conception of cognitive science to 11 September 1956, the second day of a symposium on information theory at MIT, at which [[Allen Newell]] and [[Herbert A. Simon]] described their logic machine, Chomsky presented transformational grammar and Miller spoke on the bottleneck of short-term memory.[4] In the late 1970s he persuaded the Alfred P. Sloan Foundation to support cognitive science as a field joining six disciplines (psychology, linguistics, computer science, neuroscience, anthropology and philosophy), drawn in its report as a hexagon in which one of the links, cybernetics, joined computer science to neuroscience.[4]",
+        "Plans and the Structure of Behavior (1960), written with Eugene Galanter and Karl Pribram, took a computational view of how animals plan and act. In place of the chains of stimulus and response of behaviourism it proposed plans, organised in hierarchies of test-operate-test-exit (TOTE) units that compare the input with a stored image of the situation and act until the mismatch disappears.[2][7]"
+      ]
+    },
+    {
+      "title": "WordNet",
+      "paras": [
+        "From 1986 Miller directed the development of WordNet at Princeton, a lexical database of English in which words are grouped into sets of synonyms, each standing for a concept, and linked by relations such as part and whole and the hierarchy of more and less general terms.[2][5] It was planned as a test of psycholinguistic theories of how people store and use words, became widely used in computing, and has been copied by wordnets in many other languages.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Chunking (psychology)",
+    "Information theory",
+    "Abstraction",
+    "Claude Shannon",
+    "Nelson Cowan"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "George Armitage Miller (Q670658)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q670658"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "George Armitage Miller",
+      "url": "https://en.wikipedia.org/wiki/George_Armitage_Miller"
+    },
+    {
+      "kind": "paper",
+      "author": "Miller, George A.",
+      "year": 1956,
+      "title": "The magical number seven, plus or minus two: Some limits on our capacity for processing information",
+      "journal": "Psychological Review",
+      "volume": "63",
+      "issue": "2",
+      "pages": "81-97",
+      "doi": "10.1037/h0043158",
+      "url": "http://psychclassics.yorku.ca/Miller/"
+    },
+    {
+      "kind": "paper",
+      "author": "Miller, George A.",
+      "year": 2003,
+      "title": "The cognitive revolution: a historical perspective",
+      "journal": "Trends in Cognitive Sciences",
+      "volume": "7",
+      "issue": "3",
+      "pages": "141-144",
+      "doi": "10.1016/S1364-6613(03)00029-9"
+    },
+    {
+      "kind": "paper",
+      "author": "Miller, George A.",
+      "year": 1995,
+      "title": "WordNet",
+      "journal": "Communications of the ACM",
+      "volume": "38",
+      "issue": "11",
+      "pages": "39-41",
+      "doi": "10.1145/219717.219748"
+    },
+    {
+      "kind": "paper",
+      "author": "Cowan, Nelson",
+      "year": 2001,
+      "title": "The magical number 4 in short-term memory: A reconsideration of mental storage capacity",
+      "journal": "Behavioral and Brain Sciences",
+      "volume": "24",
+      "issue": "1",
+      "pages": "87-114",
+      "doi": "10.1017/S0140525X01003922"
+    },
+    {
+      "kind": "book",
+      "author": "Miller, George A.; Galanter, Eugene; Pribram, Karl H.",
+      "year": 1960,
+      "title": "Plans and the Structure of Behavior",
+      "publisher": "Henry Holt and Co.",
+      "doi": "10.1037/10039-000"
+    }
+  ]
+}

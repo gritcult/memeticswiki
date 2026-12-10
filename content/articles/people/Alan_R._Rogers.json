@@ -1,0 +1,58 @@
+{
+  "title": "Alan R. Rogers",
+  "short": "Population geneticist and anthropologist whose 1988 model gave cultural evolution 'Rogers' paradox' about the limits of social learning.",
+  "aliases": [
+    "Alan Rogers"
+  ],
+  "infobox": {
+    "Fields": "Population genetics, anthropology",
+    "Known for": "Rogers' paradox (1988)",
+    "Notable works": "\"Does biology constrain culture?\" (1988)"
+  },
+  "lead": [
+    "**Alan R. Rogers** is a population geneticist and anthropologist best known in cultural evolution for a 1988 model that produced what is now called Rogers' paradox.[1][2] The result is a standard reference in [[Dual inheritance theory]], the study of how genes and culture evolve together."
+  ],
+  "sections": [
+    {
+      "title": "Rogers' paradox",
+      "paras": [
+        "In \"Does biology constrain culture?\", published in American Anthropologist in 1988, Rogers modelled a population of individual learners, who pay a cost to find out what works for themselves, and social learners, who copy someone else and save that cost.[1] Copiers spread while they are rare, but as they become common they increasingly pass on out-of-date information. The population settles at a mix in which its average fitness is no higher than that of a population of individual learners alone, even though copying looks like a bargain for each individual.[1][2]",
+        "The result puzzled researchers because it seemed to say that [[Social learning]] cannot raise fitness, when human societies plainly rely on it. Later work, reviewed by Boyd, Richerson and Henrich in 2011, argues that the paradox disappears when copiers are able to copy selectively and so avoid passing on poor information.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Dual inheritance theory",
+    "Social learning",
+    "Cultural evolution"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Rogers, Alan R.",
+      "year": 1988,
+      "title": "Does biology constrain culture?",
+      "journal": "American Anthropologist",
+      "volume": "90",
+      "issue": "4",
+      "pages": "819-831",
+      "doi": "10.1525/aa.1988.90.4.02a00030"
+    },
+    {
+      "kind": "paper",
+      "author": "Boyd, Robert; Richerson, Peter J.; Henrich, Joseph",
+      "year": 2011,
+      "title": "The cultural niche: why social learning is essential for human adaptation",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "108",
+      "issue": "Supplement 2",
+      "pages": "10918-10925",
+      "doi": "10.1073/pnas.1100290108"
+    }
+  ],
+  "type": "person",
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ]
+}

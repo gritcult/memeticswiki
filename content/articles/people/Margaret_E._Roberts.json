@@ -1,0 +1,53 @@
+{
+  "title": "Margaret E. Roberts",
+  "type": "person",
+  "short": "American political scientist at the University of California, San Diego, who studies censorship and information control in China.",
+  "aliases": [
+    "Margaret Roberts"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Nationality": "American",
+    "Occupation": "Political scientist",
+    "Employer": "University of California, San Diego",
+    "Notable works": "Censored: Distraction and Diversion Inside China's Great Firewall (2018)"
+  },
+  "lead": [
+    "**Margaret E. Roberts** is an American political scientist and professor at the University of California, San Diego, who specialises in China and in censorship.[1] She is the author of Censored: Distraction and Diversion Inside China's Great Firewall (Princeton University Press, 2018).[1]",
+    "In the study of [[Astroturfing]] she is cited as a co-author, with [[Gary King]] and [[Jennifer Pan]], of a 2017 study that estimated that the Chinese government fabricates about 448 million social media comments a year, posted as if they were ordinary users' opinions.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Research",
+      "paras": [
+        "Roberts took a BA in international relations and economics and an MA in statistics at Stanford, and a PhD in government at Harvard.[1] Her work examines how states control information through distraction and diversion and not only through outright blocking.[1] She co-wrote \"The Authoritarian Data Problem\" with Eddie Yang in the Journal of Democracy in October 2023.[1]",
+        "The 2017 study found that, contrary to the common assumption, these posts mostly avoided arguing with critics and instead cheered for China and the Communist Party, apparently to distract the public and change the subject.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Astroturfing",
+    "Propaganda"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Margaret E. Roberts",
+      "url": "https://en.wikipedia.org/wiki/Margaret_E._Roberts"
+    },
+    {
+      "kind": "paper",
+      "author": "King, Gary; Pan, Jennifer; Roberts, Margaret E.",
+      "year": 2017,
+      "title": "How the Chinese Government Fabricates Social Media Posts for Strategic Distraction, Not Engaged Argument",
+      "journal": "American Political Science Review",
+      "volume": "111",
+      "issue": "3",
+      "pages": "484 to 501",
+      "doi": "10.1017/S0003055417000144"
+    }
+  ]
+}

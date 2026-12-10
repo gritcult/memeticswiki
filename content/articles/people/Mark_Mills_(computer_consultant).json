@@ -1,0 +1,39 @@
+{
+  "title": "Mark Mills (computer consultant)",
+  "type": "person",
+  "short": "Computer consultant in Dallas, Texas, who served as one of the editors of the Journal of Memetics.",
+  "aliases": [
+    "Mark Mills"
+  ],
+  "categories": [
+    "People",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Occupation": "Computer consultant",
+    "Known for": "Editor of the Journal of Memetics"
+  },
+  "lead": [
+    "**Mark Mills** was one of the editors of the [[Journal of Memetics]], listed on the journal's information page as a computer consultant with Veridion in Dallas, Texas.[1]"
+  ],
+  "sections": [
+    {
+      "title": "Role in the Journal of Memetics",
+      "paras": [
+        "The journal, subtitled Evolutionary Models of Information Transmission, published only peer-reviewed papers and was run by an editorial board of reviewers supported by an advisory board.[1] Mills sat on the editorial board alongside [[Michael L. Best|Michael Best]] of the MIT Media Lab, Gary Boyd of Concordia University, [[Bruce Edmonds]] and David Hales of the Centre for Policy Modelling at Manchester Metropolitan University, [[Francis Heylighen]], Paul Marsden, Martin de Jong and [[Hans-Cees Speel]] of Delft University of Technology, [[Aaron Lynch]] and Mario Vaneechoutte.[1] The advisory board was [[Susan Blackmore]], [[Gary Cziko]], [[Richard Dawkins]], [[Daniel Dennett]], [[Liane Gabora]] and David Hull.[1]",
+        "The journal invited work on the mechanisms of evolutionary processes, comparisons of models of evolution, questions of epistemology and the limits of the evolutionary approach, empirical research, and efforts to structure memetics as a science.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Journal of Memetics"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Information about JoM-EMIT",
+      "site": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "url": "http://cfpm.org/jom-emit/about.html"
+    }
+  ]
+}

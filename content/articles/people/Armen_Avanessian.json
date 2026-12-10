@@ -1,0 +1,54 @@
+{
+  "title": "Armen Avanessian",
+  "short": "Austrian philosopher and writer (born 1973), co-editor with Robin Mackay of #Accelerate: The Accelerationist Reader (2014).",
+  "aliases": [],
+  "infobox": {
+    "Born": "1973",
+    "Nationality": "Austrian",
+    "Fields": "Philosophy, literary studies",
+    "Known for": "Editing #Accelerate: The Accelerationist Reader (2014)"
+  },
+  "lead": [
+    "**Armen Avanessian** (born 1973) is an Austrian writer, philosopher and literary scholar.[1] He is known in the history of [[Accelerationism]] as co-editor, with [[Maya B. Kronic|Robin Mackay]], of #Accelerate: The Accelerationist Reader (2014).[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "The Accelerationist Reader",
+      "paras": [
+        "#Accelerate: The Accelerationist Reader was published by Urbanomic in Falmouth in 2014 and gathered texts by the [[Cybernetic Culture Research Unit]], [[Ray Brassier]], [[Tiziana Terranova]] and others.[2][3]",
+        "Mackay, who wrote as Kronic in the CCRU, credited the publication of Fanged Noumena with sparking new accelerationist thinking.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Accelerationism",
+    "Cybernetic Culture Research Unit"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Armen Avanessian (Q23978392)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q23978392"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Accelerationism",
+      "url": "https://en.wikipedia.org/wiki/Accelerationism"
+    },
+    {
+      "kind": "book",
+      "author": "Mackay, Robin; Avanessian, Armen (eds)",
+      "year": 2014,
+      "title": "#Accelerate: The Accelerationist Reader",
+      "publisher": "Urbanomic",
+      "place": "Falmouth",
+      "isbn": "978-0-9575295-5-7"
+    }
+  ],
+  "type": "person",
+  "categories": [
+    "People",
+    "Philosophy"
+  ]
+}

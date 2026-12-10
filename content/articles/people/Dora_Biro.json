@@ -1,0 +1,52 @@
+{
+  "title": "Dora Biro",
+  "type": "person",
+  "short": "Oxford behavioural biologist who with Takao Sasaki showed in 2017 that pigeon pairs can build up improved routes across generations.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Fields": "Animal behaviour; collective cognition",
+    "Known for": "Experimental evidence for cumulative culture in homing pigeons (with Takao Sasaki)"
+  },
+  "lead": [
+    "**Dora Biro** is a behavioural biologist in the Department of Zoology at the University of Oxford, whose work centres on how groups of homing pigeons make navigation decisions.[1] She is cited in work on [[Cumulative culture]] for a 2017 experiment with Takao Sasaki.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Pigeon experiment",
+      "paras": [
+        "Sasaki and Biro found that homing pigeons flying in pairs, with one bird replaced in each generation, improved their routes across generations beyond what single birds achieved.[2] The result was published in *Nature Communications* and framed as a case of collective intelligence emerging from the accumulation of knowledge over time.[2][3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cumulative culture"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Dora Biro",
+      "url": "https://en.wikipedia.org/wiki/Dora_Biro"
+    },
+    {
+      "kind": "paper",
+      "author": "Sasaki, Takao; Biro, Dora",
+      "year": 2017,
+      "title": "Cumulative culture can emerge from collective intelligence in animal groups",
+      "journal": "Nature Communications",
+      "volume": "8",
+      "pages": "15049",
+      "doi": "10.1038/ncomms15049"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Homing pigeons share our human ability to build knowledge across generations",
+      "site": "University of Oxford",
+      "url": "https://www.ox.ac.uk/node/1376541"
+    }
+  ]
+}

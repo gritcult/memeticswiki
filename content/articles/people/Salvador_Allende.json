@@ -1,0 +1,58 @@
+{
+  "title": "Salvador Allende",
+  "type": "person",
+  "short": "Chilean president (1908 to 1973) whose government backed Project Cybersyn, a cybernetic system for steering the economy built by Stafford Beer.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Cybernetics",
+    "Systems theory"
+  ],
+  "infobox": {
+    "Born": "26 June 1908",
+    "Died": "11 September 1973",
+    "Nationality": "Chilean",
+    "Known for": "President of Chile 1970 to 1973; sponsor of Project Cybersyn"
+  },
+  "lead": [
+    "**Salvador Allende** (1908 to 1973) was the 29th president of Chile, in office from 3 November 1970 until 11 September 1973.[1] In the history of [[Cybernetics]] he matters as the head of government under whom [[Stafford Beer]] applied cybernetics to management in Project Cybersyn, a system for steering the Chilean economy.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Project Cybersyn",
+      "paras": [
+        "During his presidency Allende backed Project Cybersyn, a system for decentralised economic planning developed by the British cybernetician Stafford Beer.[1]"
+      ]
+    },
+    {
+      "title": "Overthrow",
+      "paras": [
+        "On 11 September 1973 the military moved against his government in a coup that was supported by the CIA, and Allende died in his office that day as troops surrounded La Moneda Palace.[1] The exact circumstances of his death are still disputed.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cybernetics",
+    "Stafford Beer"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Salvador Allende",
+      "url": "https://en.wikipedia.org/wiki/Salvador_Allende"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Cybernetics",
+      "url": "https://en.wikipedia.org/wiki/Cybernetics"
+    },
+    {
+      "kind": "book",
+      "author": "Kline, Ronald R.",
+      "year": 2015,
+      "title": "The Cybernetics Moment: Or Why We Call Our Age the Information Age",
+      "publisher": "Johns Hopkins University Press",
+      "place": "Baltimore"
+    }
+  ]
+}

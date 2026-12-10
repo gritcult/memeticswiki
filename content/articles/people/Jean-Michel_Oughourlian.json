@@ -1,0 +1,67 @@
+{
+  "title": "Jean-Michel Oughourlian",
+  "type": "person",
+  "short": "French neuropsychiatrist (born 1940) who co-wrote Things Hidden since the Foundation of the World with René Girard and applied mimetic theory to psychology.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "20 August 1940",
+    "Nationality": "Armenian-French",
+    "Fields": "Neuropsychiatry, psychology",
+    "Known for": "Mimetic psychology; Things Hidden since the Foundation of the World (1978)"
+  },
+  "lead": [
+    "**Jean-Michel Oughourlian** (born 1940) is a French neuropsychiatrist and psychologist, born in Beirut, who collaborated with [[René Girard]] and applied Girard's [[Mimetic theory]] of desire to psychiatry.[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Work with Girard",
+      "paras": [
+        "Oughourlian and the psychiatrist Guy Lefort were Girard's interlocutors in Things Hidden since the Foundation of the World (1978; English 1987), a long dialogue in which Girard argued that the Hebrew Bible and above all the Gospels tell the story of collective violence from the side of the victim and so expose the scapegoat mechanism that myth conceals.[3][4][1] Oughourlian later worked with Girard and Trevor Cribben Merrill on Psychopolitique (2010).[1]"
+      ]
+    },
+    {
+      "title": "Mimetic psychology",
+      "paras": [
+        "In his own books Oughourlian questioned the primacy of the unconscious in Freud, holding that the unconscious is the other.[1] In Un mime nommé désir (1982; English The Puppet of Desire, 1991) he argued that neuroses and psychoses conceal the imitative nature of desire.[1] Later works include Genèse du désir (2007) and Psychopolitique (2010).[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "René Girard",
+    "Mimetic theory"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Jean-Michel Oughourlian",
+      "url": "https://en.wikipedia.org/wiki/Jean-Michel_Oughourlian"
+    },
+    {
+      "kind": "web",
+      "title": "Jean-Michel Oughourlian (Q3168104)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3168104"
+    },
+    {
+      "kind": "web",
+      "author": "Andrade, Gabriel",
+      "title": "René Girard (1923-2015)",
+      "site": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/girard/"
+    },
+    {
+      "kind": "book",
+      "author": "Girard, René",
+      "year": 1987,
+      "title": "Things Hidden since the Foundation of the World",
+      "publisher": "Stanford University Press",
+      "place": "Stanford",
+      "isbn": "0-8047-1403-7"
+    }
+  ]
+}

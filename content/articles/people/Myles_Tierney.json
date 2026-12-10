@@ -1,0 +1,58 @@
+{
+  "title": "Myles Tierney",
+  "type": "person",
+  "short": "American mathematician (1937 to 2017) who founded the theory of elementary toposes with William Lawvere.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "September 1937",
+    "Died": "5 October 2017",
+    "Nationality": "American",
+    "Fields": "Category theory; algebraic topology",
+    "Known for": "Elementary toposes (with William Lawvere)"
+  },
+  "lead": [
+    "**Myles Tierney** (1937 to 2017) was an American mathematician and professor at Rutgers University who, with [[William Lawvere]], founded the theory of elementary toposes.[1][2] In the study of abstraction his work belongs to [[Category theory]], where a topos is a category that behaves like a universe of sets.[3]"
+  ],
+  "sections": [
+    {
+      "title": "Elementary toposes",
+      "paras": [
+        "Lawvere proposed the category of categories, and later an elementary theory of the category of sets, as foundations for mathematics that could replace set theory. With Tierney he gave an elementary axiomatisation of toposes, categories that behave like universes of sets.[3]"
+      ]
+    },
+    {
+      "title": "Career",
+      "paras": [
+        "Tierney took his BA at Brown University in 1959 and his PhD at Columbia University in 1965 under [[Samuel Eilenberg]], with a dissertation on classifying spaces for K-theory mod p.[2] After positions at Rice University and ETH Zurich he became an associate professor at Rutgers in 1968, and he was named a Fellow of the American Mathematical Society.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Category theory"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Myles Tierney (Q15835963)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q15835963"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Myles Tierney",
+      "url": "https://en.wikipedia.org/wiki/Myles_Tierney"
+    },
+    {
+      "kind": "web",
+      "author": "Marquis, Jean-Pierre",
+      "title": "Category Theory",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/category-theory/",
+      "date": "2019-08-29"
+    }
+  ]
+}

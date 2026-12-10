@@ -1,0 +1,63 @@
+{
+  "title": "Henri Poincaré",
+  "type": "person",
+  "short": "French mathematician, physicist and philosopher of science (1854 to 1912), whose discoveries are a case study in how analogy produces new ideas.",
+  "aliases": [
+    "Henri Poincare",
+    "Poincaré"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "29 April 1854, Nancy",
+    "Died": "17 July 1912, Paris",
+    "Nationality": "French",
+    "Fields": "Mathematics; theoretical physics; philosophy of science",
+    "Notable works": "Science and Hypothesis (1902); The Value of Science (1900)"
+  },
+  "lead": [
+    "**Henri Poincaré** (1854 to 1912) was a French mathematician, theoretical physicist and philosopher of science.[1] He enters the study of abstraction as one of the two scientists, with [[Albert Einstein]], whose discoveries Douglas Hofstadter and [[Emmanuel Sander]] examine in *Surfaces and Essences* as chains of analogies.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Scientific work",
+      "paras": [
+        "Poincaré founded the qualitative theory of differential equations in 1881 to 1882, and his work on the three-body problem, which won King Oscar II's prize in 1887, showed that the problem is not integrable and laid foundations for chaos theory.[1] He is regarded as the creator of algebraic topology, and the Poincaré conjecture, later solved by Grigori Perelman, is named for him.[1] In relativity he gave the Lorentz transformations their modern form and named the principle of relativity in 1904.[1]"
+      ]
+    },
+    {
+      "title": "Philosophy and creativity",
+      "paras": [
+        "His philosophy of science includes *La Valeur de la science* (1900) and *La Science et l'hypothèse* (1902), and he is credited with originating the conventionalist view of scientific theory.[1]",
+        "On how discoveries are made, he worked in short fixed sessions, often solved problems in his head before writing them down, and believed his subconscious kept working on a problem while he attended to others.[1]"
+      ]
+    },
+    {
+      "title": "In Surfaces and Essences",
+      "paras": [
+        "In Hofstadter and Sander's book, the middle part follows analogy in scientific discovery, with extended studies of how Poincaré and Einstein reached new ideas through chains of analogies.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Surfaces and Essences"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Henri Poincaré",
+      "url": "https://en.wikipedia.org/wiki/Henri_Poincar%C3%A9"
+    },
+    {
+      "kind": "web",
+      "author": "Cohen, Martin",
+      "title": "Surfaces and Essences: Analogy As the Fuel and Fire of Thinking, by Douglas R. Hofstadter and Emmanuel Sander",
+      "site": "Times Higher Education",
+      "url": "https://www.timeshighereducation.com/node/114457",
+      "date": "2013-07-18"
+    }
+  ]
+}

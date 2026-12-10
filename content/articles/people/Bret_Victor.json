@@ -1,0 +1,104 @@
+{
+  "title": "Bret Victor",
+  "type": "person",
+  "short": "American interface designer and researcher, author of the 2011 interactive essay Up and Down the Ladder of Abstraction and founder of Dynamicland.",
+  "aliases": [
+    "Victor"
+  ],
+  "categories": [
+    "People",
+    "Abstraction",
+    "Computing"
+  ],
+  "infobox": {
+    "Nationality": "American",
+    "Fields": "Interface design, computer science, electrical engineering",
+    "Education": "California Institute of Technology (BS, 1999); University of California, Berkeley (MS, 2001)",
+    "Employers": "Alesis; Apple (2007 to 2011); Communications Design Group (from 2014); Dynamicland",
+    "Known for": "Interactive essays and talks on dynamic media; explorable explanations; Dynamicland",
+    "Notable works": "[[Up and Down the Ladder of Abstraction]] (2011); Explorable Explanations (2011); Inventing on Principle (2012); The Future of Programming (2013)"
+  },
+  "lead": [
+    "**Bret Victor** is an American interface designer, computer scientist and electrical engineer, known for interactive essays and talks about how computers could become a medium for thinking, and for founding Dynamicland, a research lab in Oakland, California.[1][2]",
+    "In the study of [[Abstraction|abstraction]] he is known for [[Up and Down the Ladder of Abstraction]] (2011), an interactive essay that turned the old image of a [[Ladder of abstraction|ladder of abstraction]] into a working method: to understand a system, climb to views that cover many cases at once, then step back down to particular cases to explain what the high view reveals.[3]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Victor took a bachelor's degree in electrical engineering at the California Institute of Technology in 1999 and a master's at the University of California, Berkeley, in 2001.[2] At the music technology company Alesis he developed the Ion and Micron synthesisers. From 2007 to 2011 he worked at Apple as a \"human interface inventor\", in the small group behind the first iPad design.[2] In 2014 he joined the Communications Design Group as a researcher, working on software to help citizens and scientists model and understand systems, and he later founded Dynamicland.[2]",
+        "His talks \"Inventing on Principle\" (2012) and \"The Future of Programming\" (2013) brought him wide attention.[2][4] In them and in his essays he argues for a dynamic medium, complaining that most people use computers as very fast emulators of paper.[2] He describes his own aim as creating a humane dynamic medium.[4] Dynamicland, which he calls a computer that is a place where people work together in the real world, is a nonprofit that treats physical space as the computing environment.[5]"
+      ]
+    },
+    {
+      "title": "Up and Down the Ladder of Abstraction",
+      "paras": [
+        "Published on his website in October 2011, the essay works through a single example, a simulated car that steers back towards a road whenever it drifts off.[3] Moving up the ladder means replacing one concrete value with a view of many: abstracting over time by drawing the car's whole trajectory instead of a single moment, then abstracting over a parameter by overlaying trajectories for a range of turning rates or plotting a measure of performance against the rate. Moving down means picking one case out of such a view to find the cause of a pattern it shows.[3] The essay's main claim is that \"the most powerful way to gain insight into a system is by moving between levels of abstraction\".[3]",
+        "The image is older. It was popularised by the general semanticist [[S. I. Hayakawa]] in his book Language in Action, and writing teachers still use it to urge writers to move between concrete detail and general statement.[6] Victor's essay does not refer to Hayakawa; it applies the image to design, so that the rungs are interactive views of a system's behaviour rather than words.[3] It draws instead on the computing tradition of [[Richard Hamming]] and [[Alan Kay]].[3]"
+      ]
+    },
+    {
+      "title": "Explorable explanations",
+      "paras": [
+        "In \"Explorable Explanations\" (March 2011) Victor proposed reactive documents: texts that embed adjustable models in the author's argument, so that readers can change the assumptions and see the consequences for themselves, and authors must expose their reasoning to checking.[7] He summed up the aim as changing people's relationship with text.[7] The essay popularised the term explorable explanation for such interactive pieces.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Up and Down the Ladder of Abstraction",
+    "Ladder of abstraction",
+    "S. I. Hayakawa",
+    "Abstraction",
+    "Alan Kay"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Bret Victor (Q28086018)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q28086018"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Bret Victor",
+      "url": "https://en.wikipedia.org/wiki/Bret_Victor"
+    },
+    {
+      "kind": "web",
+      "author": "Victor, Bret",
+      "title": "Up and Down the Ladder of Abstraction: A Systematic Approach to Interactive Visualization",
+      "site": "worrydream.com",
+      "url": "https://worrydream.com/LadderOfAbstraction/",
+      "date": "2011-10"
+    },
+    {
+      "kind": "web",
+      "author": "Victor, Bret",
+      "title": "Bret Victor (home page)",
+      "site": "worrydream.com",
+      "url": "https://worrydream.com/"
+    },
+    {
+      "kind": "web",
+      "title": "Dynamicland",
+      "site": "Dynamicland",
+      "url": "https://dynamicland.org/"
+    },
+    {
+      "kind": "web",
+      "author": "Clark, Roy Peter",
+      "title": "Writing Tool #13: Show and Tell",
+      "site": "Poynter",
+      "url": "https://poynter.org/?p=23159",
+      "date": "2004-05-19"
+    },
+    {
+      "kind": "web",
+      "author": "Victor, Bret",
+      "title": "Explorable Explanations",
+      "site": "worrydream.com",
+      "url": "https://worrydream.com/ExplorableExplanations/",
+      "date": "2011-03-10"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "title": "Geoffrey Hellman",
+  "type": "person",
+  "short": "American philosopher (born 1943) who reconstructed mathematics in modal logic without abstract objects.",
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "16 August 1943",
+    "Nationality": "American",
+    "Fields": "Philosophy of mathematics",
+    "Known for": "Modal-structural nominalism"
+  },
+  "lead": [
+    "**Geoffrey Hellman** (born 1943) is an American philosopher of mathematics.[1] He is one of the nominalists who reconstructed mathematics without abstract objects."
+  ],
+  "sections": [
+    {
+      "title": "Role in the debate over abstract objects",
+      "paras": [
+        "Some nominalists accepted the challenge of showing that mathematics can do without abstract objects. [[Hilary Putnam]] and Hellman did this separately, by reformulating mathematical theories in modal logic so as to avoid asserting that mathematical objects exist.[2][3]",
+        "[[John P. Burgess|John Burgess]] and Gideon Rosen's A Subject with No Object (1997) sorted such strategies into hermeneutic nominalism, which claims to state what scientific theories really meant, and revolutionary nominalism, which proposes to replace them.[3][4] Putnam and Hellman worked separately, and each used modal logic as the means of avoiding commitment to mathematical objects.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstract object",
+    "Nominalism"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Geoffrey Hellman (Q5534656)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5534656"
+    },
+    {
+      "kind": "web",
+      "author": "Falguera, José L.; Martínez-Vidal, Concha; Rosen, Gideon",
+      "title": "Abstract Objects",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/abstract-objects/",
+      "date": "2001-07-19"
+    },
+    {
+      "kind": "web",
+      "author": "Falguera, José L.; Martínez-Vidal, Concha; Rosen, Gideon",
+      "title": "Abstract Objects",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/abstract-objects/",
+      "date": "2001-07-19"
+    },
+    {
+      "kind": "book",
+      "author": "Burgess, John P.; Rosen, Gideon",
+      "year": 1997,
+      "title": "A Subject with No Object: Strategies for Nominalistic Interpretation of Mathematics",
+      "publisher": "Oxford University Press",
+      "place": "Oxford"
+    }
+  ]
+}

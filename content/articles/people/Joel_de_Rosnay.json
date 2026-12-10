@@ -1,0 +1,56 @@
+{
+  "title": "Joël de Rosnay",
+  "type": "person",
+  "short": "French scientist and writer, a member of the 1996 Global Brain Group and a long-standing commentator on how new technologies change society.",
+  "aliases": [
+    "Joel de Rosnay",
+    "de Rosnay"
+  ],
+  "categories": [
+    "People",
+    "Cybernetics",
+    "Systems theory"
+  ],
+  "infobox": {
+    "Born": "12 June 1937, Curepipe, Mauritius",
+    "Nationality": "French",
+    "Occupation": "Scientist and writer",
+    "Known for": "Member of the Global Brain Group"
+  },
+  "lead": [
+    "**Joël de Rosnay** (born 1937) is a Mauritius-born French scientist and writer who has lived in Paris since 1945.[1] He is president of Biotics International, a consultancy on the effect of new technologies on industry, and was director of forecasting and assessment at the Cité des Sciences et de l'Industrie until 2002.[1]",
+    "Memetics and cybernetics meet his name in the history of the [[Global brain]]: in 1996 he was among the members of the Global Brain Group, set up by Francis Heylighen and [[Ben Goertzel]] to discuss the idea of the planet's communication networks acting like a brain.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Global Brain Group",
+      "paras": [
+        "The group was a discussion circle chaired by Heylighen.[2][3] Besides de Rosnay its members included Valentin Turchin, [[Peter Russell]], Gottfried Mayer-Kress, [[Johan Bollen]], [[Cliff Joslyn]] and [[Pierre Lévy]].[2] It was later replaced by the Global Brain Institute at the Free University of Brussels, set up in 2012.[2][3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Global brain",
+    "Cybernetics"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Joël de Rosnay",
+      "url": "https://en.wikipedia.org/wiki/Jo%C3%ABl_de_Rosnay"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis",
+      "title": "The Global Brain Group",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/GBRAIN-L.html",
+      "date": "2012-07-23"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Global brain",
+      "url": "https://en.wikipedia.org/wiki/Global_brain"
+    }
+  ]
+}

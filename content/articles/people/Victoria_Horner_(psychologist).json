@@ -1,0 +1,146 @@
+{
+  "title": "Victoria Horner (psychologist)",
+  "type": "person",
+  "short": "Comparative psychologist whose experiments with Andrew Whiten and Frans de Waal showed chimpanzees spreading traditions by social learning, with conformity and prestige effects.",
+  "aliases": [
+    "Victoria Horner",
+    "Vicky Horner",
+    "V. Horner"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Education": "University of St Andrews (PhD)",
+    "Institutions": "University of St Andrews; Living Links Center, Yerkes National Primate Research Center, Emory University",
+    "Fields": "Comparative psychology, primate cognition, social learning",
+    "Known for": "Opaque and clear puzzle-box experiments on imitation and emulation; experimental traditions in chimpanzees; conformity and prestige in chimpanzee social learning",
+    "Notable works": "\"Causal knowledge and imitation/emulation switching in chimpanzees and children\" (2005, with Whiten); \"Conformity to cultural norms of tool use in chimpanzees\" (2005, with Whiten and de Waal)"
+  },
+  "lead": [
+    "**Victoria Horner**, also known as **Vicky Horner**, is a comparative psychologist who studies social learning and culture in chimpanzees and children. She trained under [[Andrew Whiten]] at the University of St Andrews and later worked with [[Frans de Waal]] at the Living Links Center of the Yerkes National Primate Research Center at Emory University.[1][2][3]",
+    "Her experiments bear on the questions of [[Imitation (memetics)|imitation]] and animal culture. With Whiten she showed that chimpanzees copy irrelevant actions only when they cannot see how a task works, while children copy them regardless; and with Whiten and de Waal she showed that tool-use techniques seeded in captive chimpanzee groups spread as group traditions, with a [[Conformist transmission|conformity bias]] that had been regarded as a hallmark of human culture.[4][5]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Horner took her PhD at St Andrews under Whiten's supervision with a thesis titled Causal Information and Social Learning in Chimpanzees (Pan troglodytes) and Children (Homo sapiens), and published from the university's Centre for Social Learning and Cognitive Evolution.[1][4][6] By 2005 she was also working at the Living Links Center at Emory, where in a 2009 public blog for the PBS series The Human Spark she described the group's method of training one chimpanzee in each of two social groups as an \"inventor\" of a different solution to a food puzzle and tracking whether and how each behaviour spread.[3][6]"
+      ]
+    },
+    {
+      "title": "Imitation and emulation",
+      "paras": [
+        "In a study published in Animal Cognition, Horner and Whiten had a human demonstrator use a tool to get a reward from a puzzle box, using a mixture of causally relevant and irrelevant actions. Young wild-born chimpanzees from an African sanctuary and three- and four-year-old children watched with the box either opaque or clear.[4] With the opaque box, where the effect of the tool inside could not be seen, the chimpanzees reproduced both the relevant and irrelevant actions; with the clear box they dropped the irrelevant actions for a more efficient technique of their own. The children imitated every action in both conditions, at the cost of efficiency.[4] The authors concluded that chimpanzees prefer emulation, reproducing the result, when they have enough causal information, and that the children's behaviour may reflect a greater susceptibility to cultural conventions.[4]"
+      ]
+    },
+    {
+      "title": "Traditions in captive chimpanzees",
+      "paras": [
+        "In a study in Nature in 2005, Whiten, Horner and de Waal trained a high-ranking female from each of two groups of captive chimpanzees, out of sight of the others, to use one of two techniques for getting food from the same \"Pan-pipe\" apparatus, then returned each female to her group. All but two of 32 chimpanzees mastered the new technique under the influence of their local expert, while none did so in a third group without an expert. Most adopted the method seeded in their group, and the traditions continued to diverge over time; some chimpanzees who discovered the other method went back to the one their companions used.[5] The authors read this as a conformity bias; see [[Conformist transmission]].[5]",
+        "A 2006 study used a diffusion chain, in which a behaviour passes from one individual to the next to simulate transmission across generations. Two ways of opening a foraging device were passed faithfully along chains of six and five chimpanzees, so that the last animal used the same method as the original trained model, and a comparison with children gave similar results.[7] Later work with Kristin Bonnie showed that arbitrary conventions, sequences of actions with no logical link to the reward, also spread within the groups in which they were seeded.[8]",
+        "In 2010 Horner and colleagues reported that when chimpanzees could watch two models of their own species solve a foraging problem in different ways, they preferred to copy the older, higher-ranking individual with a record of success, which they took as evidence of [[Prestige bias|prestige-based cultural transmission]], a tendency that had been declared uniquely human.[2] With de Waal she also reported in 2011 that chimpanzees given a choice between a selfish token and a prosocial one, which rewarded a partner too, showed a significant bias for the prosocial option.[9]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Andrew Whiten",
+    "Frans de Waal",
+    "Social learning",
+    "Conformist transmission",
+    "Overimitation"
+  ],
+  "sources": [
+    {
+      "kind": "thesis",
+      "author": "Horner, Victoria",
+      "year": 2004,
+      "title": "Causal information and social learning in chimpanzees (Pan troglodytes) and children (Homo sapiens)",
+      "publisher": "University of St Andrews",
+      "note": "PhD thesis, supervised by Andrew Whiten",
+      "url": "https://hdl.handle.net/10023/13119"
+    },
+    {
+      "kind": "paper",
+      "author": "Horner, Victoria; Proctor, Darby; Bonnie, Kristin E.; Whiten, Andrew; de Waal, Frans B. M.",
+      "year": 2010,
+      "title": "Prestige Affects Cultural Learning in Chimpanzees",
+      "journal": "PLoS ONE",
+      "volume": "5",
+      "issue": "5",
+      "pages": "e10625",
+      "doi": "10.1371/journal.pone.0010625"
+    },
+    {
+      "kind": "web",
+      "author": "Horner, Vicky",
+      "title": "Spark Blog: Chimpanzee Culture",
+      "site": "The Human Spark, PBS",
+      "url": "https://www.pbs.org/wnet/humanspark/featured/spark-blog-chimpanzee-culture/272",
+      "date": "2009-08-26"
+    },
+    {
+      "kind": "paper",
+      "author": "Horner, Victoria; Whiten, Andrew",
+      "year": 2005,
+      "title": "Causal knowledge and imitation/emulation switching in chimpanzees (Pan troglodytes) and children (Homo sapiens)",
+      "journal": "Animal Cognition",
+      "volume": "8",
+      "issue": "3",
+      "pages": "164-181",
+      "doi": "10.1007/s10071-004-0239-6"
+    },
+    {
+      "kind": "paper",
+      "author": "Whiten, Andrew; Horner, Victoria; de Waal, Frans B. M.",
+      "year": 2005,
+      "title": "Conformity to cultural norms of tool use in chimpanzees",
+      "journal": "Nature",
+      "volume": "437",
+      "issue": "7059",
+      "pages": "737-740",
+      "doi": "10.1038/nature04047"
+    },
+    {
+      "kind": "web",
+      "title": "Victoria Horner (A5053258104)",
+      "site": "OpenAlex",
+      "url": "https://openalex.org/A5053258104"
+    },
+    {
+      "kind": "paper",
+      "author": "Horner, Victoria; Whiten, Andrew; Flynn, Emma; de Waal, Frans B. M.",
+      "year": 2006,
+      "title": "Faithful replication of foraging techniques along cultural transmission chains by chimpanzees and children",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "103",
+      "issue": "37",
+      "pages": "13878-13883",
+      "doi": "10.1073/pnas.0606015103"
+    },
+    {
+      "kind": "paper",
+      "author": "Bonnie, Kristin E.; Horner, Victoria; Whiten, Andrew; de Waal, Frans B. M.",
+      "year": 2007,
+      "title": "Spread of arbitrary conventions among chimpanzees: a controlled experiment",
+      "journal": "Proceedings of the Royal Society B",
+      "volume": "274",
+      "issue": "1608",
+      "pages": "367-372",
+      "doi": "10.1098/rspb.2006.3733"
+    },
+    {
+      "kind": "paper",
+      "author": "Horner, Victoria; Carter, J. Devyn; Suchak, Malini; de Waal, Frans B. M.",
+      "year": 2011,
+      "title": "Spontaneous prosocial choice by chimpanzees",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "108",
+      "issue": "33",
+      "pages": "13847-13851",
+      "doi": "10.1073/pnas.1111088108"
+    }
+  ]
+}

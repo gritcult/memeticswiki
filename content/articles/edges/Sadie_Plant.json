@@ -1,0 +1,98 @@
+{
+  "title": "Sadie Plant",
+  "type": "person",
+  "short": "British philosopher and cultural theorist (born 1964), author of Zeros + Ones and co-founder of the Cybernetic Culture Research Unit; a key voice of 1990s cyberfeminism.",
+  "aliases": [
+    "Plant, Sadie",
+    "Sarah Jane Plant"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Cybernetics"
+  ],
+  "infobox": {
+    "Born": "1964",
+    "Nationality": "British",
+    "Fields": "Philosophy, cultural theory",
+    "Known for": "Cyberfeminism, [[Cybernetic Culture Research Unit]]",
+    "Notable works": "The Most Radical Gesture (1992); Zeros + Ones (1997); Writing on Drugs (1999)"
+  },
+  "lead": [
+    "**Sadie Plant** (born 1964) is a British writer and cultural theorist trained in philosophy.[1] In the 1990s she taught at the University of Birmingham and then the University of Warwick, where the [[Cybernetic Culture Research Unit]] (CCRU) formed around her in 1995 before she left academic life to write.[2][1] Her book Zeros + Ones (1997) made her one of the best-known writers of 1990s cyberfeminism, arguing that the history of computing is bound up with weaving and with the overlooked work of women.[3][1]",
+    "Her work treats technology, drugs and media as forces that reorganise culture from below, a theme that links her to the cybernetic and network thinking that runs through the edges of [[Memetics|memetics]].[3][4]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Plant read philosophy at the University of Manchester, where she completed a doctorate in 1989; her research on the Situationist International became her first book, published by Routledge in 1992 as The Most Radical Gesture: The Situationist International in a Postmodern Age.[1] She then taught cultural studies at Birmingham, in the department that had grown out of the Centre for Contemporary Cultural Studies.[1]",
+        "In 1995 Warwick took her on as a research fellow, and several of her Birmingham students followed her there.[2] The CCRU took shape around her that year, with [[Nick Land]] as her closest ally in the philosophy department. According to [[Simon Reynolds]] she quit unexpectedly in March 1997 (other accounts say the end of 1996), and Land then led the unit.[2][1] [[Mark Fisher]], a founding member, wrote that the CCRU had been convened by Plant.[5]"
+      ]
+    },
+    {
+      "title": "Zeros + Ones",
+      "paras": [
+        "Fourth Estate in London and Doubleday in New York brought out Zeros + Ones: Digital Women and the New Technoculture in 1997.[1][3] Its starting point is Ada Lovelace's work with [[Charles Babbage]], and its claim is that computing descends from weaving: the punched cards of the Jacquard loom, which programmed patterns in cloth, became the model for programming numbers.[3] Plant argued that women had long done much of the hidden work of information technology, and she played on the binary of the title, with men as the ones and women as the zeros, to suggest that digital networks undermine old hierarchies between nature, people and machines.[3]",
+        "The book was written in short, non-linear fragments that mirror its subject. A reviewer in The Irish Times found that structure hard going, while noting that Plant had been tipped to do for the 1990s what [[Germaine Greer]] had done for the 1970s.[3]"
+      ]
+    },
+    {
+      "title": "Later work",
+      "paras": [
+        "Writing on Drugs (Faber and Faber, 1999) is a cultural history of the ways in which drugs and their prohibition have shaped literature, science and modern society.[1][4] Plant later wrote On the Mobile, a report commissioned by Motorola on the social effects of mobile phones, and has written for newspapers, magazines and artists.[1]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Plant did not write about memes as such, but her work belongs to the same family of ideas. Zeros + Ones describes culture as a self-organising network in which patterns propagate without central control, and the CCRU she helped found treated ideas and technologies as agents in [[Cybernetics|cybernetic]] feedback loops.[3][2] Writing on Drugs examines how substances and the stories told about them spread through a culture and change it, a subject close to the study of [[Social contagion|social contagion]].[4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cybernetic Culture Research Unit",
+    "Nick Land",
+    "Cybernetics"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Sadie Plant",
+      "url": "https://en.wikipedia.org/wiki/Sadie_Plant"
+    },
+    {
+      "kind": "web",
+      "author": "Reynolds, Simon",
+      "title": "Renegade Academia: The Cybernetic Culture Research Unit",
+      "site": "Energy Flash (director's cut of a 1999 feature for Lingua Franca)",
+      "url": "https://energyflashbysimonreynolds.blogspot.com/2009/11/renegade-academia-cybernetic-culture.html",
+      "date": "2009-11-03"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "A loom with a view",
+      "site": "The Irish Times",
+      "url": "https://www.irishtimes.com/culture/a-loom-with-a-view-1.113972",
+      "date": "1997-10-09"
+    },
+    {
+      "kind": "book",
+      "author": "Plant, Sadie",
+      "year": 1999,
+      "title": "Writing on Drugs",
+      "publisher": "Faber and Faber",
+      "place": "London",
+      "isbn": "0-571-19616-0"
+    },
+    {
+      "kind": "web",
+      "author": "Fisher, Mark",
+      "title": "Nick Land: Mind Games",
+      "site": "Dazed",
+      "url": "https://www.dazeddigital.com/artsandculture/article/10459/1/nick-land-mind-games",
+      "date": "2011-06-01"
+    }
+  ]
+}

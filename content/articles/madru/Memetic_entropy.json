@@ -1,0 +1,154 @@
+{
+ "title": "Memetic entropy",
+ "type": "concept",
+ "short": "A term borrowed from information theory for how much effort a meme or a medium demands before an idea can pass between minds.",
+ "aliases": [
+  "Meme entropy"
+ ],
+ "categories": [
+  "GRITCULT's concepts",
+  "MADRU",
+  "Memetics"
+ ],
+ "madru": "Entropy",
+ "infobox": {
+  "Introduced by": "[[GRITCULT]]",
+  "First use": "7 August 2018",
+  "Field": "[[Memetics]]",
+  "Related": "[[Memetic gravity]], [[Memetic time dilation]], [[Memetic velocity]]"
+ },
+ "lead": [
+  "**Memetic entropy** is a measure, borrowed in name from information theory, of how much effort it takes for a [[Meme|meme]] to pass from one mind to another, and of how condensed or settled a body of memes has become.[2][6] The term was introduced by [[GRITCULT]] in 2018 as information entropy theory applied to [[Memetics|memetics]].[1][2]",
+  "The term became part of the vocabulary of [[MADRU]], whose wiki kept a short page on it, and is tied to [[Memetic gravity|memetic gravity]], [[Memetic time dilation|memetic time dilation]] and [[Memetic velocity|memetic velocity]].[10][11][13][15]"
+ ],
+ "sections": [
+  {
+   "title": "Definition",
+   "paras": [
+    "Different memes require different inputs, some high in entropy and some low. A viral meme is low in entropy and so spreads easily, at the cost of a short life, like a candle that burns twice as bright.[2] Communication is the medium through which memes travel, and social media lowers the barrier to transmission and so lowers entropy.[3] The baseline of any travelling meme is its transference from mind to mind (see [[Memetic transference]]); what varies is memetic entropy, which depends on genetic factors, on technology and on the other memes already dominant in a culture.[4]",
+    "On this account the information age has changed the medium as a whole:",
+    {
+     "quote": "we're moving from a high entropy memetic environment to a low memetic entropy environment",
+     "cite": 5,
+     "by": "GRITCULT"
+    },
+    "Easier access to ideas through search engines and Wikipedia is the example of that shift.[5] Over time, ageing memes condense into [[Memeplex|memeplexes]] that grow lower in entropy.[6]"
+   ]
+  },
+  {
+   "title": "Applications",
+   "paras": [
+    "The concept is used to explain movement of the [[Overton window]]: the window shifts when the memetic entropy of the [[Meme pool|meme pool]] changes.[7] The passage from ideology to aesthetics is described as a form of compression achieved by lowering memetic entropy; see [[Ideological resolution]].[8] High-gravity, low-entropy memes can lock the minds they take over into first-order reasoning, and the internet as a whole is treated as a low-entropy medium.[13][15]",
+    "Memetic entropy is also described as spatial, which ties it to the claim that memetics does not work on its own and is better understood together with the [[Abstraction theory of mind|abstraction theory of mind]].[9]"
+   ]
+  },
+  {
+   "title": "On the MADRU wiki",
+   "paras": [
+    "The MADRU Memetics Wiki page \"Entropy\", which also answered to the name Memetic entropy, was last edited on 1 January 2019. It is a stub of two lines: brains need energy to build pathways or to signal, and those abstraction pathways resemble memes.[10][11] The wiki's page on memetic metrics lists entropy among the quantities a measure of memes would need, next to propagation, persistence, fidelity, fecundity and longevity.[14]"
+   ]
+  },
+  {
+   "title": "Relation to information theory and memetics",
+   "paras": [
+    "In [[Claude Shannon|Shannon]]'s 1948 theory of communication, entropy is a precise quantity: the average uncertainty, or information, of the messages a source produces.[12] Memetic entropy borrows the word rather than the formula. \"Low entropy\" marks a meme or a medium that needs little effort to pass on, and no way of measuring it has been proposed.[2][5] The trade-off between easy spread and short life recalls the three replicator properties that [[Richard Dawkins]] named in *The Selfish Gene*, copying-fidelity, fecundity and longevity, which can pull against one another; see [[Fidelity, fecundity and longevity]].[16]"
+   ]
+  }
+ ],
+ "see_also": [
+  "Memetic gravity",
+  "Memetic time dilation",
+  "Memetic velocity",
+  "Fidelity, fecundity and longevity",
+  "MADRU"
+ ],
+ "sources": [
+  {
+   "kind": "post",
+   "id": "1026809180223619073",
+   "q": "concept : memetic entropy"
+  },
+  {
+   "kind": "post",
+   "id": "1026832324661571585",
+   "q": "information entropy theory applied to memetics ... viral = low entropy => easier spread con : low lifespan candle burns twice as bright"
+  },
+  {
+   "kind": "post",
+   "id": "1026832859875762176",
+   "q": "social media, lowers transmission barrier lowers entropy"
+  },
+  {
+   "kind": "post",
+   "id": "1026834245786972160",
+   "q": "the baseline of traveling memes is the transference what varies is the memetic entropy"
+  },
+  {
+   "kind": "post",
+   "id": "1026835048098619392",
+   "q": "we're moving from a high entropy memetic environment to a low memetic entropy environment (non corporeally) easier access to ideas google : Wikipedia"
+  },
+  {
+   "kind": "post",
+   "id": "1026839647194947584",
+   "q": "they become a memeplex ... over time => condense over time => lower in entropy"
+  },
+  {
+   "kind": "post",
+   "id": "1029030700299771904",
+   "q": "the overton window changes when the memetic entropy of the memepool evolves"
+  },
+  {
+   "kind": "post",
+   "id": "1032368390495559680",
+   "q": "ideology => aesthetics :: form of ideological compression via lowering memetic entropy ordering"
+  },
+  {
+   "kind": "post",
+   "id": "1098122006975913984",
+   "q": "Memetic entropy is the same, it is spacial Why memetics is better understood WITH Abstraction Theory. Memetics doesn't work on its own."
+  },
+  {
+   "kind": "madru",
+   "page": "Entropy"
+  },
+  {
+   "kind": "archive",
+   "title": "Entropy (MADRU Memetics Wiki, archived copy)",
+   "site": "Internet Archive",
+   "url": "https://web.archive.org/web/20240625084103/https://memetics.miraheze.org/wiki/Entropy"
+  },
+  {
+   "kind": "paper",
+   "author": "Shannon, Claude E.",
+   "year": 1948,
+   "title": "A Mathematical Theory of Communication",
+   "journal": "Bell System Technical Journal",
+   "volume": "27",
+   "pages": "379-423",
+   "doi": "10.1002/j.1538-7305.1948.tb01338.x"
+  },
+  {
+   "kind": "post",
+   "id": "1027342843403218944",
+   "q": "due to some high gravity, low entropy memes that take over some minds they are prone to be stuck in 1st order reasoning"
+  },
+  {
+   "kind": "madru",
+   "page": "Memetic metrics"
+  },
+  {
+   "kind": "post",
+   "id": "1032692487322775560",
+   "q": "memetic time dilation of a low entropy medium"
+  },
+  {
+   "kind": "book",
+   "author": "Dawkins, Richard",
+   "year": 1976,
+   "title": "The Selfish Gene",
+   "publisher": "Oxford University Press",
+   "place": "Oxford"
+  }
+ ]
+}

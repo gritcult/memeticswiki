@@ -1,0 +1,53 @@
+{
+  "title": "Paul Thagard",
+  "type": "person",
+  "short": "Canadian philosopher of science and cognitive scientist who argued in 1980 against evolutionary epistemology.",
+  "aliases": [
+    "Thagard"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "1950",
+    "Nationality": "Canadian",
+    "Fields": "Cognitive science; philosophy of mind; philosophy of science",
+    "Known for": "Explanatory coherence; HOTCO",
+    "Notable works": "Against evolutionary epistemology (1980)"
+  },
+  "lead": [
+    "**Paul Richard Thagard** (born 1950) is a Canadian philosopher who works on cognitive science, the philosophy of mind and the philosophy of science and medicine, and is professor emeritus of philosophy at the University of Waterloo.[1]",
+    "In 1980 he argued that the analogy behind [[Evolutionary epistemology|evolutionary epistemology]] breaks down because variation in science is not blind: scientists design hypotheses with their problems in view, and theories are judged by criteria quite unlike reproductive success.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Wider work",
+      "paras": [
+        "In the philosophy of science Thagard is cited for computational models of conceptual revolutions, and his most distinctive contribution is the concept of explanatory coherence, which he applied to historical cases.[1] He also built HOTCO, a computer model of cognition that put emotion at its base.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Evolutionary epistemology"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Paul Thagard",
+      "url": "https://en.wikipedia.org/wiki/Paul_Thagard"
+    },
+    {
+      "kind": "paper",
+      "author": "Thagard, Paul",
+      "year": 1980,
+      "title": "Against evolutionary epistemology",
+      "journal": "PSA: Proceedings of the Biennial Meeting of the Philosophy of Science Association",
+      "volume": "1980",
+      "issue": "1",
+      "pages": "186-196",
+      "doi": "10.1086/psaprocbienmeetp.1980.1.192564"
+    }
+  ]
+}

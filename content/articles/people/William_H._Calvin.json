@@ -1,0 +1,65 @@
+{
+  "title": "William H. Calvin",
+  "type": "person",
+  "short": "American theoretical neurophysiologist (born 1939) at the University of Washington who argues that thought arises from Darwinian competition among patterns of brain activity.",
+  "aliases": [
+    "Calvin"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "30 April 1939",
+    "Nationality": "American",
+    "Fields": "Neurophysiology",
+    "Known for": "Darwinian accounts of brain function; the term Darwin machine",
+    "Notable works": "The Cerebral Symphony (1990); The Cerebral Code (1996); How Brains Think (1996)"
+  },
+  "lead": [
+    "**William H. Calvin** (born 1939) is an American theoretical neurophysiologist and professor at the University of Washington in Seattle.[1] He argues that Darwinian selection among patterns of brain activity gives rise to consciousness and intelligence, and he contributed a paper on the requirements of Darwinian processes to the first volume of the [[Journal of Memetics]].[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Darwinian view of the brain",
+      "paras": [
+        "Calvin took his PhD at the University of Washington in 1966.[1] His books include The Cerebral Symphony (1990), The Cerebral Code (1996) and How Brains Think (1996).[1] In them he proposes that firing patterns in the brain compete, and that those which best match existing neural ruts tend to dominate thought, an idea he called a Darwin machine.[1]"
+      ]
+    },
+    {
+      "title": "Contribution to memetics",
+      "paras": [
+        "In \"The Six Essentials? Minimal Requirements for the Darwinian Bootstrapping of Quality\" (1997), published in the Journal of Memetics, Calvin argued that a full Darwinian process needs six core ingredients to keep improving quality from simple beginnings.[2][3] He called systems that work with fewer \"sparse Darwinism\" and named five further factors that are not strictly required but make the process faster and more stable.[3] He drew examples from species evolution, the immune response and evolutionary epistemology, and suggested that Darwinian processes may be a general principle of nature.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Journal of Memetics",
+    "Evolutionary epistemology"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "William H. Calvin",
+      "url": "https://en.wikipedia.org/wiki/William_H._Calvin"
+    },
+    {
+      "kind": "paper",
+      "author": "Calvin, William H.",
+      "year": 1997,
+      "title": "The Six Essentials? Minimal Requirements for the Darwinian Bootstrapping of Quality",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "1",
+      "pages": "3-13",
+      "url": "http://cfpm.org/jom-emit/1997/vol1/calvin_wh.html"
+    },
+    {
+      "kind": "web",
+      "author": "Calvin, William H.",
+      "title": "The Six Essentials? Minimal Requirements for the Darwinian Bootstrapping of Quality",
+      "site": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "url": "http://cfpm.org/jom-emit/1997/vol1/calvin_wh.html"
+    }
+  ]
+}

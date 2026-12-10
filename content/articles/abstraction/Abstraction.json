@@ -1,0 +1,456 @@
+{
+  "title": "Abstraction",
+  "type": "concept",
+  "short": "The process of drawing out what many things share while setting the rest aside, and the general ideas, words and structures that result.",
+  "aliases": [
+    "Abstract",
+    "Abstracting",
+    "Abstract thinking",
+    "Levels of abstraction",
+    "Orders of abstraction"
+  ],
+  "categories": [
+    "Abstraction",
+    "Philosophy",
+    "Linguistics",
+    "Cognitive science",
+    "Computing",
+    "Artificial intelligence",
+    "Memetics"
+  ],
+  "madru": "Abstraction",
+  "infobox": {
+    "Etymology": "Latin *abstrahere*, to drag or draw away",
+    "Fields": "Philosophy, [[General semantics|general semantics]], [[Cognitive science|cognitive science]], mathematics, computer science, art",
+    "Key figures": "[[Aristotle]], [[John Locke]], [[George Berkeley]], [[Gottlob Frege]], [[Alfred Korzybski]], [[S. I. Hayakawa]], [[Edsger W. Dijkstra]], [[François Chollet]]",
+    "Opposite": "Concreteness, the particular",
+    "Related": "[[Memetics]], [[Map and territory]], [[Ladder of abstraction]], [[Abstraction theory of mind]], [[MADRU]]"
+  },
+  "lead": [
+    "**Abstraction** is the process of drawing out what a number of things have in common while setting aside the ways in which they differ, and also the general idea, word, model or structure that the process produces.[1][2] The English word comes from the Latin *abstrahere*, to drag or draw away.[3] The same move turns up in many fields. Philosophers have used it to explain how the mind reaches general ideas, general semanticists to describe how words leave out detail, psychologists to account for concepts and memory, mathematicians to study structures apart from what they are made of, and programmers to hide the workings of one part of a system from the rest.[4][5][6][7][8]",
+    "Abstraction is prized because a short description can cover a vast number of cases, and distrusted because the description can drift away from the cases it was drawn from. [[Alfred Korzybski]]'s maxim that the map is not the territory and [[Joel Spolsky]]'s law of [[Leaky abstraction|leaky abstractions]] give the same warning in two different fields.[9][10] [[MADRU]], the Memetics and Abstraction Decentralised Research Unit, paired abstraction with [[Memetics|memetics]] on the view that a [[Meme|meme]] is itself an abstraction: a compressed representation formed in one mind and passed on to others.[11][12][13]"
+  ],
+  "sections": [
+    {
+      "title": "Meanings of the word",
+      "paras": [
+        "The word names both a process and its product. To abstract is to select some features and set the rest aside; an abstraction is what is kept, whether an idea such as whiteness, a word such as \"animal\", a mathematical object such as a number, or an interface in a computer program.[1][14] The adjective \"abstract\" first marked a difference between kinds of words, abstract nouns such as \"whiteness\" against concrete ones such as \"white\", before [[John Locke]] applied it to ideas and later philosophers to a whole class of objects.[1] Psychologists use the contrast in a further sense, for concepts such as \"freedom\" or \"debt\" that have no single perceivable referent, against concrete concepts such as \"apple\".[15]",
+        "Korzybski argued that the most important words people use are \"multiordinal\": they have different meanings depending on the order of abstraction at which they are used, and remain ambiguous until that level is made clear.[5] The MADRU wiki applied the point to the word itself, calling \"abstract\" a multi-ordinal term with many levels of meaning.[13] This article surveys those levels; each has its own main article."
+      ]
+    },
+    {
+      "title": "In philosophy",
+      "paras": [
+        "[[Aristotle]] used the Greek *aphairesis*, meaning removal or taking away, for the way a mathematician studies the shapes and quantities of physical things while setting aside the fact that they are physical.[4] Medieval philosophers developed this into a theory of knowledge in which the intellect abstracts universal natures from the images supplied by the senses, a doctrine bound up with the [[Problem of universals|problem of universals]], the question of whether anything general exists outside the mind.[16] The main article is [[Abstraction (philosophy)]].",
+        "In *An Essay Concerning Human Understanding* (1689) Locke made abstraction the source of general ideas. Having seen the same colour in chalk, snow and milk, the mind keeps that appearance alone, names it whiteness and uses it to sort new cases.[17] He admitted that the general idea of a triangle must be \"neither oblique nor rectangle\", all and none of the kinds of triangle at once. [[George Berkeley]] seized on the admission in 1710, replying that he could form no such idea, and argued that a particular idea becomes general only by standing for others of its sort.[17][18] [[David Hume]] called Berkeley's view one of the greatest and most valuable discoveries of recent years.[19] The dispute is treated at [[Abstract ideas]], and the old rival to belief in universals at [[Nominalism]].",
+        "In the twentieth century the word moved from psychology into logic and metaphysics. [[Abstract object|Abstract objects]], such as numbers and sets, are usually described as neither physical nor mental, not located in space and time, and unable to cause anything, and whether they exist remains disputed.[1] [[Gottlob Frege]] noted in 1884 that such objects might be introduced by abstraction principles, as when the direction of one line is said to be the same as that of another just in case the lines are parallel; philosophers since the 1980s have revived the method as a foundation for arithmetic.[1][20]"
+      ]
+    },
+    {
+      "title": "In language and general semantics",
+      "paras": [
+        "Korzybski put abstraction at the centre of [[General semantics|general semantics]], the discipline he set out in [[Science and Sanity]] (1933). He held that the nervous system abstracts from events, and that naming, describing and theorising abstract again from what is perceived, so that people deal at each step with a selection of a selection.[5] His premise that \"a map is not the territory it represents\" became the slogan of the discipline, and he traced much private and public trouble to confusing a higher order of abstraction with a lower one.[9][5] The idea is followed at [[Map and territory]].",
+        "[[S. I. Hayakawa]] made the scheme popular in Language in Action (1939; Harcourt, Brace edition 1941), later revised as [[Language in Thought and Action]].[21] His [[Ladder of abstraction|ladder of abstraction]] climbs from a cow called Bessie through \"cow\", \"livestock\", \"farm assets\" and \"assets\" to \"wealth\", each rung leaving out more of the particular animal.[21] Writing teachers still use the ladder to urge writers to move between concrete detail and general statement, and in 2011 the designer [[Bret Victor]] took the image for an essay on interactive visualisation, [[Up and Down the Ladder of Abstraction]].[22][23]"
+      ]
+    },
+    {
+      "title": "In cognition",
+      "paras": [
+        "In psychology abstraction is the work of [[Concept formation|concept formation]]: grouping different things as instances of one kind by keeping some features and ignoring others, so that new cases can be recognised and reasoned about.[2] Theories have treated the resulting concept as a definition, a prototype, a store of remembered examples, or part of a wider theory about the world, and many researchers now think people use more than one kind of representation.[2][24]",
+        "Abstraction also lets a limited memory hold more. [[George A. Miller]] argued in 1956 that short-term memory holds a fixed number of chunks rather than a fixed amount of information, so that recoding many items into fewer, larger units lets people remember far more; he called such recoding \"the very lifeblood of the thought processes\".[6] The idea is developed at [[Chunking (psychology)]].",
+        "[[Abstract and concrete concepts|Abstract concepts]] are the hardest case for theories in which thought is grounded in perception and action. [[Embodied cognition|Embodied]] theorists have proposed that they borrow structure from concrete experience, draw on remembered situations and emotions, or depend more than concrete concepts on language and other people.[15] The best-known version is the [[Conceptual metaphor|conceptual metaphor]] theory launched by [[George Lakoff]] and [[Mark Johnson (philosopher)|Mark Johnson]] in [[Metaphors We Live By]] (1980), which holds that people understand abstract domains through mappings from concrete ones, as when argument is treated as war or time as money.[25]",
+        "[[Douglas Hofstadter]] and [[Emmanuel Sander]] went further in [[Surfaces and Essences]] (2013), arguing that analogy is the core of thought: every act of categorisation links something new to concepts already held, and concepts themselves grow by chains of analogies.[26] On this account abstraction is not a separate faculty but the perception of sameness across different surfaces."
+      ]
+    },
+    {
+      "title": "In mathematics",
+      "paras": [
+        "Modern mathematics is often described as the study of abstract structures, defined by their laws and relations rather than by any physical instance. The MADRU wiki's page on abstract structures recorded the Bourbaki group's definition of mathematics in these terms, and noted that an abstract structure is defined independently of any particular implementation of it.[27]",
+        "[[Category theory]], introduced by [[Samuel Eilenberg]] and [[Saunders Mac Lane]] in papers of 1942 and 1945, takes the move a step further. It characterises mathematical objects by the maps between them rather than by what they are made of, and so abstracts the common pattern from many branches of mathematics.[28][7] Mac Lane recalled that the subject was at first called \"general abstract nonsense\".[29]"
+      ]
+    },
+    {
+      "title": "In computing and artificial intelligence",
+      "paras": [
+        "Computing is built from [[Abstraction layer|layers of abstraction]]. Machine code, operating systems, programming languages and network protocols each offer a simpler interface to the layer above while hiding the detail below.[14] [[Edsger W. Dijkstra]] gave the classic statement of the aim in his 1972 Turing Award lecture: \"the purpose of abstracting is not to be vague, but to create a new semantic level in which one can be absolutely precise.\"[8] In the same year [[David Parnas]] proposed dividing software into modules according to the design decisions each one hides, the principle of information hiding.[30] Timothy Colburn and Gary Shute later contrasted the mathematician's abstraction, which neglects information, with the programmer's, which hides information that still runs underneath.[14] The main article is [[Abstraction (computer science)]].",
+        "Hidden detail does not always stay hidden. In 2002 Joel Spolsky stated a law of [[Leaky abstraction|leaky abstractions]], holding that every non-trivial abstraction leaks to some degree, so that users of a tool must sometimes understand the layer it was meant to spare them.[10] Jeannette Wing's 2006 essay on computational thinking counted abstraction and decomposition among the habits of mind that computing could teach to everyone.[31]",
+        "In artificial intelligence the ability to form new abstractions is often treated as the mark of general intelligence. [[François Chollet]] defined intelligence in 2019 as skill-acquisition efficiency and released the [[Abstraction and Reasoning Corpus]], a set of grid puzzles each of which must be solved by inferring a new rule from a few examples.[32] In December 2024 the ARC Prize team reported that a preview of OpenAI's o3 model had scored 75.7 per cent on the benchmark's semi-private test set, and harder versions followed, ARC-AGI-2 in 2025 and ARC-AGI-3 in March 2026.[33][34][35]",
+        "A second tradition treats abstraction as compression: a good concept or theory is a short description of many observations. The [[Hutter Prize]], launched by [[Marcus Hutter]] in 2006, pays for losslessly compressing a fixed extract of English Wikipedia, on the view that compressing data well requires understanding it.[36] [[Matt Mahoney]], who runs the contest, argued that modelling text well enough to compress it ideally would require human-level knowledge of language.[37]"
+      ]
+    },
+    {
+      "title": "In art",
+      "paras": [
+        "In the visual arts, abstract art is art that does not attempt an accurate depiction of visible reality, relying instead on shape, colour, form and gestural marks. The Tate distinguishes work simplified from a real object, figure or landscape from \"pure\" abstraction with no source in the visible world, and names [[Kazimir Malevich]] and [[Piet Mondrian]] among the pioneers of pure abstract painting between about 1910 and 1920.[38] The first sense is abstraction in the philosopher's meaning, a selection from things seen; the second leaves the things behind altogether."
+      ]
+    },
+    {
+      "title": "Abstraction and memetics",
+      "paras": [
+        "MADRU, launched in February 2019 as an open-source think tank, set out to join the study of abstraction to [[Memetics|memetics]].[11] Its manifesto, preserved on the MADRU wiki, said that memetics and abstraction had never been brought together, partly because abstraction was a young field and memetics an abandoned one, and argued that the two could fit together into one body of knowledge able to explain human affairs; elsewhere it called them \"two parts of the same language\".[12]",
+        "The MADRU wiki's page on abstraction defined an abstraction as a representation and abstraction as a process carried out by an \"abstraction node\", whose end product it called \"an abstraction, or a meme\".[13] It tied the idea to process philosophy, described the movement from idea to ideology as abstraction, and sketched a chain in which new technology produces new abstractions, then new memes, memeplexes and ideologies.[13] Its page \"Abstract\" added a selection argument: abstraction lowers the resolution at which a thing is handled but is efficient, so speed selects for it until accumulated errors force a correction.[39]",
+        "MADRU's [[Abstraction theory of mind|abstraction theory of mind]] gives the fullest statement of the pairing, with memetics as the process at the macro scale and abstraction as the process at the micro scale, and its [[Meme ladder|meme ladder]] runs from meme to heuristic, mental model, lattice framework and aesthetic in order of increasing abstraction.[40][41]",
+        "The pairing touches an old difficulty in memetics. A meme held in a brain cannot be observed directly, only through what it produces, and [[Derek Gatherer]] argued in the *Journal of Memetics* in 1998 that memetics should therefore restrict itself to cultural phenomena that can be observed or measured, such as behaviour and artefacts.[42] MADRU took the opposite course, treating the meme in the head as an abstraction and making abstraction itself an object of study. Its term [[Abstraction clash|abstraction clash]] names one consequence: two people may argue past each other because the same words stand for different frames of reference in their heads.[43]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstraction (philosophy)",
+    "Abstraction (computer science)",
+    "Map and territory",
+    "Ladder of abstraction",
+    "Concept formation",
+    "Category theory",
+    "Abstraction and Reasoning Corpus",
+    "Hutter Prize",
+    "Abstraction theory of mind",
+    "Memetics"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Falguera, José L.; Martínez-Vidal, Concha; Rosen, Gideon",
+      "title": "Abstract Objects",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/abstract-objects/",
+      "date": "2001-07-19"
+    },
+    {
+      "kind": "web",
+      "author": "Margolis, Eric; Laurence, Stephen",
+      "title": "Concepts",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/concepts/"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "abstraho",
+      "site": "Wiktionary",
+      "url": "https://en.wiktionary.org/wiki/abstraho"
+    },
+    {
+      "kind": "web",
+      "author": "Mendell, Henry",
+      "title": "Aristotle and Mathematics",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/aristotle-mathematics/",
+      "date": "2004-03-26"
+    },
+    {
+      "kind": "book",
+      "author": "Korzybski, Alfred",
+      "year": 1941,
+      "title": "Science and Sanity: An Introduction to Non-Aristotelian Systems and General Semantics",
+      "edition": "2nd",
+      "publisher": "International Non-Aristotelian Library Publishing Company",
+      "place": "Lancaster, Pennsylvania"
+    },
+    {
+      "kind": "paper",
+      "author": "Miller, George A.",
+      "year": 1956,
+      "title": "The magical number seven, plus or minus two: Some limits on our capacity for processing information",
+      "journal": "Psychological Review",
+      "volume": "63",
+      "issue": "2",
+      "pages": "81-97",
+      "doi": "10.1037/h0043158"
+    },
+    {
+      "kind": "web",
+      "author": "Marquis, Jean-Pierre",
+      "title": "Category Theory",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/category-theory/",
+      "date": "2019-08-29"
+    },
+    {
+      "kind": "paper",
+      "author": "Dijkstra, Edsger W.",
+      "year": 1972,
+      "title": "The humble programmer",
+      "journal": "Communications of the ACM",
+      "volume": "15",
+      "issue": "10",
+      "pages": "859-866",
+      "doi": "10.1145/355604.361591",
+      "url": "https://www.cs.utexas.edu/users/EWD/transcriptions/EWD03xx/EWD340.html"
+    },
+    {
+      "kind": "book",
+      "author": "Korzybski, Alfred",
+      "year": 1994,
+      "title": "Science and Sanity: An Introduction to Non-Aristotelian Systems and General Semantics",
+      "edition": "5th",
+      "publisher": "Institute of General Semantics",
+      "place": "Englewood, New Jersey",
+      "pages": "58",
+      "isbn": "0-937298-01-8"
+    },
+    {
+      "kind": "web",
+      "author": "Spolsky, Joel",
+      "title": "The Law of Leaky Abstractions",
+      "site": "Joel on Software",
+      "url": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/",
+      "date": "2002-11-11"
+    },
+    {
+      "kind": "post",
+      "id": "1097613094010920960",
+      "q": "The MEMETICS AND ABSTRACTION DECENTRALISED RESEARCH UNIT."
+    },
+    {
+      "kind": "madru",
+      "page": "The MADRU"
+    },
+    {
+      "kind": "madru",
+      "page": "Abstraction"
+    },
+    {
+      "kind": "paper",
+      "author": "Colburn, Timothy; Shute, Gary",
+      "year": 2007,
+      "title": "Abstraction in Computer Science",
+      "journal": "Minds and Machines",
+      "volume": "17",
+      "issue": "2",
+      "pages": "169-184",
+      "doi": "10.1007/s11023-007-9061-7"
+    },
+    {
+      "kind": "paper",
+      "author": "Borghi, Anna M.; Binkofski, Ferdinand; Castelfranchi, Cristiano; Cimatti, Felice; Scorolli, Claudia; Tummolini, Luca",
+      "year": 2017,
+      "title": "The challenge of abstract concepts",
+      "journal": "Psychological Bulletin",
+      "volume": "143",
+      "issue": "3",
+      "pages": "263-292",
+      "doi": "10.1037/bul0000089"
+    },
+    {
+      "kind": "web",
+      "author": "Klima, Gyula",
+      "title": "The Medieval Problem of Universals",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/universals-medieval/",
+      "date": "2000-09-10"
+    },
+    {
+      "kind": "archive",
+      "author": "Locke, John",
+      "year": 1689,
+      "title": "An Essay Concerning Human Understanding (II.xi.9-10, III.iii.6-11, IV.vii.9), Project Gutenberg volumes 1 and 2",
+      "site": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10615"
+    },
+    {
+      "kind": "archive",
+      "author": "Berkeley, George",
+      "year": 1710,
+      "title": "A Treatise Concerning the Principles of Human Knowledge, Introduction, sections 10-16",
+      "site": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/4723"
+    },
+    {
+      "kind": "archive",
+      "author": "Hume, David",
+      "year": 1739,
+      "title": "A Treatise of Human Nature, Book I, Part I, Section VII: Of Abstract Ideas",
+      "site": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/4705"
+    },
+    {
+      "kind": "web",
+      "author": "Zalta, Edward N.",
+      "title": "Frege's Theorem and Foundations for Arithmetic",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/frege-theorem/",
+      "date": "1998-06-10"
+    },
+    {
+      "kind": "book",
+      "author": "Hayakawa, S. I.",
+      "year": 1941,
+      "title": "Language in Action: A Guide to Accurate Thinking, Reading and Writing",
+      "publisher": "Harcourt, Brace and Company",
+      "place": "New York",
+      "pages": "94-102",
+      "url": "https://archive.org/details/languageinaction00inhaya"
+    },
+    {
+      "kind": "web",
+      "author": "Clark, Roy Peter",
+      "title": "Writing Tool #13: Show and Tell",
+      "site": "Poynter",
+      "url": "https://poynter.org/?p=23159",
+      "date": "2004-05-19"
+    },
+    {
+      "kind": "web",
+      "author": "Victor, Bret",
+      "title": "Up and Down the Ladder of Abstraction: A Systematic Approach to Interactive Visualization",
+      "site": "worrydream.com",
+      "url": "https://worrydream.com/LadderOfAbstraction/",
+      "date": "2011-10"
+    },
+    {
+      "kind": "book",
+      "author": "Murphy, Gregory L.",
+      "year": 2002,
+      "title": "The Big Book of Concepts",
+      "publisher": "MIT Press",
+      "place": "Cambridge, Massachusetts"
+    },
+    {
+      "kind": "book",
+      "author": "Lakoff, George; Johnson, Mark",
+      "year": 1980,
+      "title": "Metaphors We Live By",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago"
+    },
+    {
+      "kind": "book",
+      "author": "Hofstadter, Douglas; Sander, Emmanuel",
+      "year": 2013,
+      "title": "Surfaces and Essences: Analogy as the Fuel and Fire of Thinking",
+      "publisher": "Basic Books",
+      "place": "New York",
+      "isbn": "978-0-465-01847-5",
+      "url": "https://www.hachettebookgroup.com/titles/douglas-r-hofstadter/surfaces-and-essences/9780465018475/?lens=basic-books"
+    },
+    {
+      "kind": "madru",
+      "page": "Abstract Structure"
+    },
+    {
+      "kind": "paper",
+      "author": "Eilenberg, Samuel; MacLane, Saunders",
+      "year": 1945,
+      "title": "General theory of natural equivalences",
+      "journal": "Transactions of the American Mathematical Society",
+      "volume": "58",
+      "pages": "231-294",
+      "doi": "10.1090/S0002-9947-1945-0013131-6"
+    },
+    {
+      "kind": "paper",
+      "author": "Mac Lane, Saunders",
+      "year": 1997,
+      "title": "The PNAS way back then",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "94",
+      "issue": "12",
+      "pages": "5983-5985",
+      "doi": "10.1073/pnas.94.12.5983"
+    },
+    {
+      "kind": "paper",
+      "author": "Parnas, D. L.",
+      "year": 1972,
+      "title": "On the criteria to be used in decomposing systems into modules",
+      "journal": "Communications of the ACM",
+      "volume": "15",
+      "issue": "12",
+      "pages": "1053-1058",
+      "doi": "10.1145/361598.361623"
+    },
+    {
+      "kind": "paper",
+      "author": "Wing, Jeannette M.",
+      "year": 2006,
+      "title": "Computational thinking",
+      "journal": "Communications of the ACM",
+      "volume": "49",
+      "issue": "3",
+      "pages": "33-35",
+      "doi": "10.1145/1118178.1118215"
+    },
+    {
+      "kind": "web",
+      "author": "Chollet, François",
+      "title": "On the Measure of Intelligence",
+      "site": "arXiv",
+      "url": "https://arxiv.org/abs/1911.01547",
+      "date": "2019-11-05"
+    },
+    {
+      "kind": "web",
+      "author": "Chollet, François",
+      "title": "OpenAI o3 Breakthrough High Score on ARC-AGI-Pub",
+      "site": "ARC Prize",
+      "url": "https://arcprize.org/blog/oai-o3-pub-breakthrough",
+      "date": "2024-12-20"
+    },
+    {
+      "kind": "paper",
+      "author": "Chollet, Francois; Knoop, Mike; Kamradt, Gregory; Landers, Bryan; Pinkard, Henry",
+      "year": 2025,
+      "title": "ARC-AGI-2: A New Challenge for Frontier AI Reasoning Systems",
+      "journal": "arXiv preprint 2505.11831",
+      "url": "https://arxiv.org/abs/2505.11831"
+    },
+    {
+      "kind": "web",
+      "author": "Kamradt, Greg",
+      "title": "ARC-AGI-3 launch",
+      "site": "ARC Prize",
+      "url": "https://arcprize.org/blog/arc-agi-3-launch",
+      "date": "2026-03-25"
+    },
+    {
+      "kind": "web",
+      "author": "Hutter, Marcus",
+      "title": "500'000 euro Prize for Compressing Human Knowledge",
+      "site": "Hutter Prize",
+      "url": "http://prize.hutter1.net/"
+    },
+    {
+      "kind": "web",
+      "author": "Mahoney, Matt",
+      "title": "Rationale for a Large Text Compression Benchmark",
+      "site": "mattmahoney.net",
+      "url": "http://mattmahoney.net/dc/rationale.html",
+      "date": "2009-07-23"
+    },
+    {
+      "kind": "web",
+      "author": "Tate",
+      "title": "Abstract art",
+      "site": "Tate",
+      "url": "https://www.tate.org.uk/art/art-terms/a/abstract-art"
+    },
+    {
+      "kind": "madru",
+      "page": "Abstract"
+    },
+    {
+      "kind": "post",
+      "id": "1062549023524118528",
+      "q": "Memetics : process : macro"
+    },
+    {
+      "kind": "post",
+      "id": "1082290516467830784",
+      "q": "increasing abstraction & complexity levels"
+    },
+    {
+      "kind": "paper",
+      "author": "Gatherer, Derek",
+      "year": 1998,
+      "title": "Why the Thought Contagion Metaphor is Retarding the Progress of Memetics",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "2",
+      "url": "http://cfpm.org/jom-emit/1998/vol2/gatherer_d.html"
+    },
+    {
+      "kind": "post",
+      "id": "1096655649059102720",
+      "q": "abstraction clash = difference in frames of reference"
+    }
+  ]
+}

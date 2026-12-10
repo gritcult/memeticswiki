@@ -1,0 +1,68 @@
+{
+  "title": "James Sherr",
+  "type": "person",
+  "short": "British-American analyst of Russian security policy, co-author of a 2018 report on Russian reflexive control.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Nationality": "British-American",
+    "Fields": "Russian and Ukrainian security and foreign policy",
+    "Known for": "Co-author of the 2018 report Russian Reflexive Control"
+  },
+  "lead": [
+    "**James Sherr** is a British-American academic and analyst of Russian military, security and foreign policy, and since 2019 a senior fellow at the International Centre for Defence and Security in Tallinn.[1][2] In the study of [[Reflexive control]] he is cited as a co-author, with [[Keir Giles]] and Anthony Seaboyer, of a 2018 report for Defence Research and Development Canada on Russian reflexive control.[4]"
+  ],
+  "sections": [
+    {
+      "title": "Role in the study of reflexive control",
+      "paras": [
+        "The 2018 report examined reflexive control as a persistent campaign that leads an opponent, decision by decision, towards a choice between options that all favour Russia.[4][3]"
+      ]
+    },
+    {
+      "title": "Career",
+      "paras": [
+        "Sherr headed the Russia and Eurasia programme at Chatham House from 2008 to 2011, and taught in the Oxford University social studies faculty from 1993 to 2012.[1] His books include Hard Diplomacy and Soft Coercion: Russia's Influence Abroad (Chatham House, 2013), and he co-wrote The Struggle for Ukraine (Chatham House, 2017).[1] He was appointed OBE in the 2020 New Year Honours.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Reflexive control",
+    "Information warfare"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "James Sherr",
+      "url": "https://en.wikipedia.org/wiki/James_Sherr"
+    },
+    {
+      "kind": "web",
+      "title": "James Sherr (Q116690600)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q116690600"
+    },
+    {
+      "kind": "paper",
+      "author": "Klarić, Darijo; Mandić, Josip",
+      "year": 2024,
+      "title": "Russian Utilization of Reflexive Control: A Case Study of Serbia",
+      "journal": "National Security and the Future",
+      "volume": "25",
+      "issue": "2",
+      "pages": "75 to 104",
+      "doi": "10.37458/nstf.25.2.3"
+    },
+    {
+      "kind": "web",
+      "author": "Giles, Keir; Sherr, James; Seaboyer, Anthony",
+      "title": "Russian Reflexive Control (Contract Report DRDC-RDDC-2018-C182)",
+      "site": "Defence Research and Development Canada / Royal Military College of Canada, via Government of Canada Publications",
+      "url": "https://publications.gc.ca/site/fra/9.881883/publication.html",
+      "date": "2018-10"
+    }
+  ]
+}

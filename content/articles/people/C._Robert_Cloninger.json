@@ -1,0 +1,76 @@
+{
+  "title": "C. Robert Cloninger",
+  "type": "person",
+  "short": "American psychiatrist and geneticist (born 1944) who reviewed Cultural Transmission and Evolution in Science in 1981.",
+  "aliases": [
+    "Cloninger",
+    "Robert Cloninger",
+    "C. R. Cloninger"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "4 April 1944",
+    "Nationality": "American",
+    "Fields": "Psychiatry, behavioural genetics"
+  },
+  "lead": [
+    "**C. Robert Cloninger** (born 1944) is an American psychiatrist, psychologist and behavioural geneticist.[1] In the history of [[Cultural evolution|cultural evolution]] he is cited as the author of the review of [[Cultural Transmission and Evolution]] that appeared in Science in 1981."
+  ],
+  "sections": [
+    {
+      "title": "Review in Science",
+      "paras": [
+        "Cloninger's review, titled \"The dynamics of social learning\", was published in Science in 1981 (volume 213, issue 4510, pages 858 to 859).[2] It assessed the book by Luigi Luca Cavalli-Sforza and Marcus Feldman, which modelled how cultural traits pass between people using the tools of population genetics.[2]",
+        "Other early reviewers included the geneticist [[Brian Charlesworth]] and the cultural evolution theorists [[Peter Richerson]] and [[Robert Boyd]].[3][4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cultural Transmission and Evolution",
+    "Brian Charlesworth"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "C. Robert Cloninger (Q1022560)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1022560"
+    },
+    {
+      "kind": "paper",
+      "author": "Cloninger, C. Robert",
+      "year": 1981,
+      "title": "The dynamics of social learning: Cultural Transmission and Evolution (review)",
+      "journal": "Science",
+      "volume": "213",
+      "issue": "4510",
+      "pages": "858-859",
+      "doi": "10.1126/science.213.4510.858"
+    },
+    {
+      "kind": "paper",
+      "author": "Charlesworth, Brian",
+      "year": 1982,
+      "title": "Cultural and biological evolution: Cultural Transmission and Evolution (review)",
+      "journal": "The Quarterly Review of Biology",
+      "volume": "57",
+      "pages": "300-302",
+      "doi": "10.1086/412806",
+      "issue": "3"
+    },
+    {
+      "kind": "paper",
+      "author": "Richerson, Peter J.; Boyd, Robert",
+      "year": 1981,
+      "title": "Models to study cultural transmission (review of Cultural Transmission and Evolution)",
+      "journal": "BioScience",
+      "volume": "31",
+      "issue": "2",
+      "pages": "164",
+      "doi": "10.2307/1308277"
+    }
+  ]
+}

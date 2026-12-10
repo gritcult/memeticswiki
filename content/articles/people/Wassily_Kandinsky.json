@@ -1,0 +1,54 @@
+{
+  "title": "Wassily Kandinsky",
+  "type": "person",
+  "short": "Russian-born painter and art theorist (1866 to 1944), a founder of abstract painting and a reader of Theosophy, including Thought-Forms.",
+  "aliases": [
+    "Kandinsky",
+    "Vassily Kandinsky"
+  ],
+  "categories": [
+    "People",
+    "Occult and esoteric",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "16 December 1866",
+    "Died": "13 December 1944",
+    "Nationality": "Russian; French citizen from 1939",
+    "Fields": "Painting; art theory",
+    "Known for": "Pioneering abstract painting; Concerning the Spiritual in Art"
+  },
+  "lead": [
+    "**Wassily Kandinsky** (1866 to 1944) was a Russian painter and art theorist who worked mainly in Germany and France and is often regarded as a founding figure of abstraction in Western painting.[1] He owned a German translation of the Theosophical book Thought-Forms, and scholars have linked its coloured, non-figurative forms to the turn towards abstraction among painters such as Kandinsky, František Kupka and [[Piet Mondrian]]; see [[Thoughtform]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "Life and work",
+      "paras": [
+        "Kandinsky was born in Moscow, gave up a career in law and economics, and took up painting in 1896.[1] He co-founded the group Der Blaue Reiter (the Blue Rider) in 1911 with August Macke, Franz Marc, Gabriele Münter and others, and taught at the Bauhaus from 1922 until the Nazis closed it in 1933.[1] He became a French citizen in 1939 and died in Neuilly-sur-Seine.[1]",
+        "From about 1911 to 1914 he painted works built from large, free-floating masses of colour rather than recognisable objects.[1] His treatise Concerning the Spiritual in Art defends abstract art and argues that every art form can reach a spiritual dimension and that colour can work independently of describing objects.[1]"
+      ]
+    },
+    {
+      "title": "Theosophy",
+      "paras": [
+        "Kandinsky joined the Theosophical Society in 1909, and Theosophical ideas, such as creation unfolding from a single point, shaped his theoretical writing.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Thoughtform"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Wassily Kandinsky",
+      "url": "https://en.wikipedia.org/wiki/Wassily_Kandinsky"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Thought-Forms",
+      "url": "https://en.wikipedia.org/wiki/Thought-Forms"
+    }
+  ]
+}

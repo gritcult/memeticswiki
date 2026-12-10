@@ -1,0 +1,55 @@
+{
+  "title": "Vitalik Buterin",
+  "type": "person",
+  "short": "Russian-Canadian programmer (born 1994), co-founder of Ethereum, whose 2021 handling of a gifted Shiba Inu holding drew wide attention to memecoins.",
+  "aliases": [
+    "Buterin",
+    "Vitalik"
+  ],
+  "categories": [
+    "People",
+    "Memes and markets",
+    "Computing"
+  ],
+  "infobox": {
+    "Born": "31 January 1994",
+    "Nationality": "Russian-Canadian",
+    "Fields": "Computer science; cryptocurrency",
+    "Known for": "Co-founding Ethereum"
+  },
+  "lead": [
+    "**Vitalik Buterin** (born 1994) is a Russian-Canadian programmer and co-founder of the Ethereum blockchain.[1] The [[Memecoin]] Shiba Inu (SHIB) drew wide attention in May 2021 when Buterin, who had been sent a large share of its supply by its creators, burned most of his holding, then valued at about $6.7 billion, and set aside the rest for charity.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Buterin was born in Kolomna, Russia, and moved with his family to Canada at about the age of six.[1] In 2011 he began writing for Bitcoin Weekly and co-founded Bitcoin Magazine.[1] He published a white paper describing Ethereum in November 2013, left the University of Waterloo in 2014 after receiving a Thiel Fellowship grant, and deployed the blockchain in 2015 with Gavin Wood, Charles Hoskinson, Anthony Di Iorio and Joseph Lubin.[1]"
+      ]
+    },
+    {
+      "title": "Role in memecoin history",
+      "paras": [
+        "Shiba Inu is a dog-themed token on the Ethereum blockchain.[2] Its creators sent Buterin a large share of the supply, and in May 2021 he burned most of it and set aside the remainder for charity.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Memecoin"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Vitalik Buterin",
+      "url": "https://en.wikipedia.org/wiki/Vitalik_Buterin"
+    },
+    {
+      "kind": "web",
+      "author": "Young, Martin",
+      "title": "Vitalik burns $6.7B of Shiba to reward generous hodlers",
+      "site": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/vitalik-burns-6-7b-of-shiba-to-reward-generous-hodlers",
+      "date": "2021-05-17"
+    }
+  ]
+}

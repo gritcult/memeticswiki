@@ -1,0 +1,62 @@
+{
+  "title": "Henry Jenkins",
+  "type": "person",
+  "short": "American media scholar (born 1958) whose critique of the viral metaphor argued that audiences spread media actively, not passively.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Internet culture",
+    "Criticism"
+  ],
+  "infobox": {
+    "Born": "4 June 1958",
+    "Nationality": "American",
+    "Fields": "Media studies, cultural studies"
+  },
+  "lead": [
+    "**Henry Jenkins** (born 1958) is an American media scholar and cultural studies academic.[1] In the study of internet culture he is cited for the criticism, made by him and colleagues, that the viral metaphor for spreading media portrays people as helpless and passive.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Critique of the viral metaphor",
+      "paras": [
+        "Reviewing the meme concept for the study of internet culture in 2013, Limor Shifman noted this criticism by Jenkins and colleagues of virus-style accounts of media circulation. Following Rosaria Conte, she preferred to treat people as actors in cultural transmission and not as its vectors.[2] The objection bears on the [[Mind virus]] idea and on [[Virality]], where audiences are described as infected by content they pass on."
+      ]
+    },
+    {
+      "title": "Other work",
+      "paras": [
+        "Jenkins is also known for the books Textual Poachers (1992), on fan culture, and Convergence Culture (2006), and for Spreadable Media (2013), written with Sam Ford and Joshua Green, which argues for a participatory account of how media circulates.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Mind virus",
+    "Limor Shifman",
+    "Virality"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Henry Jenkins (Q433940)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q433940"
+    },
+    {
+      "kind": "paper",
+      "author": "Shifman, Limor",
+      "year": 2013,
+      "title": "Memes in a Digital World: Reconciling with a Conceptual Troublemaker",
+      "journal": "Journal of Computer-Mediated Communication",
+      "volume": "18",
+      "issue": "3",
+      "pages": "362-377",
+      "doi": "10.1111/jcc4.12013"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Henry Jenkins",
+      "url": "https://en.wikipedia.org/wiki/Henry_Jenkins"
+    }
+  ]
+}

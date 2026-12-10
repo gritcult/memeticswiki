@@ -1,0 +1,153 @@
+{
+  "title": "Memes in Digital Culture",
+  "type": "work",
+  "short": "Limor Shifman's 2013 MIT Press book, the first academic primer on internet memes, which redefined them as groups of related texts analysed by content, form and stance.",
+  "aliases": [
+    "Memes in Digital Culture (book)"
+  ],
+  "categories": [
+    "Books",
+    "Internet culture",
+    "Internet memes"
+  ],
+  "infobox": {
+    "Author": "[[Limor Shifman]]",
+    "Published": "2013 (copyright 2014)",
+    "Publisher": "MIT Press",
+    "Series": "MIT Press Essential Knowledge",
+    "ISBN": "978-0-262-52543-5"
+  },
+  "lead": [
+    "**Memes in Digital Culture** is a short academic book by the Israeli communication scholar [[Limor Shifman]], published by MIT Press in its Essential Knowledge series in late 2013, with a 2014 copyright date.[1][2] It was the first book-length scholarly introduction to [[Internet meme|internet memes]], and its definition of the internet meme became a standard reference point for later research.[1][3]",
+    "The book keeps [[Richard Dawkins]]'s word [[Meme|meme]] but reworks it for communication studies. Instead of a single idea that copies itself from brain to brain, Shifman treats an internet meme as a family of related digital items that people make in awareness of one another and then circulate, imitate and transform online.[1][4] She analyses each family along three dimensions, content, form and stance, and draws a firm line between memes and virals.[1][4][5]"
+  ],
+  "sections": [
+    {
+      "title": "Background",
+      "paras": [
+        "The book grew out of a series of studies Shifman published from 2009 onwards: a method for tracing how a joke mutates and is translated across the web, an analysis of the features shared by much-imitated YouTube videos, and a 2013 journal article arguing that the meme concept, long distrusted in the social sciences, could be rescued for the study of digital culture.[4][6][7] In that article she reviewed the standard objections to [[Memetics|memetics]] (vagueness, a reductive gene analogy, the neglect of human agency) and argued they apply to particular readings of the meme rather than to the concept itself.[4]"
+      ]
+    },
+    {
+      "title": "Contents",
+      "paras": [
+        "Reviewers describe ten chapters.[3] The opening chapters set out the argument and review earlier writing on memes, including the pre-internet history of copied jokes and graffiti such as the Second World War doodle \"Kilroy was here\".[3] The core chapters define internet memes and contrast them with virals.[3]",
+        "Shifman's distinction runs as follows. A viral is a single cultural unit, such as a video, photo or joke, that spreads in many identical copies; an internet meme is a set of variations. In a 2014 interview she put it briefly: \"an internet meme is always a collection of texts.\"[5] Many memes begin as virals and become memes when ordinary users start altering them.[3][5]",
+        "Later chapters ask what makes content memetic. Drawing on her study of highly imitated YouTube videos, Shifman lists features such as a focus on ordinary people, humour, simplicity, repetitiveness and whimsical content, all of which leave a text open or flawed enough to invite a response.[3][6] A chapter on genres sets out nine meme genres that demand different levels of digital literacy, among them reaction Photoshops and the [[Lolcats|LOLcats]] format, whose deliberately broken English has to be learned before one can take part.[3][9][8] Further chapters cover political memes, with examples from democratic and non-democratic societies (the \"We are the 99 percent\" posts of 2011 and Chinese internet memes used to evade censorship), the global spread and translation of memes, and an agenda for future research.[3]"
+      ]
+    },
+    {
+      "title": "Reception",
+      "paras": [
+        "Reviewers treated the book as an accessible introduction that was also more substantial than its primer format suggested. Writing in PopMatters, Rhea Rollmann called it \"much more thorough and stimulating than a simple introductory text\".[9] Jennifer Roth Miller, in Enculturation, praised its literature review and its research findings but wished for a closing synthesis listing its genres and success factors, and for more attention to offline precursors.[3]",
+        "The book's definition and its content, form and stance framework have since been widely adopted in studies of memes in communication, media studies and folklore, and Shifman herself extended the approach in later work on photo-based genres and on memes as cultural capital on [[4chan]].[1][8][10]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Limor Shifman",
+    "Internet meme",
+    "History of internet memes",
+    "Image macro",
+    "Virality",
+    "Meme"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Shifman, Limor",
+      "year": 2013,
+      "title": "Memes in Digital Culture",
+      "publisher": "MIT Press",
+      "place": "Cambridge, MA",
+      "series": "MIT Press Essential Knowledge",
+      "isbn": "978-0-262-52543-5"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Memes in Digital Culture (The MIT Press Essential Knowledge series)",
+      "site": "MIT Press Bookstore",
+      "url": "https://mitpressbookstore.mit.edu/book/9780262525435"
+    },
+    {
+      "kind": "web",
+      "author": "Miller, Jennifer Roth",
+      "title": "Review of Memes in Digital Culture by Limor Shifman",
+      "site": "Enculturation",
+      "url": "https://www.enculturation.net/memes-in-digital-culture",
+      "date": "2016-02-04"
+    },
+    {
+      "kind": "paper",
+      "author": "Shifman, Limor",
+      "year": 2013,
+      "title": "Memes in a Digital World: Reconciling with a Conceptual Troublemaker",
+      "journal": "Journal of Computer-Mediated Communication",
+      "volume": "18",
+      "issue": "3",
+      "pages": "362-377",
+      "doi": "10.1111/jcc4.12013"
+    },
+    {
+      "kind": "web",
+      "author": "Jenkins, Henry",
+      "title": "A Meme Is a Terrible Thing to Waste: An Interview with Limor Shifman (Part Two)",
+      "site": "Confessions of an Aca-Fan",
+      "url": "https://www.henryjenkins.org/blog/2014/02/a-meme-is-a-terrible-thing-to-waste-an-interview-with-limor-shifman-part-two.html",
+      "date": "2014-02-19"
+    },
+    {
+      "kind": "paper",
+      "author": "Shifman, Limor",
+      "year": 2012,
+      "title": "An anatomy of a YouTube meme",
+      "journal": "New Media & Society",
+      "volume": "14",
+      "issue": "2",
+      "pages": "187-203",
+      "doi": "10.1177/1461444811412160"
+    },
+    {
+      "kind": "paper",
+      "author": "Shifman, Limor; Thelwall, Mike",
+      "year": 2009,
+      "title": "Assessing global diffusion with Web memetics: The spread and evolution of a popular joke",
+      "journal": "Journal of the American Society for Information Science and Technology",
+      "volume": "60",
+      "issue": "12",
+      "pages": "2567-2576",
+      "doi": "10.1002/asi.21185"
+    },
+    {
+      "kind": "paper",
+      "author": "Shifman, Limor",
+      "year": 2014,
+      "title": "The Cultural Logic of Photo-Based Meme Genres",
+      "journal": "Journal of Visual Culture",
+      "volume": "13",
+      "issue": "3",
+      "pages": "340-358",
+      "doi": "10.1177/1470412914546577"
+    },
+    {
+      "kind": "web",
+      "author": "Rollmann, Rhea",
+      "title": "Memes Are More Than Just LOLCats and Finger-Chomping Babies",
+      "site": "PopMatters",
+      "url": "https://popmatters.com/memes-digital-culture-limor-shifman",
+      "date": "2014-09-12"
+    },
+    {
+      "kind": "paper",
+      "author": "Nissenbaum, Asaf; Shifman, Limor",
+      "year": 2017,
+      "title": "Internet memes as contested cultural capital: The case of 4chan's /b/ board",
+      "journal": "New Media & Society",
+      "volume": "19",
+      "issue": "4",
+      "pages": "483-501",
+      "doi": "10.1177/1461444815609313"
+    }
+  ]
+}

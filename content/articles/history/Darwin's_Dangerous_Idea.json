@@ -1,0 +1,174 @@
+{
+  "title": "Darwin's Dangerous Idea",
+  "type": "work",
+  "short": "Daniel Dennett's 1995 book presenting natural selection as a universal acid and a mindless algorithm; its chapter on memes asked whether memetics could be a science.",
+  "aliases": [
+    "Darwin's Dangerous Idea: Evolution and the Meanings of Life",
+    "DDI"
+  ],
+  "categories": [
+    "Books",
+    "History of memetics",
+    "Philosophy",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Author": "[[Daniel Dennett]]",
+    "Published": "1995",
+    "Publisher": "Simon and Schuster (New York); Allen Lane (London)",
+    "Pages": "586",
+    "ISBN": "978-0-684-80290-9",
+    "Subject": "Evolution, philosophy, culture, morality"
+  },
+  "lead": [
+    "**Darwin's Dangerous Idea: Evolution and the Meanings of Life** (1995) is the American philosopher [[Daniel Dennett]]'s extended case for Darwinism. He argues that natural selection is a mindless, substrate-neutral algorithm that can create design without a designer, and that this idea, once understood, eats through traditional views of meaning, mind and morality like a universal acid.[1][2][3] It reached the shortlists of two American prizes: the National Book Award, in the nonfiction category, in 1995, and the Pulitzer Prize for general non-fiction in 1996.[12][13]",
+    "The book's twelfth chapter, \"The Cranes of Culture\", is devoted to the meme idea that [[Richard Dawkins]] had introduced in [[The Selfish Gene]]. Dennett treated [[Meme|memes]] as real [[Replicator|replicators]] that make human minds and cultural evolution possible, while conceding that a predictive science of [[Memetics|memetics]] did not yet exist.[2][4] The book's criticism of [[Stephen Jay Gould]] led to a public exchange in which Gould rejected both its adaptationism and its memetics.[4][5]"
+  ],
+  "sections": [
+    {
+      "title": "Background",
+      "paras": [
+        "Dennett wrote the book after Consciousness Explained (1991), in which he had already described the human mind as a complex of memes.[3][6] He wanted, in his own account, to get thinkers in other fields to take evolutionary theory seriously, and he had already worked through most of its ideas in an undergraduate seminar on Darwin and philosophy at Tufts University.[3] It was published by Simon and Schuster in New York and [[Allen Lane]] in London in 1995.[1][11]"
+      ]
+    },
+    {
+      "title": "Argument",
+      "paras": [
+        "The book has eighteen chapters in three parts: \"Starting in the Middle\", \"Darwinian Thinking in Biology\", and \"Mind, Meaning, Mathematics, and Morality\".[2] Its opening chapters introduce the main images. Darwin's idea is a universal acid that leaks out of biology into every field it touches.[3][2] Natural selection is an algorithmic process: mindless at each step, indifferent to the material it runs on, and bound to produce results.[4][3] Dennett called it \"the single best idea anyone has ever had\".[7]",
+        "To explain how complexity is built, Dennett contrasted skyhooks with cranes. A skyhook is a lifting device whose origin cannot be explained, such as a miracle or a mind that comes first; a crane is something produced by natural selection that, once it exists, speeds up the lifting of design, such as sex or a brain that learns from experience.[4][3] The book's thesis is that evolution needs no skyhooks and that cranes are enough. It also introduced the Library of Mendel, an imagined library of every possible genome, and the idea of a single Design Space in which organisms and human artefacts are both found.[3][2]",
+        "Part II defends adaptationism, the practice of asking what a trait was selected for, and its tenth chapter, \"Bully for Brontosaurus\", criticises Gould's views on spandrels, punctuated equilibrium and the contingency of evolution.[2][4] Part III applies Darwinian thinking to language, meaning, artificial intelligence and ethics, with sections on [[Noam Chomsky]] and [[Roger Penrose]] and chapters on the origin of morality.[2][3]"
+      ]
+    },
+    {
+      "title": "The Cranes of Culture",
+      "paras": [
+        "Chapter 12, \"The Cranes of Culture\" (pages 335 to 369), contains four sections: \"The Monkey's Uncle Meets the Meme\", \"Invasion of the Body-Snatchers\", \"Could There Be a Science of Memetics?\" and \"The Philosophical Importance of Memes\".[2] It develops the argument of Dennett's 1990 paper \"Memes and the Exploitation of Imagination\", in which he had called a human mind an artefact created when memes restructure a brain to make it a better habitat for memes.[8][4]",
+        "Following Dawkins, Dennett treated a meme as an idea able to lodge in a mind and pass to others, from a limerick to the doctrine of the Trinity. Human brains, and above all language, provide the environment in which memes evolve, so the human mind is itself a crane, and it makes possible a cultural evolution far faster than genetic evolution.[4] Memes are also what allow human beings, alone among animals, to rise above the interests of their genes.[3]",
+        "On the question in the chapter's third section, Dennett was cautious. In John Maynard Smith's reading, Dennett agreed that no predictive science of memetics yet existed, and his claim was philosophical: that human beings are the joint products of genes and memes whether or not such a science is ever built.[4] In the 1990 paper behind the chapter he had stressed the [[Meme's-eye view|meme's-eye view]]: a cultural trait may spread simply because it is good for itself rather than for the people who carry it.[8]"
+      ]
+    },
+    {
+      "title": "Reception",
+      "paras": [
+        "[[John Maynard Smith]], reviewing the book in The New York Review of Books, largely endorsed it, agreeing with its account of cranes and its defence of functional explanation in biology. His main reservation concerned memes, because, unlike genes with Mendel's laws, no one knew the rules by which they are transmitted.[4]",
+        "Gould replied in a two-part essay in the same journal in June 1997. The first part, \"Darwinian Fundamentalism\", attacked what he called ultra-Darwinism; the second, \"Evolution: The Pleasures of Pluralism\", called Dennett's book an influential but misguided ultra-Darwinian manifesto and its chapter on him a caricature.[5][9] Gould also rejected the book's memetics, arguing that cultural change runs on Lamarckian inheritance and joins lineages together rather than splitting them, so that infection is a better biological metaphor for it than evolution.[5] The geneticist [[H. Allen Orr]] published a critical review in the journal Evolution in 1996 that made some similar points.[10][3]",
+        "For the wider debate over memes see [[Criticism of memetics]], [[Universal Darwinism]] and [[History of memetics]]."
+      ]
+    }
+  ],
+  "see_also": [
+    "Daniel Dennett",
+    "Universal Darwinism",
+    "The Selfish Gene",
+    "Meme's-eye view",
+    "Criticism of memetics",
+    "History of memetics"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Dennett, Daniel C.",
+      "year": 1995,
+      "title": "Darwin's Dangerous Idea: Evolution and the Meanings of Life",
+      "publisher": "Simon and Schuster",
+      "place": "New York",
+      "isbn": "978-0-684-80290-9"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Darwin's dangerous idea (Simon and Schuster, 1995), table of contents",
+      "site": "Open Library",
+      "url": "https://openlibrary.org/books/OL1122267M"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Darwin's Dangerous Idea",
+      "url": "https://en.wikipedia.org/wiki/Darwin%27s_Dangerous_Idea"
+    },
+    {
+      "kind": "web",
+      "author": "Maynard Smith, John",
+      "title": "Genes, Memes, & Minds",
+      "site": "The New York Review of Books",
+      "url": "https://www.nybooks.com/articles/1995/11/30/genes-memes-minds/",
+      "date": "1995-11-30"
+    },
+    {
+      "kind": "web",
+      "author": "Gould, Stephen Jay",
+      "title": "Evolution: The Pleasures of Pluralism",
+      "site": "The New York Review of Books",
+      "url": "https://www.nybooks.com/articles/1997/06/26/evolution-the-pleasures-of-pluralism/",
+      "date": "1997-06-26"
+    },
+    {
+      "kind": "book",
+      "author": "Dennett, Daniel C.",
+      "year": 1991,
+      "title": "Consciousness Explained",
+      "publisher": "Little, Brown",
+      "place": "Boston",
+      "pages": "210"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Daniel C. Dennett, philosopher and evolution enthusiast, dies at 82",
+      "site": "National Center for Science Education",
+      "url": "https://ncse.ngo/daniel-c-dennett-philosopher-and-evolution-enthusiast-dies-82",
+      "date": "2024-04-22"
+    },
+    {
+      "kind": "paper",
+      "author": "Dennett, Daniel C.",
+      "year": 1990,
+      "title": "Memes and the Exploitation of Imagination",
+      "journal": "The Journal of Aesthetics and Art Criticism",
+      "volume": "48",
+      "issue": "2",
+      "pages": "127 to 135",
+      "doi": "10.2307/430902"
+    },
+    {
+      "kind": "web",
+      "author": "Gould, Stephen Jay",
+      "title": "Darwinian Fundamentalism",
+      "site": "The New York Review of Books",
+      "url": "https://www.nybooks.com/articles/1997/06/12/darwinian-fundamentalism/",
+      "date": "1997-06-12"
+    },
+    {
+      "kind": "paper",
+      "author": "Orr, H. Allen",
+      "year": 1996,
+      "title": "Dennett's Dangerous Idea",
+      "journal": "Evolution",
+      "volume": "50",
+      "issue": "1",
+      "pages": "467 to 472",
+      "doi": "10.1111/j.1558-5646.1996.tb04511.x"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Darwin's dangerous idea (Allen Lane, the Penguin Press, 1995)",
+      "site": "Open Library",
+      "url": "https://openlibrary.org/isbn/0713990902"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Darwin's Dangerous Idea: Evolution and the Meaning of Life",
+      "site": "National Book Foundation",
+      "url": "https://www.nationalbook.org/books/darwins-dangerous-idea-evolution-and-the-meaning-of-life/"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Daniel C. Dennett, finalist",
+      "site": "The Pulitzer Prizes",
+      "url": "https://www.pulitzer.org/finalists/daniel-c-dennett"
+    }
+  ]
+}

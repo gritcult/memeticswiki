@@ -1,0 +1,49 @@
+{
+  "title": "Espen Aarseth",
+  "type": "person",
+  "short": "Norwegian scholar of video games and electronic literature (born 1965) who compared Deleuze and Guattari's rhizome with Umberto Eco's net.",
+  "categories": [
+    "People",
+    "Internet culture",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "1965",
+    "Nationality": "Norwegian",
+    "Fields": "Game studies, electronic literature"
+  },
+  "lead": [
+    "**Espen Aarseth** (born 1965) is a Norwegian scholar of video games and electronic literature.[3] In writing on hypertext he set the rhizome of [[Gilles Deleuze]] and [[Félix Guattari]] beside [[Umberto Eco]]'s notion of the net.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Role in the reading of the rhizome",
+      "paras": [
+        "[[A Thousand Plateaus]], in which Deleuze and Guattari introduced the [[Rhizome (philosophy)|rhizome]], was taken up early by writers on digital media. [[Janet Murray]] linked it to the aesthetics of hypertext, and Aarseth compared the rhizome with Eco's idea of the net.[2] This was the start of a long habit of reading the internet through Deleuze and Guattari.[2]",
+        "The comparison with Eco is cited in accounts of how the rhizome entered discussion of the web.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "A Thousand Plateaus",
+    "Rhizome (philosophy)"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Espen Aarseth (Q3058394)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3058394"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "A Thousand Plateaus",
+      "url": "https://en.wikipedia.org/wiki/A_Thousand_Plateaus"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Espen Aarseth",
+      "url": "https://en.wikipedia.org/wiki/Espen_Aarseth"
+    }
+  ]
+}

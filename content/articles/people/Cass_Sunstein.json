@@ -1,0 +1,56 @@
+{
+  "title": "Cass Sunstein",
+  "type": "person",
+  "short": "American legal scholar (born 1954) who with Timur Kuran formulated the availability cascade, a model of self-reinforcing public belief.",
+  "aliases": [
+    "Cass R. Sunstein",
+    "Sunstein"
+  ],
+  "categories": [
+    "People",
+    "Memes and markets",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "21 September 1954",
+    "Nationality": "American",
+    "Fields": "Law, political science, behavioural economics",
+    "Known for": "Availability cascades (with Timur Kuran)",
+    "Notable works": "\"Availability Cascades and Risk Regulation\" (1999)"
+  },
+  "lead": [
+    "**Cass Sunstein** (born 1954) is an American legal scholar, writer and university teacher who has also worked as an economist, political scientist and philosopher.[1] In the study of [[Information cascade|information cascades]] he is known as the co-author, with [[Timur Kuran]], of the concept of the [[Availability cascade|availability cascade]]."
+  ],
+  "sections": [
+    {
+      "title": "Availability cascades",
+      "paras": [
+        "In \"Availability Cascades and Risk Regulation\" (Stanford Law Review, 1999), Kuran and Sunstein extended the idea of the information cascade to public opinion.[2] They described an availability cascade as \"a self-reinforcing process of collective belief formation\": a claim gains credibility as it is repeated more often in public discourse.[2]",
+        "Two mechanisms drive it. People learn from others' apparent beliefs, and they adjust what they say in public to protect their reputations.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Information cascade",
+    "Availability cascade"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Cass Sunstein (Q956164)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q956164"
+    },
+    {
+      "kind": "paper",
+      "author": "Kuran, Timur; Sunstein, Cass R.",
+      "year": 1999,
+      "title": "Availability Cascades and Risk Regulation",
+      "journal": "Stanford Law Review",
+      "volume": "51",
+      "issue": "4",
+      "pages": "683-768",
+      "doi": "10.2307/1229439"
+    }
+  ]
+}

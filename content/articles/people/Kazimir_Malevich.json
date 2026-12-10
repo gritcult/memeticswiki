@@ -1,0 +1,51 @@
+{
+  "title": "Kazimir Malevich",
+  "type": "person",
+  "short": "Russian avant-garde painter and theorist (1879 to 1935), founder of Suprematism and a pioneer of pure abstract painting.",
+  "aliases": [
+    "Kazimir Severinovich Malevich",
+    "Malevich"
+  ],
+  "categories": [
+    "People",
+    "Abstraction",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "23 February 1879, Kyiv",
+    "Died": "15 May 1935",
+    "Nationality": "Russian (disputed; of Polish descent)",
+    "Fields": "Painting; art theory",
+    "Known for": "Suprematism; Black Square (1915)"
+  },
+  "lead": [
+    "**Kazimir Malevich** (1879 to 1935) was a Russian avant-garde painter and art theorist who helped pioneer abstract painting in the twentieth century.[1] The Tate names him, with [[Piet Mondrian]], among the pioneers of pure abstract painting between about 1910 and 1920, meaning art with no source in the visible world.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Suprematism",
+      "paras": [
+        "Born in Kyiv to an ethnically Polish family, Malevich worked mainly in Moscow and Petrograd.[1] He founded Suprematism in 1915, a non-objective painting of pure geometric forms on monochrome grounds. His Black Square (1915) was first shown at the exhibition 0,10 in Petrograd and marked a decisive break with representation.[1]",
+        "Malevich rejected the depiction of recognisable objects and argued that painting should stand on pure form, seeing this abstraction as a route to a higher, spiritual level beyond the material world.[1] His case is a standard example of abstraction in art, where the process of simplifying a real object ends in a work that has left the object behind.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstraction",
+    "Abstraction (philosophy)"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Kazimir Malevich",
+      "url": "https://en.wikipedia.org/wiki/Kazimir_Malevich"
+    },
+    {
+      "kind": "web",
+      "author": "Tate",
+      "title": "Abstract art",
+      "site": "Tate",
+      "url": "https://www.tate.org.uk/art/art-terms/a/abstract-art"
+    }
+  ]
+}

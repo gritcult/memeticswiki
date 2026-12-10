@@ -1,0 +1,63 @@
+{
+  "title": "Jim Waldo",
+  "type": "person",
+  "short": "American computer scientist who co-wrote the 1994 note arguing that distributed systems cannot hide the difference between local and remote objects.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Computing",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Nationality": "American",
+    "Fields": "Computer science, distributed systems",
+    "Known for": "\"A note on distributed computing\" (1994)"
+  },
+  "lead": [
+    "**Jim Waldo** is an American computer scientist.[1] In 1994, with colleagues at Sun Microsystems, he argued that systems which present remote objects as if they were local are bound to fail, because latency, partial failure and concurrency cannot be hidden behind a uniform interface.[2]"
+  ],
+  "sections": [
+    {
+      "title": "A note on distributed computing",
+      "paras": [
+        "The paper is a classic statement of the limits of [[Abstraction (computer science)|abstraction]] in software. Its argument is that an interface which makes a remote call look like a local one conceals differences that matter to programmers, so the abstraction breaks in practice.[2] It is cited among the early discussions behind the idea of the [[Leaky abstraction]].[2][3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstraction (computer science)",
+    "Leaky abstraction"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Jim Waldo (Q50317732)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q50317732"
+    },
+    {
+      "kind": "chapter",
+      "author": "Waldo, Jim; Wyant, Geoff; Wollrath, Ann; Kendall, Sam",
+      "year": 1997,
+      "title": "A note on distributed computing",
+      "book": "Mobile Object Systems: Towards the Programmable Internet",
+      "series": "Lecture Notes in Computer Science 1222",
+      "publisher": "Springer",
+      "pages": "49-64",
+      "doi": "10.1007/3-540-62852-5_6",
+      "note": "First issued as Sun Microsystems Laboratories technical report SMLI TR-94-29, 1994"
+    },
+    {
+      "kind": "chapter",
+      "author": "Waldo, Jim; Wyant, Geoff; Wollrath, Ann; Kendall, Sam",
+      "year": 1997,
+      "title": "A note on distributed computing",
+      "book": "Mobile Object Systems: Towards the Programmable Internet",
+      "series": "Lecture Notes in Computer Science 1222",
+      "publisher": "Springer",
+      "pages": "49-64",
+      "doi": "10.1007/3-540-62852-5_6",
+      "note": "First issued as Sun Microsystems Laboratories technical report SMLI TR-94-29, 1994"
+    }
+  ]
+}

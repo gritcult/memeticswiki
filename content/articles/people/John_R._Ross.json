@@ -1,0 +1,61 @@
+{
+  "title": "John R. Ross",
+  "type": "person",
+  "short": "American linguist and poet (1938 to 2025), known as Haj Ross, who developed generative semantics with George Lakoff, James McCawley and Paul Postal.",
+  "aliases": [
+    "Haj Ross"
+  ],
+  "categories": [
+    "People",
+    "Linguistics"
+  ],
+  "infobox": {
+    "Born": "7 May 1938",
+    "Died": "13 May 2025",
+    "Nationality": "American",
+    "Fields": "Syntax, generative grammar, generative semantics, poetics",
+    "Known for": "Syntactic islands; generative semantics; Infinite Syntax! (1986)"
+  },
+  "lead": [
+    "**John Robert \"Haj\" Ross** (1938 to 2025) was an American linguist and poet who worked on syntax, generative grammar, generative semantics and poetics.[1][2] He matters to memetics through [[George Lakoff]], whose generative semantics he helped develop in the late 1960s with [[James D. McCawley|James McCawley]]; the approach tried to derive sentences from underlying representations of meaning and abandoned [[Noam Chomsky]]'s level of deep structure.[3][1]"
+  ],
+  "sections": [
+    {
+      "title": "Work in linguistics",
+      "paras": [
+        "Ross's 1967 doctoral dissertation at MIT, supervised by Chomsky, identified syntactic islands, constructions from which elements cannot be moved.[1] He coined many syntactic terms, among them gapping, heavy NP shift, pied piping, sluicing and scrambling, and popularised the word squib for a short scholarly article.[1] He worked on generative semantics with Lakoff, McCawley and Paul Postal.[1] His books include Infinite Syntax! (1986).[1]"
+      ]
+    },
+    {
+      "title": "Career",
+      "paras": [
+        "Ross studied at Yale, the University of Pennsylvania and MIT, taught linguistics at MIT from 1966 to 1985, and then taught at the University of North Texas until spring 2021.[1] Richard Kayne was among his students.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "George Lakoff",
+    "Noam Chomsky"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "John R. Ross",
+      "url": "https://en.wikipedia.org/wiki/John_R._Ross"
+    },
+    {
+      "kind": "web",
+      "title": "John R. Ross (Q720664)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q720664"
+    },
+    {
+      "kind": "web",
+      "author": "Simonsen, Hanne Gram; Eiesland, Eli Anne",
+      "title": "George Lakoff",
+      "site": "Store norske leksikon",
+      "url": "https://snl.no/George_Lakoff",
+      "date": "2025-07-07"
+    }
+  ]
+}

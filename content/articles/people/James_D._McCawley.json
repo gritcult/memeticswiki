@@ -1,0 +1,64 @@
+{
+  "title": "James D. McCawley",
+  "type": "person",
+  "short": "Scottish-American linguist (1938 to 1999) at the University of Chicago, a leading figure in generative semantics alongside George Lakoff and Haj Ross.",
+  "aliases": [
+    "James McCawley",
+    "James David McCawley",
+    "McCawley"
+  ],
+  "categories": [
+    "People",
+    "Linguistics"
+  ],
+  "infobox": {
+    "Born": "30 March 1938",
+    "Died": "10 April 1999",
+    "Nationality": "Scottish-American",
+    "Fields": "Linguistics",
+    "Known for": "Generative semantics",
+    "Notable works": "The Syntactic Phenomena of English (1988); Everything that Linguists Have Always Wanted to Know About Logic (1981)"
+  },
+  "lead": [
+    "**James David McCawley** (1938 to 1999) was a Scottish-American linguist who taught at the University of Chicago, and is best known for his work in generative semantics.[1] With [[George Lakoff]] and [[John R. Ross|Haj Ross]] he developed that approach in the late 1960s, an approach that tried to derive sentences from underlying representations of meaning.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Life and career",
+      "paras": [
+        "McCawley was born in Glasgow and entered the University of Chicago at 16, taking an M.S. in mathematics in 1958.[1] He entered the first linguistics Ph.D. class at the Massachusetts Institute of Technology and received his doctorate in 1965 under [[Noam Chomsky]], then taught at Chicago from 1964 until his death.[1] He was president of the Linguistic Society of America in 1996.[1]"
+      ]
+    },
+    {
+      "title": "Selected works",
+      "paras": [
+        {
+          "list": [
+            "*Grammar and Meaning* (1973).[1]",
+            "*Everything that Linguists Have Always Wanted to Know About Logic* (1981).[1]",
+            "*Thirty Million Theories of Grammar* (1982).[1]",
+            "*The Syntactic Phenomena of English* (1988).[1]"
+          ]
+        }
+      ]
+    }
+  ],
+  "see_also": [
+    "George Lakoff"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "James D. McCawley",
+      "url": "https://en.wikipedia.org/wiki/James_D._McCawley"
+    },
+    {
+      "kind": "web",
+      "author": "Simonsen, Hanne Gram; Eiesland, Eli Anne",
+      "title": "George Lakoff",
+      "site": "Store norske leksikon",
+      "url": "https://snl.no/George_Lakoff",
+      "date": "2025-07-07"
+    }
+  ]
+}

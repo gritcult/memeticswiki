@@ -1,0 +1,55 @@
+{
+  "title": "J. M. Berger",
+  "type": "person",
+  "short": "American researcher of extremism and terrorism (born 1967), co-author of the 2015 Brookings study of ISIS supporters on Twitter.",
+  "aliases": [
+    "J.M. Berger",
+    "Berger"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "1967",
+    "Nationality": "American",
+    "Fields": "Extremism; terrorism; online propaganda",
+    "Known for": "Jihad Joe (2011); Extremism (2018)"
+  },
+  "lead": [
+    "**J. M. Berger** (born 1967) is an American scholar of extremism and terrorism, an investigative journalist and a novelist.[1] With Jonathon Morgan he wrote *The ISIS Twitter Census* for the Brookings Institution in 2015, a study of ISIS supporters on Twitter that is cited in writing on [[Memetic warfare]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Berger holds a PhD in criminology from Swansea University and is a senior research fellow at the Center on Terrorism, Extremism, and Counterterrorism at the Middlebury Institute of International Studies at Monterey.[1] He has been an associate fellow of the International Centre for Counter-Terrorism and a research fellow at VOX-Pol, and a former non-resident fellow of the Brookings Institution.[1] He created the investigative site Intelwire and has served on the Independent Advisory Committee of the Global Internet Forum to Counter Terrorism.[1]"
+      ]
+    },
+    {
+      "title": "Research",
+      "paras": [
+        "In the Brookings study, Berger and Morgan estimated that at least 46,000 Twitter accounts were used by supporters of ISIS between September and December 2014.[2] He was also one of four outside researchers who worked with the German Marshall Fund's Alliance for Securing Democracy on the Hamilton 68 dashboard, and he wrote its methodology paper.[1]",
+        "His books include *Jihad Joe: Americans Who Go to War in the Name of Islam* (2011), *ISIS: The State of Terror* (2015, with Jessica Stern) and *Extremism* (2018, MIT Press).[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetic warfare"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "J.M. Berger",
+      "url": "https://en.wikipedia.org/wiki/J.M._Berger"
+    },
+    {
+      "kind": "web",
+      "author": "Berger, J. M.; Morgan, Jonathon",
+      "title": "The ISIS Twitter Census: Defining and describing the population of ISIS supporters on Twitter",
+      "site": "Brookings Institution",
+      "url": "https://www.brookings.edu/articles/the-isis-twitter-census-defining-and-describing-the-population-of-isis-supporters-on-twitter/",
+      "date": "2015-03-05"
+    }
+  ]
+}

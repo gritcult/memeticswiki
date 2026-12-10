@@ -1,0 +1,46 @@
+{
+  "title": "Daniel Smith (philosopher)",
+  "type": "person",
+  "short": "American philosopher and Deleuze scholar who, with John Protevi, rebutted the Sokal and Bricmont critique of A Thousand Plateaus.",
+  "aliases": [
+    "Daniel Smith",
+    "Daniel W. Smith"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Criticism"
+  ],
+  "infobox": {
+    "Nationality": "American",
+    "Fields": "Continental philosophy, Deleuze studies",
+    "Employer": "Purdue University"
+  },
+  "lead": [
+    "**Daniel W. Smith** is an American philosopher, academic and translator, and a professor of philosophy at Purdue University who specialises in nineteenth and twentieth-century continental philosophy.[1] He is named in the debate over [[Gilles Deleuze]] and [[Félix Guattari]]'s [[A Thousand Plateaus]] as one of those who defended the book against the charge of misusing science."
+  ],
+  "sections": [
+    {
+      "title": "Reply to Sokal and Bricmont",
+      "paras": [
+        "The physicists [[Alan Sokal]] and [[Jean Bricmont]], in their 1997 attack on the scientific borrowings of French theorists, charged Deleuze and Guattari with misusing scientific vocabulary.[2] Smith and [[John Protevi]] answered that the chapter in question was mostly a record of the critics' own incomprehension.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "A Thousand Plateaus",
+    "Alan Sokal"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Daniel Smith (philosopher)",
+      "url": "https://en.wikipedia.org/wiki/Daniel_Smith_(philosopher)"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "A Thousand Plateaus",
+      "url": "https://en.wikipedia.org/wiki/A_Thousand_Plateaus"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "title": "The Selfish Meme",
+  "type": "work",
+  "short": "Kate Distin's book (Cambridge University Press, 2004/2005) defending memetics with a theory of cultural DNA based on mental content.",
+  "aliases": [
+    "The Selfish Meme: A Critical Reassessment",
+    "Selfish Meme"
+  ],
+  "categories": [
+    "Books",
+    "Memetics",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Author": "[[Kate Distin]]",
+    "Full title": "The Selfish Meme: A Critical Reassessment",
+    "Published": "December 2004 (usually dated 2005)",
+    "Publisher": "Cambridge University Press",
+    "Pages": "238",
+    "ISBN": "978-0-521-84452-9 (hardback); 0-521-60627-6 (paperback)",
+    "DOI": "10.1017/CBO9780511614286"
+  },
+  "lead": [
+    "**The Selfish Meme: A Critical Reassessment** is a book by the writer [[Kate Distin]], published by Cambridge University Press in December 2004 and usually cited as 2005.[1][2] Distin accepts [[Richard Dawkins]]'s proposal that [[Meme|memes]] are cultural replicators, and tries to strengthen it by setting out what she calls cultural DNA, while rejecting the conclusion drawn by some memeticists that people are mere meme machines whose conscious selves are illusions.[1][3]",
+    "Its title plays on Dawkins's [[The Selfish Gene]].[2] Reviews were divided. The publisher quoted praise for its clarity, but the philosopher Matteo Mameli, reviewing it for Notre Dame Philosophical Reviews, called it \"yet another bad book on memetics\" and a paradigmatic example of the field's failure to become a science.[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Contents",
+      "paras": [
+        "The book has fourteen chapters: Introduction; The Meme Hypothesis; Cultural DNA; The Replication of Complex Culture; Variation; Selection; The Story So Far; The Human Mind: Meme Complex with a Virus?; The Meme's Eye View; Early Cultural Evolution; Memetic DNA; Memes and the Mind; Science, Religion and Society: What Can Memes Tell Us?; and Conclusions.[3]"
+      ]
+    },
+    {
+      "title": "Argument",
+      "paras": [
+        "The publisher's summary says the book extends Dawkins's theory by presenting, for the first time, a fully developed concept of cultural DNA, and argues that culture can be seen both as the result of memetic evolution and as the product of human creativity, so that memetic evolution is compatible with humans being conscious and intelligent.[1] In Mameli's reading, Distin's cultural DNA is mental content: just as genes are best identified by their DNA sequences, memes are best identified by the content of the mental representations that carry them, so that a theory of mental content could do for cultural evolution what the theory of DNA did for genetics.[2] She also argued at length that culture could be made of discrete units that do not blend, a key assumption of the replicator model.[2]",
+        "Distin summarised the theory for a general readership in \"Fame! Money! Power!\", an article in the Royal Institute of Philosophy's magazine Think in 2006, which asked whether we are all meme machines.[4]"
+      ]
+    },
+    {
+      "title": "Reception",
+      "paras": [
+        "Cambridge University Press quoted favourable notices from the Scientific and Medical Network Review, which found the discussion even-handed, and from Philosophy Today, which called the book \"a model of clarity\".[1] The psychologist [[Keith Stanovich]] later wrote that it had brought conceptual clarity to an overcomplicated term and restored its usefulness.[5] Dirk Wendt reviewed it in the Journal of Biosocial Science.[6]",
+        "Mameli's review in Notre Dame Philosophical Reviews, published in September 2005, was strongly negative. He argued that memetics had produced so little because its writers rarely tried to build an empirical theory of how cultural transmission and innovation work, and that the book treated transmission and innovation in a couple of pages, ignored population processes and offered no evidence that culture is particulate.[2] He also objected that rival theories of mental content are all highly controversial, so they could not supply the firm foundation that DNA gave genetics, and he recommended the population-based models of cultural evolution developed by [[Robert Boyd]] and [[Peter Richerson]] instead.[2]",
+        "The review appeared in the same year as the final volume of the [[Journal of Memetics]], which included [[Bruce Edmonds]]'s verdict that memetics as such had failed to produce substantive results.[2][7] Distin's next book, Cultural Evolution (2010), proposed a broader theory of cultural evolution built on natural and artefactual languages, such as writing and musical notation, and on the human capacity for metarepresentation.[5]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Kate Distin",
+    "The Selfish Gene",
+    "The Meme Machine",
+    "Criticism of memetics",
+    "Dual inheritance theory"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "The Selfish Meme: A Critical Reassessment",
+      "site": "Cambridge Core (Cambridge University Press)",
+      "url": "https://www.cambridge.org/core/books/selfish-meme/EFBB7D00CEE723A05E52F48D690DCEF6"
+    },
+    {
+      "kind": "web",
+      "author": "Mameli, Matteo",
+      "title": "Review of The Selfish Meme: A Critical Reassessment by Kate Distin",
+      "site": "Notre Dame Philosophical Reviews",
+      "url": "https://ndpr.nd.edu/reviews/the-selfish-meme-a-critical-reassessment/",
+      "date": "2005-09-16"
+    },
+    {
+      "kind": "book",
+      "author": "Distin, Kate",
+      "year": 2005,
+      "title": "The Selfish Meme: A Critical Reassessment",
+      "publisher": "Cambridge University Press",
+      "place": "Cambridge",
+      "isbn": "978-0-521-84452-9",
+      "doi": "10.1017/CBO9780511614286"
+    },
+    {
+      "kind": "paper",
+      "author": "Distin, Kate",
+      "year": 2006,
+      "title": "Fame! Money! Power!",
+      "journal": "Think",
+      "volume": "5",
+      "issue": "13",
+      "pages": "89-93",
+      "doi": "10.1017/S1477175600001585"
+    },
+    {
+      "kind": "web",
+      "title": "Cultural Evolution (Kate Distin)",
+      "site": "Cambridge Core (Cambridge University Press)",
+      "url": "https://www.cambridge.org/core/books/cultural-evolution/B8C2D968A76877154A94337701A19CE6"
+    },
+    {
+      "kind": "paper",
+      "author": "Wendt, Dirk",
+      "year": 2008,
+      "title": "The Selfish Meme: A Critical Reassessment. By Kate Distin (review)",
+      "journal": "Journal of Biosocial Science",
+      "volume": "40",
+      "issue": "1",
+      "pages": "157-159",
+      "doi": "10.1017/S0021932007002349"
+    },
+    {
+      "kind": "paper",
+      "author": "Edmonds, Bruce",
+      "year": 2005,
+      "title": "The revealed poverty of the gene-meme analogy: why memetics per se has failed to produce substantive results",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "9",
+      "url": "http://cfpm.org/jom-emit/2005/vol9/edmonds_b.html"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "title": "Mira Edgerly-Korzybska",
+  "type": "person",
+  "short": "American miniature portrait painter (1872 to 1954) who married Alfred Korzybski in 1919.",
+  "aliases": [
+    "Mira Edgerly",
+    "Mira Edgerly Korzybska"
+  ],
+  "categories": [
+    "People",
+    "History of memetics",
+    "Linguistics"
+  ],
+  "infobox": {
+    "Born": "18 January 1872",
+    "Died": "13 July 1954",
+    "Nationality": "American",
+    "Fields": "Portrait painting (miniatures)",
+    "Known for": "Miniature portraits on ivory; wife of Alfred Korzybski"
+  },
+  "lead": [
+    "**Mira Edgerly-Korzybska** (1872 to 1954), born Mira Edgerly, was an American painter who specialised in miniature portraits on ivory.[1][2] She is mentioned in the history of [[General semantics]] as the portrait painter who married [[Alfred Korzybski]] in January 1919.[3]"
+  ],
+  "sections": [
+    {
+      "title": "Painting",
+      "paras": [
+        "Born in Aurora, Illinois, Edgerly taught herself to paint miniatures after her father's death left her family short of money, and moved to New York around 1900.[2] She painted commissions in London and kept a studio in Paris between 1905 and 1914, where John Singer Sargent encouraged her work and she became friends with Gertrude Stein.[2] She was also known as Myra Edgerly and, after her marriage, as Countess de Korzybska.[2] Stein wrote about her, as Myra Edgerly, in The Autobiography of Alice B. Toklas.[2]",
+        "She specialised in miniature portraits on ivory, though her miniatures tended to be larger than average, a size that Sargent is said to have appreciated.[2]"
+      ]
+    },
+    {
+      "title": "Marriage to Korzybski",
+      "paras": [
+        "Korzybski married Edgerly in January 1919 and stayed in the United States, becoming a citizen in 1940.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Alfred Korzybski",
+    "General semantics"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Mira Edgerly-Korzybska (Q21810582)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q21810582"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Mira Edgerly-Korzybska",
+      "url": "https://en.wikipedia.org/wiki/Mira_Edgerly-Korzybska"
+    },
+    {
+      "kind": "web",
+      "author": "Institute of General Semantics",
+      "title": "Alfred Korzybski",
+      "site": "Institute of General Semantics",
+      "url": "https://generalsemantics.org/Alfred-Korzybski"
+    }
+  ]
+}

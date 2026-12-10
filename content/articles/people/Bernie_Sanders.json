@@ -1,0 +1,50 @@
+{
+  "title": "Bernie Sanders",
+  "type": "person",
+  "short": "United States Senator from Vermont, named in the Mueller report among the candidates the Internet Research Agency was told to spare in 2016.",
+  "aliases": [
+    "Sanders",
+    "Senator Sanders"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "8 September 1941",
+    "Nationality": "American",
+    "Role": "United States Senator from Vermont"
+  },
+  "lead": [
+    "**Bernie Sanders** (born 1941) is an American politician who represents Vermont in the United States Senate.[1] He appears in writing on [[Internet Research Agency|Russian online influence operations]] because the 2019 report of the special counsel Robert Mueller records instructions to the agency's operators about how to treat him in 2016."
+  ],
+  "sections": [
+    {
+      "title": "Mention in accounts of the Internet Research Agency",
+      "paras": [
+        "According to the Mueller report, by February 2016 internal documents of the Internet Research Agency told operators to criticise [[Hillary Clinton]] and other candidates while sparing [[Donald Trump]] and Sanders.[2] The same report dates the first known advertisement by the agency explicitly backing Trump to 19 April 2016, and says the agency bought more than 3,500 Facebook advertisements for about US$100,000 in total.[2]",
+        "Sanders is mentioned as a subject of the agency's campaign, not as a participant in it."
+      ]
+    }
+  ],
+  "see_also": [
+    "Internet Research Agency"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Bernie Sanders (Q359442)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q359442"
+    },
+    {
+      "kind": "web",
+      "author": "Mueller, Robert S., III",
+      "title": "Report on the Investigation into Russian Interference in the 2016 Presidential Election, Volume I",
+      "site": "U.S. Department of Justice",
+      "url": "https://www.justice.gov/archives/sco/file/1373816/dl",
+      "date": "2019-03",
+      "pages": "4, 14 to 29"
+    }
+  ]
+}

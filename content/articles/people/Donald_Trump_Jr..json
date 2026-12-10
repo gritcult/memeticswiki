@@ -1,0 +1,58 @@
+{
+  "title": "Donald Trump Jr.",
+  "type": "person",
+  "short": "American businessman (born 1977) who posted a Pepe the Frog parody poster in September 2016.",
+  "categories": [
+    "People",
+    "Meme warfare and propaganda",
+    "Internet memes"
+  ],
+  "infobox": {
+    "Born": "31 December 1977",
+    "Nationality": "American",
+    "Occupation": "Businessman and television personality",
+    "Role": "Posted the \"The Deplorables\" Pepe image (2016)"
+  },
+  "lead": [
+    "**Donald Trump Jr.** (born 1977) is an American businessman and television personality.[1] He features in the history of internet memes because, in September 2016, he posted an image on Instagram that placed [[Pepe the Frog]] among the figures of his father's presidential campaign.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Role in the 2016 Pepe episode",
+      "paras": [
+        "In September 2016, after [[Hillary Clinton]] described some Trump supporters as a \"basket of deplorables\", Trump Jr. posted a parody film poster titled \"The Deplorables\" that showed Pepe among Trump and his allies.[2] The image, which a friend had sent him, parodied the poster for the film The Expendables.[3]",
+        "The episode belongs to the [[Great Meme War]]. On 28 September 2016 the Jewish Telegraphic Agency reported that the Anti-Defamation League had added Pepe the Frog to its database of hate symbols.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Great Meme War",
+    "Pepe the Frog"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Donald Trump Jr. (Q3713655)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3713655"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Pepe the Frog meme added to ADL hate database",
+      "site": "Jewish Telegraphic Agency",
+      "url": "https://www.jta.org/2016/09/28/default/pepe-the-frog-meme-added-to-adl-hate-database",
+      "date": "2016-09-28"
+    },
+    {
+      "kind": "thesis",
+      "author": "Peck, Andrew",
+      "year": 2017,
+      "title": "The Memetic Vernacular: Everyday Argument in the Digital Age",
+      "publisher": "University of Wisconsin-Madison",
+      "degree": "PhD dissertation",
+      "pages": "178-183",
+      "url": "https://asset.library.wisc.edu/1711.dl/ZPZFB6YGYWVDS8I/R/file-5655b.pdf"
+    }
+  ]
+}

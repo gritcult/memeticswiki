@@ -1,0 +1,50 @@
+{
+  "title": "Jerry Brown",
+  "type": "person",
+  "short": "American Democratic politician, governor of California from 1975 to 1983 and from 2011 to 2019, who appointed Gregory Bateson a Regent of the University of California.",
+  "aliases": [
+    "Governor Jerry Brown"
+  ],
+  "categories": [
+    "People",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "7 April 1938",
+    "Nationality": "American",
+    "Fields": "Politics",
+    "Known for": "Governor of California (1975 to 1983, 2011 to 2019)"
+  },
+  "lead": [
+    "**Jerry Brown** (born 1938) is an American Democratic politician who served as the 34th governor of California from 1975 to 1983 and as the 39th from 2011 to 2019.[1][2] In the biography of [[Gregory Bateson]] he appears as the governor who appointed Bateson a Regent of the University of California, a post Bateson held until his death.[3]"
+  ],
+  "sections": [
+    {
+      "title": "Offices held",
+      "paras": [
+        "Brown was also Mayor of Oakland from 1999 to 2007 and Attorney General of California from 2007 to 2011.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Gregory Bateson"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Jerry Brown",
+      "url": "https://en.wikipedia.org/wiki/Jerry_Brown"
+    },
+    {
+      "kind": "web",
+      "title": "Jerry Brown (Q152451)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q152451"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Gregory Bateson",
+      "url": "https://en.wikipedia.org/wiki/Gregory_Bateson"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "title": "J. Scott Turner",
+  "type": "person",
+  "short": "American physiologist (born 1951) at SUNY ESF, author of The Extended Organism, who argued that animal-built structures can be part of an organism.",
+  "aliases": [
+    "Scott Turner",
+    "Turner"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "Criticism"
+  ],
+  "infobox": {
+    "Born": "11 August 1951",
+    "Nationality": "American",
+    "Fields": "Physiology; evolutionary biology",
+    "Known for": "The extended organism; homeostasis in evolution",
+    "Notable works": "The Extended Organism (2000); The Tinkerer's Accomplice (2007); Purpose and Desire (2017)"
+  },
+  "lead": [
+    "**J. Scott Turner** (born 1951) is an American physiologist and professor of biology at the State University of New York College of Environmental Science and Forestry in Syracuse.[1] He is known for the idea of the extended organism, which pushed on Richard Dawkins's [[Extended phenotype]] and was discussed in the journal Biology and Philosophy in 2004.[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "The extended organism",
+      "paras": [
+        "Turner argues that animal-built structures can function as part of a larger organism. He gives the mound of the termite *Macrotermes michaelseni*, which acts as an external lung for the colony.[1] His book on this is *The Extended Organism* (2000).[1]",
+        "In 2004 Biology and Philosophy published essays by [[Kevin Lala|Kevin Laland]], Turner and [[Eva Jablonka]] that tried to push Dawkins's idea further, and Turner's essay was \"Extended Phenotypes and Extended Organisms\" (volume 19, pages 327 to 352).[2][3] Turner argued that the extended phenotype contains a paradox: if an organism's environment is part of its phenotype, it is unclear how the organism can adapt to that environment.[2]"
+      ]
+    },
+    {
+      "title": "Homeostasis",
+      "paras": [
+        "Turner treats homeostasis as a fundamental property of living systems that helps explain biological design, pairing it with natural selection as a complementary force.[1] His later books are *The Tinkerer's Accomplice* (2007) and *Purpose and Desire* (2017).[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Extended phenotype"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "J. Scott Turner",
+      "url": "https://en.wikipedia.org/wiki/J._Scott_Turner"
+    },
+    {
+      "kind": "paper",
+      "author": "Turner, J. Scott",
+      "year": 2004,
+      "title": "Extended Phenotypes and Extended Organisms",
+      "journal": "Biology and Philosophy",
+      "volume": "19",
+      "issue": "3",
+      "pages": "327-352",
+      "doi": "10.1023/B:BIPH.0000036115.65522.a1"
+    },
+    {
+      "kind": "paper",
+      "author": "Dawkins, Richard",
+      "year": 2004,
+      "title": "Extended Phenotype: But Not Too Extended. A Reply to Laland, Turner and Jablonka",
+      "journal": "Biology and Philosophy",
+      "volume": "19",
+      "issue": "3",
+      "pages": "377-396",
+      "doi": "10.1023/B:BIPH.0000036180.14904.96"
+    }
+  ]
+}

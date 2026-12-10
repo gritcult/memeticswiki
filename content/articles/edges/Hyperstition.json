@@ -1,0 +1,126 @@
+{
+  "title": "Hyperstition",
+  "type": "concept",
+  "short": "A fiction or idea that helps bring about its own reality; a term from the Cybernetic Culture Research Unit, usually credited to Nick Land.",
+  "aliases": [
+    "Hyperstitions",
+    "Hyperstitional"
+  ],
+  "categories": [
+    "Philosophy",
+    "Occult and esoteric",
+    "Cybernetics",
+    "Memetics"
+  ],
+  "madru": "Hyperstition",
+  "infobox": {
+    "Coined by": "[[Nick Land]], in the [[Cybernetic Culture Research Unit]]",
+    "First use": "mid 1990s",
+    "From": "hyper + superstition",
+    "Field": "theory-fiction, accelerationism",
+    "Related": "[[Self-fulfilling prophecy]], [[Egregore]], [[Meme]]"
+  },
+  "lead": [
+    "**Hyperstition** is a word coined in the 1990s by the [[Cybernetic Culture Research Unit]] (CCRU) at the University of Warwick, and usually credited to [[Nick Land]], for an idea or fiction that works to make itself true.[1][2] A blend of 'hyper' and 'superstition', it was meant to mark a contrast: a superstition is simply a false belief, while a hyperstition, by circulating, changes the world so that it comes to be real.[1] Land called it \"a positive feedback circuit including culture as a component\".[1]",
+    "The concept sits close to the sociologist [[Robert K. Merton]]'s self-fulfilling prophecy and to memetic accounts of ideas that spread because they shape their hosts' behaviour.[3] It has since moved well beyond the CCRU, and is used for things as different as market bubbles, conspiracy theories and internet [[Meme|memes]] said to have willed themselves into existence.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Origin",
+      "paras": [
+        "The CCRU was a loose collective that formed around [[Sadie Plant]] and Nick Land in the philosophy department at Warwick in 1995 and later carried on outside the university.[4][5] Its members wrote what they called theory-fiction, mixing cybernetics, the philosophy of [[Gilles Deleuze]] and [[Félix Guattari]], horror fiction, jungle music and occultism, and they produced invented documents, mythologies and numerological systems such as the Numogram.[4][5] Hyperstition named the method behind this work: fictions written to act on the present rather than simply to describe it.[1][5] The publisher's description of the CCRU's collected writings calls them the place \"where fictions make themselves real\".[5]",
+        "A group weblog called Hyperstition, announced by [[Mark Fisher]] on his k-punk blog in June 2004, opened with posts by [[Reza Negarestani]] and others, with Land, Anna Greenspan and [[Kode9|Steve Goodman]] of the CCRU due to contribute, and it carried the idea into the online discussions of the 2000s.[6]"
+      ]
+    },
+    {
+      "title": "Land's definitions",
+      "paras": [
+        "The fullest statement comes from a 2009 interview with Delphi Carstens. There Land described hyperstition as \"the experimental (techno-)science of self-fulfilling prophecies\".[1] Superstitions are merely false beliefs, he said, whereas hyperstitions function causally to bring about their own reality.[1]",
+        "His main example was cyberspace. A word from science fiction drew money and work towards itself, and in doing so turned into a real technical and social space.[1] He argued that capitalist economies are especially open to hyperstition, because confidence acts on prices and investment, and that capitalism \"incarnates hyperstitional dynamics at an unprecedented and unsurpassable level of intensity\".[1] Under the right conditions, he said, hyperstition can turn lies into truths.[1]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Hyperstition and [[Memetics|memetics]] both treat ideas as active agents rather than passive pictures of the world. They differ in what they stress. A [[Meme|meme]] is defined by being copied: it succeeds if it spreads, true or false.[7] A hyperstition is defined by its effect on reality: it succeeds if, by spreading, it makes the world match it. Many ideas are both. A rumour of a bank failure that causes a run on the bank, Merton's classic case of the self-fulfilling prophecy, is a meme whose spread produces the event it describes.[3]",
+        "Seen this way, hyperstition describes a feedback loop between the [[Meme pool|meme pool]] and the world. Beliefs about the future change present behaviour, which changes the future, which then seems to confirm the beliefs. Land's own language of positive feedback came from [[Cybernetics|cybernetics]], where such loops are the source of runaway growth and instability.[1] The comparison with the [[Egregore|egregore]] of occult tradition, a being sustained by collective attention, is also common in writing on the subject, and the CCRU drew openly on occult material.[5]",
+        "The MADRU wiki defined hyperstition as a coinage of the CCRU for successful ideas in culture, close to Dawkins's memes but working at the level of social organisation and steering the course of cultural evolution; it added, in its own playful manner, the idea of a 'meta-hyperstition'.[8]"
+      ]
+    },
+    {
+      "title": "Later use and criticism",
+      "paras": [
+        "Since the 2010s the word has been applied to Bitcoin's price, to the thought experiment known as Roko's basilisk, to [[Accelerationism|accelerationism]] itself and to the QAnon conspiracy theory.[2] The breadth of these uses has made the word loose, and in its everyday sense it overlaps with Merton's older idea of a false definition of a situation that evokes behaviour which makes it come true.[3] Land's own account was narrower: hyperstition was a practical stance towards writing and culture, in which fiction is used deliberately as a tool for producing futures.[1][5]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cybernetic Culture Research Unit",
+    "Nick Land",
+    "Accelerationism",
+    "Egregore",
+    "Chaos magic",
+    "Meme"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Carstens, Delphi; Land, Nick",
+      "title": "Hyperstition: An Introduction (interview)",
+      "site": "Orphan Drift Archive",
+      "url": "https://www.orphandriftarchive.com/articles/hyperstition-an-introduction/",
+      "date": "2009"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Hyperstition",
+      "url": "https://en.wikipedia.org/wiki/Hyperstition"
+    },
+    {
+      "kind": "paper",
+      "author": "Merton, Robert K.",
+      "year": 1948,
+      "title": "The Self-Fulfilling Prophecy",
+      "journal": "The Antioch Review",
+      "volume": "8",
+      "issue": "2",
+      "pages": "193-210",
+      "doi": "10.2307/4609267"
+    },
+    {
+      "kind": "web",
+      "author": "Reynolds, Simon",
+      "title": "Renegade Academia: The Cybernetic Culture Research Unit",
+      "site": "Energy Flash (director's cut of a 1999 feature for Lingua Franca)",
+      "url": "https://energyflashbysimonreynolds.blogspot.com/2009/11/renegade-academia-cybernetic-culture.html",
+      "date": "2009-11-03"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Ccru: Writings 1997-2003",
+      "site": "Urbanomic",
+      "url": "https://www.urbanomic.com/book/ccru-writings-1997-2003/"
+    },
+    {
+      "kind": "web",
+      "author": "Fisher, Mark",
+      "title": "Hyperstition blog",
+      "site": "k-punk",
+      "url": "https://k-punk.org/hyperstition-blog",
+      "date": "2004-06-19"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford"
+    },
+    {
+      "kind": "madru",
+      "page": "Hyperstition"
+    }
+  ]
+}

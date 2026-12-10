@@ -1,0 +1,78 @@
+{
+  "title": "Ivo Welch",
+  "type": "person",
+  "short": "German-born American financial economist (born 1963), co-author of the 1992 information cascade paper on fads, fashion and custom.",
+  "aliases": [
+    "Welch"
+  ],
+  "categories": [
+    "People",
+    "Memes and markets",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "1963, Schweinfurt",
+    "Nationality": "German-born; works in the United States",
+    "Fields": "Financial economics; information cascades",
+    "Known for": "A Theory of Fads, Fashion, Custom, and Cultural Change as Informational Cascades (1992)"
+  },
+  "lead": [
+    "**Ivo Welch** (born 1963) is a German-born economist, J. Fred Weston Professor of Finance at the UCLA Anderson School of Management, who earlier taught at Yale and Brown.[1] With Sushil Bikhchandani and [[David Hirshleifer]] he introduced the [[Information cascade]] in 1992, in a paper on how fads, fashions and customs arise.[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Information cascades",
+      "paras": [
+        "The idea was introduced in 1992 by Bikhchandani, Hirshleifer and Welch, and at the same time, as herd behaviour, by [[Abhijit Banerjee]].[2][3] Their paper, \"A Theory of Fads, Fashion, Custom, and Cultural Change as Informational Cascades\", appeared in the Journal of Political Economy.[2] In 2021 Bikhchandani, Hirshleifer, Tamuz and Welch reviewed the field in \"Information Cascades and Social Learning\" (NBER Working Paper 28887).[4]"
+      ]
+    },
+    {
+      "title": "Other work",
+      "paras": [
+        "Welch also wrote a finance textbook, *Corporate Finance*, which he later self-published.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Information cascade",
+    "Abhijit Banerjee"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Ivo Welch",
+      "url": "https://en.wikipedia.org/wiki/Ivo_Welch"
+    },
+    {
+      "kind": "paper",
+      "author": "Bikhchandani, Sushil; Hirshleifer, David; Welch, Ivo",
+      "year": 1992,
+      "title": "A Theory of Fads, Fashion, Custom, and Cultural Change as Informational Cascades",
+      "journal": "Journal of Political Economy",
+      "volume": "100",
+      "issue": "5",
+      "pages": "992-1026",
+      "doi": "10.1086/261849"
+    },
+    {
+      "kind": "paper",
+      "author": "Banerjee, Abhijit V.",
+      "year": 1992,
+      "title": "A Simple Model of Herd Behavior",
+      "journal": "The Quarterly Journal of Economics",
+      "volume": "107",
+      "issue": "3",
+      "pages": "797-817",
+      "doi": "10.2307/2118364"
+    },
+    {
+      "kind": "paper",
+      "author": "Bikhchandani, Sushil; Hirshleifer, David; Tamuz, Omer; Welch, Ivo",
+      "year": 2021,
+      "title": "Information Cascades and Social Learning",
+      "journal": "NBER Working Paper 28887",
+      "doi": "10.3386/w28887",
+      "url": "https://arxiv.org/abs/2105.11044"
+    }
+  ]
+}

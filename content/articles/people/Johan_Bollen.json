@@ -1,0 +1,61 @@
+{
+  "title": "Johan Bollen",
+  "type": "person",
+  "short": "Belgian-born computer scientist who worked with Francis Heylighen on self-organising hypertext and web algorithms for a global brain.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Systems theory",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Nationality": "Belgian",
+    "Fields": "Computer science, complex systems",
+    "Known for": "Collective learning algorithms for the web (with Francis Heylighen)"
+  },
+  "lead": [
+    "**Johan Bollen** is a Belgian computer scientist and researcher.[1] As a doctoral student of [[Francis Heylighen]] he helped build a self-organising hypertext that learns associations from the way it is used, which Heylighen presented as a simple model of a future [[Global brain]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "Work on the global brain",
+      "paras": [
+        "In 1996 Heylighen and Bollen proposed algorithms to make the World Wide Web learn collectively from its users, so that the network itself would become more intelligent.[3] Bollen was also a member of the Global Brain Group, the discussion circle Heylighen and [[Ben Goertzel]] set up that year, whose members also included [[Joël de Rosnay]], Valentin Turchin, [[Peter Russell]], Gottfried Mayer-Kress, [[Cliff Joslyn]] and [[Pierre Lévy]].[4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Global brain",
+    "Francis Heylighen"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Johan Bollen (Q16213455)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q16213455"
+    },
+    {
+      "kind": "web",
+      "title": "F. Heylighen: Biographical Sketch",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/HEYBIO.html",
+      "date": "2003-02-19"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis",
+      "title": "The Social Superorganism and its Global Brain",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/SUPORGLI.html"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis",
+      "title": "The Global Brain Group",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/GBRAIN-L.html",
+      "date": "2012-07-23"
+    }
+  ]
+}

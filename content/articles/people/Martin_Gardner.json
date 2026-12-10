@@ -1,0 +1,63 @@
+{
+  "title": "Martin Gardner",
+  "type": "person",
+  "short": "American writer (1914 to 2010) of Scientific American's Mathematical Games column and of Fads and Fallacies, whose column passed to Douglas Hofstadter.",
+  "aliases": [
+    "Gardner"
+  ],
+  "categories": [
+    "People",
+    "History of memetics",
+    "Criticism"
+  ],
+  "infobox": {
+    "Born": "21 October 1914, Tulsa, Oklahoma",
+    "Died": "22 May 2010, Norman, Oklahoma",
+    "Nationality": "American",
+    "Fields": "Recreational mathematics, popular science, philosophy, scepticism",
+    "Education": "University of Chicago (BA philosophy, 1936)",
+    "Known for": "\"Mathematical Games\" column in Scientific American; debunking pseudoscience",
+    "Notable works": "Fads and Fallacies in the Name of Science (1952, revised 1957); The Annotated Alice (1960)"
+  },
+  "lead": [
+    "**Martin Gardner** (1914 to 2010) was an American writer on mathematics, science, philosophy and magic, best known for the \"Mathematical Games\" column he wrote for Scientific American from the end of 1956 to 1981 and for Fads and Fallacies in the Name of Science (1952, revised 1957), a founding text of the modern sceptical movement.[1][2][4]",
+    "His place in memetics is that of a forerunner and a gatekeeper. His column introduced [[Douglas Hofstadter]]'s [[Gödel, Escher, Bach]] to a wide public in 1979, and when Hofstadter succeeded him at Scientific American, it was in the renamed column, [[Metamagical Themas]], that Hofstadter wrote his 1983 essay on memes and viral sentences.[2][5][6] In Fads and Fallacies Gardner also placed [[Alfred Korzybski]]'s [[General semantics|general semantics]] among the pseudosciences of his time.[3][4]"
+  ],
+  "sections": [
+    {
+      "title": "Life and work",
+      "paras": [
+        "Gardner was born in Tulsa, Oklahoma, on 21 October 1914 and took a bachelor's degree in philosophy at the University of Chicago in 1936.[1][2] His association with Scientific American began with an article on hexaflexagons in the December 1956 issue; the first column under the title \"Mathematical Games\" appeared in January 1957, and almost 300 more followed over a quarter of a century.[2] The Annotated Alice (1960) became the best-selling of his many books, with sales of more than a million copies.[2]",
+        "In 1976 he co-founded the sceptical organisation CSICOP with Paul Kurtz, Ray Hyman, Marcello Truzzi and James Randi, and from 1983 to 2002 he wrote a column for the Skeptical Inquirer called \"Notes of a Fringe Watcher\".[2] He described himself as a philosophical theist and a fideist, a position he set out in The Whys of a Philosophical Scrivener (1983).[2] He died in Norman, Oklahoma, on 22 May 2010. The Gathering 4 Gardner, first held in Atlanta in 1993 with Gardner attending, has met every two years since.[1][2]"
+      ]
+    },
+    {
+      "title": "Fads and Fallacies",
+      "paras": [
+        "The book grew out of a 1950 article in the Antioch Review, \"The hermit scientist\". G. P. Putnam's Sons published it in 1952 as In the Name of Science, and Dover issued a revised and expanded edition in 1957 under the title Fads and Fallacies in the Name of Science.[4][3] Its chapters surveyed flat and hollow earth theories, Immanuel Velikovsky, Lysenkoism, scientific racism, medical cults, Wilhelm Reich's orgonomy and L. Ron Hubbard's dianetics.[4]",
+        "Chapter 23, \"General Semantics, Etc.\", dealt with Korzybski's general semantics, the work of his populariser [[S. I. Hayakawa]], and Jacob Moreno's psychodrama.[4] Gardner's verdict fitted the wider academic reception of [[Science and Sanity]]: linguists and philosophers rarely accepted Korzybski's sweeping account of Aristotelian language habits as a cause of mental illness.[3] Michael Shermer later dated modern scientific scepticism from the book, while the sociologist Anson Shupe complained that Gardner too readily took mainstream science and middle-class religion as the standard against which to judge others.[4]"
+      ]
+    },
+    {
+      "title": "Link to memetics",
+      "paras": [
+        "Gardner's July 1979 column greeted Hofstadter's Gödel, Escher, Bach as a major literary event and did much to bring the book to readers.[5][2] In 1981 Hofstadter took over Gardner's place in the magazine with a column called Metamagical Themas, an anagram of \"Mathematical Games\".[6][2] His January 1983 column there, on virus-like sentences and self-replicating structures, discussed [[Richard Dawkins]]'s word meme at length and is often named among the texts that started [[Memetics|memetics]] as a field; it was reprinted in the book Metamagical Themas (1985).[5][7] See [[Viral sentence]]."
+      ]
+    }
+  ],
+  "see_also": [
+    "Douglas Hofstadter",
+    "Metamagical Themas",
+    "General semantics",
+    "Gödel, Escher, Bach"
+  ],
+  "sources": [
+    {"kind": "web", "title": "Martin Gardner (Q677706)", "site": "Wikidata", "url": "https://www.wikidata.org/wiki/Q677706"},
+    {"kind": "wikipedia", "title": "Martin Gardner", "url": "https://en.wikipedia.org/wiki/Martin_Gardner"},
+    {"kind": "book", "author": "Gardner, Martin", "year": 1957, "title": "Fads and Fallacies in the Name of Science", "publisher": "Dover", "place": "New York"},
+    {"kind": "wikipedia", "title": "Fads and Fallacies in the Name of Science", "url": "https://en.wikipedia.org/wiki/Fads_and_Fallacies_in_the_Name_of_Science"},
+    {"kind": "wikipedia", "title": "Gödel, Escher, Bach", "url": "https://en.wikipedia.org/wiki/G%C3%B6del,_Escher,_Bach"},
+    {"kind": "wikipedia", "title": "Metamagical Themas", "url": "https://en.wikipedia.org/wiki/Metamagical_Themas"},
+    {"kind": "book", "author": "Hofstadter, Douglas R.", "year": 1985, "title": "Metamagical Themas: Questing for the Essence of Mind and Pattern", "publisher": "Basic Books", "place": "New York", "isbn": "0-465-04566-9"}
+  ]
+}

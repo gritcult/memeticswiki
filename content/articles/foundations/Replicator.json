@@ -1,0 +1,182 @@
+{
+  "title": "Replicator",
+  "type": "concept",
+  "short": "Anything of which copies are made, such as a gene or a meme; the central unit in Dawkins's account of evolution and the basis of memetics.",
+  "aliases": [
+    "Replicators",
+    "Active replicator",
+    "Germ-line replicator",
+    "Passive replicator",
+    "Dead-end replicator"
+  ],
+  "categories": [
+    "Memetics",
+    "Core concepts",
+    "Cultural evolution"
+  ],
+  "madru": "Replicator",
+  "infobox": {
+    "Defined by": "[[Richard Dawkins]] (The Selfish Gene, 1976; The Extended Phenotype, 1982)",
+    "Examples": "Genes, [[Meme|memes]], a photocopied sheet of paper",
+    "Key properties": "[[Fidelity, fecundity and longevity|Longevity, fecundity and copying-fidelity]]",
+    "Contrasted with": "[[Replicator and vehicle|Vehicle]] (Dawkins), interactor ([[David Hull]])"
+  },
+  "lead": [
+    "A **replicator**, in evolutionary theory and [[Memetics|memetics]], is an entity that gets copied. [[Richard Dawkins]] defined it in The Extended Phenotype (1982) as \"anything in the universe of which copies are made\", giving as examples a DNA molecule and a sheet of paper that is photocopied.[1] Genes are the standard case. Dawkins's proposal that culture contains a second kind of replicator, the [[Meme|meme]], is the founding claim of memetics.[2][3]",
+    "On Dawkins's view, evolution by natural selection happens whenever replicators vary in their [[Fidelity, fecundity and longevity|longevity, fecundity and copying-fidelity]], so that some come to outnumber others.[3][2] Philosophers have since questioned whether replicators are really needed for evolution, and whether the things that spread in culture are replicators at all.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Origin of the concept",
+      "paras": [
+        "Dawkins introduced replicators in the second chapter of [[The Selfish Gene]] (1976), \"The replicators\", with a story about the origin of life. Before there was life, he argued, selection favoured stable molecules; he called Darwin's survival of the fittest a special case of a more general law of survival of the stable. At some point a molecule arose in the primordial soup that could make copies of itself, giving it an advantage over other molecules. As such replicators grew more complex they came to build cells, and cells joined to form bodies, which Dawkins called survival machines.[2][3][11]",
+        "In the last chapter of the book Dawkins argued that the gene was only one kind of replicator, and that a new kind had arisen in human culture. \"We need a name for the new replicator,\" he wrote, \"a noun that conveys the idea of a unit of cultural transmission, or a unit of imitation\", and he chose meme.[3]"
+      ]
+    },
+    {
+      "title": "Dawkins's classification",
+      "paras": [
+        "In The Extended Phenotype Dawkins classified replicators in two cross-cutting ways.[1]",
+        {
+          "list": [
+            "An active replicator is one whose nature has some influence over its chances of being copied. A gene is active because, through the proteins it helps make, it affects whether it gets copied.",
+            "A passive replicator is one whose nature has no such influence. A photocopied sheet might seem passive, but Dawkins noted that people are more likely to copy some sheets than others because of what is written on them, which would make the sheet active. A stretch of DNA that is never transcribed may be a true passive replicator.",
+            "A germ-line replicator is potentially the ancestor of an indefinitely long line of descendants, as a gene in a sperm or egg cell is.",
+            "A dead-end replicator, such as a gene in a liver cell, can be copied a limited number of times but has no long line of descendants. It may have effects and even be selected, but this selection does not matter for evolution."
+          ]
+        },
+        "Dawkins argued that the unit for whose benefit adaptations can be said to exist is the active, germ-line replicator. Replicators are not selected directly but through their phenotypic effects, which in most cases are packaged together in bodies, the [[Replicator and vehicle|vehicles]] that carry them.[1]"
+      ]
+    },
+    {
+      "title": "Replicators and interactors",
+      "paras": [
+        "The philosopher [[David Hull]] drew a similar line in 1980 between replicators and what he called interactors, the entities whose interaction with the environment makes replication differential. Dawkins chose to keep his own term, vehicle, rather than adopt Hull's.[1][4] The Stanford Encyclopedia of Philosophy entry on replication treats Hull's notion as the more general one, since interactors are active and causal while Dawkins's vehicles are passive, and argues that Dawkins's account of replicators and vehicles is too closely tied to genes, organisms and development.[2] The distinction is covered in [[Replicator and vehicle]]."
+      ]
+    },
+    {
+      "title": "Memes as replicators",
+      "paras": [
+        "Memetics rests on the claim that memes are replicators in the full sense. [[Francis Heylighen]]'s entry on the Principia Cybernetica Web put it this way: because the person who passes on a meme keeps it, the transmission can be seen as replication, making a copy in another person's memory and so making that person a carrier.[5] [[Susan Blackmore]] went further, describing memes as a second replicator after genes and arguing in 2010 that digital information copied and varied by machines, which she called temes, would be a third.[6]",
+        "Dawkins himself noted that memes lack anything like chromosomes or alleles, and that their copying is far less precise than that of genes.[1][2] Critics pressed both points. [[Dan Sperber]] argued that for one item to be a replication of another, it must not only be caused by it and resemble it, but must get from it the information that makes it similar; much cultural transmission, he argued, fails this third test, because the learner reconstructs the item from knowledge they already have.[7] The debate is covered in [[Criticism of memetics]]."
+      ]
+    },
+    {
+      "title": "Later developments",
+      "paras": [
+        "[[Kim Sterelny]], [[Kelly C. Smith|Kelly Smith]] and Michael Dickison argued in 1996 for an \"extended replicator\" that includes non-genetic developmental resources adapted to carry similarity across generations. Burrows that are reused generation after generation, for example, could count as replicators in their own right, where Dawkins would call them extended phenotypes of genes.[8][2]",
+        "Other philosophers questioned whether replicators are needed at all. [[Peter Godfrey-Smith]] set the replicator approach against the older recipe for natural selection, in which a population needs only variation, differences in fitness and heritability; on this view replication is a special case, and evolution can occur without it.[9][2] [[James R. Griesemer|James Griesemer]] proposed the reproducer, an entity that develops and shares material with its offspring, as a more basic unit than the replicator.[2] The Stanford Encyclopedia's 2022 entry on replication and reproduction, by [[John S. Wilkins|John Wilkins]] and Pierrick Bourrat, concludes that the memetic approach has by and large been abandoned, with some of its insights absorbed into other evolutionary approaches to culture, above all [[Dual inheritance theory|dual inheritance theory]].[2]",
+        "The idea of evolution as the selection of any kind of replicator, not only genes, is the core of [[Universal Darwinism]]."
+      ]
+    },
+    {
+      "title": "In the MADRU wiki",
+      "paras": [
+        "The preserved MADRU wiki described a replicator as any pattern of information able to spread and be copied, and stressed that the idea is general: its examples ran from genes and viruses to computer viruses, spam bots, crystals and parasites. It listed three properties, copying-fidelity (\"fuzziness\"), fecundity (\"rate of copy\") and longevity (\"stickiness\").[10]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Replicator and vehicle",
+    "Fidelity, fecundity and longevity",
+    "Universal Darwinism",
+    "Meme",
+    "Extended phenotype"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1999,
+      "title": "The Extended Phenotype: The Long Reach of the Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "edition": "revised edition (first published 1982)",
+      "chapter": "5, The active germ-line replicator, and 6, Organisms, groups and memes: replicators or vehicles?"
+    },
+    {
+      "kind": "web",
+      "author": "Wilkins, John S.; Bourrat, Pierrick",
+      "title": "Replication and Reproduction",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/replication/",
+      "date": "2022-10-27"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford"
+    },
+    {
+      "kind": "paper",
+      "author": "Hull, David L.",
+      "year": 1980,
+      "title": "Individuality and Selection",
+      "journal": "Annual Review of Ecology and Systematics",
+      "volume": "11",
+      "pages": "311-332",
+      "doi": "10.1146/annurev.es.11.110180.001523"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis",
+      "title": "Memetics",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/MEMES.html",
+      "date": "2001-11-23"
+    },
+    {
+      "kind": "web",
+      "author": "Blackmore, Susan",
+      "title": "The Third Replicator",
+      "site": "The New York Times (Opinionator)",
+      "url": "https://opinionator.blogs.nytimes.com/2010/08/22/the-third-replicator/",
+      "date": "2010-08-22"
+    },
+    {
+      "kind": "chapter",
+      "author": "Sperber, Dan",
+      "year": 2000,
+      "title": "An Objection to the Memetic Approach to Culture",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "editor": "Robert Aunger",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "pages": "163-173"
+    },
+    {
+      "kind": "paper",
+      "author": "Sterelny, Kim; Smith, Kelly C.; Dickison, Michael",
+      "year": 1996,
+      "title": "The extended replicator",
+      "journal": "Biology and Philosophy",
+      "volume": "11",
+      "issue": "3",
+      "pages": "377-403",
+      "doi": "10.1007/BF00128788"
+    },
+    {
+      "kind": "paper",
+      "author": "Godfrey-Smith, Peter",
+      "year": 2000,
+      "title": "The Replicator in Retrospect",
+      "journal": "Biology and Philosophy",
+      "volume": "15",
+      "issue": "3",
+      "pages": "403-423",
+      "doi": "10.1023/A:1006704301415"
+    },
+    {
+      "kind": "madru",
+      "page": "Replicator"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "The Selfish Gene",
+      "url": "https://en.wikipedia.org/wiki/The_Selfish_Gene"
+    }
+  ]
+}

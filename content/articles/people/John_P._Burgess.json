@@ -1,0 +1,64 @@
+{
+  "title": "John P. Burgess",
+  "type": "person",
+  "short": "American philosopher (born 1948) at Princeton, co-author of A Subject with No Object (1997), a survey of nominalist strategies in the philosophy of mathematics.",
+  "aliases": [
+    "John Burgess",
+    "Burgess"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "5 June 1948",
+    "Nationality": "American",
+    "Fields": "Logic, philosophy of mathematics",
+    "Notable works": "A Subject with No Object (1997, with Gideon Rosen); Fixing Frege (2005)"
+  },
+  "lead": [
+    "**John P. Burgess** (born 1948) is an American philosopher who works on logic and the philosophy of mathematics at Princeton University.[1] With Gideon Rosen he wrote A Subject with No Object: Strategies for Nominalistic Interpretation of Mathematics (1997), which surveyed the ways philosophers have tried to do without [[Abstract object|abstract objects]].[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "A Subject with No Object",
+      "paras": [
+        "The book sorted nominalist strategies into two kinds. Hermeneutic nominalists claim to say what mathematicians and scientists meant all along, while revolutionary nominalists propose to replace current theories with ones that do not refer to numbers and similar objects.[2][3] The distinction is still used when [[Nominalism]] is surveyed, for instance in the Stanford Encyclopedia of Philosophy.[2]"
+      ]
+    },
+    {
+      "title": "Other works",
+      "paras": [
+        "Burgess's later books include Fixing Frege (2005), Computability and Logic (with George Boolos and Richard C. Jeffrey, 2007), Philosophical Logic (2009) and Rigor and Structure (2015).[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Nominalism",
+    "Abstract object"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "John P. Burgess",
+      "url": "https://en.wikipedia.org/wiki/John_P._Burgess"
+    },
+    {
+      "kind": "web",
+      "author": "Cowling, Sam; Giberman, Daniel",
+      "title": "Nominalism in Metaphysics",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/nominalism-metaphysics/",
+      "date": "2025-04-21"
+    },
+    {
+      "kind": "book",
+      "author": "Burgess, John P.; Rosen, Gideon",
+      "year": 1997,
+      "title": "A Subject with No Object: Strategies for Nominalistic Interpretation of Mathematics",
+      "publisher": "Oxford University Press",
+      "place": "Oxford"
+    }
+  ]
+}

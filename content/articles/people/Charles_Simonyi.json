@@ -1,0 +1,55 @@
+{
+  "title": "Charles Simonyi",
+  "type": "person",
+  "short": "Hungarian-American software executive and programmer (born 1948) who led the Bravo editor at Xerox PARC and hired Richard Brodie in 1979.",
+  "aliases": [
+    "Simonyi"
+  ],
+  "categories": [
+    "People",
+    "Computing",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "10 September 1948",
+    "Nationality": "Hungarian-American",
+    "Occupation": "Computer scientist, programmer, businessperson",
+    "Known for": "Bravo editor at Xerox PARC"
+  },
+  "lead": [
+    "**Charles Simonyi** (born 1948) is a Hungarian-American computer scientist, programmer, inventor and software executive.[1] He appears in the history of memetics as the person who first hired [[Richard Brodie]], later the author of Virus of the Mind, at Xerox PARC."
+  ],
+  "sections": [
+    {
+      "title": "Link to Richard Brodie",
+      "paras": [
+        "According to the Computer History Museum, Simonyi first hired Brodie at Xerox PARC in 1979, where Simonyi had led work on the Bravo editor for the Alto computer.[2][3]",
+        "Brodie studied at Harvard but left without a degree.[2][3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Richard Brodie"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Charles Simonyi (Q49819)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q49819"
+    },
+    {
+      "kind": "web",
+      "author": "Shustek, Leonard J.",
+      "title": "Microsoft Word for Windows Version 1.1a Source Code",
+      "site": "Computer History Museum",
+      "url": "https://computerhistory.org/blog/microsoft-word-for-windows-1-1a-source-code/",
+      "date": "2014-03-25"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Richard Brodie (programmer)",
+      "url": "https://en.wikipedia.org/wiki/Richard_Brodie_(programmer)"
+    }
+  ]
+}

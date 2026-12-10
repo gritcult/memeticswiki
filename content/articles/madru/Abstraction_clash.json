@@ -1,0 +1,135 @@
+{
+ "title": "Abstraction clash",
+ "type": "concept",
+ "short": "A disagreement in which each side holds a different definition, or frame of reference, for the words in dispute, so that the two talk past each other.",
+ "aliases": [
+  "Abstraction clashes",
+  "GRITCULT's law"
+ ],
+ "categories": [
+  "GRITCULT's concepts",
+  "Abstraction",
+  "Memetics",
+  "Internet culture"
+ ],
+ "infobox": {
+  "Introduced by": "[[GRITCULT]]",
+  "First use": "2 January 2019",
+  "Field": "[[Memetics]], erisology",
+  "Related": "[[Erisology]], [[Memetic drift]], [[Leaky abstraction]], [[Godwin's law]]"
+ },
+ "lead": [
+  "An **abstraction clash** is a disagreement in which the two sides talk past each other because each holds a different definition, or frame of reference, for the words in dispute. The term was introduced by [[GRITCULT]], the founder of [[MADRU]], in 2019, as a description of what [[Erisology|erisology]] studies.[1] Erisology is the blogger John Nerst's word for the study of disagreement, after Eris, the Greek goddess of discord.[2]",
+  "The idea applies the [[Abstraction theory of mind|abstraction theory of mind]], in which a mind never holds a [[Meme|meme]] as such but an abstracted, personal version of it, so that a shared word can mean different things to different [[Host (memetics)|hosts]].[3] It was set out in a February 2019 essay, \"GRITCULT.'s Law.\", which also proposed a law about the course of online arguments.[4][6]"
+ ],
+ "sections": [
+  {
+   "title": "Definition",
+   "paras": [
+    "On this account most arguments come down to disagreement over held definitions, and definitions are acquired in the same way as language.[4][5] Differences in definition combine with the internal models and biases each person brings, so that each side's reasoning is motivated by ends of its own.[4] The shortest statement of the idea is a definition in three lines:",
+    {
+     "quote": "definitions = held /acquired frames of reference / abstraction clash = difference in frames of reference / argument game => requires translation of memes (definitions)",
+     "cite": 6,
+     "by": "GRITCULT"
+    },
+    "An argument therefore cannot be settled until the memes in play, here the definitions, have been translated from one frame of reference into the other.[6]"
+   ]
+  },
+  {
+   "title": "Argument games and GRITCULT's law",
+   "paras": [
+    "The essay treats online disputes as argument games played by memetic tribes, in which winning an exchange earns social capital in the form of followers and likes.[4] It proposes a successor to [[Godwin's law]], known as GRITCULT's law: once definitions are settled, a dispute tends to turn into an argument about nature versus nurture, which the essay treats as a meta definition of how the world works.[4][7][8]",
+    "The proposed remedy is for each side to state its definitions and explain how it arrived at its frames of reference, so that honest exchange can be told apart from a run of memetic attacks.[4]"
+   ]
+  },
+  {
+   "title": "Memetic drift",
+   "paras": [
+    "Abstraction clash is tied to the speed at which language now changes. Words such as \"normie\" and \"NPC\" begin in one online community, spread to others and change meaning on the way, a process the essay attributes to [[Memetic drift|memetic drift]]; to understand a speaker, one has to understand where the speaker's definitions came from.[4][10]",
+    "The [[Memetics Wiki|MADRU wiki]] reused this passage on its page \"Law of Leaky Abstractions\", last edited on 13 March 2019, under the dictum from the blog Joel on Software that every non-trivial abstraction leaks to some degree, and cited the essay as its source; see [[Leaky abstraction]].[9]"
+   ]
+  },
+  {
+   "title": "On the MADRU wiki",
+   "paras": [
+    "The wiki's Main Page directory grouped the term with meme allergy and cognitive dissonance.[11] The wiki's page on meme allergy defined it as an unusually extreme reaction to a particular meme, such as censorship or verbal abuse.[13] The MADRU manifesto listed understanding erisology among the tasks of its mediators, members who were to study memetic tribes and help resolve disputes between them.[12]"
+   ]
+  }
+ ],
+ "see_also": [
+  "Abstraction theory of mind",
+  "Memetic drift",
+  "Godwin's law",
+  "Leaky abstraction",
+  "Meme ladder"
+ ],
+ "sources": [
+  {
+   "kind": "post",
+   "id": "1080349041773424641",
+   "q": "erisology is then abstraction clash."
+  },
+  {
+   "kind": "web",
+   "author": "Nerst, John",
+   "title": "What is erisology?",
+   "site": "Everything Studies",
+   "url": "https://everythingstudies.com/what-is-erisology/"
+  },
+  {
+   "kind": "post",
+   "id": "1054757209760878593",
+   "q": "memes are not memes when they are \"absorbed\" but rather abstracted forms of said memes/memeplexes"
+  },
+  {
+   "kind": "web",
+   "author": "GRITCULT",
+   "title": "GRITCULT.'s Law.",
+   "site": "Meditations & Observations (Medium)",
+   "url": "https://medium.com/meditations-observations/gritcult-s-law-16555da59f39",
+   "date": "2019-02-14"
+  },
+  {
+   "kind": "archive",
+   "title": "GRITCULT.'s Law. (archived copy, 20 February 2019)",
+   "site": "Internet Archive",
+   "url": "https://web.archive.org/web/20190220102356/https://medium.com/meditations-observations/gritcult-s-law-16555da59f39"
+  },
+  {
+   "kind": "post",
+   "id": "1096655649059102720",
+   "q": "definitions = held /acquired frames of reference abstraction clash = difference in frames of reference argument game => requires translation of memes (definitions)"
+  },
+  {
+   "kind": "post",
+   "id": "1095170816856260608",
+   "q": "Argument pattern (erisology) : Disagreement of definitions. When definitions established. Disagreement of nature Vs nurture argument."
+  },
+  {
+   "kind": "post",
+   "id": "1296543781144207362",
+   "q": "gritcults law states that all online erisology descends into a nature vs nurture argument"
+  },
+  {
+   "kind": "madru",
+   "page": "Law of Leaky Abstractions"
+  },
+  {
+   "kind": "post",
+   "id": "1313482915490287617",
+   "q": "this \"memetic drift\" as i like to call it. labels as david said can be subjective... leading \"abstraction clash\""
+  },
+  {
+   "kind": "madru",
+   "page": "Main Page"
+  },
+  {
+   "kind": "madru",
+   "page": "The MADRU"
+  },
+  {
+   "kind": "madru",
+   "page": "Meme allergy"
+  }
+ ]
+}

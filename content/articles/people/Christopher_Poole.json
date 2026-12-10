@@ -1,0 +1,129 @@
+{
+  "title": "Christopher Poole",
+  "type": "person",
+  "short": "American internet entrepreneur, known as moot, who founded the imageboard 4chan in 2003 at the age of fifteen and ran it until 2015.",
+  "aliases": [
+    "moot",
+    "Christopher \"moot\" Poole"
+  ],
+  "categories": [
+    "People",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Born": "1987 or 1988, New York City",
+    "Nationality": "American",
+    "Other names": "moot",
+    "Occupation": "Internet entrepreneur",
+    "Known for": "Founding [[4chan]] (2003); Canvas (2011 to 2014)"
+  },
+  "lead": [
+    "**Christopher Poole** (born 1987 or 1988), known online as **moot**, is an American internet entrepreneur who founded the imageboard [[4chan]] in October 2003, at the age of fifteen, and ran it until January 2015.[1][2][3] 4chan's anonymous, quickly expiring threads made it one of the main sources of internet memes in the 2000s, among them [[Lolcats|lolcats]], Advice Dog and [[Rickrolling|rickrolling]], and a word filter that Poole added as a joke in 2006 produced the \"duckroll\", the prank from which the rickroll grew.[4][5][6]",
+    "Poole argued that the site's lack of memory was what made it creative, since content that was not constantly reposted disappeared and only the fittest memes survived, a view close to the selectionist language of [[Memetics|memetics]].[4] He sold 4chan to [[Hiroyuki Nishimura]], the founder of the Japanese forum 2channel, in 2015.[3]"
+  ],
+  "sections": [
+    {
+      "title": "Founding of 4chan",
+      "paras": [
+        "Poole was born in New York City, and as a teenager he was a member of the Something Awful forums and a visitor to the Japanese textboard 2channel and its imageboard offshoot 2chan.[1] He set up 4chan on 1 October 2003, using translated source code from 2chan, with the aim of combining 2chan's anime culture with the community of Something Awful.[1][2] He started it from his bedroom in New York as a place to discuss Japanese comics and anime, copying the format of the Japanese imageboard Futaba Channel.[3][4]",
+        "The design he copied had no user accounts: nearly all posts were signed \"Anonymous\", and threads that stopped attracting replies fell off the board and were deleted.[4] Until The Wall Street Journal published his name in 2008, he kept his identity hidden, posting only as moot.[1]"
+      ]
+    },
+    {
+      "title": "Role in meme culture",
+      "paras": [
+        "A 2011 study of 4chan's /b/ board by Michael Bernstein and colleagues called the site a prolific meme factory and argued that the rapid deletion of content pushed its users to iterate quickly on material, producing memes such as LOLcats, Advice Dog and Archaic Rap. The authors quoted Poole's own view that the board's lack of retention kept its content fresh, so that only the fittest memes survived.[4] In 2006 Poole set a filter that replaced the word \"egg\" with \"duck\", turning \"eggroll\" into \"duckroll\"; users began posting links with tempting titles that led instead to a picture of a duck on wheels, and in May 2007 the duck was replaced by [[Rick Astley]]'s music video, giving the rickroll.[5][6]",
+        "In April 2009 Poole won Time magazine's online poll for the Time 100, with 16,794,368 votes and an average influence rating of 90 out of 100, ahead of Barack Obama, [[Vladimir Putin]] and Oprah Winfrey.[7] Time's technical staff detected and blocked several attempts to hack the vote, and Poole denied knowing of any coordinated plan by his users.[7] Users of /b/ had in fact built tools to vote for him automatically, and they arranged the leading entries so that their initials spelled out an in-joke.[1]",
+        "In February 2010 Poole spoke at TED in a talk called \"The case for anonymity online\", describing 4chan's culture, the memes it had helped to spread and a coordinated hack of a major news site by its users, and weighing what anonymity offers against what it costs.[8] In October 2011 a politics board, /pol/, was added to the site; during the 2016 United States election it became central to online far-right culture and the meme campaigns covered in [[Great Meme War]] and [[Memetic warfare]].[1][9]"
+      ]
+    },
+    {
+      "title": "Later career",
+      "paras": [
+        "In 2010 Poole raised money for Canvas, a site where users shared and remixed images, which launched in beta on 31 January 2011. Unlike 4chan it required users to identify themselves through Facebook. Canvas and the related drawing app DrawQuest closed in January 2014.[1][2]",
+        "On 21 January 2015 Poole stepped down as 4chan's administrator, saying he had become \"an uncomfortably large single point of failure\" for the site, and on 21 September 2015 he announced its sale to Nishimura, whom he called 4chan's great-grandfather.[2][3] He joined Google in 2016, worked at its Area 120 incubator and then as a product manager for Google Maps, and left the company in April 2021.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "4chan",
+    "Rickrolling",
+    "Lolcats",
+    "Great Meme War",
+    "Virality"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Christopher Poole",
+      "url": "https://en.wikipedia.org/wiki/Christopher_Poole"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "4chan founder Christopher 'moot' Poole to depart the site after 11 years",
+      "site": "VentureBeat",
+      "url": "https://venturebeat.com/ai/4chan-founder-christopher-moot-poole-to-depart-the-site-after-11-years",
+      "date": "2015-01-21"
+    },
+    {
+      "kind": "web",
+      "author": "Agence France-Presse",
+      "title": "4chan sold to founder of hit Japanese message board",
+      "site": "Phys.org",
+      "url": "https://phys.org/news/2015-09-4chan-sold-founder-japanese-message.html",
+      "date": "2015-09-21"
+    },
+    {
+      "kind": "paper",
+      "author": "Bernstein, Michael S.; Monroy-Hernández, Andrés; Harry, Drew; André, Paul; Panovich, Katrina; Vargas, Greg",
+      "year": 2011,
+      "title": "4chan and /b/: An Analysis of Anonymity and Ephemerality in a Large Online Community",
+      "journal": "Proceedings of the International AAAI Conference on Web and Social Media",
+      "volume": "5",
+      "pages": "50-57",
+      "doi": "10.1609/icwsm.v5i1.14134",
+      "url": "https://people.csail.mit.edu/msbernst/papers/4chan-icwsm2011.pdf"
+    },
+    {
+      "kind": "web",
+      "author": "VanHooker, Brian",
+      "title": "An Oral History of Rickrolling",
+      "site": "MEL Magazine",
+      "url": "https://melmagazine.com/en-us/story/an-oral-history-of-rickrolling",
+      "date": "2020-01-09"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Rickrolling",
+      "url": "https://en.wikipedia.org/wiki/Rickrolling"
+    },
+    {
+      "kind": "web",
+      "author": "TIME Staff",
+      "title": "The World's Most Influential Person Is...",
+      "site": "Time",
+      "url": "https://time.com/archive/6909926/the-worlds-most-influential-person-is/",
+      "date": "2009-04-27"
+    },
+    {
+      "kind": "web",
+      "author": "Poole, Christopher",
+      "title": "The case for anonymity online",
+      "site": "TED",
+      "url": "https://www.ted.com/talks/christopher_moot_poole_the_case_for_anonymity_online",
+      "date": "2010-02"
+    },
+    {
+      "kind": "paper",
+      "author": "Hine, Gabriel; Onaolapo, Jeremiah; De Cristofaro, Emiliano; Kourtellis, Nicolas; Leontiadis, Ilias; Samaras, Riginos; Stringhini, Gianluca; Blackburn, Jeremy",
+      "year": 2017,
+      "title": "Kek, Cucks, and God Emperor Trump: A Measurement Study of 4chan's Politically Incorrect Forum and Its Effects on the Web",
+      "journal": "Proceedings of the International AAAI Conference on Web and Social Media",
+      "volume": "11",
+      "issue": "1",
+      "pages": "92-101",
+      "doi": "10.1609/icwsm.v11i1.14893"
+    }
+  ]
+}

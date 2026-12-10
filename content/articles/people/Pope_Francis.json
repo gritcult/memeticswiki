@@ -1,0 +1,46 @@
+{
+  "title": "Pope Francis",
+  "type": "person",
+  "short": "Head of the Catholic Church from 2013 to 2025, whose 2015 encyclical Laudato si' cited Teilhard de Chardin.",
+  "aliases": [
+    "Jorge Mario Bergoglio"
+  ],
+  "categories": [
+    "People",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "17 December 1936",
+    "Died": "21 April 2025",
+    "Nationality": "Argentine",
+    "Known for": "Pope 2013 to 2025"
+  },
+  "lead": [
+    "**Pope Francis** (born Jorge Mario Bergoglio, 1936 to 2025) was head of the Catholic Church from his election in 2013 until his death in 2025, the first Jesuit pope and the first from Latin America.[1]",
+    "He appears in the reception of [[Pierre Teilhard de Chardin]]: his encyclical Laudato si' (2015) cited Teilhard's vision of the final fulfilment of creation.[2][3]"
+  ],
+  "sections": [],
+  "see_also": [
+    "Pierre Teilhard de Chardin"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Pope Francis",
+      "url": "https://en.wikipedia.org/wiki/Pope_Francis"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Pierre Teilhard de Chardin",
+      "url": "https://en.wikipedia.org/wiki/Pierre_Teilhard_de_Chardin"
+    },
+    {
+      "kind": "web",
+      "author": "Francis (Pope)",
+      "title": "Laudato si': On Care for Our Common Home",
+      "site": "The Holy See",
+      "url": "https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html",
+      "date": "2015-05-24"
+    }
+  ]
+}

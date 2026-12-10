@@ -1,0 +1,48 @@
+{
+  "title": "George Santayana",
+  "type": "person",
+  "short": "Spanish-American philosopher (1863 to 1952) who taught at Harvard and employer of Walter Lippmann as an assistant.",
+  "aliases": [
+    "George Santayana"
+  ],
+  "categories": [
+    "People",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "16 December 1863, Madrid",
+    "Died": "26 September 1952, Rome",
+    "Nationality": "Spanish-American",
+    "Fields": "Philosophy",
+    "Notable works": "The Sense of Beauty (1896); The Life of Reason (1905 to 1906); Scepticism and Animal Faith (1923)"
+  },
+  "lead": [
+    "**George Santayana** (1863 to 1952) was a Spanish-American philosopher, essayist, poet and novelist who taught at Harvard from 1889 to 1912.[1] He appears in the history of propaganda studies as the philosopher for whom [[Walter Lippmann]] worked as an assistant for a year after graduating from Harvard in 1910.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Philosophy",
+      "paras": [
+        "Santayana was born in Madrid and moved to the United States at the age of eight. He studied under [[William James]] and Josiah Royce and wrote his dissertation on Hermann Lotze (1889).[1] His philosophy is a metaphysical naturalism in which human cognition, cultural practices and institutions evolve to harmonise with their environment, and their value depends on how far they promote human happiness.[1]",
+        "His main works are *The Sense of Beauty* (1896), the five-volume *The Life of Reason* (1905 to 1906), *Scepticism and Animal Faith* (1923), *The Realms of Being* (1927 to 1940) and the novel *The Last Puritan* (1935).[1] His students at Harvard included T. S. Eliot, Robert Frost and Gertrude Stein.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Walter Lippmann"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "George Santayana",
+      "url": "https://en.wikipedia.org/wiki/George_Santayana"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Lippmann, Walter",
+      "site": "Encyclopedia.com (The Scribner Encyclopedia of American Lives; International Encyclopedia of the Social Sciences; Encyclopedia of World Biography; Encyclopaedia Judaica)",
+      "url": "https://www.encyclopedia.com/people/literature-and-arts/journalism-and-publishing-biographies/walter-lippmann"
+    }
+  ]
+}

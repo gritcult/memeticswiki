@@ -1,0 +1,54 @@
+{
+  "title": "Arun Sundararajan",
+  "type": "person",
+  "short": "Economist at New York University who co-authored a 2009 study separating peer influence from homophily in social contagion.",
+  "aliases": [
+    "Sundararajan"
+  ],
+  "categories": [
+    "People",
+    "Memetics",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "1971",
+    "Fields": "Economics of the digital and network economy",
+    "Known for": "2009 study of influence-based contagion and homophily",
+    "Employer": "New York University"
+  },
+  "lead": [
+    "**Arun Sundararajan** (born 1971) is an economist and academic at New York University whose research concerns the network economy and digital technology.[1] Memetics and the study of [[Social contagion|social contagion]] cite him as a co-author, with Sinan Aral and Lev Muchnik, of a 2009 paper on how much of the apparent spread of behaviour through networks is real influence."
+  ],
+  "sections": [
+    {
+      "title": "Contribution to social contagion research",
+      "paras": [
+        "In \"Distinguishing influence-based contagion from homophily-driven diffusion in dynamic networks\" (Proceedings of the National Academy of Sciences, 2009), Aral, Muchnik and Sundararajan applied a matched-sample method to the adoption of a mobile service among 27.4 million instant messaging users.[2] Homophily is the tendency of similar people to link up and behave alike, which can look like one person copying another. The authors found that earlier methods overestimated peer influence by 300 to 700 per cent, and that homophily accounted for more than half of the apparent contagion.[2]",
+        "The result is a standard caution for anyone modelling how ideas, products or behaviours travel through a population: correlation between neighbours in a network does not by itself show that one caused the other to adopt."
+      ]
+    }
+  ],
+  "see_also": [
+    "Social contagion",
+    "Homophily"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Arun Sundararajan (Q4802143)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4802143"
+    },
+    {
+      "kind": "paper",
+      "author": "Aral, Sinan; Muchnik, Lev; Sundararajan, Arun",
+      "year": 2009,
+      "title": "Distinguishing influence-based contagion from homophily-driven diffusion in dynamic networks",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "106",
+      "issue": "51",
+      "pages": "21544-21549",
+      "doi": "10.1073/pnas.0908800106"
+    }
+  ]
+}

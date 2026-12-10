@@ -1,0 +1,65 @@
+{
+  "title": "George Creel",
+  "type": "person",
+  "short": "American journalist (1876 to 1953) who chaired the US Committee on Public Information in the First World War.",
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "1 December 1876",
+    "Died": "2 October 1953",
+    "Nationality": "American",
+    "Occupation": "Journalist, writer",
+    "Known for": "Chairing the Committee on Public Information (1917 to 1919)"
+  },
+  "lead": [
+    "**George Creel** (1876 to 1953) was an American journalist, writer and suffragist.[1] He chaired the [[Committee on Public Information]], the United States government's propaganda agency of the First World War.[2]"
+  ],
+  "sections": [
+    {
+      "title": "The Committee on Public Information",
+      "paras": [
+        "[[Woodrow Wilson|President Woodrow Wilson]] established the committee by executive order on 13 April 1917, with Creel as chairman.[2] It released government news, worked to sustain morale and administered a voluntary system of press censorship, and it was abolished in August 1919.[2]",
+        "[[Edward Bernays]] joined the committee when the United States entered the war, where the committee promoted American war aims at home and abroad.[3][4] See [[Propaganda]]."
+      ]
+    }
+  ],
+  "see_also": [
+    "Propaganda",
+    "Edward Bernays",
+    "Committee on Public Information"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "George Creel (Q3741378)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3741378"
+    },
+    {
+      "kind": "web",
+      "author": "National Archives and Records Administration",
+      "title": "Records of the Committee on Public Information (Record Group 63)",
+      "site": "archives.gov",
+      "url": "https://www.archives.gov/research/guide-fed-records/groups/063.html"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Edward L. Bernays",
+      "site": "Encyclopedia of World Biography, via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/edward-l-bernays"
+    },
+    {
+      "kind": "chapter",
+      "author": "Ewen, Stuart",
+      "year": 1996,
+      "title": "Visiting Edward Bernays",
+      "book": "PR! A Social History of Spin",
+      "publisher": "Basic Books",
+      "place": "New York",
+      "url": "https://web.archive.org/web/2005/http://www.bway.net/~drstu/chapter.html"
+    }
+  ]
+}

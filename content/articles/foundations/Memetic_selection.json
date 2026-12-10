@@ -1,0 +1,168 @@
+{
+  "title": "Memetic selection",
+  "type": "concept",
+  "short": "The process by which some memes are copied more than others because of their properties, the memetic counterpart of natural selection, and the criteria proposed for it.",
+  "aliases": [
+    "Memetoselection",
+    "Meme selection",
+    "Cultural selection",
+    "Selection of memes",
+    "Content bias"
+  ],
+  "categories": [
+    "Memetics",
+    "Core concepts",
+    "Cultural evolution"
+  ],
+  "madru": "Memetoselection",
+  "infobox": {
+    "Analogue of": "Natural selection",
+    "Introduced by": "[[Richard Dawkins]], The Selfish Gene (1976)",
+    "Key model": "[[Francis Heylighen]]'s selection criteria (1998)",
+    "Related": "[[Memetic drift]], [[Fidelity, fecundity and longevity]], [[Meme's-eye view]]"
+  },
+  "lead": [
+    "**Memetic selection** is the process by which some [[Meme|memes]] are copied more than others because of their own properties, the cultural counterpart of natural selection. [[Richard Dawkins]] introduced the idea with the meme in 1976: just as not all genes that can replicate do so successfully, he wrote, some memes are more successful in the meme pool than others, and \"this is the analogue of natural selection\".[1]",
+    "[[Memetics]] tried to say what makes a meme fit. The fullest scheme was [[Francis Heylighen]]'s 1998 list of selection criteria at each stage of a meme's replication.[2] Experimental work in cultural evolution has since tested some of these ideas as content biases, showing for example that people pass on social and emotional information more readily than other kinds.[3][4][5]"
+  ],
+  "sections": [
+    {
+      "title": "Dawkins",
+      "paras": [
+        "Dawkins said the qualities that favour memes must in general be those that favour any replicator: [[Fidelity, fecundity and longevity|longevity, fecundity and copying-fidelity]].[1] He argued that memes compete for limited resources, above all the time and attention of human brains, but also radio and television time, billboard space, newspaper column inches and library shelves.[1]",
+        "His main example was the idea of God. Its survival value in the meme pool, he wrote, comes from its great psychological appeal: it offers a superficially plausible answer to deep questions about existence and suggests that injustice in this world may be put right in the next. Some colleagues objected that this begged the question of why the idea appeals, and wanted to go back to biological advantage; Dawkins replied that the success of a meme need not be explained in terms of genes.[1] He also gave an example of a meme that protects itself: faith that needs no evidence, which, he argued, secures its own survival by discouraging rational inquiry.[1]"
+      ]
+    },
+    {
+      "title": "Heylighen's criteria",
+      "paras": [
+        "Heylighen divided a meme's replication into four stages: assimilation, in which a new host notices, understands and accepts it; retention in memory; expression in speech, behaviour or artefacts; and transmission to another host through a meme vehicle such as a book or photograph. Selection happens at every stage, so a meme's overall fitness depends on how well it does at all four.[2] He grouped the criteria that affect fitness into four families:[2]",
+        {
+          "list": [
+            "Objective criteria, which depend on the meme's relation to the outside world: distinctiveness, invariance and controllability.",
+            "Subjective criteria, which depend on the individual host: novelty, simplicity, coherence with what the host already believes, and utility to the host.",
+            "Intersubjective criteria, which depend on the social group: group utility, authority, formality, conformity, expressivity and publicity.",
+            "Meme-centred criteria, which depend on the meme itself: self-justification, self-reinforcement, intolerance of rival memes and proselytism. These favour memes that spread whatever their value to the host, the selfish or parasitic memes of the [[Meme's-eye view|meme's-eye view]]."
+          ]
+        },
+        "Heylighen argued that the criteria yield testable predictions: other things being equal, a meme that scores better on one of them should become more common than its rivals. He noted that some, such as invariance, formality and conformity, had already been tested by standard social science methods.[2]"
+      ]
+    },
+    {
+      "title": "Empirical tests",
+      "paras": [
+        "Several studies tested selection on content. [[Chip Heath]], [[Chris Bell (researcher)|Chris Bell]] and Emily Sternberg asked in 2001 how far urban legends succeed through informational selection, such as truth or a moral lesson, and how far through emotional selection. People were more willing to pass on stories that evoked stronger disgust, preferred the most disgusting version of a legend, and legends with more disgust motifs were more widely posted on urban legend websites.[3]",
+        "Alex Mesoudi, [[Andrew Whiten]] and [[Robin Dunbar]] passed information along chains of participants in 2006 and found that gossip about intense third-party relationships was transmitted more accurately and in greater quantity than equivalent non-social information.[4] Joseph Stubbersfield, Jamshid Tehrani and Emma Flynn found in 2015 that urban legends containing social or survival information were recalled more accurately than control material, though in a separate test the type of legend made no significant difference to which stories people chose to read or pass on.[5] [[Jonah Berger]] and Katherine Milkman, studying three months of New York Times articles, found in 2012 that content evoking high-arousal emotions such as awe, anger or anxiety was shared more, while content evoking sadness was shared less.[6]",
+        "Work on [[Memetic drift|cultural drift]] supplies the null model for such claims: if random copying explains the pattern, selection need not be invoked.[7]"
+      ]
+    },
+    {
+      "title": "Criticism",
+      "paras": [
+        "Critics argue that explaining selection in terms of memes adds little. The 2023 Stanford Encyclopedia of Philosophy entry on cultural evolution notes that saying some ideas spread more than others explains nothing until one says what makes them fitter, and that the answer is likely to come from psychology; if so, memetic selection may be a new idiom for old explanations.[8] Researchers in [[Dual inheritance theory|dual inheritance theory]] model the same processes as biases in social learning without treating cultural traits as replicators.[8] See [[Criticism of memetics]]."
+      ]
+    },
+    {
+      "title": "In the MADRU wiki",
+      "paras": [
+        "The preserved MADRU wiki used the word memetoselection for natural selection applied to memes, and its page on natural selection described it as a mechanism that applies to any replicators under selective pressure, whether genes, memes or temes.[9][10]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetic drift",
+    "Fidelity, fecundity and longevity",
+    "Meme's-eye view",
+    "Universal Darwinism",
+    "Virality"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "chapter": "11, Memes: the new replicators"
+    },
+    {
+      "kind": "paper",
+      "author": "Heylighen, Francis",
+      "year": 1998,
+      "title": "What makes a meme successful? Selection criteria for cultural evolution",
+      "journal": "Proceedings of the 15th International Congress on Cybernetics, Namur",
+      "url": "https://pespmc1.vub.ac.be/Papers/MemeticsNamur.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Heath, Chip; Bell, Chris; Sternberg, Emily",
+      "year": 2001,
+      "title": "Emotional selection in memes: The case of urban legends",
+      "journal": "Journal of Personality and Social Psychology",
+      "volume": "81",
+      "issue": "6",
+      "pages": "1028-1041",
+      "doi": "10.1037/0022-3514.81.6.1028"
+    },
+    {
+      "kind": "paper",
+      "author": "Mesoudi, Alex; Whiten, Andrew; Dunbar, Robin",
+      "year": 2006,
+      "title": "A bias for social information in human cultural transmission",
+      "journal": "British Journal of Psychology",
+      "volume": "97",
+      "issue": "3",
+      "pages": "405-423",
+      "doi": "10.1348/000712605X85871"
+    },
+    {
+      "kind": "paper",
+      "author": "Stubbersfield, Joseph M.; Tehrani, Jamshid J.; Flynn, Emma G.",
+      "year": 2015,
+      "title": "Serial killers, spiders and cybersex: Social and survival information bias in the transmission of urban legends",
+      "journal": "British Journal of Psychology",
+      "volume": "106",
+      "issue": "2",
+      "pages": "288-307",
+      "doi": "10.1111/bjop.12073"
+    },
+    {
+      "kind": "paper",
+      "author": "Berger, Jonah; Milkman, Katherine L.",
+      "year": 2012,
+      "title": "What Makes Online Content Viral?",
+      "journal": "Journal of Marketing Research",
+      "volume": "49",
+      "issue": "2",
+      "pages": "192-205",
+      "doi": "10.1509/jmr.10.0353"
+    },
+    {
+      "kind": "paper",
+      "author": "Hahn, Matthew W.; Bentley, R. Alexander",
+      "year": 2003,
+      "title": "Drift as a mechanism for cultural change: an example from baby names",
+      "journal": "Proceedings of the Royal Society of London. Series B: Biological Sciences",
+      "volume": "270",
+      "issue": "suppl. 1",
+      "doi": "10.1098/rsbl.2003.0045"
+    },
+    {
+      "kind": "web",
+      "author": "Lewens, Tim; Buskell, Andrew",
+      "title": "Cultural Evolution",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/evolution-cultural/",
+      "date": "2023-05-22"
+    },
+    {
+      "kind": "madru",
+      "page": "Memetoselection"
+    },
+    {
+      "kind": "madru",
+      "page": "Natural selection"
+    }
+  ]
+}

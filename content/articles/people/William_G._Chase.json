@@ -1,0 +1,85 @@
+{
+  "title": "William G. Chase",
+  "type": "person",
+  "short": "American psychologist (1940 to 1983) at Carnegie Mellon University who studied expert memory, including chess perception with Herbert Simon.",
+  "aliases": [
+    "William Chase",
+    "Bill Chase"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "23 July 1940",
+    "Died": "16 December 1983",
+    "Nationality": "American",
+    "Fields": "Cognitive psychology",
+    "Known for": "Research on chess perception and memory skill",
+    "Notable works": "\"Perception in chess\" (1973, with Herbert Simon); \"Acquisition of a memory skill\" (1980)"
+  },
+  "lead": [
+    "**William G. Chase** (1940 to 1983) was an American psychologist at Carnegie Mellon University whose research treated memory as a learned skill.[1][3] He is cited in the history of [[Chunking (psychology)|chunking]] for his 1973 work with [[Herbert A. Simon]] on perception in chess[1][4] and for a 1980 study with [[K. Anders Ericsson]] and Steve Faloon on training digit span.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Chase took a PhD at the University of Wisconsin-Madison in 1969 and worked at Carnegie Mellon as a postdoctoral researcher and later professor of psychology.[1] He died in December 1983, aged 43, while jogging.[1]"
+      ]
+    },
+    {
+      "title": "Chess and memory skill",
+      "paras": [
+        "With Simon he published three papers in 1973: \"Perception in Chess\" in Cognitive Psychology, \"Skill in Chess\" in American Scientist and \"The Mind's Eye in Chess\".[1][4]",
+        "In 1980 Ericsson, Chase and Faloon trained an undergraduate over many months until his digit span rose from about seven to nearly eighty digits; he did it by recoding groups of digits as running times and other familiar numbers, while his span for letters stayed normal.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Chunking (psychology)",
+    "Herbert A. Simon"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "",
+      "title": "William Chase",
+      "site": "Chessprogramming wiki",
+      "url": "https://www.chessprogramming.org/William_Chase"
+    },
+    {
+      "kind": "paper",
+      "author": "Ericsson, K. Anders; Chase, William G.; Faloon, Steve",
+      "year": 1980,
+      "title": "Acquisition of a memory skill",
+      "journal": "Science",
+      "volume": "208",
+      "issue": "4448",
+      "pages": "1181-1182",
+      "doi": "10.1126/science.7375930"
+    },
+    {
+      "kind": "paper",
+      "author": "Simon, Herbert A.",
+      "year": 1985,
+      "title": "Obituary: William G. Chase (1940-1983)",
+      "journal": "American Psychologist",
+      "volume": "40",
+      "issue": "5",
+      "pages": "561",
+      "doi": "10.1037/h0092209"
+    },
+    {
+      "kind": "paper",
+      "author": "Chase, William G.; Simon, Herbert A.",
+      "year": 1973,
+      "title": "Perception in chess",
+      "journal": "Cognitive Psychology",
+      "volume": "4",
+      "issue": "1",
+      "pages": "55-81",
+      "doi": "10.1016/0010-0285(73)90004-2"
+    }
+  ]
+}

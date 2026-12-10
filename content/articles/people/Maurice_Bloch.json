@@ -1,0 +1,72 @@
+{
+  "title": "Maurice Bloch",
+  "type": "person",
+  "short": "British social anthropologist who contributed a critical chapter on memes to Darwinizing Culture (2000).",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Cognitive science",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "21 October 1939",
+    "Nationality": "British (born in France)",
+    "Fields": "Social anthropology",
+    "Notable works": "Essays in the Transmission of Culture (2005); Anthropology and the Cognitive Challenge (2012)"
+  },
+  "lead": [
+    "**Maurice Bloch** (born 1939) is a British social anthropologist, professor emeritus at the London School of Economics, known for fieldwork in Madagascar and for work linking anthropology to cognitive psychology.[1][2] In memetics he is known as a sceptical but sympathetic contributor to Robert Aunger's collection [[Darwinizing Culture]] (2000).[3][4]"
+  ],
+  "sections": [
+    {
+      "title": "Contribution to memetics",
+      "paras": [
+        "Darwinizing Culture gathered supporters of memetics such as [[Susan Blackmore]] with critics including [[Dan Sperber]], [[Adam Kuper]] and Bloch, alongside [[Robert Boyd]] and [[Peter Richerson]] for the rival [[Dual inheritance theory|dual inheritance theory]].[3] Bloch's chapter, \"A well-disposed social anthropologist's problems with memes\" (pages 189 to 203), set out an anthropologist's difficulties with the meme concept.[4]"
+      ]
+    },
+    {
+      "title": "Career and ideas",
+      "paras": [
+        "Born in Caen, Bloch became a British citizen, studied at the London School of Economics and took his doctorate at Cambridge in 1968.[2] He was made a professor at the LSE in 1983, a Fellow of the British Academy in 1990, and European Professor at the Collège de France in 2005.[2] Much of his theoretical work since the 1970s concerns the link between cognition and cultural life: he criticises anthropologists for exaggerating the particularity of cultures and cognitive scientists for underestimating it.[2]",
+        "His books include Essays in the Transmission of Culture (2005) and Anthropology and the Cognitive Challenge (2012).[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Darwinizing Culture",
+    "Dan Sperber"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Maurice Bloch (Q1857189)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1857189"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Maurice Bloch",
+      "url": "https://en.wikipedia.org/wiki/Maurice_Bloch"
+    },
+    {
+      "kind": "book",
+      "author": "Aunger, Robert (ed.)",
+      "year": 2000,
+      "title": "Darwinizing Culture: The Status of Memetics as a Science",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "isbn": "0-19-263244-2",
+      "doi": "10.1093/acprof:oso/9780192632449.001.0001"
+    },
+    {
+      "kind": "chapter",
+      "author": "Bloch, Maurice",
+      "year": 2000,
+      "title": "A well-disposed social anthropologist's problems with memes",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "publisher": "Oxford University Press",
+      "pages": "189-203",
+      "doi": "10.1093/acprof:oso/9780192632449.003.0010"
+    }
+  ]
+}

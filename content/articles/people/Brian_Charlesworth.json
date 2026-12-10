@@ -1,0 +1,78 @@
+{
+  "title": "Brian Charlesworth",
+  "type": "person",
+  "short": "British population geneticist who reviewed Cavalli-Sforza and Feldman's Cultural Transmission and Evolution in 1982.",
+  "aliases": [
+    "Charlesworth"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "29 April 1945",
+    "Nationality": "British",
+    "Fields": "Population genetics, evolutionary biology"
+  },
+  "lead": [
+    "**Brian Charlesworth** (born 1945) is a British evolutionary biologist based at the University of Edinburgh.[1][5] In the history of [[Cultural evolution|cultural evolution]] he appears as the author of one of the early scholarly reviews of [[Cultural Transmission and Evolution]], the 1981 book that applied the mathematics of population genetics to the spread of cultural traits."
+  ],
+  "sections": [
+    {
+      "title": "Review of Cultural Transmission and Evolution",
+      "paras": [
+        "Charlesworth reviewed the book in The Quarterly Review of Biology in 1982, under the title \"Cultural and biological evolution\".[2] Other reviews came from [[C. Robert Cloninger]] in Science and from [[Peter Richerson]] and [[Robert Boyd]] in BioScience, the last two being researchers then building their own models of cultural transmission.[3][4][2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cultural Transmission and Evolution",
+    "Cultural evolution"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Brian Charlesworth (Q911997)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q911997"
+    },
+    {
+      "kind": "paper",
+      "author": "Charlesworth, Brian",
+      "year": 1982,
+      "title": "Cultural and biological evolution: Cultural Transmission and Evolution (review)",
+      "journal": "The Quarterly Review of Biology",
+      "volume": "57",
+      "pages": "300-302",
+      "doi": "10.1086/412806",
+      "issue": "3"
+    },
+    {
+      "kind": "paper",
+      "author": "Cloninger, C. Robert",
+      "year": 1981,
+      "title": "The dynamics of social learning: Cultural Transmission and Evolution (review)",
+      "journal": "Science",
+      "volume": "213",
+      "issue": "4510",
+      "pages": "858-859",
+      "doi": "10.1126/science.213.4510.858"
+    },
+    {
+      "kind": "paper",
+      "author": "Richerson, Peter J.; Boyd, Robert",
+      "year": 1981,
+      "title": "Models to study cultural transmission (review of Cultural Transmission and Evolution)",
+      "journal": "BioScience",
+      "volume": "31",
+      "issue": "2",
+      "pages": "164",
+      "doi": "10.2307/1308277"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Brian Charlesworth",
+      "url": "https://en.wikipedia.org/wiki/Brian_Charlesworth"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Noah Rosenberg",
+  "type": "person",
+  "short": "American population geneticist at Stanford, co-author of the 2002 study of the genetic structure of human populations with Marcus Feldman.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Nationality": "American",
+    "Fields": "Population genetics; evolutionary biology; mathematical phylogenetics",
+    "Known for": "Genetic structure of human populations (2002)"
+  },
+  "lead": [
+    "**Noah Rosenberg** is an American geneticist at Stanford University, where he holds the Stanford Professorship in Population Genetics and Society and works on mathematical and statistical methods for evolution and genetics.[1][2] He is the first author of the widely cited 2002 study, with [[Marcus Feldman]] and others, of the genetic structure of human populations.[3]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Rosenberg took his BA in mathematics at Rice University in 1997 and his PhD in biology at Stanford in 2001 under Feldman.[2] He was a professor at the University of Michigan from 2005 to 2011 and has been at Stanford since, and he has edited the journal Theoretical Population Biology since 2013.[2]"
+      ]
+    },
+    {
+      "title": "Genetic structure of human populations",
+      "paras": [
+        "The 2002 paper, in Science, analysed patterns of genetic variation across human populations.[3] Rosenberg's wider research has examined global patterns of genetic and linguistic variation, and he has developed software for analysing and visualising population ancestry data.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Marcus Feldman",
+    "Cultural evolution"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Noah Rosenberg (Q7045447)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q7045447"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Noah Rosenberg",
+      "url": "https://en.wikipedia.org/wiki/Noah_Rosenberg"
+    },
+    {
+      "kind": "paper",
+      "author": "Rosenberg, Noah A.; Pritchard, Jonathan K.; Weber, James L.; Cann, Howard M.; Kidd, Kenneth K.; Zhivotovsky, Lev A.; Feldman, Marcus W.",
+      "year": 2002,
+      "title": "Genetic structure of human populations",
+      "journal": "Science",
+      "volume": "298",
+      "issue": "5602",
+      "pages": "2381-2385",
+      "doi": "10.1126/science.1078311"
+    }
+  ]
+}

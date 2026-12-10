@@ -1,0 +1,135 @@
+{
+  "title": "Not by Genes Alone",
+  "type": "work",
+  "short": "Peter Richerson and Robert Boyd's 2005 book for general readers arguing that culture evolves by its own Darwinian processes and has reshaped human genes.",
+  "aliases": [
+    "Not by Genes Alone: How Culture Transformed Human Evolution"
+  ],
+  "categories": [
+    "Books",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Author": "[[Peter Richerson]] and [[Robert Boyd]]",
+    "Published": "2005",
+    "Publisher": "University of Chicago Press",
+    "Pages": "342",
+    "ISBN": "0-226-71284-2"
+  },
+  "lead": [
+    "**Not by Genes Alone: How Culture Transformed Human Evolution** is a 2005 book by [[Peter Richerson]] and [[Robert Boyd]], published by the University of Chicago Press.[1][2] It presents for a general audience the [[Dual inheritance theory|dual inheritance theory]] that the two had developed in technical form in [[Culture and the Evolutionary Process]] (1985): that culture is a system of inheritance in its own right, that it evolves by Darwinian processes, and that it has changed the course of human genetic evolution.[1][3]",
+    "The book is a standard reference for the view that culture can be studied with evolutionary tools without treating it as made of gene-like [[Meme|memes]]. It is often read alongside, and as an alternative to, the popular books of [[Memetics|memetics]].[1][4]"
+  ],
+  "sections": [
+    {
+      "title": "Argument",
+      "paras": [
+        "Richerson and Boyd define culture as information that people acquire from others by teaching, imitation and other kinds of social learning, and that affects their behaviour.[1][5] They argue against two opposite positions: the view in much of the social sciences that culture is an autonomous domain that biology cannot explain, and the view in some evolutionary psychology that culture is a by-product of genetically evolved minds.[1]",
+        "Their alternative is population thinking. Because culture lives in many heads, its content changes as some variants are learned and passed on more often than others. The processes that drive this change include biases in whom and what people copy; the authors note that judging who is successful is far easier than working out how they succeeded, which is why copying the successful pays.[1][5]",
+        "The book argues that the capacity for culture evolved because it allowed rapid adaptation to the highly variable climates of the Pleistocene, and that cumulative culture, built up over generations, let humans spread into almost every environment on Earth.[1][6] It also stresses that culture can be maladaptive: variants can spread because they are easy to learn or attractive to copy, even when they lower the reproductive success of the people who adopt them.[1]",
+        "The later chapters deal with [[Gene-culture coevolution|gene-culture coevolution]] and cooperation. The authors set out their tribal social instincts hypothesis, in which competition between culturally distinct groups favoured cooperative norms and genes then adapted people to living under them, a form of [[Cultural group selection|cultural group selection]].[1][5]"
+      ]
+    },
+    {
+      "title": "Publication and reception",
+      "paras": [
+        "The University of Chicago Press published the book in 2005 and a paperback in 2006, and it was translated into Korean and Italian.[2][7][8] Reviews included one by the archaeologist [[Stephen Shennan]] in Biology and Philosophy.[9] The Stanford Encyclopedia of Philosophy treats it, with the 1985 book, as a founding statement of one of the two main traditions in [[Cultural evolution|cultural evolution]].[5]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "The book shares the core claim of [[Memetics|memetics]] that culture is a Darwinian system in which cultural variants can spread whether or not they help their holders. It rejects the idea that culture must come in discrete units that copy themselves with high fidelity, a position the authors had already set out in their chapter on memes in [[Darwinizing Culture]] (2000).[4][1] In place of the replicator, it puts the population of learners and the biases that govern what they learn.[1][3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Culture and the Evolutionary Process",
+    "Dual inheritance theory",
+    "Cultural evolution",
+    "Peter Richerson",
+    "Robert Boyd"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Richerson, Peter J.; Boyd, Robert",
+      "year": 2005,
+      "title": "Not by Genes Alone: How Culture Transformed Human Evolution",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago",
+      "isbn": "0-226-71284-2"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Not by Genes Alone (ISBN 0226712842)",
+      "site": "Open Library",
+      "url": "https://openlibrary.org/isbn/0226712842"
+    },
+    {
+      "kind": "book",
+      "author": "Boyd, Robert; Richerson, Peter J.",
+      "year": 1985,
+      "title": "Culture and the Evolutionary Process",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago",
+      "isbn": "0-226-06931-1"
+    },
+    {
+      "kind": "chapter",
+      "author": "Boyd, Robert; Richerson, Peter J.",
+      "year": 2000,
+      "title": "Memes: universal acid or a better mousetrap?",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "editor": "Aunger, Robert",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "doi": "10.1093/acprof:oso/9780192632449.003.0007"
+    },
+    {
+      "kind": "web",
+      "author": "Lewens, Tim; Buskell, Andrew",
+      "title": "Cultural Evolution",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/evolution-cultural/",
+      "date": "2023-05-22"
+    },
+    {
+      "kind": "paper",
+      "author": "Richerson, Peter J.; Boyd, Robert; Bettinger, Robert L.",
+      "year": 2001,
+      "title": "Was agriculture impossible during the Pleistocene but mandatory during the Holocene? A climate change hypothesis",
+      "journal": "American Antiquity",
+      "volume": "66",
+      "issue": "3",
+      "pages": "387-411",
+      "doi": "10.2307/2694241"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Not by Genes Alone, paperback (ISBN 9780226712123)",
+      "site": "Open Library",
+      "url": "https://openlibrary.org/isbn/9780226712123"
+    },
+    {
+      "kind": "web",
+      "author": "Boyd, Robert",
+      "title": "Curriculum Vitae",
+      "site": "Arizona State University",
+      "url": "https://search.asu.edu/profile/1952328/cv"
+    },
+    {
+      "kind": "paper",
+      "author": "Shennan, Stephen",
+      "year": 2008,
+      "title": "Not by Genes Alone: How Culture Transformed Human Evolution, by Peter J. Richerson and Robert Boyd",
+      "journal": "Biology and Philosophy",
+      "volume": "23",
+      "issue": "2",
+      "pages": "293-299",
+      "doi": "10.1007/s10539-005-9007-5"
+    }
+  ]
+}

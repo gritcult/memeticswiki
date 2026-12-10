@@ -1,0 +1,51 @@
+{
+  "title": "David Hilbert",
+  "type": "person",
+  "short": "German mathematician (1862 to 1943) at Göttingen, where Norbert Wiener studied under him.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Cybernetics",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "23 January 1862",
+    "Died": "14 February 1943",
+    "Nationality": "German",
+    "Fields": "Mathematics",
+    "Known for": "Hilbert's programme; Hilbert's problems"
+  },
+  "lead": [
+    "**David Hilbert** (1862 to 1943) was a German mathematician and philosopher of mathematics who worked at Königsberg and then at Göttingen.[1][3] Memetics and cybernetics meet him through [[Norbert Wiener]], who studied at Göttingen under him.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Connection to Wiener",
+      "paras": [
+        "After his early studies Wiener worked at Cambridge under [[G. H. Hardy]] and at Göttingen under Hilbert.[2] Unable to secure a permanent post at Harvard, a failure he attributed partly to antisemitism, he joined MIT in 1919 and stayed there for the rest of his career.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Norbert Wiener",
+    "Cybernetics"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "David Hilbert (Q41585)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q41585"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Norbert Wiener",
+      "url": "https://en.wikipedia.org/wiki/Norbert_Wiener"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "David Hilbert",
+      "url": "https://en.wikipedia.org/wiki/David_Hilbert"
+    }
+  ]
+}

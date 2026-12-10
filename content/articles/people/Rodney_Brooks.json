@@ -1,0 +1,65 @@
+{
+  "title": "Rodney Brooks",
+  "type": "person",
+  "short": "Australian roboticist whose layered, sensor-driven robots became a reference point for embodied approaches to cognition.",
+  "aliases": [
+    "Rodney A. Brooks"
+  ],
+  "categories": [
+    "People",
+    "Artificial intelligence",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "30 December 1954",
+    "Nationality": "Australian",
+    "Fields": "Robotics; artificial intelligence",
+    "Known for": "Subsumption architecture; behaviour-based robotics",
+    "Notable works": "\"Intelligence without representation\" (1991)"
+  },
+  "lead": [
+    "**Rodney Brooks** (born 1954) is an Australian roboticist and co-founder of iRobot and Rethink Robotics.[1] He is cited in discussions of [[Embodied cognition]] for building robots without central world models, in which sensors were linked directly to layered behaviours.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Brooks took a PhD in computer science at Stanford in 1981, joined the MIT faculty in 1984, and directed MIT's Computer Science and Artificial Intelligence Laboratory from 1997 to 2007.[1] He was elected to the National Academy of Engineering in 2004.[1]"
+      ]
+    },
+    {
+      "title": "Contribution to cognitive science",
+      "paras": [
+        "In the late 1980s his team built Allen, a robot using the layered control approach known as subsumption architecture.[1] In \"Elephants Don't Play Chess\" (1990) he argued that higher reasoning in robots should rest on sensorimotor interaction with the environment, not on symbolic computation alone.[1] His 1991 paper \"Intelligence without representation\" argued that such machines could use the world as its own model.[3][2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Embodied cognition"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Rodney Brooks",
+      "url": "https://en.wikipedia.org/wiki/Rodney_Brooks"
+    },
+    {
+      "kind": "web",
+      "author": "Shapiro, Lawrence",
+      "title": "Embodied Cognition",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/embodied-cognition/",
+      "date": "2026-11-21"
+    },
+    {
+      "kind": "paper",
+      "author": "Brooks, Rodney A.",
+      "year": 1991,
+      "title": "Intelligence without representation",
+      "journal": "Artificial Intelligence",
+      "volume": "47",
+      "pages": "139-159",
+      "doi": "10.1016/0004-3702(91)90053-M"
+    }
+  ]
+}

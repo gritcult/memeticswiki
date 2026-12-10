@@ -1,0 +1,73 @@
+{
+  "title": "Henry Plotkin",
+  "type": "person",
+  "short": "British psychologist (1940 to 2021), professor at University College London, author of Darwin Machines and the Nature of Knowledge and contributor to Darwinizing Culture.",
+  "aliases": [
+    "Plotkin"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "11 December 1940, Johannesburg",
+    "Died": "15 December 2021",
+    "Nationality": "British",
+    "Fields": "Evolutionary epistemology; evolutionary psychology; cultural evolution",
+    "Notable works": "Darwin Machines and the Nature of Knowledge (1994); Evolution in Mind (1998)"
+  },
+  "lead": [
+    "**Henry Plotkin** (1940 to 2021) was a British psychologist and professor at University College London who worked on evolutionary epistemology, evolutionary psychology and cultural evolution.[1] He contributed the chapter \"Culture and psychological mechanisms\" to *Darwinizing Culture: The Status of Memetics as a Science* (2000).[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Plotkin was born in Johannesburg, studied at the University of the Witwatersrand and took a PhD in physiological psychology at University College London in 1968.[1] He was a lecturer and then, from 1993, a professor at UCL, headed its psychology department from 1993 to 1998 and became emeritus in 2005.[1] He also worked at the Medical Research Council and held a postdoctoral fellowship at Stanford.[1]"
+      ]
+    },
+    {
+      "title": "Key ideas",
+      "paras": [
+        "In *Darwin Machines and the Nature of Knowledge* (1994) he modelled the mind as a Darwin machine that accumulates knowledge through variation, selection and retention.[1] He argued that culture evolves through Darwinian mechanisms and that behaviour is a driver of evolutionary change, not only its outcome.[1]",
+        "His chapter \"Culture and psychological mechanisms\" appeared on pages 68 to 82 of *Darwinizing Culture*.[2]"
+      ]
+    },
+    {
+      "title": "Selected works",
+      "paras": [
+        {
+          "list": [
+            "Learning, Development and Culture (1982)",
+            "Darwin Machines and the Nature of Knowledge (1994)",
+            "Evolution in Mind (1998)",
+            "The Imagined World Made Real (2002)",
+            "Evolutionary Worlds without End (2010)"
+          ]
+        }
+      ]
+    }
+  ],
+  "see_also": [
+    "Darwinizing Culture",
+    "Universal Darwinism"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Henry Plotkin",
+      "url": "https://en.wikipedia.org/wiki/Henry_Plotkin"
+    },
+    {
+      "kind": "chapter",
+      "author": "Plotkin, Henry",
+      "year": 2000,
+      "title": "Culture and psychological mechanisms",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "publisher": "Oxford University Press",
+      "pages": "68-82",
+      "doi": "10.1093/acprof:oso/9780192632449.003.0004"
+    }
+  ]
+}

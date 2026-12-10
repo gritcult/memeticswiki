@@ -1,0 +1,211 @@
+{
+  "title": "Imitation (memetics)",
+  "type": "concept",
+  "short": "Copying a behaviour or skill from another person, which memetics treated as the main way memes replicate, and the evidence and arguments about whether it can carry that weight.",
+  "aliases": [
+    "Imitation",
+    "Imitative learning",
+    "True imitation",
+    "Overimitation"
+  ],
+  "categories": [
+    "Memetics",
+    "Core concepts",
+    "Cognitive science"
+  ],
+  "madru": "Imitation",
+  "infobox": {
+    "Role in memetics": "The main mechanism by which [[Meme|memes]] are copied",
+    "Key proponents": "[[Richard Dawkins]], [[Susan Blackmore]]",
+    "Key critics": "[[Dan Sperber]], Scott Atran",
+    "Related": "[[Meme-gene coevolution]], [[Fidelity, fecundity and longevity]]"
+  },
+  "lead": [
+    "**Imitation**, in [[Memetics|memetics]], is the process by which [[Meme|memes]] are copied from one person to another. [[Richard Dawkins]] introduced the meme in 1976 as \"a unit of cultural transmission, or a unit of imitation\", and wrote that memes spread from brain to brain \"via a process which, in the broad sense, can be called imitation\".[1]",
+    "[[Susan Blackmore]] made imitation the centre of her theory, arguing that true imitation is rare in animals and that it set off a new kind of evolution in human ancestors.[2][3] Critics replied that most human cultural learning is not copying but inference and reconstruction, so imitation cannot do the work memetics needs.[4][5]"
+  ],
+  "sections": [
+    {
+      "title": "Background",
+      "paras": [
+        "The idea that society is held together by imitation is older than memetics. The French sociologist [[Gabriel Tarde]] set it out in Les lois de l'imitation (1890), translated as [[The Laws of Imitation]], and his ideas were later developed in the sociology of the diffusion of innovations.[6]",
+        "Dawkins used imitation in a broad sense. His examples included a scientist who hears a good idea and passes it on in lectures and articles, and the songs of saddleback birds in New Zealand, which young males picked up from their neighbours rather than inheriting genetically, so that the island had a kind of song pool.[1] \"Imitation, in the broad sense, is how memes can replicate,\" he wrote.[1]"
+      ]
+    },
+    {
+      "title": "Blackmore's theory",
+      "paras": [
+        "In her 2000 Scientific American article Blackmore described memes as stories, songs, habits, skills, inventions and ways of doing things that people copy from one another by imitation, and explained why that made humans special. True imitation, she wrote, means copying a novel behaviour or skill from another animal; it is difficult, needs a lot of brainpower and is correspondingly rare. Many birds copy songs and whales and dolphins can imitate sounds and actions, but chimpanzees' imitation is limited to a small range of behaviours, and much apparent animal imitation is an innate behaviour used in a new situation. She cited experiments at the Yerkes primate centre in 1995 in which only human children, and not orangutans, readily used imitation to solve the same problems.[2]",
+        "On her account the critical step in human evolution was the dawn of imitation, perhaps two and a half million years ago. Once ancestors began to copy, the best imitators did well and were chosen as mates, and genes for bigger brains capable of selective imitation spread; memes then drove the genes in a process she called memetic drive.[2] She restated the point in 2010: imitation is not some minor new ability but one that \"changes everything\", because it let loose a second replicator.[3] See [[Meme-gene coevolution]]."
+      ]
+    },
+    {
+      "title": "Objections",
+      "paras": [
+        "[[Dan Sperber]] argued in 2000 that much of what looks like imitation is triggering. Contagious laughter, for example, is set off by the laughter of others, but the laugher already has the motor programme and is not copying it. More generally, he argued, people often recognise what they see as a token of a type they already know and produce their own token, rather than copying the original. No psychologist, he wrote, believes cultural learning is essentially a matter of imitation, even those who give imitation an important role.[4]",
+        "[[Scott Atran]] argued in 2001 that memes, defined as cultural units passed on by imitation, are undermined by the cognitive study of the modular mind, because high-fidelity transmission of cultural information is the exception rather than the rule.[5] The 2023 Stanford Encyclopedia of Philosophy entry on cultural evolution gives a homely example of the problem: someone who tastes a Victoria sponge and then bakes one will probably not reproduce the original recipe exactly, even if the cake tastes similar, and may simply use a recipe they already knew.[7] The preserved MADRU wiki took a similar line, saying that human memetic transmission is based not on imitation but on the creativity to infer meaning.[8]"
+      ]
+    },
+    {
+      "title": "Research on imitation",
+      "paras": [
+        "Psychologists distinguish imitation from other kinds of social learning. [[Michael Tomasello]], Ann Cale Kruger and Hilary Horn Ratner argued in 1993 that human cultural learning depends on taking the perspective of others, and that it develops in children in three forms, imitative, instructed and collaborative learning, in that order.[9] [[Richard W. Byrne|Richard Byrne]] and [[Anne E. Russon|Anne Russon]] proposed in 1998 that imitation in great apes can work at two levels, copying the detailed sequence of actions or copying the broader structure of a behavioural programme.[10]",
+        "[[Andrew Whiten]] and colleagues studied the difference between imitation, copying the actions, and emulation, reproducing the result by one's own means. Victoria Horner and Whiten found in 2005 that chimpanzees shown a tool task with irrelevant steps copied all the steps when the puzzle box was opaque but dropped the irrelevant ones when it was clear.[11] Derek Lyons, Andrew Young and Frank Keil showed in 2007 that children often reproduce an adult's unnecessary actions, which they called overimitation, because they automatically encode an adult's intentional actions as causally meaningful.[12] Claims that newborns imitate faces, made by Andrew Meltzoff and M. Keith Moore in 1977, were challenged by a comprehensive longitudinal study in 2016, which found newborns as likely to produce non-matching gestures as matching ones; Meltzoff and colleagues re-analysed its data in 2018 and argued that it did show imitation of tongue protrusion.[13][14][15]",
+        "These findings cut both ways for memetics. High-fidelity copying of actions, even useless ones, supports the idea that humans are unusually faithful copiers; but the finding that copying is shaped by what learners infer about goals and causes supports critics who stress inference."
+      ]
+    }
+  ],
+  "see_also": [
+    "Meme",
+    "Meme-gene coevolution",
+    "Fidelity, fecundity and longevity",
+    "Criticism of memetics",
+    "Cultural attraction theory"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "chapter": "11, Memes: the new replicators"
+    },
+    {
+      "kind": "paper",
+      "author": "Blackmore, Susan",
+      "year": 2000,
+      "title": "The Power of Memes",
+      "journal": "Scientific American",
+      "volume": "283",
+      "issue": "4",
+      "pages": "64-73",
+      "doi": "10.1038/scientificamerican1000-64",
+      "url": "https://www.susanblackmore.uk/articles/the-power-of-memes/"
+    },
+    {
+      "kind": "web",
+      "author": "Blackmore, Susan",
+      "title": "The Third Replicator",
+      "site": "The New York Times (Opinionator)",
+      "url": "https://opinionator.blogs.nytimes.com/2010/08/22/the-third-replicator/",
+      "date": "2010-08-22"
+    },
+    {
+      "kind": "chapter",
+      "author": "Sperber, Dan",
+      "year": 2000,
+      "title": "An Objection to the Memetic Approach to Culture",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "editor": "Robert Aunger",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "pages": "163-173"
+    },
+    {
+      "kind": "paper",
+      "author": "Atran, Scott",
+      "year": 2001,
+      "title": "The trouble with memes: Inference versus imitation in cultural creation",
+      "journal": "Human Nature",
+      "volume": "12",
+      "issue": "4",
+      "pages": "351-381",
+      "doi": "10.1007/s12110-001-1003-0"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Gabriel Tarde",
+      "url": "https://en.wikipedia.org/wiki/Gabriel_Tarde"
+    },
+    {
+      "kind": "web",
+      "author": "Lewens, Tim; Buskell, Andrew",
+      "title": "Cultural Evolution",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/evolution-cultural/",
+      "date": "2023-05-22"
+    },
+    {
+      "kind": "madru",
+      "page": "Imitation"
+    },
+    {
+      "kind": "paper",
+      "author": "Tomasello, Michael; Kruger, Ann Cale; Ratner, Hilary Horn",
+      "year": 1993,
+      "title": "Cultural learning",
+      "journal": "Behavioral and Brain Sciences",
+      "volume": "16",
+      "issue": "3",
+      "pages": "495-511",
+      "doi": "10.1017/S0140525X0003123X"
+    },
+    {
+      "kind": "paper",
+      "author": "Byrne, Richard W.; Russon, Anne E.",
+      "year": 1998,
+      "title": "Learning by imitation: A hierarchical approach",
+      "journal": "Behavioral and Brain Sciences",
+      "volume": "21",
+      "issue": "5",
+      "pages": "667-684",
+      "doi": "10.1017/S0140525X98001745"
+    },
+    {
+      "kind": "paper",
+      "author": "Horner, Victoria; Whiten, Andrew",
+      "year": 2005,
+      "title": "Causal knowledge and imitation/emulation switching in chimpanzees (Pan troglodytes) and children (Homo sapiens)",
+      "journal": "Animal Cognition",
+      "volume": "8",
+      "issue": "3",
+      "pages": "164-181",
+      "doi": "10.1007/s10071-004-0239-6"
+    },
+    {
+      "kind": "paper",
+      "author": "Lyons, Derek E.; Young, Andrew G.; Keil, Frank C.",
+      "year": 2007,
+      "title": "The hidden structure of overimitation",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "104",
+      "issue": "50",
+      "pages": "19751-19756",
+      "doi": "10.1073/pnas.0704452104"
+    },
+    {
+      "kind": "paper",
+      "author": "Meltzoff, Andrew N.; Moore, M. Keith",
+      "year": 1977,
+      "title": "Imitation of Facial and Manual Gestures by Human Neonates",
+      "journal": "Science",
+      "volume": "198",
+      "issue": "4312",
+      "pages": "75-78",
+      "doi": "10.1126/science.198.4312.75"
+    },
+    {
+      "kind": "paper",
+      "author": "Oostenbroek, Janine; Suddendorf, Thomas; Nielsen, Mark; Redshaw, Jonathan; Kennedy-Costantini, Siobhan; Davis, Jacqueline; Clark, Sally; Slaughter, Virginia",
+      "year": 2016,
+      "title": "Comprehensive Longitudinal Study Challenges the Existence of Neonatal Imitation in Humans",
+      "journal": "Current Biology",
+      "volume": "26",
+      "issue": "10",
+      "pages": "1334-1338",
+      "doi": "10.1016/j.cub.2016.03.047"
+    },
+    {
+      "kind": "paper",
+      "author": "Meltzoff, Andrew N.; Murray, Lynne; Simpson, Elizabeth; Heimann, Mikael; Nagy, Emese; Nadel, Jacqueline; Pedersen, Eric J.; Brooks, Rechele; Messinger, Daniel S.; De Pascalis, Leonardo; Subiaul, Francys; Paukner, Annika; Ferrari, Pier F.",
+      "year": 2018,
+      "title": "Re-examination of Oostenbroek et al. (2016): evidence for neonatal imitation of tongue protrusion",
+      "journal": "Developmental Science",
+      "volume": "21",
+      "issue": "4",
+      "doi": "10.1111/desc.12609"
+    }
+  ]
+}

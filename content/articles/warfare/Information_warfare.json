@@ -1,0 +1,218 @@
+{
+  "title": "Information warfare",
+  "type": "concept",
+  "short": "Conflict in which information and the systems that carry it are both target and weapon, from jamming and hacking to propaganda.",
+  "aliases": [
+    "Information war",
+    "IW",
+    "Information operations"
+  ],
+  "categories": [
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Also called": "information war; in US doctrine, information operations",
+    "First military use": "Thomas P. Rona, 1976 (often credited)",
+    "Field": "Military strategy, security studies",
+    "Related": "[[Psychological operations]], [[Memetic warfare]], [[Reflexive control]]"
+  },
+  "lead": [
+    "**Information warfare** is conflict in which information, and the systems that gather, carry and act on it, are both the target and the weapon. It covers attacks on an opponent's communications, sensors and computers, efforts to shape what an opponent's leaders and public believe, and the defence of one's own information against the same.[1][3][4]",
+    "The phrase was applied to military affairs in the 1970s, became a doctrinal term of the United States armed forces in the 1990s, and was withdrawn from US joint doctrine in 2006 in favour of \"information operations\".[1][6][7] Other powers use their own frameworks, notably Russia's idea of information confrontation and China's \"three warfares\".[9][10] Since the 2010s the term has been widely applied to contests fought on social media.[11][12]"
+  ],
+  "sections": [
+    {
+      "title": "Origins of the term",
+      "paras": [
+        "The origin of the term is hard to trace, but [[Thomas P. Rona]], then working at the Boeing company, is usually credited with its first military use, in a 1976 Boeing study titled \"Weapon Systems and Information War\".[1][2][13] Rona argued that modern weapon systems had become so complex that their performance depended on the flow of information inside and outside them, and he discussed the advantages of striking at the information and communication systems an opponent relies on.[2][13] Douglas H. Dearth, writing in a US Army intelligence bulletin, later called Rona the probable originator of the term and summed up his view of it as a \"battle of decision systems\".[1]",
+        "In 1993 the RAND researchers [[John Arquilla]] and [[David Ronfeldt]] published \"Cyberwar Is Coming!\" in the journal Comparative Strategy. They separated cyberwar, conflict at the military level in which the side that knows more and can manage the fog of battle gains the edge, from netwar, lower-intensity conflict at the level of whole societies waged by actors such as terrorist groups and criminal cartels. They predicted that networks would increasingly fight hierarchies, and that whoever mastered network forms of organisation would gain a large advantage.[5]",
+        "The US Department of Defense adopted the term in the same years. A 1994 definition spoke simply of actions to gain information superiority in support of national military strategy; a Joint Chiefs of Staff instruction of 2 January 1996 widened it to actions that achieve information superiority by affecting an adversary's information and information-based processes while defending one's own.[1]"
+      ]
+    },
+    {
+      "title": "Libicki's seven forms",
+      "paras": [
+        "In 1995 the defence analyst [[Martin C. Libicki]] of the National Defense University asked \"What Is Information Warfare?\" and answered that it was not one thing. He sorted the field into seven forms: command-and-control warfare, intelligence-based warfare, electronic warfare, psychological warfare, hacker warfare, economic information warfare and cyberwarfare, the last of which he called \"a grab bag of futuristic scenarios\".[3][4]",
+        "Libicki argued that the activities grouped under the label were so varied that few general statements held for all of them. He also warned that information dominance differs from naval dominance: because information is rarely zero-sum, one side's skill at it does not prevent a rival from acquiring the same skill.[14]"
+      ]
+    },
+    {
+      "title": "From information warfare to information operations",
+      "paras": [
+        "In 1998 the US Joint Chiefs of Staff issued Joint Publication 3-13, Joint Doctrine for Information Operations, dated 9 October 1998.[6] Its replacement, dated 13 February 2006, removed information warfare as a term from joint doctrine altogether. The 2006 publication defined information operations as the integrated use of five core capabilities: electronic warfare, computer network operations, [[Psychological operations|psychological operations]], military deception and operations security.[6][7]",
+        "The vocabulary kept shifting. In 2017 information was added as the seventh joint function of the US armed forces, alongside functions such as command and control, intelligence and fires, and in 2022 Joint Publication 3-04, Information in Joint Operations, superseded JP 3-13 and spoke of \"operations in the information environment\". The Congressional Research Service noted in 2024 that the US government still had no official definition of information warfare.[8] The RAND analyst [[Christopher Paul (RAND analyst)|Christopher Paul]] argued in 2019 that \"information operations\" had itself become an ambiguous term, because its everyday sense differs from its narrow doctrinal meaning as a staff function for planning and coordination.[15]"
+      ]
+    },
+    {
+      "title": "Russian information confrontation",
+      "paras": [
+        "Russian military writing uses the terms information war (informatsionnaya voyna) and information confrontation (informatsionnoye protivoborstvo). The British analyst [[Keir Giles]] argues that Russian actions are best understood through this native concept, which a current Russian definition describes as \"a form of conflict between parties\" in which each tries to defeat or damage the other \"by means of informational impact\".[9]",
+        "Giles stresses that Russia treats the field as a whole: hacking, propaganda and the manipulation of public opinion are parts of one activity rather than separate disciplines, so that a cyber attack is one way of manipulating information among others. He presents Russia's war on Ukraine from 2022 as a practical demonstration of that integrated approach.[9] Older Soviet ideas about shaping an opponent's decisions, known as [[Reflexive control|reflexive control]], form part of the same tradition.[16]"
+      ]
+    },
+    {
+      "title": "China's three warfares",
+      "paras": [
+        "The Chinese People's Liberation Army groups its approach under the \"three warfares\": public opinion warfare, psychological warfare and legal warfare. According to the analyst Elsa Kania, the concept rests on the PLA's Political Work Regulations of December 2003, revised in 2010, and the Central Military Commission approved guidelines for all three in 2005, which brought them into military education and training. Their stated aim is to control the prevailing discourse and influence perceptions in ways that serve China's interests.[10]"
+      ]
+    },
+    {
+      "title": "Social media",
+      "paras": [
+        "From the 2010s analysts applied the idea of information warfare to social media platforms. In LikeWar (2018), [[P. W. Singer]] and Emerson T. Brooking argued that states, militant groups such as ISIS, political campaigns and companies now fight over the same online space with the same tools: false stories, fake accounts and automated bots.[11][12] They argued that emotionally charged content, anger above all, spreads fastest, and that ordinary users decide which side wins through what they click and share.[12]",
+        "In this setting information warfare shades into [[Propaganda|propaganda]], [[Disinformation|disinformation]] spread through false stories, and the automated [[Computational propaganda|computational propaganda]] of bot networks; Singer and Brooking cite Russian hacking and disinformation aimed at an American election among their examples.[11][12] The narrower idea of [[Memetic warfare|memetic warfare]] applies the same framing to internet memes."
+      ]
+    },
+    {
+      "title": "Criticism",
+      "paras": [
+        "The term has been criticised for breadth from the start. Libicki's own 1995 study concluded that it gathered loosely related activities under one heading, which made general claims about it unreliable.[14] Later commentators found the successor term \"information operations\" no clearer, and US doctrine has gone through several labels since the 1990s without settling on an official definition of information warfare itself.[8][15]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetic warfare",
+    "Psychological operations",
+    "Propaganda",
+    "Disinformation",
+    "Computational propaganda",
+    "Reflexive control",
+    "Fifth-generation warfare",
+    "Internet Research Agency"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Dearth, Douglas H.",
+      "title": "Rethinking the Application of Power in the 21st Century",
+      "site": "Military Intelligence Professional Bulletin, via Federation of American Scientists",
+      "url": "https://irp.fas.org/agency/army/mipb/1997-1/dearth.htm"
+    },
+    {
+      "kind": "web",
+      "author": "Brumley, Lachlan N.; Kopp, Carlo; Korb, Kevin B.",
+      "title": "Cutting Through the Tangled Web: An Information-Theoretic Perspective on Information Warfare",
+      "site": "Air Power Australia Analysis 2012-02",
+      "url": "https://ausairpower.net/APA-2012-02.html",
+      "date": "2012-10-20"
+    },
+    {
+      "kind": "book",
+      "author": "Libicki, Martin C.",
+      "year": 1995,
+      "title": "What Is Information Warfare?",
+      "publisher": "National Defense University, Institute for National Strategic Studies",
+      "place": "Washington, DC",
+      "url": "https://apps.dtic.mil/sti/pdfs/ADA367662.pdf"
+    },
+    {
+      "kind": "web",
+      "author": "Knight, Judson",
+      "title": "Information Warfare",
+      "site": "Encyclopedia of Espionage, Intelligence, and Security, via Encyclopedia.com",
+      "url": "https://encyclopedia.com/politics/encyclopedias-almanacs-transcripts-and-maps/information-warfare"
+    },
+    {
+      "kind": "paper",
+      "author": "Arquilla, John; Ronfeldt, David",
+      "year": 1993,
+      "title": "Cyberwar Is Coming!",
+      "journal": "Comparative Strategy",
+      "volume": "12",
+      "issue": "2",
+      "pages": "141-165",
+      "doi": "10.1080/01495939308402915",
+      "url": "https://www.rand.org/pubs/reprints/RP223.html"
+    },
+    {
+      "kind": "archive",
+      "author": "Joint Chiefs of Staff",
+      "year": 2006,
+      "title": "Joint Publication 3-13: Information Operations (13 February 2006)",
+      "url": "https://edocs.nps.edu/dodpubs/topic/jointpubs/JP3/JP3_13_060213.pdf"
+    },
+    {
+      "kind": "web",
+      "author": "Aftergood, Steven",
+      "title": "DoD Issues New Doctrine on Information Operations",
+      "site": "Federation of American Scientists",
+      "url": "https://fas.org/publication/dod_issues_new_doctrine_on_inf/",
+      "date": "2006-04-03"
+    },
+    {
+      "kind": "web",
+      "author": "Theohary, Catherine A.",
+      "title": "Defense Primer: Operations in the Information Environment (IF10771)",
+      "site": "Congressional Research Service",
+      "url": "https://www.everycrsreport.com/files/2024-11-29_IF10771_ce460ed092b161b6ddde2add47dd3ca25a3b479d.html",
+      "date": "2024-11-29"
+    },
+    {
+      "kind": "paper",
+      "author": "Giles, Keir",
+      "year": 2023,
+      "title": "Russian cyber and information warfare in practice: Lessons observed from the war on Ukraine",
+      "journal": "Chatham House Research Paper, Russia and Eurasia Programme",
+      "url": "https://www.chathamhouse.org/sites/default/files/2023-12/2023-12-14-russian-cyber-info-warfare-giles.pdf"
+    },
+    {
+      "kind": "web",
+      "author": "Kania, Elsa",
+      "title": "The PLA's Latest Strategic Thinking on the Three Warfares",
+      "site": "China Brief, vol. 16, no. 13, Jamestown Foundation",
+      "url": "https://jamestown.org/program/the-plas-latest-strategic-thinking-on-the-three-warfares/",
+      "date": "2016-08-22"
+    },
+    {
+      "kind": "book",
+      "author": "Singer, P. W.; Brooking, Emerson T.",
+      "year": 2018,
+      "title": "LikeWar: The Weaponization of Social Media",
+      "publisher": "Houghton Mifflin Harcourt",
+      "place": "Boston",
+      "isbn": "978-1-328-69574-1"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Why Social Media Is the New Weapon in Modern Warfare",
+      "site": "Knowledge at Wharton",
+      "url": "https://knowledge.wharton.upenn.edu/article/singer-weaponization-social-media/",
+      "date": "2019-01-17"
+    },
+    {
+      "kind": "archive",
+      "author": "Rona, Thomas P.",
+      "year": 1976,
+      "title": "Weapon Systems and Information War (Boeing Aerospace Company, July 1976; declassified copy)",
+      "url": "https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/MDA/09-F-0070_Weapon_Systems_and_Information_War.pdf"
+    },
+    {
+      "kind": "paper",
+      "author": "Libicki, Martin C.",
+      "year": 1995,
+      "title": "What Is Information Warfare?",
+      "journal": "Strategic Forum, no. 28 (Institute for National Strategic Studies, National Defense University)",
+      "url": "https://universityofleeds.github.io/philtaylorpapers/pmt/exhibits/1660/Libicki_What_Is.pdf"
+    },
+    {
+      "kind": "web",
+      "author": "Paul, Christopher",
+      "title": "Is It Time to Abandon the Term Information Operations?",
+      "site": "RAND Corporation (first published by The Strategy Bridge)",
+      "url": "https://www.rand.org/pubs/commentary/2019/03/is-it-time-to-abandon-the-term-information-operations.html",
+      "date": "2019-03-13"
+    },
+    {
+      "kind": "paper",
+      "author": "Thomas, Timothy L.",
+      "year": 2004,
+      "title": "Russia's Reflexive Control Theory and the Military",
+      "journal": "The Journal of Slavic Military Studies",
+      "volume": "17",
+      "issue": "2",
+      "pages": "237-256",
+      "doi": "10.1080/13518040490450529"
+    }
+  ]
+}

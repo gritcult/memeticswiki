@@ -1,0 +1,54 @@
+{
+  "title": "Frederic Bartlett",
+  "type": "person",
+  "short": "British psychologist (1886 to 1969), first professor of experimental psychology at Cambridge and author of Remembering (1932).",
+  "aliases": [
+    "Frederic Bartlett",
+    "F. C. Bartlett"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "20 October 1886, Stow-on-the-Wold",
+    "Died": "30 September 1969, Cambridge",
+    "Nationality": "British",
+    "Fields": "Experimental psychology",
+    "Known for": "Schema theory; serial reproduction of stories",
+    "Notable works": "Remembering (1932)"
+  },
+  "lead": [
+    "**Sir Frederic Charles Bartlett** (1886 to 1969) was a British psychologist, the first professor of experimental psychology at the University of Cambridge.[1] His experiments on remembered stories are cited as an early demonstration of how information changes as it is passed from person to person, a central question for [[Cultural transmission]].[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Remembering and \"The War of the Ghosts\"",
+      "paras": [
+        "In *Remembering* (1932) Bartlett reported experiments on remembering, imaging and perceiving, and set out his theory of the schema, the organised past experience that makes memory a reconstructive process.[1][2] His best-known study had participants recall a Native American folk story over time. Elements that did not fit their expectations were dropped or changed into familiar forms, so that, for example, canoes became boats.[1]",
+        "He also used the method of passing a story along a chain of people. In the 1930s he had people retell an unfamiliar folk tale in a chain, and found that it was quickly shortened and reshaped to fit the tellers' own expectations.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cultural transmission",
+    "Richard Semon",
+    "Daniel Schacter"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Frederic Bartlett",
+      "url": "https://en.wikipedia.org/wiki/Frederic_Bartlett"
+    },
+    {
+      "kind": "book",
+      "author": "Bartlett, F. C.",
+      "year": 1932,
+      "title": "Remembering: A Study in Experimental and Social Psychology",
+      "publisher": "Cambridge University Press",
+      "place": "Cambridge"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "title": "John Grinder",
+  "type": "person",
+  "short": "American linguist (born 1940) who co-created neuro-linguistic programming with Richard Bandler.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Linguistics",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "10 January 1940",
+    "Nationality": "American",
+    "Fields": "Linguistics, communication training",
+    "Known for": "Co-creator of neuro-linguistic programming",
+    "Notable works": "The Structure of Magic (1975, 1976), with Richard Bandler"
+  },
+  "lead": [
+    "**John Grinder** (born 1940) is an American linguist, writer and trainer who developed [[Neuro-linguistic programming]] with [[Richard Bandler]] from 1972, while at the University of California, Santa Cruz.[1][2] With Bandler he took the principle that the map is not the territory from Alfred Korzybski, crediting Science and Sanity, in The Structure of Magic (1975), the founding text of NLP.[3][4]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Grinder took a doctorate in linguistics at the University of California, San Diego in 1971 and was an assistant professor at Santa Cruz, working on [[Noam Chomsky]]'s transformational grammar.[1] He served as a captain in the US Special Forces in Europe during the Cold War.[1]"
+      ]
+    },
+    {
+      "title": "Selected works",
+      "paras": [
+        "The Structure of Magic appeared in two volumes in 1975 and 1976.[1] He also wrote A Guide to Transformational Grammar (1973, with Suzette Elgin), Frogs into Princes (1979, with Bandler) and Turtles All the Way Down (1987, with Judith DeLozier).[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "General semantics",
+    "Neuro-linguistic programming",
+    "Alfred Korzybski"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "John Grinder",
+      "url": "https://en.wikipedia.org/wiki/John_Grinder"
+    },
+    {
+      "kind": "web",
+      "title": "John Grinder (Q201446)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q201446"
+    },
+    {
+      "kind": "book",
+      "author": "Bandler, Richard; Grinder, John",
+      "year": 1975,
+      "title": "The Structure of Magic I: A Book about Language and Therapy",
+      "publisher": "Science and Behavior Books",
+      "place": "Palo Alto, California"
+    },
+    {
+      "kind": "web",
+      "author": "Suciu, Gabriel R.",
+      "title": "The Map Is Not the Territory. The Cartographers, the Humans' Territories, and the Dragons' Territories",
+      "site": "Humanising Language Teaching",
+      "url": "https://hltmag.co.uk/apr18/page/?pid=49",
+      "date": "2018-04"
+    }
+  ]
+}

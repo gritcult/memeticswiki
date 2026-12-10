@@ -1,0 +1,174 @@
+{
+  "title": "Memeplex",
+  "type": "concept",
+  "short": "A group of memes that are copied together and help each other spread, such as a religion, ideology or tradition; short for co-adapted meme complex.",
+  "aliases": [
+    "Memeplexes",
+    "Meme complex",
+    "Meme-complex",
+    "Co-adapted meme complex",
+    "M-plex",
+    "Scheme (memetics)"
+  ],
+  "categories": [
+    "Memetics",
+    "Core concepts"
+  ],
+  "madru": "Memeplex",
+  "infobox": {
+    "Also called": "meme complex, co-adapted meme complex, m-plex, scheme",
+    "First use": "\"co-adapted meme-complexes\" 1976; \"memeplex\" by 1995",
+    "Field": "[[Memetics]]",
+    "Related": "[[Meme]], co-adapted gene complex, [[Viral sentence]]"
+  },
+  "lead": [
+    "A **memeplex** (a contraction of meme complex) is a set of [[Meme|memes]] that are replicated together and that improve one another's chances of being copied, so that the group spreads better than its members would separately. Standard examples are religions, political ideologies, scientific paradigms, legal codes, traditions and art movements.[1][2][3]",
+    "The idea goes back to [[Richard Dawkins]], who in 1976 conjectured that \"co-adapted meme-complexes\" evolve in the same way as co-adapted gene complexes.[1] [[Douglas Hofstadter]] proposed the word \"scheme\" for the same thing in 1983, and Glenn Grant's 1990 [[Memetic Lexicon]] gave \"meme-complex\" and \"m-plex\".[4][2] The one-word form memeplex was in use among memeticists by the mid 1990s and became standard through [[Susan Blackmore]]'s [[The Meme Machine]] (1999).[5][6]"
+  ],
+  "sections": [
+    {
+      "title": "Origin of the term",
+      "paras": [
+        "In the meme chapter of [[The Selfish Gene]], Dawkins drew an analogy with genes that are favoured because they work well alongside other genes common in the same gene pool. He suggested that memes could likewise form mutually supporting groups and offered an organised church, with its architecture, rituals, laws, music, art and written tradition, as a possible example of a co-adapted, stable set of memes. Within it he picked out the threat of hell fire as a doctrine that is effective at enforcing observance.[1][4]",
+        "Hofstadter, discussing Dawkins in his January 1983 Scientific American column, preferred the single word scheme, and drew on the psychiatrist and novelist [[Allen Wheelis]] for an account of what makes a scheme succeed.[4][2] Grant's Memetic Lexicon defined a meme-complex, or m-plex, as a set of mutually assisting memes that have co-evolved a symbiotic relationship, and gave as examples religions and political creeds, movements, styles in art, customs, chain letters, paradigms and languages.[2]",
+        "The contraction memeplex appears in an essay by the Dutch policy analyst [[Hans-Cees Speel]] based on a presentation at the \"Einstein meets Magritte\" symposium at the Free University of Brussels in 1995.[5][12] Speel used religion as his example: two sets of rules found in many religions, one making believers active in spreading the faith and the other discouraging them from questioning it, copy better together than apart, and he gave the name memeplex to such a combined group of memes.[5] Blackmore used the word throughout The Meme Machine, which made it the usual term in the literature.[6]"
+      ]
+    },
+    {
+      "title": "How memeplexes work",
+      "paras": [
+        "The basic claim is that memes do not compete only one at a time. A meme that fits with others already present in a mind, or that is transmitted along with them, gains from the association, just as a gene's success can depend on the other genes common in the population.[1] Dawkins made the point in The Extended Phenotype, arguing that the memes already dominating the [[Meme pool|meme pool]] are an important part of the selective environment for any new meme.[7]",
+        "Writers in the early memetics literature broke memeplexes into functional parts. Hofstadter's column, reporting the reader Donald R. Going, distinguished the bait, the attractive content that draws people in, from the hook, the element that urges carriers to pass the system on.[4] Grant's lexicon added the threat, which discourages abandoning or altering the complex, and the vaccime, a meme that protects carriers against rival memes; it also noted that a successful complex tends to explain a great deal, gives its carriers a part to play, conveys conviction of its own truth and offers a sense of order and place.[2] Blackmore, following Dawkins, described the great religions in the same way, as complexes that survived because they carried copy-me instructions backed by threats of death or damnation and promises of everlasting bliss, much as a chain letter does.[3]",
+        "Blackmore also extended the idea to the self. She argued that the sense of being a single self is itself a memeplex, which she called the selfplex, held together because memes that become attached to a self-concept get repeated and defended.[6]"
+      ]
+    },
+    {
+      "title": "Uses outside memetics",
+      "paras": [
+        "The word travelled into computing along with the [[Memetic algorithm|memetic algorithm]]. The shuffled frog-leaping algorithm of Muzaffar Eusuff and Kevin Lansey (2003) splits its population of candidate solutions into subgroups it calls memeplexes, lets each evolve separately, and then shuffles them together.[8]"
+      ]
+    },
+    {
+      "title": "Criticism",
+      "paras": [
+        "Critics of memetics have treated memeplex explanations as a symptom of the field's weaknesses. [[Bruce Edmonds]], announcing the failure of memetics as a distinct discipline in 2005, singled out attempts to explain religion in general in memetic terms, made before any evidence or detailed causal model was available, as an example of theorising at an extreme of abstraction.[9] The general objections to memes, that their boundaries are unclear and that cultural transmission is reconstructive rather than copying, apply with more force to complexes of memes, since it is harder still to say what is being copied when a whole religion or ideology spreads.[10]",
+        "Defenders accept that the burden of proof lies with them. Blackmore wrote in 2000 that memetics would deserve to succeed only if it gave better explanations than rival theories and testable predictions, adding that science is itself a great meme complex, distinguished from religions by its methods for throwing out bad ideas.[3] The preserved MADRU wiki defined the memeplex in the same terms as Grant, as a package of mutually assisting memes, and listed the same bait, hook, threat and vaccime parts.[11]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Meme",
+    "Viral sentence",
+    "Memetic immunity",
+    "Mind virus",
+    "Meme pool"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "chapter": "11, Memes: the new replicators"
+    },
+    {
+      "kind": "web",
+      "author": "Grant, Glenn",
+      "title": "Memetic Lexicon",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/MEMLEX.html",
+      "date": "1990"
+    },
+    {
+      "kind": "paper",
+      "author": "Blackmore, Susan",
+      "year": 2000,
+      "title": "The Power of Memes",
+      "journal": "Scientific American",
+      "volume": "283",
+      "issue": "4",
+      "pages": "64-73",
+      "doi": "10.1038/scientificamerican1000-64"
+    },
+    {
+      "kind": "chapter",
+      "author": "Hofstadter, Douglas R.",
+      "year": 1985,
+      "title": "On Viral Sentences and Self-Replicating Structures",
+      "book": "Metamagical Themas: Questing for the Essence of Mind and Pattern",
+      "publisher": "Basic Books",
+      "place": "New York",
+      "chapter": "3"
+    },
+    {
+      "kind": "web",
+      "author": "Speel, Hans-Cees",
+      "title": "Memetics: On a conceptual framework for cultural evolution",
+      "site": "Delft University of Technology (archived)",
+      "url": "http://web.archive.org/web/20000829065840/http://www.sepa.tudelft.nl/webstaf/hanss/einst.asc",
+      "date": "1996-01-12"
+    },
+    {
+      "kind": "book",
+      "author": "Blackmore, Susan",
+      "year": 1999,
+      "title": "The Meme Machine",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "isbn": "0-19-850365-2"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1999,
+      "title": "The Extended Phenotype: The Long Reach of the Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "chapter": "6, Organisms, groups and memes: replicators or vehicles?"
+    },
+    {
+      "kind": "paper",
+      "author": "Eusuff, Muzaffar M.; Lansey, Kevin E.",
+      "year": 2003,
+      "title": "Optimization of Water Distribution Network Design Using the Shuffled Frog Leaping Algorithm",
+      "journal": "Journal of Water Resources Planning and Management",
+      "volume": "129",
+      "issue": "3",
+      "pages": "210-225",
+      "doi": "10.1061/(ASCE)0733-9496(2003)129:3(210)"
+    },
+    {
+      "kind": "paper",
+      "author": "Edmonds, Bruce",
+      "year": 2005,
+      "title": "The revealed poverty of the gene-meme analogy: why memetics per se has failed to produce substantive results",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "9",
+      "url": "http://cfpm.org/jom-emit/2005/vol9/edmonds_b.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Atran, Scott",
+      "year": 2001,
+      "title": "The trouble with memes: Inference versus imitation in cultural creation",
+      "journal": "Human Nature",
+      "volume": "12",
+      "issue": "4",
+      "pages": "351-381",
+      "doi": "10.1007/s12110-001-1003-0"
+    },
+    {
+      "kind": "madru",
+      "page": "Memeplex"
+    },
+    {
+      "kind": "web",
+      "author": "Speel, Hans Cees",
+      "title": "Memetics, the way a new worldview can act as an overall-language to promote communication between disciplines (abstract)",
+      "site": "The Evolution of Complexity: Abstracts, Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/Einmag_abstr/HCSpeel.html"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "title": "Aleister Crowley",
+  "short": "English occultist (1875 to 1947), whose experimental approach to magic fed into the chaos magic of the 1970s and 1980s.",
+  "aliases": [
+    "Aleister Crowley's"
+  ],
+  "infobox": {
+    "Born": "12 October 1875",
+    "Died": "1 December 1947",
+    "Nationality": "British",
+    "Fields": "Occultism, writing",
+    "Known for": "Thelema; influence on later magical movements"
+  },
+  "lead": [
+    "**Aleister Crowley** (1875 to 1947) was an English occultist, writer and mountaineer.[1] In the history of memetics he matters as one of the sources of [[Chaos magic]], a late twentieth-century movement that treats beliefs as tools to be adopted and dropped at will.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Influence on chaos magic",
+      "paras": [
+        "Chaos magic drew on Crowley's habit of experiment, on Discordianism and the writings of [[Robert Anton Wilson]], and on punk and postmodern culture.[2][3]",
+        "Phil Hine's introduction to the subject, Condensed Chaos (2009), is a standard account of this lineage.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Chaos magic"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Aleister Crowley (Q172684)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q172684"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Chaos magic",
+      "url": "https://en.wikipedia.org/wiki/Chaos_magic"
+    },
+    {
+      "kind": "book",
+      "author": "Hine, Phil",
+      "year": 2009,
+      "title": "Condensed Chaos: An Introduction to Chaos Magic",
+      "publisher": "Original Falcon Press",
+      "isbn": "978-1-935150-66-4"
+    }
+  ],
+  "type": "person",
+  "categories": [
+    "People",
+    "Occult and esoteric"
+  ]
+}

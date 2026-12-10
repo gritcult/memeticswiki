@@ -1,0 +1,47 @@
+{
+  "title": "Jeffrey Rayport",
+  "type": "person",
+  "short": "American business theorist whose 1996 Fast Company article urged marketers to adopt viral marketing.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Memes and markets",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Nationality": "American",
+    "Fields": "Business, marketing",
+    "Known for": "Early use of the term viral marketing (1996)"
+  },
+  "lead": [
+    "**Jeffrey Rayport** is an American business theorist.[1] In December 1996 he wrote in Fast Company that marketers should \"think of a virus as the ultimate marketing program\", and he urged them to embrace what he called \"viral marketing or v-marketing\".[2]"
+  ],
+  "sections": [
+    {
+      "title": "The Virus of Marketing",
+      "paras": [
+        "Rayport's article, \"The Virus of Marketing\", argued that viruses spread messages quickly, cheaply and with great effect.[2] The article is one of the earliest writings on [[Viral marketing]], and the term later became part of the wider vocabulary of [[Virality]]."
+      ]
+    }
+  ],
+  "see_also": [
+    "Viral marketing",
+    "Virality"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Jeffrey Rayport (Q6176226)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q6176226"
+    },
+    {
+      "kind": "web",
+      "author": "Rayport, Jeffrey",
+      "title": "The Virus of Marketing",
+      "site": "Fast Company",
+      "url": "https://www.fastcompany.com/27701/virus-marketing",
+      "date": "1996-12-31"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "title": "Augustus Pitt Rivers",
+  "type": "person",
+  "short": "English army officer and archaeologist (1827 to 1900) who arranged artefacts in evolutionary sequences, an early method of studying cultural change.",
+  "aliases": [
+    "Pitt Rivers",
+    "General Pitt Rivers"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "14 April 1827",
+    "Died": "4 May 1900",
+    "Nationality": "British",
+    "Fields": "Archaeology, ethnology",
+    "Known for": "Assembling artefacts into evolutionary lineages"
+  },
+  "lead": [
+    "**Augustus Pitt Rivers** (1827 to 1900) was an English army officer, ethnologist and archaeologist.[1] Histories of [[Cultural evolution|cultural evolution]] cite him as a nineteenth-century pioneer who ordered objects into sequences of development, treating tools and weapons as things that change by descent and modification."
+  ],
+  "sections": [
+    {
+      "title": "Role in the history of cultural evolution",
+      "paras": [
+        "In 1875 Pitt Rivers assembled evolutionary lineages of artefacts, which can still be seen in the Pitt Rivers Museum in Oxford.[2] His arrangement of tools into sequences treated technology as something that changes gradually over time. It is often named alongside the later call by the economist [[Thorstein Veblen]] for an evolutionary economics, as part of the long prehistory of the field now called cultural evolution.[2]",
+        "He was also an ethnologist and archaeologist, and his collection of about 22,000 objects was the founding collection of the Pitt Rivers Museum at the University of Oxford.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cultural evolution"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Augustus Pitt Rivers (Q681866)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q681866"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "History of cultural evolution",
+      "site": "Cultural Evolution Society",
+      "url": "https://culturalevolutionsociety.org/about-cultural-evolution/history-of-cultural-evolution/"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Augustus Pitt Rivers",
+      "url": "https://en.wikipedia.org/wiki/Augustus_Pitt_Rivers"
+    }
+  ]
+}

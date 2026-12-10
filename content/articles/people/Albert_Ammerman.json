@@ -1,0 +1,66 @@
+{
+  "title": "Albert Ammerman",
+  "short": "American classical archaeologist who, with Cavalli-Sforza, measured the spread of early farming in Europe and helped build the demic diffusion model.",
+  "aliases": [
+    "Albert J. Ammerman"
+  ],
+  "infobox": {
+    "Born": "1942",
+    "Nationality": "American",
+    "Fields": "Archaeology",
+    "Known for": "Wave-of-advance and demic diffusion model of the spread of farming (with Luigi Luca Cavalli-Sforza)"
+  },
+  "lead": [
+    "**Albert Ammerman** (born 1942) is an American archaeologist and academic.[1][4] He is known in the study of cultural evolution for his work with the geneticist [[Luigi Luca Cavalli-Sforza]] on how farming spread across Europe.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "The spread of farming",
+      "paras": [
+        "In 1971 Ammerman and Cavalli-Sforza published \"Measuring the rate of spread of early farming in Europe\" in the journal Man, which used radiocarbon dates from early farming sites to estimate how fast agriculture moved across the continent.[2] Their later work argued that farming spread mainly because farming populations themselves grew and moved outward, a model known as demic diffusion, as opposed to the simple copying of farming techniques by hunter-gatherers.[3][2]",
+        "The debate between spread by people and spread by ideas is a standard test case in cultural evolution, because it asks whether a cultural trait travelled by being copied or by its carriers reproducing and migrating."
+      ]
+    }
+  ],
+  "see_also": [
+    "Luigi Luca Cavalli-Sforza",
+    "Cultural evolution"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Albert Ammerman (Q55096597)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q55096597"
+    },
+    {
+      "kind": "paper",
+      "author": "Ammerman, A. J.; Cavalli-Sforza, L. L.",
+      "year": 1971,
+      "title": "Measuring the rate of spread of early farming in Europe",
+      "journal": "Man (New Series)",
+      "volume": "6",
+      "issue": "4",
+      "doi": "10.2307/2799190",
+      "pages": "674-688"
+    },
+    {
+      "kind": "web",
+      "author": "Adams, Amy; Armitage, Hanae",
+      "title": "Luigi Luca Cavalli-Sforza, a giant in population genetics, dies at 96",
+      "site": "Stanford Medicine News Center",
+      "url": "https://med.stanford.edu/news/all-news/2018/09/luigi-luca-cavalli-sforza-a-giant-in-population-genetics-dies-at-96.html",
+      "date": "2018-09-10"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Albert Ammerman",
+      "url": "https://en.wikipedia.org/wiki/Albert_Ammerman"
+    }
+  ],
+  "type": "person",
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ]
+}

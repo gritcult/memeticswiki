@@ -1,0 +1,47 @@
+{
+  "title": "Roy Peter Clark",
+  "type": "person",
+  "short": "American writing teacher at the Poynter Institute who advised writers to move up and down the ladder of abstraction.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Linguistics",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "1948",
+    "Nationality": "American",
+    "Fields": "Journalism; writing instruction",
+    "Notable works": "Writing Tools: 50 Essential Strategies for Every Writer (2006)"
+  },
+  "lead": [
+    "**Roy Peter Clark** (born 1948) is an American writer, editor and writing coach, and a senior scholar and vice president of the Poynter Institute for Media Studies in St. Petersburg, Florida.[1] In his writing advice he credits S. I. Hayakawa and urges writers to move up and down the [[Ladder of abstraction]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "Writing advice",
+      "paras": [
+        "Clark has taught professional journalists, student journalists and elementary school children, and founded the National Writers Workshop.[1] His book Writing Tools: 50 Essential Strategies for Every Writer (2006), was published by Little, Brown and Company.[1]",
+        "In \"Show and Tell\", a writing tool he published on the Poynter site in 2004, he tells writers to begin with concrete details such as objects and people and rise to their meaning, and warns against prose stuck on the middle rungs of the ladder, where teachers become \"instructional units\".[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Ladder of abstraction"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Roy Peter Clark",
+      "url": "https://en.wikipedia.org/wiki/Roy_Peter_Clark"
+    },
+    {
+      "kind": "web",
+      "author": "Clark, Roy Peter",
+      "title": "Writing Tool #13: Show and Tell",
+      "site": "Poynter",
+      "url": "https://poynter.org/?p=23159",
+      "date": "2004-05-19"
+    }
+  ]
+}

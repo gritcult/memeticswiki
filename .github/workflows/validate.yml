@@ -1,0 +1,46 @@
+name: Validate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate every article and report
+        run: python3 tools/validate.py
+
+      - name: Check DOIs in changed files on Crossref
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          git diff -z --name-only --diff-filter=AM "origin/$BASE_REF...HEAD" -- content/articles content/reports \
+            | { grep -z '\.json$' || true; } \
+            | xargs -0 -r python3 tools/validate.py --online
+
+      - name: Note changes outside content
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          other=$(git diff --name-only "origin/$BASE_REF...HEAD" | grep -v -E '^content/(articles|reports)/' || true)
+          if [ -n "$other" ]; then
+            echo "::warning::This pull request changes files outside content/articles and content/reports. A maintainer will check them by hand."
+            echo "$other"
+          fi
+
+      - name: Build the site
+        run: python3 tools/build.py

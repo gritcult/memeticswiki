@@ -1,0 +1,202 @@
+{
+  "title": "Problem of universals",
+  "type": "concept",
+  "short": "The ancient question of whether properties and kinds shared by many things, such as redness or humanity, exist in their own right and what they are.",
+  "aliases": [
+    "Universals",
+    "Universal (metaphysics)",
+    "One over many",
+    "Realism about universals"
+  ],
+  "categories": [
+    "Abstraction",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Field": "Metaphysics",
+    "First posed": "[[Plato]], *Phaedo* and other dialogues",
+    "Medieval form": "[[Porphyry]]'s three questions in the *Isagoge*",
+    "Main positions": "realism, conceptualism, [[Nominalism|nominalism]]",
+    "Related": "[[Abstract object]], [[Abstract ideas]], [[Abstraction (philosophy)]]"
+  },
+  "lead": [
+    "The **problem of universals** is the question of whether the properties, kinds and relations that many different things seem to share, such as redness, being human or being taller than, exist in their own right, and if they do, what they are and how they stand to the particular things that have them.[1][2] Realists hold that such universals exist, either apart from their instances or only in them; [[Nominalism|nominalists]] hold that everything that exists is particular; conceptualists place generality in the mind.[1][2]",
+    "The problem goes back to [[Plato]] and [[Aristotle]], took its medieval form from questions that [[Porphyry]] raised and [[Boethius]] tried to answer, and was revived in the twentieth century by [[Bertrand Russell]], [[David Armstrong (philosopher)|David Armstrong]], [[David Lewis (philosopher)|David Lewis]] and the defenders of tropes.[1][2][3] It is closely tied to the history of [[Abstraction (philosophy)|abstraction]], since many accounts of how the mind grasps universals are accounts of how it abstracts.[2]"
+  ],
+  "sections": [
+    {
+      "title": "The problem",
+      "paras": [
+        "The classic statement is the 'one over many' problem. Two ripe tomatoes are numerically two, yet in some respect they are one: both are red, and both fall under the same classification. A realist explains this by saying that one and the same thing, the property of being red, is present in both. The argument goes back at least to Socrates and Plato (*Phaedo* 100c to d) and has been restated by Russell in 1912 and by Armstrong in 1978.[1][3][4]",
+        "Related arguments start from language. General words such as 'red' apply to many things at once, and some sentences seem to talk about properties directly, as in 'red is a colour', where the property appears as the subject of the sentence. Realists also appeal to science, where laws seem to relate quantities and properties to each other.[1]"
+      ]
+    },
+    {
+      "title": "Plato and Aristotle",
+      "paras": [
+        "Plato's Forms are the model of transcendent universals, also called universals *ante rem* ('before the thing'): they exist whether or not anything instantiates them.[1] Aristotle rejected separate Forms and is the model of immanent realism, universals *in rebus* ('in things'), on which a universal exists only in its instances.[1] Plato's Forms resemble modern [[Abstract object|abstract objects]] in some respects, though Plato treated them as causes.[5]"
+      ]
+    },
+    {
+      "title": "The medieval debate",
+      "paras": [
+        "In his *Isagoge*, an introduction to Aristotle's *Categories*, Porphyry (c. 234 to 305) asked three questions and declined to answer them: whether genera and species are real or exist only in thought; if real, whether they are bodily or not; and whether they are separate from sensible things or exist in them.[2] [[Boethius]] (c. 480 to 524), commenting on the work, argued that a universal would have to belong to many things wholly, at once and as part of their substance, that nothing real can do this, and that universals therefore exist in the understanding, which can consider apart what cannot exist apart.[2]",
+        "The labels realist, conceptualist and nominalist fit the medieval authors only roughly. Nearly all of them accepted universal ideas in the mind of God, and none accepted Plato's mind-independent Forms.[2] Roscelin of Compiègne was remembered for holding that universals are mere spoken sounds.[6] His pupil [[Peter Abelard]] (1079 to 1142) claimed to have bested [[William of Champeaux]] in debate about universals, and argued that universality belongs to words, since only words are predicated of many things; what grounds the shared name is the *status* of the things named, such as being a man, which is neither a thing nor a concept.[2][6]",
+        "[[Thomas Aquinas]] held that a common nature exists in many individuals, made individual by matter, and that the agent intellect abstracts it from sense images to form a universal concept.[2] [[William of Ockham]] (c. 1287 to 1347) denied that there are common natures in things. Only individuals exist; a universal is a concept or a term that can be predicated of many, and a concept is universal because it represents each of many individuals indifferently.[2][7] Ockham charged the realists with multiplying beings to match the multiplicity of terms.[2] His *via moderna* ('modern way'), systematised by [[John Buridan]], spread through European universities by the fifteenth century in rivalry with the realist *via antiqua*.[2]"
+      ]
+    },
+    {
+      "title": "Early modern philosophy",
+      "paras": [
+        "[[Thomas Hobbes]] put the nominalist view bluntly in *Leviathan* (1651): there is \"nothing in the world Universall but Names\", since everything named is individual and singular.[8] [[John Locke]] held that general and universal are creatures of the understanding that belong to words and ideas, not to things, and explained general ideas by abstraction; Berkeley and Hume rejected his account of abstraction while keeping the view that everything that exists is particular.[9] See [[Abstract ideas]]."
+      ]
+    },
+    {
+      "title": "Russell's revival",
+      "paras": [
+        "In *The Problems of Philosophy* (1912) Russell argued that universals cannot be avoided. A nominalist who explains whiteness as resemblance to some chosen white thing needs the same resemblance to hold between many pairs of white things, and saying that each pair has its own resemblance only produces resemblances that resemble one another. Resemblance is therefore itself a universal, and once one universal is admitted, he concluded, there is no reason to refuse the others. Berkeley and Hume had missed the point because they attended only to qualities and ignored relations.[4] Russell himself became the standard modern example of transcendent realism, on which universals exist whether or not they are instantiated.[1]"
+      ]
+    },
+    {
+      "title": "Contemporary positions",
+      "paras": [
+        "David Armstrong's *Universals and Scientific Realism* (1978) defended an immanent realism, the leading modern version of Aristotle's view, on which universals exist only if something instantiates them.[1][3] Armstrong gave the name 'ostrich nominalism', originally as a jibe, to the view that facts of shared character need no metaphysical explanation; [[Michael Devitt]] replied that the realist's supposed problem was a mirage, and Armstrong answered him in the same journal.[10][11][12] [[Willard Van Orman Quine]] is often counted the leading austere nominalist of this kind.[10]",
+        "David Lewis's 'New Work for a Theory of Universals' (1983) distinguished a sparse conception of properties, on which there are relatively few, those responsible for objective resemblance and causal powers, from an abundant conception with a property for every meaningful predicate. He argued that something must mark out the natural properties, whether universals or a primitive distinction among classes.[1][13]",
+        "Trope theory, developed by Donald Williams in 1953 and [[Keith Campbell (philosopher)|Keith Campbell]] in 1990, holds that properties are real but particular: the redness of this tomato is a different entity from the redness of that one, and similarity is explained by resemblance between tropes.[1][10] Resemblance nominalism, defended in detail by [[Gonzalo Rodriguez-Pereyra]] (2002), takes facts of resemblance between particulars as basic.[10] Other views identify properties with classes of their instances or with fusions of them.[10]",
+        "[[Ludwig Wittgenstein]] offered a different response in the *Philosophical Investigations* (1953). Looking for what all games have in common, he found no single shared feature but \"a complicated network of similarities overlapping and criss-crossing\", which he called family resemblance, and he took the craving for a common essence behind each general word to be a philosophical mistake.[14]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Nominalism",
+    "Abstract object",
+    "Abstract ideas",
+    "Abstraction (philosophy)",
+    "Concept formation",
+    "Abstraction"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Orilia, Francesco; Paolini Paoletti, Michele",
+      "title": "Properties",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/properties/",
+      "date": "1999-09-23"
+    },
+    {
+      "kind": "web",
+      "author": "Klima, Gyula",
+      "title": "The Medieval Problem of Universals",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/universals-medieval/",
+      "date": "2000-09-10"
+    },
+    {
+      "kind": "book",
+      "author": "Armstrong, David M.",
+      "year": 1978,
+      "title": "Universals and Scientific Realism, Volume I: Nominalism and Realism",
+      "publisher": "Cambridge University Press",
+      "place": "Cambridge"
+    },
+    {
+      "kind": "book",
+      "author": "Russell, Bertrand",
+      "year": 1912,
+      "title": "The Problems of Philosophy",
+      "publisher": "Williams and Norgate",
+      "place": "London",
+      "pages": "chapter 9",
+      "url": "https://www.gutenberg.org/ebooks/5827"
+    },
+    {
+      "kind": "web",
+      "author": "Falguera, José L.; Martínez-Vidal, Concha; Rosen, Gideon",
+      "title": "Abstract Objects",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/abstract-objects/",
+      "date": "2001-07-19"
+    },
+    {
+      "kind": "web",
+      "author": "King, Peter; Arlig, Andrew",
+      "title": "Peter Abelard",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/abelard/",
+      "date": "2004-08-03"
+    },
+    {
+      "kind": "web",
+      "author": "Spade, Paul Vincent; Panaccio, Claude; Pelletier, Jenny",
+      "title": "William of Ockham",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/ockham/",
+      "date": "2002-08-16"
+    },
+    {
+      "kind": "archive",
+      "author": "Hobbes, Thomas",
+      "year": 1651,
+      "title": "Leviathan, chapter 4: Of Speech",
+      "site": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/3207"
+    },
+    {
+      "kind": "archive",
+      "author": "Locke, John",
+      "year": 1689,
+      "title": "An Essay Concerning Human Understanding, Book III, chapter iii: Of General Terms",
+      "site": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10616"
+    },
+    {
+      "kind": "web",
+      "author": "Cowling, Sam; Giberman, Daniel",
+      "title": "Nominalism in Metaphysics",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/nominalism-metaphysics/",
+      "date": "2025-04-21"
+    },
+    {
+      "kind": "paper",
+      "author": "Devitt, Michael",
+      "year": 1980,
+      "title": "'Ostrich Nominalism' or 'Mirage Realism'?",
+      "journal": "Pacific Philosophical Quarterly",
+      "volume": "61",
+      "pages": "433-439",
+      "doi": "10.1111/j.1468-0114.1980.tb00031.x"
+    },
+    {
+      "kind": "paper",
+      "author": "Armstrong, David M.",
+      "year": 1980,
+      "title": "Against 'Ostrich' Nominalism: A Reply to Michael Devitt",
+      "journal": "Pacific Philosophical Quarterly",
+      "volume": "61",
+      "issue": "4",
+      "pages": "440-449",
+      "doi": "10.1111/j.1468-0114.1980.tb00032.x"
+    },
+    {
+      "kind": "paper",
+      "author": "Lewis, David",
+      "year": 1983,
+      "title": "New Work for a Theory of Universals",
+      "journal": "Australasian Journal of Philosophy",
+      "volume": "61",
+      "issue": "4",
+      "pages": "343-377",
+      "doi": "10.1080/00048408312341131"
+    },
+    {
+      "kind": "web",
+      "author": "Biletzki, Anat; Matar, Anat",
+      "title": "Ludwig Wittgenstein",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/wittgenstein/",
+      "date": "2002-11-08"
+    }
+  ]
+}

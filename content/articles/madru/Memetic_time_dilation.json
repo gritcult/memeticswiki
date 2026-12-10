@@ -1,0 +1,160 @@
+{
+ "title": "Memetic time dilation",
+ "type": "concept",
+ "short": "The idea that memes evolve so fast online that a year of internet culture holds about ten years of offline change.",
+ "aliases": [
+  "Memetic dilation"
+ ],
+ "categories": [
+  "GRITCULT's concepts",
+  "MADRU",
+  "Memetics",
+  "Internet culture"
+ ],
+ "madru": "Memetic time dilation",
+ "infobox": {
+  "Introduced by": "[[GRITCULT]]",
+  "First use": "23 August 2018",
+  "Field": "[[Memetics]]",
+  "Related": "[[Memetic entropy]], [[Memetic velocity]], [[Memetic gravity]], [[Lindy paradox]]"
+ },
+ "lead": [
+  "**Memetic time dilation** is the idea that the internet is a low-entropy medium in which [[Meme|memes]] copy and mutate far faster than they do offline, so that internet culture lives through more change in a year than the rest of culture does; one year offline is put at ten years online.[1] The term was introduced by [[GRITCULT]] in 2018.[1]",
+  "The idea became a page of the same name on the [[MADRU]] Memetics Wiki, which added notes on what it called a \"fractal lindy\".[4][5] Like [[Memetic entropy]] and [[Memetic gravity]], the name borrows a term from physics."
+ ],
+ "sections": [
+  {
+   "title": "The idea",
+   "paras": [
+    "The original statement links the speed of online culture to low entropy and to velocity:",
+    {
+     "quote": "memetic time dilation of a low entropy medium (low entropy = faster iteration, more velocity) the internet was a Cambrian explosion for memes",
+     "cite": 1,
+     "by": "GRITCULT"
+    },
+    "The fading of jokes about [[Harambe]] is the example of how fast internet humour moves on.[1] The effect accelerates and works with larger [[Memeplex|memeplexes]] too, such as ideologies or religions: online subcultures and movements show it in how quickly their trends and followers change.[2] More subcultures, and a rise in populism, follow.[3]",
+    "Because low entropy makes the medium highly mutagenic, memes can ricochet and come back, and [[Mirror meme|mirror memes]] can arise that blunt a memetic attack.[6]"
+   ]
+  },
+  {
+   "title": "Perception, politics and attention",
+   "paras": [
+    "Time itself is linear but its perception is not: history compresses, and time dilates.[7] A larger stock of mass cultural references forces people online to update their memetic coordination much more quickly. Politics, as constant outrage, is a form of time dilation, and social media is constantly recent.[8][9][10]",
+    "The idea also connects to [[Memetic gravity|memetic gravity]]. Social media acts as attention gravity, a high-gravity area that dilates time, so that even a long presence online is only a momentary blip.[11] A shorter form of the name is memetic dilation.[15]"
+   ]
+  },
+  {
+   "title": "On the MADRU wiki",
+   "paras": [
+    "The MADRU Memetics Wiki page \"Memetic time dilation\", last edited on 19 February 2019, reproduces the original statement and joins it to notes on [[Memetic velocity]], node contact and the growth of self-replicating video since early cinema.[4][5] It ends with a section on a \"fractal lindy\", which extends the [[Lindy effect]] to single domains: in a new field, the older practices within it should last longer than the newer ones. Its example is the abbreviation \"lol\", which it calls more Lindy because it started near the beginning of internet culture. It adds a caveat that a Lindy meme is not the same as a Lindy memeplex.[4]",
+    "The two ideas had been joined before: the Lindy effect of social media combined with memetic dilation was summed up as producing something immutable.[12] The related [[Lindy paradox]] holds that the idea of Lindy is not itself Lindy, the common sense that once carried it having been lost to memetic velocity.[16]"
+   ]
+  },
+  {
+   "title": "Relation to research",
+   "paras": [
+    "Researchers have since measured the speed of online culture without using the term. A 2019 study in *Nature Communications* found that cultural items now gain and lose collective attention faster than in earlier decades and linked this to the rising production and consumption of content.[13] A 2021 paper by [[Naomi Smith (sociologist)|Naomi Smith]] and Simon Copland studied what it called \"memetic moments\" on Twitter: short-lived memes that circulate rapidly and quickly reach saturation. It analysed two cases from 2018 and 2019 using Henri Lefebvre's rhythmanalysis.[14]"
+   ]
+  }
+ ],
+ "see_also": [
+  "Memetic entropy",
+  "Memetic velocity",
+  "Memetic gravity",
+  "Mirror meme",
+  "Lindy paradox",
+  "Attention economy"
+ ],
+ "sources": [
+  {
+   "kind": "post",
+   "id": "1032692487322775560",
+   "q": "memetic time dilation of a low entropy medium ... the internet was a Cambrian explosion for memes ... why are there no more memes about HARAMBE ? 1 year in meat space = 10 years in cyber space"
+  },
+  {
+   "kind": "post",
+   "id": "1032697603065094147",
+   "q": "accelerates into oblivion also works with larger memeplexes aka ideologies or religions"
+  },
+  {
+   "kind": "post",
+   "id": "1032700366440292352",
+   "q": "internet = more sub cultures populism = increasing"
+  },
+  {
+   "kind": "madru",
+   "page": "Memetic time dilation"
+  },
+  {
+   "kind": "archive",
+   "title": "Memetic time dilation (MADRU Memetics Wiki, archived copy)",
+   "site": "Internet Archive",
+   "url": "https://web.archive.org/web/20240810165547/https://memetics.miraheze.org/wiki/Memetic_time_dilation"
+  },
+  {
+   "kind": "post",
+   "id": "1032956638272081920",
+   "q": "time dilation stuff needs to be expanded because it means due to low entropy its highly mutagenic and can ricochet and come back and mirror memes can arise which reduce effectiveness of memetic attack"
+  },
+  {
+   "kind": "post",
+   "id": "1030711379592929280",
+   "q": "how you perceive time is not. history compresses, time dilation."
+  },
+  {
+   "kind": "post",
+   "id": "1050163912207937537",
+   "q": "we can already live in time dilation due to the internet, more mass cultural references requires us to update memetic coordination much quicker"
+  },
+  {
+   "kind": "post",
+   "id": "1052849991641755648",
+   "q": "Politics is time dilation. Constant outrage."
+  },
+  {
+   "kind": "post",
+   "id": "1105631872820936710",
+   "q": "Time dilation. Twitter is constantly recent."
+  },
+  {
+   "kind": "post",
+   "id": "1317843772131201024",
+   "q": "social media as attention gravity, and as such this high gravity area, dilates time. you think you have been around for a while, yet you are another momentary blip."
+  },
+  {
+   "kind": "post",
+   "id": "1038262143613890560",
+   "q": "Lindy effect of social media + internet memetic dilation = immutable"
+  },
+  {
+   "kind": "paper",
+   "author": "Lorenz-Spreen, Philipp; Mønsted, Bjarke Mørch; Hövel, Philipp; Lehmann, Sune",
+   "year": 2019,
+   "title": "Accelerating dynamics of collective attention",
+   "journal": "Nature Communications",
+   "volume": "10",
+   "pages": "1759",
+   "doi": "10.1038/s41467-019-09311-w"
+  },
+  {
+   "kind": "paper",
+   "author": "Smith, Naomi; Copland, Simon",
+   "year": 2021,
+   "title": "Memetic Moments: The Speed of Twitter Memes",
+   "journal": "Journal of Digital Social Research",
+   "volume": "4",
+   "pages": "23-48",
+   "doi": "10.33621/jdsr.v4i1.95"
+  },
+  {
+   "kind": "post",
+   "id": "1319737204848156687",
+   "q": "memetic dilation"
+  },
+  {
+   "kind": "post",
+   "id": "1086140077326172160",
+   "q": "Lindy paradox is the notion that the notion of Lindy itself is not Lindy. Thus breaks it's self down."
+  }
+ ]
+}

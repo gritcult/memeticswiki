@@ -1,0 +1,76 @@
+{
+  "title": "Russell Gray",
+  "type": "person",
+  "short": "New Zealand evolutionary biologist and linguist who applied phylogenetic methods to language and to animal tool use.",
+  "aliases": [
+    "Russell D. Gray"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "Linguistics"
+  ],
+  "infobox": {
+    "Born": "1960",
+    "Nationality": "New Zealander",
+    "Fields": "Evolutionary biology, linguistics, cultural evolution",
+    "Known for": "Dating Indo-European with Quentin Atkinson (2003)"
+  },
+  "lead": [
+    "**Russell Gray** (born 1960) is a New Zealand evolutionary biologist and linguist, who took his doctorate at the University of Auckland in 1990, lectured at the University of Otago, returned to Auckland, and has directed research at Max Planck institutes in Jena and Leipzig.[1][4] He is cited in [[Cultural evolution]] for applying methods from evolutionary biology to language families and to animal tool use.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Phylogenetic methods",
+      "paras": [
+        "With Quentin Atkinson, Gray used such methods in 2003 to date the origin of the Indo-European languages to between 7,800 and 9,800 years ago, in line with the theory that they spread with farming from Anatolia.[2]"
+      ]
+    },
+    {
+      "title": "Animal culture",
+      "paras": [
+        "With Gavin Hunt, Gray argued in 2003 that New Caledonian crows make several distinct designs of tool from pandanus leaves and that the designs show diversification and cumulative change, a case discussed under [[Cumulative culture]].[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cultural evolution",
+    "Cumulative culture"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Russell Gray (Q7381529)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q7381529"
+    },
+    {
+      "kind": "paper",
+      "author": "Gray, Russell D.; Atkinson, Quentin D.",
+      "year": 2003,
+      "title": "Language-tree divergence times support the Anatolian theory of Indo-European origin",
+      "journal": "Nature",
+      "volume": "426",
+      "issue": "6965",
+      "pages": "435-439",
+      "doi": "10.1038/nature02029"
+    },
+    {
+      "kind": "paper",
+      "author": "Hunt, Gavin R.; Gray, Russell D.",
+      "year": 2003,
+      "title": "Diversification and cumulative evolution in New Caledonian crow tool manufacture",
+      "journal": "Proceedings of the Royal Society B",
+      "volume": "270",
+      "issue": "1517",
+      "pages": "867-874",
+      "doi": "10.1098/rspb.2002.2302"
+    },
+    {
+      "kind": "web",
+      "title": "Prof. Russell Gray",
+      "site": "Max Planck Society",
+      "url": "https://www.mpg.de/14978299/evolutionary-anthropology-gray"
+    }
+  ]
+}

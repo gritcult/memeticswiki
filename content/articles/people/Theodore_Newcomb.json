@@ -1,0 +1,55 @@
+{
+  "title": "Theodore Newcomb",
+  "type": "person",
+  "short": "American social psychologist (1903 to 1984) who, with Leon Festinger and Albert Pepitone, introduced the term deindividuation in 1952.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "24 July 1903",
+    "Died": "28 December 1984",
+    "Nationality": "American",
+    "Fields": "Social psychology",
+    "Known for": "Bennington College study; deindividuation (with Festinger and Pepitone)"
+  },
+  "lead": [
+    "**Theodore Newcomb** (1903 to 1984) was an American social psychologist who taught at the University of Michigan from 1941 to 1972.[1] With Leon Festinger and Albert Pepitone he introduced the term deindividuation in 1952, a staple of [[Crowd psychology]].[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Deindividuation",
+      "paras": [
+        "Festinger, Pepitone and Newcomb used the term in 1952 for the reduced inner restraint people show when they feel submerged in a group.[2]"
+      ]
+    },
+    {
+      "title": "Career",
+      "paras": [
+        "Newcomb took his PhD at Columbia in 1929, founded Michigan's Survey Research Center and helped start its doctoral programme in social psychology.[1] His Bennington College study examined how college experience shaped students' views on public issues, and he showed how physical proximity affects acquaintance and attraction.[1] He was elected president of the American Psychological Association in 1956.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Crowd psychology"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Theodore Newcomb",
+      "url": "https://en.wikipedia.org/wiki/Theodore_Newcomb"
+    },
+    {
+      "kind": "paper",
+      "author": "Festinger, Leon; Pepitone, Albert; Newcomb, Theodore",
+      "year": 1952,
+      "title": "Some consequences of de-individuation in a group",
+      "journal": "Journal of Abnormal and Social Psychology",
+      "volume": "47",
+      "issue": "2, supplement",
+      "pages": "382 to 389",
+      "doi": "10.1037/h0057906"
+    }
+  ]
+}

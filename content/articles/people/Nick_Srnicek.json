@@ -1,0 +1,64 @@
+{
+  "title": "Nick Srnicek",
+  "type": "person",
+  "short": "Canadian-born British writer and academic who co-wrote the 2013 Manifesto for an Accelerationist Politics.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "13 December 1982",
+    "Nationality": "Canadian-born, British",
+    "Fields": "Political theory; digital economy",
+    "Known for": "#Accelerate manifesto (2013); Platform Capitalism (2017)",
+    "Notable works": "Inventing the Future (2015, with Alex Williams)"
+  },
+  "lead": [
+    "**Nick Srnicek** (born 1982) is a Canadian-born writer and academic, a lecturer in digital economy at King's College London, associated with left [[Accelerationism|accelerationism]] and the idea of a post-scarcity economy.[1][2] With Alex Williams he wrote the 'Manifesto for an Accelerationist Politics' (2013).[3]"
+  ],
+  "sections": [
+    {
+      "title": "Accelerationism",
+      "paras": [
+        "In the 2010s the term was taken up on the left by Srnicek and Williams, on the right by [[Nick Land]], and in Silicon Valley by effective accelerationism.[4] In their manifesto they argued that the left should repurpose the technological platform built by neoliberal capitalism as \"a springboard to launch towards post-capitalism\". They criticised Land for confusing speed with acceleration, and called for planning in the spirit of Chile's cybernetic Project Cybersyn.[3]"
+      ]
+    },
+    {
+      "title": "Career and books",
+      "paras": [
+        "Srnicek took a double major in psychology and philosophy and an MA at the University of Western Ontario, and completed a PhD in international relations at the London School of Economics in 2013.[2] His books include Inventing the Future: Postcapitalism and a World Without Work (Verso, 2015, with Williams), Platform Capitalism (Polity, 2017) and Silicon Empires: The Fight for the Future of AI (Polity, 2025).[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Accelerationism",
+    "Nick Land"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Nick Srnicek (Q24006336)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q24006336"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Nick Srnicek",
+      "url": "https://en.wikipedia.org/wiki/Nick_Srnicek"
+    },
+    {
+      "kind": "web",
+      "author": "Williams, Alex; Srnicek, Nick",
+      "title": "#Accelerate: Manifesto for an Accelerationist Politics",
+      "site": "Critical Legal Thinking",
+      "url": "https://criticallegalthinking.com/2013/05/14/accelerate-manifesto-for-an-accelerationist-politics/",
+      "date": "2013-05-14"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Accelerationism",
+      "url": "https://en.wikipedia.org/wiki/Accelerationism"
+    }
+  ]
+}

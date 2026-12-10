@@ -1,0 +1,64 @@
+{
+  "title": "H. G. Wells",
+  "type": "person",
+  "short": "English writer (1866 to 1946) whose World Brain essays anticipated a shared store of human knowledge, an ancestor of the global brain idea.",
+  "aliases": [
+    "Wells"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "Systems theory"
+  ],
+  "infobox": {
+    "Born": "21 September 1866, Bromley",
+    "Died": "13 August 1946, London",
+    "Nationality": "English",
+    "Fields": "Science fiction, journalism, history",
+    "Known for": "The Time Machine; The War of the Worlds; The Outline of History; World Brain (1938)"
+  },
+  "lead": [
+    "**H. G. Wells** (1866 to 1946) was an English writer, best known for science fiction novels such as The Time Machine and The War of the Worlds, and for the popular history The Outline of History.[1][2] Memetics meets him in two places: his 1938 World Brain proposal, which is cited as a precursor of the [[Global brain]], and his service as one of the writers recruited for British propaganda in the First World War.[3][4]"
+  ],
+  "sections": [
+    {
+      "title": "World Brain",
+      "paras": [
+        "In 1938 Wells collected essays and lectures under the title World Brain, arguing for a permanent world encyclopaedia that would gather and organise human knowledge so that it could be consulted anywhere.[3] The proposal is listed among the precursors of the [[Global brain]], the idea that the communication networks of humanity act together as a thinking system, alongside the [[Noosphere]].[3]"
+      ]
+    },
+    {
+      "title": "Wartime propaganda",
+      "paras": [
+        "On 2 September 1914 [[Charles Masterman]] hosted about 25 leading writers at Wellington House, the seat of the British War Propaganda Bureau, to discuss how to promote Britain's interests in the war; Wells, [[Thomas Hardy]] and [[Arthur Conan Doyle]] were among them.[4] Wells is also recorded as working for the bureau in 1918.[2] The episode is an early example of a state enlisting authors in organised [[Propaganda]].[4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Global brain",
+    "Propaganda"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "H. G. Wells (Q42511)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q42511"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "H. G. Wells",
+      "url": "https://en.wikipedia.org/wiki/H._G._Wells"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Global brain",
+      "url": "https://en.wikipedia.org/wiki/Global_brain"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "War Propaganda Bureau",
+      "url": "https://en.wikipedia.org/wiki/War_Propaganda_Bureau"
+    }
+  ]
+}

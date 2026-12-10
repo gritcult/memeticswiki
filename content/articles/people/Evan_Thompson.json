@@ -1,0 +1,51 @@
+{
+  "title": "Evan Thompson",
+  "type": "person",
+  "short": "Canadian philosopher (born 1962) who co-wrote The Embodied Mind and helped found the enactive approach to cognition.",
+  "aliases": [
+    "Evan Thompson"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "1 November 1962",
+    "Nationality": "Canadian",
+    "Fields": "Philosophy of mind, cognitive science, phenomenology",
+    "Notable works": "The Embodied Mind (1991); Mind in Life (2010)"
+  },
+  "lead": [
+    "**Evan Thompson** (born 1962) is a Canadian philosopher at the University of British Columbia who works on cognitive science, phenomenology, the philosophy of mind and cross-cultural philosophy, especially Buddhist thought.[1] He is a co-author, with [[Francisco Varela]] and [[Eleanor Rosch]], of *The Embodied Mind* (1991), the book from which [[Embodied cognition]] took its current name and which proposed the \"enactive\" approach, in which cognition is the bringing forth of a world through the activity of a living organism.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career and works",
+      "paras": [
+        "Thompson studied Asian studies at Amherst College (1983) and took a PhD in philosophy at the University of Toronto (1990).[1] He met Varela in 1977 and later worked with him at CREA, École Polytechnique, in Paris, where he and Rosch developed enactivism.[1]",
+        "His later books include *Mind in Life: Biology, Phenomenology, and the Sciences of Mind* (Harvard University Press, 2010), which argues for a deep continuity between life and mind, *Waking, Dreaming, Being* (Columbia University Press) and *Why I Am Not a Buddhist* (2020).[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Embodied cognition",
+    "Francisco Varela",
+    "Eleanor Rosch"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Evan Thompson",
+      "url": "https://en.wikipedia.org/wiki/Evan_Thompson"
+    },
+    {
+      "kind": "book",
+      "author": "Varela, Francisco J.; Thompson, Evan; Rosch, Eleanor",
+      "year": 1991,
+      "title": "The Embodied Mind: Cognitive Science and Human Experience",
+      "publisher": "MIT Press",
+      "place": "Cambridge, Massachusetts"
+    }
+  ]
+}

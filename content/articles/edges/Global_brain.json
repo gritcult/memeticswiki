@@ -1,0 +1,172 @@
+{
+  "title": "Global brain",
+  "type": "concept",
+  "short": "The idea that the network of people, computers and communication links is becoming a planetary nervous system with a collective intelligence of its own.",
+  "aliases": [
+    "Global Brain",
+    "World brain",
+    "Planetary nervous system",
+    "Social superorganism"
+  ],
+  "categories": [
+    "Systems theory",
+    "Cybernetics",
+    "Internet culture",
+    "Artificial intelligence"
+  ],
+  "infobox": {
+    "Coined by": "Peter Russell, The Global Brain (1982 to 1983)",
+    "Precursors": "[[Noosphere]], H. G. Wells's World Brain (1938)",
+    "Developed by": "[[Francis Heylighen]], Global Brain Group (1996), Global Brain Institute (2012)",
+    "Field": "Systems theory, evolutionary cybernetics",
+    "Related": "[[Metasystem transition]], collective intelligence"
+  },
+  "lead": [
+    "The **global brain** is the idea that the information and communication network linking human beings and their machines, above all the internet, is coming to work like a nervous system for humanity as a whole, giving rise to a distributed intelligence that no single person or institution controls.[1][2] The phrase was popularised by the writer [[Peter Russell]]'s book The Global Brain in the early 1980s, and the idea was developed in the 1990s by researchers in cybernetics and complex systems, notably [[Francis Heylighen]] of the Free University of Brussels.[1][3]",
+    "The global brain draws on older images of society as an organism and on the [[Noosphere|noosphere]] of Teilhard de Chardin and Vernadsky.[1][2] It matters for [[Memetics|memetics]] because the same researchers treated [[Meme|memes]], information patterns copied from one memory to another, as the units that circulate, compete and are selected within such a network.[3][2]"
+  ],
+  "sections": [
+    {
+      "title": "History",
+      "paras": [
+        "The comparison of society with a living body is ancient, and in the nineteenth century [[Herbert Spencer]] described society as a 'social organism' with its own need for a nervous system.[1] In the 1930s [[H. G. Wells]] proposed a 'World Brain', a permanent world encyclopaedia that would pool and organise human knowledge; the information scientist [[W. Boyd Rayward]] later reassessed the proposal as a forerunner of networked information systems.[5][1] Teilhard's noosphere supplied a third strand, the idea that human minds are converging into a single thinking layer.[1]",
+        "Peter Russell's The Global Brain (published in Britain as The Awakening Earth in 1982 and in the United States in 1983) argued that humanity, linked by telecommunications, could reach a stage comparable to the emergence of consciousness.[1][6] With the growth of the internet the idea moved into academic research. Gottfried Mayer-Kress and Cathleen Barczys published a paper in 1995 treating the global brain as a structure emerging from the worldwide computing network, and the following year Heylighen and [[Johan Bollen]] proposed algorithms to make the World Wide Web learn collectively from its users, so that the network itself would become more intelligent.[7][1][2]",
+        "In 1996 Heylighen and [[Ben Goertzel]] set up the Global Brain Group, a discussion circle chaired by Heylighen whose members included [[Joël de Rosnay]], Valentin Turchin, Peter Russell, Gottfried Mayer-Kress, Johan Bollen, [[Cliff Joslyn]] and [[Pierre Lévy]]; it was later replaced by the Global Brain Institute at the Free University of Brussels, set up in 2012.[8][1] Computer scientists at MIT and elsewhere have since asked how such a system could be deliberately 'programmed' through collective intelligence platforms.[9]"
+      ]
+    },
+    {
+      "title": "Perspectives",
+      "paras": [
+        "Heylighen distinguishes several traditions that feed into the idea:[1]",
+        {
+          "list": [
+            "Organicism: society as a superorganism, with individuals as its cells and communication channels as its nerves, as in insect colonies.[2][1]",
+            "Encyclopedism: the goal of a universal, linked store of knowledge, running from Diderot's Encyclopédie and Wells's World Brain to the web and Wikipedia.[1][5]",
+            "Emergentism: the global brain as a new level of mind arising naturally from planetary evolution, following Teilhard.[1]",
+            "Evolutionary cybernetics: the global brain as a [[Metasystem transition|metasystem transition]], in Valentin Turchin's sense, comparable to the major transitions in evolution such as the rise of multicellular life.[1][10][11]"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Heylighen was also one of the main figures of 1990s memetics, and the [[Principia Cybernetica Project]], which he edited with Turchin and Cliff Joslyn, placed its pages on memes and on the global brain within one framework of evolutionary cybernetics.[3][2][8] In that framework a meme is an information pattern held in memory that can be copied into another person's memory, and cultural evolution, including the growth of knowledge, follows the same principles of variation and selection as biological evolution.[3] Heylighen and Donald T. Campbell noted that humans remain far more independent than cells or ants, and examined the obstacles that individual selfishness puts in the way of integration at the level of society, along with the cultural mechanisms that can help overcome them.[4][2]"
+      ]
+    },
+    {
+      "title": "Criticism",
+      "paras": [
+        "Critics have warned that a planetary nervous system could erode individual diversity and freedom and make mass surveillance easier, and comparisons with George Orwell's Big Brother or the Borg of Star Trek are common.[1] Proponents reply that a distributed intelligence, with no centre of command, is the opposite of central control.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Noosphere",
+    "Metasystem transition",
+    "Francis Heylighen",
+    "Principia Cybernetica Project",
+    "Cybernetics"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Global brain",
+      "url": "https://en.wikipedia.org/wiki/Global_brain"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis",
+      "title": "The Social Superorganism and its Global Brain",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/SUPORGLI.html"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis",
+      "title": "Memetics",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/MEMES.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Heylighen, Francis; Campbell, Donald T.",
+      "year": 1995,
+      "title": "Selection of organization at the social level: Obstacles and facilitators of metasystem transitions",
+      "journal": "World Futures",
+      "volume": "45",
+      "issue": "1-4",
+      "pages": "181-212",
+      "doi": "10.1080/02604027.1995.9972560"
+    },
+    {
+      "kind": "paper",
+      "author": "Rayward, W. Boyd",
+      "year": 1999,
+      "title": "H.G. Wells's idea of a World Brain: A critical reassessment",
+      "journal": "Journal of the American Society for Information Science",
+      "volume": "50",
+      "issue": "7",
+      "pages": "557-573",
+      "doi": "10.1002/(sici)1097-4571(1999)50:7<557::aid-asi2>3.0.co;2-m"
+    },
+    {
+      "kind": "book",
+      "author": "Russell, Peter",
+      "year": 1983,
+      "title": "The Global Brain: Speculations on the Evolutionary Leap to Planetary Consciousness",
+      "publisher": "J. P. Tarcher",
+      "place": "Los Angeles"
+    },
+    {
+      "kind": "paper",
+      "author": "Mayer-Kress, Gottfried; Barczys, Cathleen",
+      "year": 1995,
+      "title": "The global brain as an emergent structure from the worldwide computing network, and its implications for modeling",
+      "journal": "The Information Society",
+      "volume": "11",
+      "issue": "1",
+      "pages": "1-27",
+      "doi": "10.1080/01972243.1995.9960177"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis",
+      "title": "The Global Brain Group",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/GBRAIN-L.html",
+      "date": "2012-07-23"
+    },
+    {
+      "kind": "paper",
+      "author": "Bernstein, Abraham; Klein, Mark; Malone, Thomas W.",
+      "year": 2012,
+      "title": "Programming the global brain",
+      "journal": "Communications of the ACM",
+      "volume": "55",
+      "issue": "5",
+      "pages": "41-43",
+      "doi": "10.1145/2160718.2160731"
+    },
+    {
+      "kind": "paper",
+      "author": "Szathmáry, Eörs; Maynard Smith, John",
+      "year": 1995,
+      "title": "The major evolutionary transitions",
+      "journal": "Nature",
+      "volume": "374",
+      "issue": "6519",
+      "pages": "227-232",
+      "doi": "10.1038/374227a0"
+    },
+    {
+      "kind": "book",
+      "author": "Turchin, Valentin F.",
+      "year": 1977,
+      "title": "The Phenomenon of Science: A Cybernetic Approach to Human Evolution",
+      "publisher": "Columbia University Press",
+      "place": "New York",
+      "url": "http://pespmc1.vub.ac.be/POSBOOK.html"
+    }
+  ]
+}

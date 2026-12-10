@@ -1,0 +1,85 @@
+{
+  "title": "Samuel Eilenberg",
+  "type": "person",
+  "short": "Polish-born American mathematician (1913 to 1998) who with Saunders Mac Lane founded category theory.",
+  "aliases": [
+    "Eilenberg"
+  ],
+  "categories": [
+    "People",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "30 September 1913",
+    "Died": "30 January 1998",
+    "Nationality": "Polish and American",
+    "Fields": "Mathematics, algebraic topology",
+    "Known for": "[[Category theory]] (with Saunders Mac Lane)",
+    "Notable works": "\"General theory of natural equivalences\" (1945, with Mac Lane)"
+  },
+  "lead": [
+    "**Samuel Eilenberg** (1913 to 1998) was a Polish-born American mathematician, born in Warsaw and educated at the University of Warsaw, who worked at Michigan, Indiana and Columbia.[1] With [[Saunders Mac Lane]] he created [[Category theory]], a standard example of mathematical [[Abstraction]].[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Category theory",
+      "paras": [
+        "Eilenberg and Mac Lane first presented the ideas in a 1942 note in the Proceedings of the National Academy of Sciences on natural isomorphisms in group theory, and gave the full definitions of category, functor and natural transformation in 'General theory of natural equivalences', published in the Transactions of the American Mathematical Society in 1945.[2][3] Their original aim was to make precise the idea of a 'natural' construction in algebraic topology.[2][3]",
+        "The theory characterises mathematical objects by the maps between them rather than by what they are made of, and so abstracts the common pattern from many branches of mathematics.[2][4] Mac Lane later recalled that the subject was at first called 'general abstract nonsense'.[5]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Category theory",
+    "Saunders Mac Lane",
+    "Abstraction"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Samuel Eilenberg (Q535833)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q535833"
+    },
+    {
+      "kind": "paper",
+      "author": "Eilenberg, Samuel; MacLane, Saunders",
+      "year": 1945,
+      "title": "General theory of natural equivalences",
+      "journal": "Transactions of the American Mathematical Society",
+      "volume": "58",
+      "pages": "231-294",
+      "doi": "10.1090/S0002-9947-1945-0013131-6"
+    },
+    {
+      "kind": "paper",
+      "author": "Eilenberg, Samuel; MacLane, Saunders",
+      "year": 1942,
+      "title": "Natural isomorphisms in group theory",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "28",
+      "issue": "12",
+      "pages": "537-543",
+      "doi": "10.1073/pnas.28.12.537"
+    },
+    {
+      "kind": "web",
+      "author": "Marquis, Jean-Pierre",
+      "title": "Category Theory",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/category-theory/",
+      "date": "2019-08-29"
+    },
+    {
+      "kind": "paper",
+      "author": "Mac Lane, Saunders",
+      "year": 1997,
+      "title": "The PNAS way back then",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "94",
+      "issue": "12",
+      "pages": "5983-5985",
+      "doi": "10.1073/pnas.94.12.5983"
+    }
+  ]
+}

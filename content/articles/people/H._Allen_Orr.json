@@ -1,0 +1,66 @@
+{
+  "title": "H. Allen Orr",
+  "type": "person",
+  "short": "American evolutionary biologist (born 1960) at the University of Rochester, author of a critical 1996 review of Daniel Dennett's Darwin's Dangerous Idea.",
+  "aliases": [
+    "Allen Orr",
+    "Orr"
+  ],
+  "categories": [
+    "People",
+    "Criticism",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "1960, Hampton, Virginia",
+    "Nationality": "American",
+    "Fields": "Evolutionary biology; genetics",
+    "Known for": "Genetics of speciation and adaptation",
+    "Notable works": "Speciation (2004, with Jerry Coyne)"
+  },
+  "lead": [
+    "**H. Allen Orr** (born 1960) is an American evolutionary geneticist and professor of biology at the University of Rochester.[1] In memetics he is known as one of the critics of [[Daniel Dennett]]: in 1996 he published a critical review of *Darwin's Dangerous Idea* in the journal Evolution, which made some of the same points as the criticisms of [[Stephen Jay Gould]].[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Scientific work",
+      "paras": [
+        "Orr took a BA at the College of William and Mary and a PhD at the University of Chicago under [[Jerry Coyne]], and held a postdoctoral post at the University of California, Davis.[1] He holds the Shirley Cox Kearns chair in biology at Rochester.[1]",
+        "His work includes a 1991 study using the alga *Chlamydomonas reinhardtii* that showed R. A. Fisher's modifier theory could not account for dominance, research on the genetics of hybrid sterility and inviability in *Drosophila*, and work on the population genetics of adaptation.[1] He wrote *Speciation* (2004) with Coyne.[1]"
+      ]
+    },
+    {
+      "title": "Review of Darwin's Dangerous Idea",
+      "paras": [
+        "His review, \"Dennett's Dangerous Idea\", appeared in Evolution in 1996 (volume 50, pages 467 to 472).[2] It is cited among the scientific criticisms of Dennett's [[Darwin's Dangerous Idea]], the book in which Dennett argued for a Darwinian reading of culture and mind.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Darwin's Dangerous Idea",
+    "Daniel Dennett"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "H. Allen Orr",
+      "url": "https://en.wikipedia.org/wiki/H._Allen_Orr"
+    },
+    {
+      "kind": "paper",
+      "author": "Orr, H. Allen",
+      "year": 1996,
+      "title": "Dennett's Dangerous Idea",
+      "journal": "Evolution",
+      "volume": "50",
+      "issue": "1",
+      "pages": "467 to 472",
+      "doi": "10.1111/j.1558-5646.1996.tb04511.x"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Darwin's Dangerous Idea",
+      "url": "https://en.wikipedia.org/wiki/Darwin%27s_Dangerous_Idea"
+    }
+  ]
+}

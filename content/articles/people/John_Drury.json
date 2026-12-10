@@ -1,0 +1,65 @@
+{
+  "title": "John Drury",
+  "type": "person",
+  "short": "British social psychologist at the University of Sussex who, with Stephen Reicher and Clifford Stott, developed the elaborated social identity model of crowd behaviour.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Nationality": "British",
+    "Fields": "Social psychology, crowd psychology",
+    "Known for": "Elaborated social identity model of crowds"
+  },
+  "lead": [
+    "**John Drury** is a British academic and professor of social psychology at the University of Sussex, where he has worked since 1998.[1] With Stephen Reicher and [[Clifford Stott]] he developed an account of how crowd conflict escalates through the interaction of crowds and police, and of how collective action changes the identities of those involved, known as the elaborated social identity model; the model challenges the view that crowds are inherently violent or irrational.[1][2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Crowd research",
+      "paras": [
+        "Drury completed a master's degree in 1993 and a doctorate in 1996 at the University of Exeter under Reicher.[1] His research concerns crowd conflict, riots and psychological change in protest settings, including how protest can empower participants.[1] He has also studied how people behave in mass emergencies, including survivors of the 2005 London bombings.[1]"
+      ]
+    },
+    {
+      "title": "Advisory work",
+      "paras": [
+        "During the COVID-19 pandemic he sat on the SAGE subcommittee on behavioural science, and in 2022 he advised the UK government on crowd behaviour for the funeral of Queen Elizabeth II.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Crowd psychology",
+    "Stephen Reicher"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "John Drury (psychologist)",
+      "url": "https://en.wikipedia.org/wiki/John_Drury_(psychologist)"
+    },
+    {
+      "kind": "paper",
+      "author": "Stott, Clifford; Reicher, Stephen",
+      "year": 1998,
+      "title": "Crowd action as intergroup process: introducing the police perspective",
+      "journal": "European Journal of Social Psychology",
+      "volume": "28",
+      "issue": "4",
+      "pages": "509 to 529",
+      "doi": "10.1002/(SICI)1099-0992(199807/08)28:4<509::AID-EJSP877>3.0.CO;2-C"
+    },
+    {
+      "kind": "paper",
+      "author": "Drury, John; Reicher, Stephen",
+      "year": 2000,
+      "title": "Collective action and psychological change: The emergence of new social identities",
+      "journal": "British Journal of Social Psychology",
+      "volume": "39",
+      "issue": "4",
+      "pages": "579 to 604",
+      "doi": "10.1348/014466600164642"
+    }
+  ]
+}

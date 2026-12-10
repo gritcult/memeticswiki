@@ -1,0 +1,134 @@
+{
+  "title": "Autopoiesis",
+  "type": "concept",
+  "short": "Self-production: Maturana and Varela's definition of a living system as a network that continually produces the components that make it up.",
+  "aliases": [
+    "Autopoietic",
+    "Autopoietic system",
+    "Self-production"
+  ],
+  "categories": [
+    "Systems theory",
+    "Cybernetics",
+    "Philosophy",
+    "Cognitive science"
+  ],
+  "madru": "Autopoiesis",
+  "infobox": {
+    "Coined by": "Humberto Maturana and Francisco Varela",
+    "First use": "1972, De máquinas y seres vivos",
+    "From": "Greek auto, 'self', + poiesis, 'making'",
+    "Field": "Theoretical biology, second-order cybernetics, sociology",
+    "Related": "[[Second-order cybernetics]], self-organisation, [[Strange loop]]"
+  },
+  "lead": [
+    "**Autopoiesis** (from the Greek for 'self-making') is the property of a system that produces and maintains itself: a network of processes that continually regenerates the very components, and the boundary, that make up the network.[1][2] Two biologists from Chile, [[Humberto Maturana]] and [[Francisco Varela]], coined the term in the early 1970s to state what distinguishes living things from non-living ones, with the biological cell as the model case.[1][3]",
+    "Autopoiesis became a central idea of [[Second-order cybernetics|second-order cybernetics]] and was carried by the sociologist [[Niklas Luhmann]] into a general theory of society as a self-reproducing system of communications.[6][9] It offers [[Memetics|memetics]] a contrasting picture of life and culture, built on self-maintenance and closure rather than on the copying of [[Replicator|replicators]].[2][5]"
+  ],
+  "sections": [
+    {
+      "title": "Origin",
+      "paras": [
+        "Maturana recalled that the word came to him while a friend was discussing Don Quixote's choice between the path of arms (praxis, action) and the path of letters (poiesis, creation); he realised that poiesis, joined to 'auto', could name the kind of autonomy proper to living systems.[1] Maturana and Varela set out the idea in a Spanish book of 1972, De máquinas y seres vivos, later translated in Autopoiesis and Cognition: The Realization of the Living (1980).[1][3] In 1974 they published, with the computer scientist Ricardo Uribe, a paper in BioSystems that defined autopoietic organisation and presented a simple computer model of a self-maintaining cell-like structure.[2]"
+      ]
+    },
+    {
+      "title": "Definition",
+      "paras": [
+        "In Maturana and Varela's terms, an autopoietic machine is organised as a network of processes that produce, transform and destroy components; through their interactions the components continually regenerate the network that produced them, and they constitute it as a concrete unity in space by forming its boundary.[1][2] A cell is the standard example: its metabolism makes the proteins, lipids and other molecules that make up its membrane and machinery, and the membrane in turn holds the metabolism together.[1]",
+        "Several further ideas follow. An autopoietic system is operationally closed: its operations refer only to its own operations, even though it exchanges matter and energy with its surroundings.[1] Its environment cannot instruct it, only perturb it, and the system responds according to its own structure; Maturana and Varela called the history of such mutual perturbations structural coupling.[1][3] They also treated the ongoing activity of a living system in maintaining itself as a basic form of knowing or cognition.[1][3] Maturana insisted that autopoiesis is not the same as self-organisation, a notion he rejected as operationally impossible.[1]"
+      ]
+    },
+    {
+      "title": "In the social sciences",
+      "paras": [
+        "The German sociologist Niklas Luhmann adapted autopoiesis to describe social systems. In his theory, social systems are networks of communication with autonomy from the individual people involved in them, and his autopoietic theory of law became one of the most influential contributions to the sociology of law.[9][4] The extension of autopoiesis to social systems has been one of the main targets of criticism.[1] The idea also spread into organisation theory and architecture.[1]"
+      ]
+    },
+    {
+      "title": "Criticism",
+      "paras": [
+        "Critics argue that autopoiesis does not adequately define or explain life, and that its language of self-reference expresses Maturana's radical constructivist epistemology more than a biological discovery; the political theorist Danilo Zolo likened it to a bleak kind of theology.[1] The biologist Pablo Razeto-Barry has noted that it is not commonly used as a criterion for life in mainstream biology.[1] [[Donna Haraway]] argued that nothing truly makes itself and proposed sympoiesis, or making-with, in its place.[1]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Autopoiesis and memetics answer the question 'what is alive?' in opposite ways. Dawkins's replicator view defines evolving systems by the copying of information, and treats bodies and minds as vehicles built by [[Replicator|replicators]].[5] Maturana and Varela defined life by self-production and treated reproduction as secondary, something that happens to systems that already maintain themselves.[3][2]",
+        "The contrast matters for culture. The cognitive scientist [[Liane Gabora]] argued in 2004 that ideas are not true replicators, because they do not carry instructions for their own copying, but that minds, as self-organising and self-mending networks of ideas, are closer to the self-producing systems that began biological evolution.[7] On that view a [[Memeplex|memeplex]] or a worldview is better understood as a self-maintaining network than as a bundle of selfish units. Luhmann's account of autonomous networks of communication offers a sociological version of the same picture.[9]",
+        "The MADRU wiki used the word more loosely, defining autopoiesis as self-organisation or self-development, the tendency of things to move towards the fulfilment of their inner nature and to bring order out of chaos.[8] That sense is closer to everyday 'self-organisation' than to Maturana and Varela's technical definition, which Maturana explicitly distinguished from it.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Second-order cybernetics",
+    "Cybernetics",
+    "Replicator",
+    "Liane Gabora",
+    "Strange loop"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Autopoiesis",
+      "url": "https://en.wikipedia.org/wiki/Autopoiesis"
+    },
+    {
+      "kind": "paper",
+      "author": "Varela, F. G.; Maturana, H. R.; Uribe, R.",
+      "year": 1974,
+      "title": "Autopoiesis: The organization of living systems, its characterization and a model",
+      "journal": "BioSystems",
+      "volume": "5",
+      "issue": "4",
+      "pages": "187-196",
+      "doi": "10.1016/0303-2647(74)90031-8"
+    },
+    {
+      "kind": "book",
+      "author": "Maturana, Humberto R.; Varela, Francisco J.",
+      "year": 1980,
+      "title": "Autopoiesis and Cognition: The Realization of the Living",
+      "publisher": "D. Reidel",
+      "place": "Dordrecht"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Cybernetics",
+      "url": "https://en.wikipedia.org/wiki/Cybernetics"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Second-order cybernetics",
+      "url": "https://en.wikipedia.org/wiki/Second-order_cybernetics"
+    },
+    {
+      "kind": "paper",
+      "author": "Gabora, Liane",
+      "year": 2004,
+      "title": "Ideas are not replicators but minds are",
+      "journal": "Biology and Philosophy",
+      "volume": "19",
+      "issue": "1",
+      "pages": "127-143",
+      "doi": "10.1023/B:BIPH.0000013234.87103.76"
+    },
+    {
+      "kind": "madru",
+      "page": "Autopoiesis"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Niklas Luhmann",
+      "url": "https://en.wikipedia.org/wiki/Niklas_Luhmann"
+    }
+  ]
+}

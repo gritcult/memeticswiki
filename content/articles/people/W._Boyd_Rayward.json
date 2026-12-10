@@ -1,0 +1,61 @@
+{
+  "title": "W. Boyd Rayward",
+  "type": "person",
+  "short": "Australian librarian and information scientist (born 1939), biographer of Paul Otlet and author of a critical reassessment of H. G. Wells's World Brain.",
+  "aliases": [
+    "Rayward",
+    "Boyd Rayward"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "24 June 1939",
+    "Nationality": "Australian",
+    "Fields": "Library and information science",
+    "Known for": "Biography of Paul Otlet; study of Wells's World Brain",
+    "Notable works": "\"H.G. Wells's idea of a World Brain: A critical reassessment\" (1999)"
+  },
+  "lead": [
+    "**W. Boyd Rayward** (born 1939) is an Australian librarian and information scientist, best known as the biographer of the Belgian documentalist Paul Otlet.[1] His 1999 paper reassessing [[H. G. Wells]]'s proposal for a \"World Brain\", a permanent world encyclopaedia, treats it as a forerunner of networked information systems and is cited in accounts of the [[Global brain]] idea.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Rayward was born in Inverell, New South Wales.[1] He took his doctorate at the University of Chicago Graduate Library School in 1973 and later served there as dean, and he also worked at the University of Illinois and the University of Western Ontario.[1] From 1993 to 1999 he was a faculty member in information sciences at the University of New South Wales.[1]"
+      ]
+    },
+    {
+      "title": "Work on information history",
+      "paras": [
+        "His publications include \"The Origins of Information Science and the International Institute of Bibliography/FID\" (1997) and Mundaneum: Archives of Knowledge (2010).[1]",
+        "In 1999 he published \"H.G. Wells's idea of a World Brain: A critical reassessment\" in the Journal of the American Society for Information Science.[2] In the 1930s Wells had proposed a World Brain that would pool and organise human knowledge, and Rayward reassessed that proposal as a forerunner of networked information systems.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Global brain",
+    "H. G. Wells"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "W. Boyd Rayward",
+      "url": "https://en.wikipedia.org/wiki/W._Boyd_Rayward"
+    },
+    {
+      "kind": "paper",
+      "author": "Rayward, W. Boyd",
+      "year": 1999,
+      "title": "H.G. Wells's idea of a World Brain: A critical reassessment",
+      "journal": "Journal of the American Society for Information Science",
+      "volume": "50",
+      "issue": "7",
+      "pages": "557-573",
+      "doi": "10.1002/(sici)1097-4571(1999)50:7<557::aid-asi2>3.0.co;2-m"
+    }
+  ]
+}

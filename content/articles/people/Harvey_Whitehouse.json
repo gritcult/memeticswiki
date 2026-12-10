@@ -1,0 +1,71 @@
+{
+  "title": "Harvey Whitehouse",
+  "type": "person",
+  "short": "English anthropologist (born 1964) at the University of Oxford, known for the modes of religiosity theory and for the Seshat databank.",
+  "aliases": [
+    "Whitehouse"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "1964, London",
+    "Nationality": "English",
+    "Fields": "Social anthropology; cognitive science of religion; cultural evolution",
+    "Known for": "Modes of religiosity; identity fusion; Seshat",
+    "Notable works": "Inside the Cult (1995); Arguments and Icons (2000); Modes of Religiosity (2004)"
+  },
+  "lead": [
+    "**Harvey Whitehouse** (born 1964) is an English anthropologist who holds the chair of social anthropology at the University of Oxford and is a professorial fellow of Magdalen College.[1] He is known for the modes of religiosity theory and for work on the evolution of social complexity, and he is one of the authors of a 2017 paper on the grand challenges of cultural evolution, produced in the early days of the [[Cultural Evolution Society]].[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Whitehouse took his PhD at the University of Cambridge in 1990 and has worked at Queen's University Belfast and the London School of Economics before Oxford.[1] His work draws on anthropology, history, archaeology and cognitive and social psychology.[1]"
+      ]
+    },
+    {
+      "title": "Key ideas",
+      "paras": [
+        "His modes of religiosity theory distinguishes an imagistic mode, with rare and emotionally intense rituals that bind small local groups, from a doctrinal mode, with frequent and milder rituals that sustain large standardised communities.[1] He has also developed a dysphoric pathway to identity fusion, and with [[Peter Turchin]] and Pieter Francois he is a founding editor of the Seshat: Global History Databank.[1]"
+      ]
+    },
+    {
+      "title": "Cultural evolution",
+      "paras": [
+        "In 2017 Whitehouse was one of the authors, with Jeremy Brewer, Gelfand, Richerson, Peter Turchin, Wilson and others, of \"Grand challenges for the study of cultural evolution\" in Nature Ecology and Evolution, one of the first projects of the Cultural Evolution Society.[2][3]",
+        "His books include *Inside the Cult* (1995), *Arguments and Icons* (2000), *Modes of Religiosity* (2004), *Ritual and Memory* (2004, with James Laidlaw), *Mind and Religion* (2005) and *Inheritance: The Evolutionary Origins of the Modern World* (2024).[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cultural Evolution Society"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Harvey Whitehouse",
+      "url": "https://en.wikipedia.org/wiki/Harvey_Whitehouse"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "About us",
+      "site": "Cultural Evolution Society",
+      "url": "https://culturalevolutionsociety.org/about-us/"
+    },
+    {
+      "kind": "paper",
+      "author": "Brewer, J.; Gelfand, M.; Jackson, J. C.; MacDonald, I. F.; Peregrine, P. N.; Richerson, P. J.; Turchin, P.; Whitehouse, H.; Wilson, D. S.",
+      "year": 2017,
+      "title": "Grand challenges for the study of cultural evolution",
+      "journal": "Nature Ecology and Evolution",
+      "volume": "1",
+      "issue": "3",
+      "pages": "0070",
+      "doi": "10.1038/s41559-017-0070"
+    }
+  ]
+}

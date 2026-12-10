@@ -1,0 +1,66 @@
+{
+  "title": "Porphyry (philosopher)",
+  "type": "person",
+  "short": "Neoplatonist philosopher (about 234 to 305) whose Isagoge posed the questions that began the medieval problem of universals.",
+  "aliases": [
+    "Porphyry",
+    "Porphyry of Tyre"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "about 234",
+    "Died": "about 305",
+    "Nationality": "Tyre (traditionally), wrote in Greek",
+    "Fields": "Philosophy, logic",
+    "Notable works": "Isagoge"
+  },
+  "lead": [
+    "**Porphyry** (about 234 to 305) was a Neoplatonist philosopher, traditionally said to have been born at Tyre (some sources give Batanaea) and a pupil of Plotinus.[3] His *Isagoge*, often read as an introduction to [[Aristotle]]'s *Categories*, set the agenda of the medieval [[Problem of universals]].[1]"
+  ],
+  "sections": [
+    {
+      "title": "Isagoge",
+      "paras": [
+        "In the *Isagoge* Porphyry asked three questions and declined to answer them: whether genera and species are real or exist only in thought; if real, whether they are bodily or not; and whether they are separate from sensible things or exist in them.[1]"
+      ]
+    },
+    {
+      "title": "Reception",
+      "paras": [
+        "Medieval philosophers such as [[Peter Abelard]] took up these questions in the debate between realists and nominalists.[1][2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Problem of universals",
+    "Nominalism",
+    "Plato"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Klima, Gyula",
+      "title": "The Medieval Problem of Universals",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/universals-medieval/",
+      "date": "2000-09-10"
+    },
+    {
+      "kind": "web",
+      "author": "King, Peter; Arlig, Andrew",
+      "title": "Peter Abelard",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/abelard/",
+      "date": "2004-08-03"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Porphyry (philosopher)",
+      "url": "https://en.wikipedia.org/wiki/Porphyry_(philosopher)"
+    }
+  ]
+}

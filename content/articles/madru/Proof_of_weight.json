@@ -1,0 +1,115 @@
+{
+  "title": "Proof of weight",
+  "type": "concept",
+  "short": "A proposal for how a decentralised knowledge base could reach consensus by putting measured weights on ideas and the links between them.",
+  "aliases": [
+    "PoWeight",
+    "Consensus and proof of weight"
+  ],
+  "categories": [
+    "GRITCULT's concepts",
+    "MADRU",
+    "Cybernetics"
+  ],
+  "infobox": {
+    "Proposed by": "[[GRITCULT]], [[MADRU]]",
+    "First use": "January 2019 (knowledge-base sense)",
+    "Earlier use": "Cryptocurrency consensus schemes (2018)",
+    "Purpose": "Consensus in a decentralised knowledge system",
+    "Influences": "[[Principia Cybernetica Project]], Shapley value, quadratic voting",
+    "Related": "[[MADRU]], [[Memetics Wiki]], [[Bitcoin]]"
+  },
+  "lead": [
+    "**Proof of weight** is a proposed way for a decentralised knowledge base to reach agreement: ideas and the links between them carry measured weights, so that the system can in time organise and reason over its own contents.[1][2] The proposal was introduced by [[GRITCULT]] in 2019 and became part of MADRU's plan for its wiki, the page \"The MADRU\" giving a section to \"Consensus and proof of weight\".[1][3] The phrase was already used in cryptocurrency writing for a family of consensus schemes, but this use concerns knowledge rather than payments.[4]"
+  ],
+  "sections": [
+    {
+      "title": "The proposal",
+      "paras": [
+        "The model is a knowledge base that could run itself:",
+        {
+          "quote": "imagine a self aware Wikipedia on say maths / will use consensus and a process i call proof of weight.",
+          "cite": 1,
+          "by": "GRITCULT"
+        },
+        "The scheme builds on the work of the cybernetics researchers of the 1990s, most likely the [[Principia Cybernetica Project]], but where they did not opt for automated systems, it would use many bots.[1] Its rationale is quantification: a knowledge layer built on top of social media had failed for want of measurement, so the fitness of ideas would be measured with Shapley values and quadratic weighting.[2] In MADRU's organisational scheme, decentralised research units are a subset of [[Decentralised autonomous organisation|DAOs]], and knowledge systems become automated inference engines through proof of weight.[5]"
+      ]
+    },
+    {
+      "title": "On the MADRU page",
+      "paras": [
+        "The page \"The MADRU\" on the [[Memetics Wiki]] stated that the group had \"no peer review: only decentralised consensus\", and described consensus as a form of peer review that is open and \"manifested over time via reputation technologies such as social media\".[3] It distinguished explicit consensus from implicit consensus, in which a minority adds to the wiki first and then explains the addition to a wider audience.[3] It hoped the knowledge capture system would become autonomous, with \"weights\" on the links of proof between citations, and with mining technology and AI helping to organise formal definitions, which it called axioms.[3] The same page repeated the inference-engine formula.[3][5]"
+      ]
+    },
+    {
+      "title": "Related mechanisms",
+      "paras": [
+        "The two measures named were existing tools. The Shapley value, introduced by [[Lloyd Shapley]] in 1953, divides the payoff of a cooperative game among players according to their contributions.[6] Quadratic voting, set out by [[Steven Lalley]] and [[Glen Weyl|E. Glen Weyl]], lets people buy votes at a cost that rises with the square of the number bought, so that strength of preference can be expressed.[7] The name echoes proof of work, the method by which [[Bitcoin]] reaches consensus through computing effort.[8]",
+        "\"Proof of weight\" was already a term in cryptocurrency writing before 2019. A November 2018 explainer described it as consensus in which each user is weighted by a chosen measure of contribution rather than only by coins held, naming Algorand as the model and Filecoin as an example.[4] The knowledge-base proposal does not refer to these systems, and its weights were meant to rank ideas and sources, not to secure a ledger.[1][2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "MADRU",
+    "Memetics Wiki",
+    "Principia Cybernetica Project",
+    "Cybernetic god",
+    "Bitcoin"
+  ],
+  "sources": [
+    {
+      "kind": "post",
+      "id": "1080341550192832512",
+      "q": "imagine a self aware Wikipedia on say maths will use consensus and a process i call proof of weight. builds on the engine efforts of the cybernetica intellectuals/computer scientists of the 90s."
+    },
+    {
+      "kind": "post",
+      "id": "1080342825496129537",
+      "q": "i tried to create a layer on top of twitter which ultimately failed, mistake i learned was the need for quantification - proof of weight is a solution ... shapley and quadratic weighting"
+    },
+    {
+      "kind": "madru",
+      "page": "The MADRU"
+    },
+    {
+      "kind": "web",
+      "author": "Compare, Peter",
+      "title": "What Is Proof of Weight?",
+      "site": "CoinCodex",
+      "url": "https://coincodex.com/article/2617/what-is-proof-of-weight/",
+      "date": "2018-11-14"
+    },
+    {
+      "kind": "post",
+      "id": "1080499884980125697",
+      "q": "(Decentralised Research Unit(s)) DRU subset of : DAO DRU => Knowledge systems Knowledge systems => automated inference engines (via PoWeight)"
+    },
+    {
+      "kind": "paper",
+      "author": "Shapley, L. S.",
+      "year": 1953,
+      "title": "A Value for n-Person Games",
+      "journal": "Contributions to the Theory of Games, Volume II (Annals of Mathematics Studies 28)",
+      "pages": "307-318",
+      "doi": "10.1515/9781400881970-018"
+    },
+    {
+      "kind": "paper",
+      "author": "Lalley, Steven P.; Weyl, E. Glen",
+      "year": 2018,
+      "title": "Quadratic Voting: How Mechanism Design Can Radicalize Democracy",
+      "journal": "AEA Papers and Proceedings",
+      "volume": "108",
+      "pages": "33-37",
+      "doi": "10.1257/pandp.20181002"
+    },
+    {
+      "kind": "web",
+      "author": "Nakamoto, Satoshi",
+      "title": "Bitcoin: A Peer-to-Peer Electronic Cash System",
+      "site": "bitcoin.org",
+      "url": "https://bitcoin.org/bitcoin.pdf",
+      "date": "2008-10-31"
+    }
+  ]
+}

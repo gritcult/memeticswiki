@@ -1,0 +1,319 @@
+{
+  "title": "MADRU",
+  "type": "organisation",
+  "short": "The Memetics and Abstraction Decentralised Research Unit, an online open-source think tank on memetics and abstraction founded by GRITCULT in 2018.",
+  "aliases": [
+    "The MADRU",
+    "M.A.D.R.U.",
+    "Memetics and Abstraction Decentralised Research Unit",
+    "Memetics & Abstraction Decentralised Research Unit",
+    "GRIT CULT memetic research unit"
+  ],
+  "categories": [
+    "MADRU",
+    "Organisations",
+    "Memetics",
+    "Abstraction"
+  ],
+  "madru": "The MADRU",
+  "infobox": {
+    "Full name": "Memetics and Abstraction Decentralised Research Unit",
+    "Founded": "2018 (proposed 28 October 2018; launched 18 February 2019)",
+    "Founder": "[[GRITCULT]]",
+    "Type": "Decentralised, volunteer think tank",
+    "Focus": "[[Memetics]], [[Abstraction]], meta theory",
+    "Website": "madru.org; [[Memetics Wiki]] (memetics.miraheze.org)"
+  },
+  "lead": [
+    "**MADRU**, the **Memetics and Abstraction Decentralised Research Unit**, is an online research group founded by [[GRITCULT]] at the end of 2018 to study [[Memetics|memetics]], the evolutionary theory of how ideas spread, together with [[Abstraction|abstraction]], the way minds and cultures compress reality into concepts.[1][2][3] It described itself as an open-source, decentralised and anonymous think tank, organised over social media, Discord and a wiki rather than through any institution.[3][4][6][7]",
+    "The group was first proposed in October 2018 and launched publicly on 18 February 2019.[1][2] Its main output was the [[Memetics Wiki]], a collaborative glossary hosted on Miraheze from December 2018, and its founding document, the onboarding page \"The MADRU\", set out a manifesto, the members' reasons for joining and an experimental structure based on short-lived project teams it called rhizomes.[3][26] Activity peaked in the first half of 2019. The wiki was closed and deleted by its host in 2026, and its surviving pages are preserved on this site, which MADRU publishes.[27][28]"
+  ],
+  "sections": [
+    {
+      "title": "Name and aims",
+      "paras": [
+        "The name joins the group's two subjects to the form of a research unit. MADRU's own pages spell it both as the Memetics and Abstraction Decentralised Research Unit and, on the wiki's main page, the Memetics & Abstractions Decentralized Research Unit; its social media profile used \"The MADRU\" and later \"MADRU.org\".[3][5][6][7] The profile in 2019 called it a \"Rhizomal, Anonymous & Open Source Think Tank\", established in 2018.[6][7]",
+        "The onboarding page opens by calling MADRU a vision of a new institution, \"a decentralised, autonomous, and meritocratic think tank and journal\".[3] Its launch announcement presented it as an open-source think tank on memetics and abstraction, and one of its main stated objectives was to build an axiomatic and falsifiable science of memetics, and through it of abstraction.[2][16]"
+      ]
+    },
+    {
+      "title": "Founding",
+      "paras": [
+        "MADRU grew out of work on memetics and abstraction during 2018, including the [[Abstraction theory of mind|abstraction theory of mind]] and what was called [[Memetics II|memetics II]], a memetics of the post-internet age.[33] A \"GRIT CULT memetic research unit\" was first proposed on 28 October 2018.[1][9] By late December the group was called the MADRU, had its own social media account and was described as a decentralised autonomous think tank focusing on memetics and abstraction.[10][6][11] The name rests on the idea of a decentralised research unit (DRU): a subset of a decentralised autonomous organisation ([[Decentralised autonomous organisation|DAO]]) aimed at building knowledge systems.[12][30]",
+        "The public launch came on 18 February 2019, with an announcement that named the unit in full and linked its account, wiki and Discord server.[2][13] The projects under way at launch were an open-source wiki on memetics and abstraction, science papers, social science experiments, governance and incentive experiments meant to turn a DAO into a DRU, a white paper, and zines and merchandise.[14]"
+      ]
+    },
+    {
+      "title": "Websites and channels",
+      "paras": [
+        "Besides the wiki, MADRU used the domain madru.org, which in February 2019 simply framed the wiki's main page, a Discord server, and several social media accounts, two of which offered newcomers short introductions to memetics and to abstraction.[3][8][13][29]",
+        "The onboarding page also lists two outside resources that came from a collaborator: the Kialo debate \"We are hosts for memes\", which the page presented as the central argument over what memetics rests on, and the website wearehostsformemes.com, an introduction to \"the Meta-Meme\".[3][24][25] Both are covered in [[We Are Hosts for Memes]]."
+      ]
+    },
+    {
+      "title": "Manifesto and agenda",
+      "paras": [
+        "The manifesto on the onboarding page says MADRU works on clarifying the fundamental concepts and principles of memetics and abstraction and related disciplines.[3] It argues that the two had never been brought together, because abstraction was a new subject and memetics an abandoned one, and that both are underdeveloped and could fit into a single body of knowledge able to explain human affairs.[3] It proposes to unify the two through \"decentralised consensus\" and to apply memetic and abstraction methods back to their own foundations.[3] The opening sentence and several other passages, including the plan to build the theory as a network of linked concept nodes rather than a single document, are adapted from the overview of the [[Principia Cybernetica Project]], which the page cites.[3][15]",
+        "The agenda has three headings: memetics, abstraction and meta theory.[3] The page asks for a non-partisan approach that it calls \"post-political\", on the reasoning that studying memes lets people treat their own beliefs as memes and step back from them, and it describes a dual goal: open-source knowledge capture in a wiki, and a set of axioms from which further work could be derived.[3] Planned outputs were progress updates, reports on the current memetic environment and field reports.[3] A section on \"mediators\" describes field studies of \"memetic tribes\" using methods drawn from erisology, street epistemology and ideological Turing tests, an idea related to [[Abstraction clash|abstraction clash]].[3]"
+      ]
+    },
+    {
+      "title": "Members' reasons",
+      "level": 3,
+      "paras": [
+        "The onboarding page keeps an unedited list of members' reasons for studying memes.[3] Some are practical: memetics as a way to affect one's community, or to see how heuristics and whole schemas pass within and between generations and so to intervene in culture. Others are theoretical: understanding the unseen forces and assumptions people act on, memes as an evolution of language, intelligence as the interpretation of information, people as parts of a larger social organism, and abstraction and symbolic language as possible shapers of human evolution. One member held that awareness of memes makes hosts healthier and the memes in circulation stronger.[3]"
+      ]
+    },
+    {
+      "title": "Structure",
+      "paras": [
+        "MADRU was meant to work with as little hierarchy as possible: voluntary, open and run over the internet, with the wiki as its one centralised element for documentation and onboarding.[3] The page admits a problem common to volunteer projects, contributors moving between activity and lurking, and says the group borrowed from open-source software teams and worked in the manner of agile software development.[3] It sets out a development chain modelled on ARPA and DARPA, from idea to small preliminary funding to proof of concept and application, and borrows the tactical and governance meetings of holacracy, with \"auxiliary facilitators\" to settle conflicts between project teams.[3] Contributors could stay anonymous, but had to know two members or the founder.[3] Any funds were to be allocated openly.[3]"
+      ]
+    },
+    {
+      "title": "Rhizome seeding",
+      "level": 3,
+      "paras": [
+        "The page's \"Project Logic of Rhizome Seeding\" takes the botanical [[Rhizome (philosophy)|rhizome]], a fast-spreading horizontal root, as its model for organisation.[3] A rhizome in MADRU's sense is a small temporary team that forms around a project, sets its own norms, catalogues its data and then dissolves, which the page presents as a defence against rent-seeking and a spur to merit.[3] It stresses that decentralised does not mean flat: each rhizome keeps a small internal hierarchy and someone who \"owns up to the mistakes\".[3] See [[Rhizome seeding]]."
+      ]
+    },
+    {
+      "title": "Consensus and proof of weight",
+      "level": 3,
+      "paras": [
+        "Instead of peer review the page proposes decentralised consensus, built up over time through reputation on social media, with outside review where useful.[3] It hopes the wiki could become an autonomous knowledge system in which citations and links carry weights, a scheme called [[Proof of weight|proof of weight]], first described in January 2019 as a way to run a self-aware encyclopaedia.[3][34]"
+      ]
+    },
+    {
+      "title": "Influences",
+      "level": 3,
+      "paras": [
+        "The page names two starting points: the crypto-anarchist and cypherpunk scene of the late twentieth century, and the [[Cybernetic Culture Research Unit]] (CCRU).[3] It also cites the Design Research Unit, an industrial design consultancy, for its mix of disciplines, and mentions Xerox PARC, the skunk works model and the think tanks of ARPA and DARPA.[3] It sets MADRU apart from the CCRU by its focus on memetics and abstraction rather than cybernetics and culture, and by an intention to run practical experiments rather than theory alone.[3]"
+      ]
+    },
+    {
+      "title": "The wiki",
+      "paras": [
+        "The [[Memetics Wiki]] was created on Miraheze on 21 December 2018 and was MADRU's main body of work.[26] Its main page called the onboarding text a document that had grown from onboarding notes into a manifesto and then a white paper, and it offered a directory of several hundred terms in memetics, abstraction, cybernetics and cognitive bias, together with MADRU's own terms such as [[Vaccime|vaccime]], [[Memetic gravity|memetic gravity]] and [[Dennett's number]].[5]"
+      ]
+    },
+    {
+      "title": "Activity, 2019 to 2020",
+      "paras": [
+        "Work in 2019 included a planned paper on aesthetics as a leaky abstraction of a collection of memes, and the argument that decentralised, open-source research into weaponised memes is ethical where its control by large corporations and states is not.[18][17] In early 2019 the unit also ran the [[Wyoming Research Institute]], a meme campaign around the joke that Wyoming does not exist, logged on the wiki.[32] Its profile that year announced: \"THE MADRU MEME IS SPREADING.\"[6]",
+        "Activity fell away after mid-2019, and by March 2020 the group was described as having a community problem, with a quiet Discord server.[31][20] Some work continued into 2020, for example on aesthetics, power and propaganda, and MADRU was still presented later that year as the think tank behind a philosophy shaped by memetics and abstraction.[19][35]"
+      ]
+    },
+    {
+      "title": "Later history",
+      "paras": [
+        "MADRU's ideas continued to be cited after the group went quiet. In December 2020 memetics was summed up as the study of ecologies of abstraction, and in 2021 the unit's 2018 thinking on decentralised think tanks was offered as newly relevant to remote work.[21][22][23] The founder's later memetics, on memes as attention, memecoins and egregores, is covered in [[GRITCULT]].",
+        "The unit's profile still carried its description in 2023.[7] The wiki stayed online with little editing until Miraheze marked it inactive and closed it in early 2026, and it was later deleted.[27][28] Its 241 surviving pages, rebuilt from Internet Archive copies, are kept on this site, which is published under MADRU's name.[5]"
+      ]
+    }
+  ],
+  "see_also": [
+    "GRITCULT",
+    "Memetics Wiki",
+    "We Are Hosts for Memes",
+    "Rhizome seeding",
+    "Proof of weight",
+    "Cybernetic Culture Research Unit",
+    "Principia Cybernetica Project"
+  ],
+  "sources": [
+    {
+      "kind": "post",
+      "id": "1056352714525995009",
+      "q": "GRIT CULT memetic research unit."
+    },
+    {
+      "kind": "post",
+      "id": "1097613094010920960",
+      "q": "Over 6 years of study have lead me to memes, memetics ... A open source think tank on memetics and abstraction"
+    },
+    {
+      "kind": "madru",
+      "page": "The MADRU"
+    },
+    {
+      "kind": "archive",
+      "title": "The MADRU (MADRU Memetics Wiki, archived copy)",
+      "site": "Internet Archive",
+      "url": "https://web.archive.org/web/20240625075634/https://memetics.miraheze.org/wiki/The_MADRU"
+    },
+    {
+      "kind": "madru",
+      "page": "Main Page"
+    },
+    {
+      "kind": "archive",
+      "title": "The MADRU (@MADResearchUnit) on Twitter, archived 30 September 2019",
+      "site": "Internet Archive",
+      "url": "https://web.archive.org/web/20190930225751/https://twitter.com/MADResearchUnit",
+      "date": "2019-09-30"
+    },
+    {
+      "kind": "archive",
+      "title": "MADRU.org (@MADResearchUnit) on Twitter, archived 17 May 2023",
+      "site": "Internet Archive",
+      "url": "https://web.archive.org/web/20230517063827/https://twitter.com/MADResearchUnit",
+      "date": "2023-05-17"
+    },
+    {
+      "kind": "archive",
+      "title": "MADRU (madru.org, archived 23 February 2019)",
+      "site": "Internet Archive",
+      "url": "https://web.archive.org/web/20190223015328/http://madru.org/",
+      "date": "2019-02-23"
+    },
+    {
+      "kind": "post",
+      "id": "1063014098030477312",
+      "q": "GRIT CULT MEMETIC research unit."
+    },
+    {
+      "kind": "post",
+      "id": "1076521105375068160",
+      "q": "I called ours the MADRU"
+    },
+    {
+      "kind": "post",
+      "id": "1079717341376798726",
+      "q": "a decentralised autonomous think tank focusing on Memetics and Abstraction"
+    },
+    {
+      "kind": "post",
+      "id": "1080499884980125697",
+      "q": "(Decentralised Research Unit(s)) DRU subset of : DAO ... DRU => Knowledge systems"
+    },
+    {
+      "kind": "post",
+      "id": "1097616893953880066",
+      "q": "Join the @MADResearchUnit discord."
+    },
+    {
+      "kind": "post",
+      "id": "1097620966740541441",
+      "q": "Thank the @MADResearchUnit dedicated team ... Governance & incentivisation experiments - DAO => DRU"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis; Joslyn, Cliff; Turchin, Valentin",
+      "title": "Overview of Principia Cybernetica",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/NUTSHELL.html",
+      "date": "2001-01-16"
+    },
+    {
+      "kind": "post",
+      "id": "1102487018746056706",
+      "q": "One main objective is to build axiomatic and a falsifiable science of memetics and thus abstraction."
+    },
+    {
+      "kind": "post",
+      "id": "1095716223483080704",
+      "q": "creating decentralised and open source research into weaponised memes ... Big corporations and big states centralising weaponised memes is unethical."
+    },
+    {
+      "kind": "post",
+      "id": "1094051791329771520",
+      "q": "Aesthetics can be seen as a leaky abstraction of a collection of memes."
+    },
+    {
+      "kind": "post",
+      "id": "1214713417929547782",
+      "q": "Aesthetics is not only subservient to power but it also creates a cybernetic feedback loop with said power"
+    },
+    {
+      "kind": "post",
+      "id": "1236428082673836032",
+      "q": "does have a \"community problem\", but there are some good connections in the discord, but very quiet."
+    },
+    {
+      "kind": "post",
+      "id": "1333751147962753031",
+      "q": "memetics = ecologies of abstraction."
+    },
+    {
+      "kind": "post",
+      "id": "1347618439033212928",
+      "q": "ive already theorised alot on decentralised work and decentralised think tanks"
+    },
+    {
+      "kind": "post",
+      "id": "1407881432740122626",
+      "q": "GRIT CULT MEMETIC RESEARCH UNIT."
+    },
+    {
+      "kind": "archive",
+      "title": "We are hosts for memes (Kialo debate, archived 21 October 2021)",
+      "site": "Internet Archive",
+      "url": "https://web.archive.org/web/20211021203345/https://www.kialo.com/we-are-hosts-for-memes-28690",
+      "date": "2021-10-21"
+    },
+    {
+      "kind": "archive",
+      "title": "we are hosts for memes (wearehostsformemes.com, archived 21 August 2019)",
+      "site": "Internet Archive",
+      "url": "https://web.archive.org/web/20190821074607/https://wearehostsformemes.com/",
+      "date": "2019-08-21"
+    },
+    {
+      "kind": "web",
+      "author": "Void (Miraheze steward)",
+      "title": "User talk:ExGenesis: Wiki created",
+      "site": "Miraheze Meta",
+      "url": "https://meta.miraheze.org/wiki/User_talk:ExGenesis",
+      "date": "2018-12-21"
+    },
+    {
+      "kind": "archive",
+      "title": "Main Page (memetics.miraheze.org, archived 4 April 2026)",
+      "site": "Internet Archive",
+      "url": "https://web.archive.org/web/20260404083655/https://memetics.miraheze.org/wiki/Main_Page",
+      "date": "2026-04-04"
+    },
+    {
+      "kind": "web",
+      "title": "Wiki deleted (memetics.miraheze.org)",
+      "site": "Miraheze",
+      "url": "https://memetics.miraheze.org/wiki/Main_Page",
+      "date": "2026-12-05"
+    },
+    {
+      "kind": "post",
+      "id": "1053250496834740225",
+      "q": "see @abstractionCULT for their proposed method of cognition and thus memetic transmission"
+    },
+    {
+      "kind": "post",
+      "id": "1092954624359714816",
+      "q": "Now Memetic and abstraction research part of a decentralised research unit"
+    },
+    {
+      "kind": "post",
+      "id": "1136899803344986112",
+      "q": "I'm going back to fashion and filmmaking n design. Philosophy got boring w/ advent of"
+    },
+    {
+      "kind": "madru",
+      "page": "Wyoming Research Institute"
+    },
+    {
+      "kind": "post",
+      "id": "1073181954697256960",
+      "q": "Ill refer to it as : memetics II. Post internet memetics."
+    },
+    {
+      "kind": "post",
+      "id": "1080341550192832512",
+      "q": "will use consensus and a process i call proof of weight."
+    },
+    {
+      "kind": "post",
+      "id": "1290968397547741184",
+      "q": "My general philosophy is influenced by memetics and abstraction. See my thinktank."
+    }
+  ]
+}

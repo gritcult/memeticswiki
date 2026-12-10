@@ -1,0 +1,63 @@
+{
+  "title": "Stephen Toulmin",
+  "type": "person",
+  "short": "British philosopher (1922 to 2009) who argued that concepts and standards of rationality evolve.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "1922",
+    "Died": "2009",
+    "Nationality": "British",
+    "Fields": "Philosophy; argumentation; philosophy of science",
+    "Known for": "The Toulmin model of argument; evolutionary account of conceptual change",
+    "Notable works": "The Uses of Argument (1958); Human Understanding (1972); Cosmopolis (1990)"
+  },
+  "lead": [
+    "**Stephen Toulmin** (1922 to 2009) was a British philosopher, author and educator, born in London, who worked in analytic philosophy on argumentation, ethics, philosophy of science and rhetoric.[1] In [[Evolutionary epistemology]] he is counted among the later contributors who argued that concepts of rationality themselves evolve.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Contribution to evolutionary epistemology",
+      "paras": [
+        "In Human Understanding (1972) Toulmin described conceptual change as an evolutionary process of innovation and selection, in contrast to [[Thomas Kuhn]]'s revolutionary model.[1] [[David Hull]] later gave a detailed selectionist account of science in Science as a Process (1988).[2][3]"
+      ]
+    },
+    {
+      "title": "Other work",
+      "paras": [
+        "The Uses of Argument (1958) challenged traditional formal logic and argued that practical reasoning should be judged within the field where it occurs.[1] It gave rise to the Toulmin model, a six-part scheme of claim, ground, warrant, backing, rebuttal and qualifier.[1] In Cosmopolis (1990) he traced modernity's quest for certainty to Descartes and Hobbes and criticised its stress on abstract theory over practical concerns.[1] He taught at Oxford, Melbourne, Leeds, Chicago, Stanford and the University of Southern California, among other places.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Evolutionary epistemology",
+    "David Hull"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Stephen Toulmin",
+      "url": "https://en.wikipedia.org/wiki/Stephen_Toulmin"
+    },
+    {
+      "kind": "web",
+      "author": "Bradie, Michael; Harms, William",
+      "title": "Evolutionary Epistemology",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/epistemology-evolutionary/",
+      "date": "2020-01-21"
+    },
+    {
+      "kind": "book",
+      "author": "Hull, David L.",
+      "year": 1988,
+      "title": "Science as a Process: An Evolutionary Account of the Social and Conceptual Development of Science",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago"
+    }
+  ]
+}

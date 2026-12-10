@@ -1,0 +1,63 @@
+{
+  "title": "Michael Lissack",
+  "type": "person",
+  "short": "American author and management consultant who replied in the Journal of Memetics in 2004 that memes could be redefined as efficient pointers that direct attention to features of a situation.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Memetics",
+    "Papers and journals"
+  ],
+  "infobox": {
+    "Born": "5 August 1958",
+    "Nationality": "American",
+    "Fields": "Complexity, management",
+    "Known for": "\"The Redefinition of Memes\" (2004)"
+  },
+  "lead": [
+    "**Michael Lissack** (born 1958) is an American author and business consultant who works on complexity and management.[4] In memetics he is known for \"The Redefinition of Memes: Ascribing Meaning to an Empty Cliché\" (2004), a reply in the [[Journal of Memetics]] to the challenges that [[Bruce Edmonds]] had raised against the meme concept.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Redefinition of memes",
+      "paras": [
+        "Lissack replied that Edmonds's challenges could be met if memes were redefined as efficient pointers that call attention to particular features of a situation.[2][3] The reply appeared in volume 8 of the journal, titled Journal of Memetics: Evolutionary Models of Information Transmission.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Journal of Memetics",
+    "Bruce Edmonds"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Michael Lissack (Q6832264)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q6832264"
+    },
+    {
+      "kind": "paper",
+      "author": "Lissack, Michael R.",
+      "year": 2004,
+      "title": "The Redefinition of Memes: Ascribing Meaning to an Empty Cliché",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "8",
+      "url": "http://cfpm.org/jom-emit/2004/vol8/lissack_mr.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Lissack, Michael R.",
+      "year": 2004,
+      "title": "The Redefinition of Memes: Ascribing Meaning to an Empty Cliché",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "8",
+      "url": "http://cfpm.org/jom-emit/2004/vol8/lissack_mr.html"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Michael Lissack",
+      "url": "https://en.wikipedia.org/wiki/Michael_Lissack"
+    }
+  ]
+}

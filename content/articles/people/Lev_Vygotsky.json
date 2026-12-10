@@ -1,0 +1,46 @@
+{
+  "title": "Lev Vygotsky",
+  "type": "person",
+  "short": "Soviet psychologist (1896 to 1934) whose work on children's concept formation and the zone of proximal development founded cultural-historical psychology.",
+  "aliases": [
+    "Lev Semyonovich Vygotsky",
+    "Vygotsky"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "1896, Orsha",
+    "Died": "1934, Moscow",
+    "Nationality": "Russian and Soviet",
+    "Fields": "Developmental psychology",
+    "Known for": "Zone of proximal development; sociocultural theory",
+    "Notable works": "Thinking and Speech (1934), also translated as Thought and Language"
+  },
+  "lead": [
+    "**Lev Vygotsky** (1896 to 1934) was a Russian and Soviet psychologist born in Orsha, in present-day Belarus, who died of tuberculosis in Moscow at the age of 37.[1] His work on child development led to cultural-historical activity theory, which holds that mental abilities are shaped by language, tools and social interaction and not only by biology.[1]",
+    "His studies of how children sort blocks of different colours, shapes and sizes labelled with nonsense words are a classic reference in research on [[Concept formation]]."
+  ],
+  "sections": [
+    {
+      "title": "Key ideas",
+      "paras": [
+        "His zone of proximal development describes the gap between what a child can do alone and what the child can do with help from a more knowledgeable person; the idea underlies scaffolding, the support that lets learning go beyond a child's current level.[1]",
+        "His book Thinking and Speech (1934), published after his death and sometimes titled Thought and Language in English, examines how thought and word relate in consciousness.[1] His work was suppressed in the Soviet Union until after Stalin's death in 1953, and afterwards became widely influential.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Concept formation",
+    "Cognitive science"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Lev Vygotsky",
+      "url": "https://en.wikipedia.org/wiki/Lev_Vygotsky"
+    }
+  ]
+}

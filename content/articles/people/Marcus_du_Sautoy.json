@@ -1,0 +1,47 @@
+{
+  "title": "Marcus du Sautoy",
+  "type": "person",
+  "short": "British mathematician (born 1965), Oxford's Simonyi Professor for the Public Understanding of Science, who marked the fortieth anniversary of Gödel, Escher, Bach.",
+  "aliases": [
+    "Marcus Du Sautoy"
+  ],
+  "categories": [
+    "People",
+    "Abstraction",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "1965, London",
+    "Nationality": "British",
+    "Fields": "Group theory; number theory; public understanding of mathematics",
+    "Notable works": "The Music of the Primes; Symmetry; The Creativity Code"
+  },
+  "lead": [
+    "**Marcus du Sautoy** (born 1965) is a British mathematician, Simonyi Professor for the Public Understanding of Science at the University of Oxford and a fellow of New College.[1] His research is in group theory and number theory, and he is known for popularising mathematics through books, radio and television.[1]",
+    "In 2019 he organised a programme at the Barbican Centre in London to mark the fortieth anniversary of Douglas Hofstadter's [[Gödel, Escher, Bach]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "Books",
+      "paras": [
+        "His popular books include The Music of the Primes, Finding Moonshine, Symmetry: A Journey into the Patterns of Nature, What We Cannot Know, The Creativity Code, Thinking Better and Around the World in 80 Games.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Gödel, Escher, Bach",
+    "Douglas Hofstadter"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Marcus du Sautoy",
+      "url": "https://en.wikipedia.org/wiki/Marcus_du_Sautoy"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Gödel, Escher, Bach",
+      "url": "https://en.wikipedia.org/wiki/G%C3%B6del,_Escher,_Bach"
+    }
+  ]
+}

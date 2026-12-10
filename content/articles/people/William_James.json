@@ -1,0 +1,65 @@
+{
+  "title": "William James",
+  "type": "person",
+  "short": "American philosopher and psychologist (1842 to 1910), a founder of pragmatism, who drew an early analogy between Darwinian evolution and the growth of knowledge.",
+  "aliases": [
+    "James"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "11 January 1842",
+    "Died": "26 August 1910",
+    "Nationality": "American",
+    "Fields": "Psychology; philosophy",
+    "Known for": "The Principles of Psychology; pragmatism",
+    "Notable works": "The Principles of Psychology (1890); Pragmatism (1907)"
+  },
+  "lead": [
+    "**William James** (1842 to 1910) was an American philosopher and psychologist who spent nearly his whole academic career at Harvard.[1] The analogy between the growth of knowledge and Darwinian evolution was drawn soon after the Origin of Species by thinkers such as [[Herbert Spencer]] and James, which places him among the forerunners of [[Evolutionary epistemology]].[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Work",
+      "paras": [
+        "James taught anatomy and physiology, then psychology, then philosophy at Harvard, and is often called the father of American psychology.[1] His two-volume The Principles of Psychology (1890) took twelve years to write, criticised associationism and treated the mind as purposive and selective.[1] With Charles Sanders Peirce he helped establish pragmatism, the view that ideas are judged by their practical consequences, which he set out in Pragmatism (1907).[1]"
+      ]
+    },
+    {
+      "title": "Evolution and society",
+      "paras": [
+        "James accepted Darwin's theory of biological evolution but rejected the social Darwinism promoted by Spencer.[1] In \"Great Men, Great Thoughts, and the Environment\" (1880), published in The Atlantic Monthly, he argued that an individual's influence depends on how well that person fits the social environment and the receptivities of the moment.[1]",
+        "American pragmatists took a broadly naturalistic view of knowledge.[2][3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Evolutionary epistemology"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "William James",
+      "url": "https://en.wikipedia.org/wiki/William_James"
+    },
+    {
+      "kind": "web",
+      "author": "Bradie, Michael; Harms, William",
+      "title": "Evolutionary Epistemology",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/epistemology-evolutionary/",
+      "date": "2020-01-21"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis",
+      "title": "Evolutionary Epistemology",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/EVOLEPIST.html",
+      "date": "1995-07-14"
+    }
+  ]
+}

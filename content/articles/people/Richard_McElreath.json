@@ -1,0 +1,65 @@
+{
+  "title": "Richard McElreath",
+  "type": "person",
+  "short": "American anthropologist (born 1973) who builds mathematical models of cultural evolution and directs a department at the Max Planck Institute for Evolutionary Anthropology.",
+  "aliases": [
+    "McElreath"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "18 April 1973",
+    "Nationality": "American",
+    "Fields": "Evolutionary anthropology; human behavioural ecology",
+    "Known for": "Models of cultural evolution; Statistical Rethinking",
+    "Notable works": "Mathematical Models of Social Evolution (2007, with Robert Boyd); Statistical Rethinking (2015)"
+  },
+  "lead": [
+    "**Richard McElreath** (born 1973) is an American anthropologist who works on cultural evolution and human behavioural ecology, using Bayesian inference and other statistical modelling.[1] With [[Robert Boyd]] he wrote *Mathematical Models of Social Evolution: A Guide for the Perplexed* (2007), a textbook on the models used in cultural evolution.[1][2]",
+    "He directs the Department of Human Behavior, Ecology and Culture at the Max Planck Institute for Evolutionary Anthropology in Leipzig.[1]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "McElreath was born in Landstuhl, West Germany, took a B.S. at Emory University in 1995, and received a Ph.D. in anthropology from the University of California, Los Angeles in 2001 under Robert Boyd.[1] After a postdoctoral year at the Max Planck Institute for Human Development in Berlin, he joined the University of California, Davis in 2002, becoming a full professor in 2014.[1] From 2015 he held a joint appointment as a director at the Max Planck Institute for Evolutionary Anthropology.[1]"
+      ]
+    },
+    {
+      "title": "Contribution to cultural evolution",
+      "paras": [
+        "McElreath co-wrote \"The evolution of cultural evolution\" with Joseph Henrich, published in Evolutionary Anthropology in 2003.[1] His textbook with Boyd, published by the University of Chicago Press in 2007, sets out the mathematical models of social evolution.[1][2] With Paul Smaldino he has written on the population dynamics of scientific discovery (2015) and on \"The natural selection of bad science\" (2016).[1][3]",
+        "His book *Statistical Rethinking: A Bayesian Course with Examples in R and Stan* appeared in 2015, with a second edition in 2020.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Robert Boyd",
+    "Cultural evolution",
+    "Dual inheritance theory"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Richard McElreath",
+      "url": "https://en.wikipedia.org/wiki/Richard_McElreath"
+    },
+    {
+      "kind": "web",
+      "author": "Boyd, Robert",
+      "title": "Curriculum Vitae",
+      "site": "Arizona State University",
+      "url": "https://search.asu.edu/profile/1952328/cv"
+    },
+    {
+      "kind": "paper",
+      "author": "McElreath, Richard; Smaldino, Paul E.",
+      "year": 2015,
+      "title": "Replication, Communication, and the Population Dynamics of Scientific Discovery",
+      "journal": "PLOS ONE",
+      "doi": "10.1371/journal.pone.0136088"
+    }
+  ]
+}

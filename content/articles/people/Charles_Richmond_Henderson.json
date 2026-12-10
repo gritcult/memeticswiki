@@ -1,0 +1,53 @@
+{
+  "title": "Charles Richmond Henderson",
+  "type": "person",
+  "short": "American Baptist minister and sociologist (1848 to 1915) who published \"The Scope of Social Technology\" in 1901.",
+  "aliases": [
+    "Charles R. Henderson",
+    "C. R. Henderson"
+  ],
+  "categories": [
+    "People",
+    "Memetics",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "1848",
+    "Died": "1915",
+    "Nationality": "American",
+    "Fields": "Sociology",
+    "Known for": "\"The Scope of Social Technology\" (1901)"
+  },
+  "lead": [
+    "**Charles Richmond Henderson** (1848 to 1915) was an American Baptist minister and sociologist who held a professorship of sociology at the University of Chicago.[1] He is cited in discussions of [[Memetic technology]] as the author of \"The Scope of Social Technology\", an article that uses the phrase social technology."
+  ],
+  "sections": [
+    {
+      "title": "Social technology",
+      "paras": [
+        "The phrase \"social technology\" goes back at least to 1901, when Henderson published \"The Scope of Social Technology\" in the American Journal of Sociology.[2] The paper appeared in volume 6, issue 4, pages 465 to 486.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetic technology"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Charles Richmond Henderson",
+      "url": "https://en.wikipedia.org/wiki/Charles_Richmond_Henderson"
+    },
+    {
+      "kind": "paper",
+      "author": "Henderson, C. R.",
+      "year": 1901,
+      "title": "The Scope of Social Technology",
+      "journal": "American Journal of Sociology",
+      "volume": "6",
+      "issue": "4",
+      "pages": "465-486",
+      "doi": "10.1086/210992"
+    }
+  ]
+}

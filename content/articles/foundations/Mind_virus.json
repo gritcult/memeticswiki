@@ -1,0 +1,181 @@
+{
+  "title": "Mind virus",
+  "type": "concept",
+  "short": "A meme pictured as a parasite that spreads by exploiting the mind's readiness to copy and obey information, whatever its value to the person who holds it.",
+  "aliases": [
+    "Mind viruses",
+    "Virus of the mind",
+    "Viruses of the mind",
+    "Thought contagion",
+    "Mental virus",
+    "Viral meme"
+  ],
+  "categories": [
+    "Memetics",
+    "Core concepts"
+  ],
+  "madru": "Virus",
+  "infobox": {
+    "Key texts": "Dawkins, \"Viruses of the Mind\" (1993); Brodie, [[Virus of the Mind]] (1996); Lynch, [[Thought Contagion]] (1996)",
+    "Earlier forms": "[[Viral sentence]] ([[Douglas Hofstadter]], 1983)",
+    "Related": "[[Host (memetics)]], [[Memetic immunity]], [[Memetic hazard]]",
+    "Critics": "[[Derek Gatherer]], Limor Shifman"
+  },
+  "lead": [
+    "A **mind virus** is a [[Meme|meme]] pictured as a parasite: an idea or practice that spreads because it is good at getting minds to copy and pass it on, not because it is true or useful to the people who carry it. The image is as old as memetics. [[Richard Dawkins]] quoted N. K. Humphrey in 1976 comparing a meme planted in a mind to a virus parasitising a cell, and Dawkins developed the comparison at length in his essay \"Viruses of the Mind\", first published in 1993.[1][2]",
+    "The idea was popularised in 1996 by [[Richard Brodie]]'s [[Virus of the Mind]] and [[Aaron Lynch]]'s [[Thought Contagion]].[3] It drew criticism from inside [[Memetics|memetics]] as well as outside, on the grounds that beliefs are not transmitted like information and that people are not passive hosts.[4][5]"
+  ],
+  "sections": [
+    {
+      "title": "Viral sentences",
+      "paras": [
+        "[[Douglas Hofstadter]]'s January 1983 Scientific American column introduced self-replicating sentences, which he called viral sentences, as a model for ideas that contain instructions for their own copying; see [[Viral sentence]].[6] Glenn Grant's [[Memetic Lexicon]] (1990) took the viral picture into its definition of the meme itself: \"a contagious information pattern that replicates by parasitically infecting human minds and altering their behavior, causing them to propagate the pattern.\"[7]"
+      ]
+    },
+    {
+      "title": "Dawkins's \"Viruses of the Mind\"",
+      "paras": [
+        "Dawkins wrote \"Viruses of the Mind\" in 1991 and gave it as the Voltaire Lecture at Conway Hall on 6 November 1992. It was published in Dennett and His Critics (1993), a collection edited by Bo Dahlbom, and later reprinted in his collection A Devil's Chaplain (2003).[2][8] The essay used computer viruses as a model for what Dawkins called an informational epidemiology. A virus, or any parasitic replicator, needs a medium with two qualities: a readiness to copy information accurately, and a readiness to obey instructions encoded in it. Cells and computers have both; human brains, he argued, are less perfect copiers but still good enough, and children in particular are built to soak up what adults tell them, which makes them, like immune-deficient patients, open to mental infections that adults might brush off.[2]",
+        "Dawkins offered a mock medical description of the symptoms of a person infected by religious faith, among them a conviction felt as compelling though it owes nothing to evidence, and a set of beliefs that owes much to where the person happened to be born.[2] He also used crazes, such as yo-yos and the backwards baseball cap, as harmless examples of behaviour that spreads by epidemiology rather than by choice.[2]",
+        "He denied that science is a virus in the same sense. Good computer programs spread because people evaluate and recommend them, while viruses spread only because they say \"spread me\". Scientific ideas are also selected, he argued, but by exacting standards such as testability, evidence and repeatability; epidemiology describes how a good scientific idea spreads, but for religious belief it is the root cause.[2]"
+      ]
+    },
+    {
+      "title": "Popular memetics",
+      "paras": [
+        "Two books of 1996 by authors outside academia carried the idea to a general audience: Virus of the Mind: The New Science of the Meme by Richard Brodie, the programmer who wrote the first version of Microsoft Word, and Thought Contagion: How Belief Spreads Through Society by Aaron Lynch, who had worked as an engineering physicist at Fermilab.[13][14] Lynch later dropped the words meme and memetics, though not the ideas of his book, and called himself a thought contagionist.[3]",
+        "[[Susan Blackmore]] gave the viral strand a more limited role. Chain letters, which combine a copy-me instruction with threats and promises, and religions that use the same devices, were her clearest examples of viral memes; but she stressed that most memes are not viruses, and that languages, science and technology are memes too.[9]"
+      ]
+    },
+    {
+      "title": "Criticism",
+      "paras": [
+        "[[Derek Gatherer]] argued in the Journal of Memetics in 1998 that the thought contagion metaphor was retarding the progress of memetics. The critique of religion and other non-rational beliefs as mind viruses, he wrote, rests on a duality of meme and host, and the idea of a transmitted belief, as opposed to transmitted information, is highly problematic; the meme-host duality itself is equally suspect.[4]",
+        "Limor Shifman, reviewing the meme concept for the study of internet culture in 2013, noted the criticism, made by [[Henry Jenkins]] and colleagues, that the viral metaphor portrays people as helpless and passive, and following [[Rosaria Conte]] treated people as actors in cultural transmission rather than its vectors.[5] Critics of memetics more broadly argued that the meme's-eye framing only appears to deprive people of control: the same spread of ideas can usually be described in terms of people accepting or rejecting them for reasons.[10]"
+      ]
+    },
+    {
+      "title": "In the MADRU wiki",
+      "paras": [
+        "The preserved MADRU wiki's page on viruses gave two senses: the biological virus, which can replicate only with the help of a host, and \"a virus that infects brains\", noting a book on the subject by Brodie and Dawkins's essay.[11] Its page on the viral meme defined a meme as viral when each host infects on average more than one other person, so that it becomes self-sustaining and spreads exponentially.[12]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Viral sentence",
+    "Host (memetics)",
+    "Memetic immunity",
+    "Memetic hazard",
+    "Virality",
+    "Social contagion"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "chapter": "11, Memes: the new replicators"
+    },
+    {
+      "kind": "chapter",
+      "author": "Dawkins, Richard",
+      "year": 1993,
+      "title": "Viruses of the Mind",
+      "book": "Dennett and His Critics: Demystifying Mind",
+      "editor": "Bo Dahlbom",
+      "publisher": "Blackwell",
+      "place": "Cambridge, Mass.",
+      "url": "http://web.archive.org/web/20120716195923/http://cscs.umich.edu/~crshalizi/Dawkins/viruses-of-the-mind.html"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Memetics",
+      "url": "https://en.wikipedia.org/wiki/Memetics"
+    },
+    {
+      "kind": "paper",
+      "author": "Gatherer, Derek",
+      "year": 1998,
+      "title": "Why the 'Thought Contagion' Metaphor is Retarding the Progress of Memetics",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "2",
+      "pages": "135-158",
+      "url": "http://cfpm.org/jom-emit/1998/vol2/gatherer_d.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Shifman, Limor",
+      "year": 2013,
+      "title": "Memes in a Digital World: Reconciling with a Conceptual Troublemaker",
+      "journal": "Journal of Computer-Mediated Communication",
+      "volume": "18",
+      "issue": "3",
+      "pages": "362-377",
+      "doi": "10.1111/jcc4.12013"
+    },
+    {
+      "kind": "chapter",
+      "author": "Hofstadter, Douglas R.",
+      "year": 1985,
+      "title": "On Viral Sentences and Self-Replicating Structures",
+      "book": "Metamagical Themas: Questing for the Essence of Mind and Pattern",
+      "publisher": "Basic Books",
+      "place": "New York",
+      "chapter": "3"
+    },
+    {
+      "kind": "web",
+      "author": "Grant, Glenn",
+      "title": "Memetic Lexicon",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/MEMLEX.html",
+      "date": "1990"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Viruses of the Mind",
+      "url": "https://en.wikipedia.org/wiki/Viruses_of_the_Mind"
+    },
+    {
+      "kind": "paper",
+      "author": "Blackmore, Susan",
+      "year": 2000,
+      "title": "The Power of Memes",
+      "journal": "Scientific American",
+      "volume": "283",
+      "issue": "4",
+      "pages": "64-73",
+      "doi": "10.1038/scientificamerican1000-64",
+      "url": "https://www.susanblackmore.uk/articles/the-power-of-memes/"
+    },
+    {
+      "kind": "web",
+      "author": "Lewens, Tim; Buskell, Andrew",
+      "title": "Cultural Evolution",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/evolution-cultural/",
+      "date": "2023-05-22"
+    },
+    {
+      "kind": "madru",
+      "page": "Virus"
+    },
+    {
+      "kind": "madru",
+      "page": "Viral meme"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Richard Brodie (programmer)",
+      "url": "https://en.wikipedia.org/wiki/Richard_Brodie_(programmer)"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Aaron Lynch (writer)",
+      "url": "https://en.wikipedia.org/wiki/Aaron_Lynch_(writer)"
+    }
+  ]
+}

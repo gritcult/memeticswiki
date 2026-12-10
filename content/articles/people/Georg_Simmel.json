@@ -1,0 +1,55 @@
+{
+  "title": "Georg Simmel",
+  "type": "person",
+  "short": "German sociologist and philosopher (1858 to 1918) whose analysis of fashion treats imitation and differentiation together.",
+  "aliases": [
+    "Georg Simmel"
+  ],
+  "categories": [
+    "People",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "1 March 1858, Berlin",
+    "Died": "1918, Strasbourg",
+    "Nationality": "German",
+    "Fields": "Sociology, philosophy",
+    "Notable works": "The Philosophy of Money (1900); \"The Metropolis and Mental Life\" (1903)"
+  },
+  "lead": [
+    "**Georg Simmel** (1858 to 1918) was a German sociologist, philosopher and critic, a founding figure of sociology with a neo-Kantian approach.[1] Gerhard Thonhauser has shown that early German sociology, including Simmel and [[Max Weber]], took over [[Gustave Le Bon]]'s picture of the crowd largely without question.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Ideas",
+      "paras": [
+        "Simmel took his PhD at Berlin in 1881, taught there as a *Privatdozent* from 1885, remained an academic outsider and received a professorship at Strasbourg in 1914. He co-founded the German Society for Sociology in 1909.[1] His key works include *The Philosophy of Money* (1900), \"The Metropolis and Mental Life\" (1903), *Philosophie der Mode* (1905) and *Soziologie* (1908).[1]",
+        "He saw social phenomena as forms and contents that shift into one another, and described the stranger as at once near and far.[1] On fashion he argued that following it and deliberately avoiding it are both forms of imitation, since those who seek to be unique join a new group that defines itself as different.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Gustave Le Bon",
+    "Gabriel Tarde",
+    "Fashion"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Georg Simmel",
+      "url": "https://en.wikipedia.org/wiki/Georg_Simmel"
+    },
+    {
+      "kind": "paper",
+      "author": "Thonhauser, Gerhard",
+      "year": 2022,
+      "title": "A critique of the crowd psychological heritage in early sociology, classic phenomenology and recent social psychology",
+      "journal": "Continental Philosophy Review",
+      "volume": "55",
+      "issue": "3",
+      "pages": "371 to 389",
+      "doi": "10.1007/s11007-022-09566-z",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8919694"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "title": "Roger Penrose",
+  "type": "person",
+  "short": "English mathematical physicist (born 1931) whose argument that consciousness is non-computable is a standard foil for computational theories of mind.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "8 August 1931",
+    "Nationality": "English",
+    "Fields": "Mathematical physics; philosophy of science",
+    "Known for": "Non-computability argument about consciousness; Orch-OR (with Stuart Hameroff)",
+    "Notable works": "The Emperor's New Mind (1989); Shadows of the Mind (1994)"
+  },
+  "lead": [
+    "**Roger Penrose** (born 1931) is an English mathematician, mathematical physicist and philosopher of science, and emeritus Rouse Ball Professor of Mathematics at the University of Oxford.[1] He shared the 2020 Nobel Prize in Physics for showing that black hole formation is a strong prediction of general relativity.[1] [[Daniel Dennett]]'s [[Darwin's Dangerous Idea]] devotes a section to his views on minds and computation.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Views on mind and computation",
+      "paras": [
+        "In The Emperor's New Mind (1989) Penrose argued that the known laws of physics cannot explain consciousness and that a new physics is needed.[1] He argued that human thought is not purely algorithmic, so that computers could not reproduce understanding, and suggested that deterministic but non-algorithmic processes may operate in the reduction of the quantum wave function.[1] He wrote Shadows of the Mind (1994), subtitled A Search for the Missing Science of Consciousness, in response to criticism of the first book.[1]",
+        "With the anaesthesiologist Stuart Hameroff he proposed that consciousness results from quantum gravity effects in microtubules, a theory they call orchestrated objective reduction.[1] Critics such as Marvin Minsky disagreed with his case.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Daniel Dennett",
+    "Darwin's Dangerous Idea"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Roger Penrose",
+      "url": "https://en.wikipedia.org/wiki/Roger_Penrose"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Darwin's dangerous idea (Simon and Schuster, 1995), table of contents",
+      "site": "Open Library",
+      "url": "https://openlibrary.org/books/OL1122267M"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Darwin's Dangerous Idea",
+      "url": "https://en.wikipedia.org/wiki/Darwin%27s_Dangerous_Idea"
+    }
+  ]
+}

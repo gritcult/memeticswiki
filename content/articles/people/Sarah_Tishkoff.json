@@ -1,0 +1,54 @@
+{
+  "title": "Sarah Tishkoff",
+  "type": "person",
+  "short": "American geneticist at the University of Pennsylvania whose work on lactase persistence in African pastoralists is a standard case of gene-culture coevolution.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "26 December 1965",
+    "Nationality": "American",
+    "Fields": "Population genetics; genomics",
+    "Known for": "Genetics of African populations; lactase persistence"
+  },
+  "lead": [
+    "**Sarah Tishkoff** (born 1965) is an American geneticist, the David and Lyn Silfen University Professor at the University of Pennsylvania, who studies human genetic variation in African populations.[1] Her work with colleagues on lactase persistence is cited as a case of [[Gene-culture coevolution]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "Lactase persistence",
+      "paras": [
+        "Tishkoff and colleagues showed that East African pastoralists carry different genetic variants for lactase persistence from Europeans, a case of convergent evolution driven by the shared cultural practice of milking animals, with selection over roughly the past 7,000 years.[2] A 2014 study in the American Journal of Human Genetics documented further variants linked to lactase persistence.[1]"
+      ]
+    },
+    {
+      "title": "Recognition",
+      "paras": [
+        "She received the NIH Director's Pioneer Award in 2009, was elected to the National Academy of Sciences in 2017, and received the American Society of Human Genetics Curt Stern Award in 2019.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Gene-culture coevolution"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Sarah Tishkoff",
+      "url": "https://en.wikipedia.org/wiki/Sarah_Tishkoff"
+    },
+    {
+      "kind": "paper",
+      "author": "Tishkoff, Sarah A.; Reed, Floyd A.; Ranciaro, Alessia; Voight, Benjamin F.; Babbitt, Courtney C.; et al.",
+      "year": 2007,
+      "title": "Convergent adaptation of human lactase persistence in Africa and Europe",
+      "journal": "Nature Genetics",
+      "volume": "39",
+      "issue": "1",
+      "pages": "31-40",
+      "doi": "10.1038/ng1946"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "title": "Fei Xu",
+  "type": "person",
+  "short": "American developmental psychologist (born 1969) who studies how infants and children learn concepts and words.",
+  "aliases": [
+    "Fei Xu"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "1969, Beijing",
+    "Nationality": "American",
+    "Fields": "Cognitive and language development",
+    "Notable works": "\"Word learning as Bayesian inference\" (2007, with Joshua Tenenbaum)"
+  },
+  "lead": [
+    "**Fei Xu** (born 1969) is an American developmental psychologist and cognitive scientist, professor of psychology at the University of California, Berkeley, and director of its Berkeley Early Learning Lab.[1] Her research concerns cognitive and language development from infancy to middle childhood, and she is cited in work on [[Concept formation]] for her computational models of word learning.[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Research",
+      "paras": [
+        "With Joshua Tenenbaum, Xu published \"Word learning as Bayesian inference\" (*Psychological Review*, 2007), which showed that a Bayesian learner, given a few labelled examples, generalises words to the right level of a category hierarchy in the way children do.[2]",
+        "Her experiments found that infants around 12 months old use kind differences, such as between a toy duck and a ball, to decide that two objects are present, which suggests that learning words for kinds may help the development of kind concepts.[1] She took her BA at Smith College (1991) and her PhD at MIT (1995) under Susan Carey.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Concept formation",
+    "Abstract and concrete concepts"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Fei Xu",
+      "url": "https://en.wikipedia.org/wiki/Fei_Xu"
+    },
+    {
+      "kind": "paper",
+      "author": "Xu, Fei; Tenenbaum, Joshua B.",
+      "year": 2007,
+      "title": "Word learning as Bayesian inference",
+      "journal": "Psychological Review",
+      "volume": "114",
+      "issue": "2",
+      "pages": "245-272",
+      "doi": "10.1037/0033-295X.114.2.245"
+    }
+  ]
+}

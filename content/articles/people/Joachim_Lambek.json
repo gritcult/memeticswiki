@@ -1,0 +1,59 @@
+{
+  "title": "Joachim Lambek",
+  "type": "person",
+  "short": "German-born Canadian mathematician (1922 to 2014) who linked category theory to logic and to the grammar of natural language.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Abstraction",
+    "Linguistics"
+  ],
+  "infobox": {
+    "Born": "5 December 1922",
+    "Died": "23 June 2014",
+    "Nationality": "Canadian",
+    "Fields": "Algebra, category theory, logic, linguistics",
+    "Known for": "Lambek calculus; Curry-Howard-Lambek correspondence"
+  },
+  "lead": [
+    "**Joachim Lambek** (1922 to 2014) was a Canadian mathematician, born in Leipzig, who spent his career at McGill University.[1][2] In the history of [[Category theory]] he is cited for describing categories as deductive systems, which tied them to logic.[3]"
+  ],
+  "sections": [
+    {
+      "title": "Work",
+      "paras": [
+        "Lambek took his doctorate at McGill in 1950 under Hans Zassenhaus and later became Peter Redpath Emeritus Professor of Pure Mathematics there.[1] He is known for the Lambek calculus, from a 1958 paper on sentence structure, which treats the grammar of natural language as logical deduction, and for the Curry-Howard-Lambek correspondence between typed lambda calculus and cartesian closed categories.[1]"
+      ]
+    },
+    {
+      "title": "Selected works",
+      "paras": [
+        "His books include Lectures on Rings and Modules (1966), Introduction to Higher Order Categorical Logic (1986, with P. J. Scott), The Heritage of Thales (1995, with W. S. Anglin) and Computational Algebraic Approaches to Natural Language (2008, with Claudia Casadio).[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Category theory"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Joachim Lambek",
+      "url": "https://en.wikipedia.org/wiki/Joachim_Lambek"
+    },
+    {
+      "kind": "web",
+      "title": "Joachim Lambek (Q1029256)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1029256"
+    },
+    {
+      "kind": "web",
+      "author": "Marquis, Jean-Pierre",
+      "title": "Category Theory",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/category-theory/",
+      "date": "2019-08-29"
+    }
+  ]
+}

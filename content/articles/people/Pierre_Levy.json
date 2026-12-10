@@ -1,0 +1,56 @@
+{
+  "title": "Pierre Lévy",
+  "type": "person",
+  "short": "French philosopher and media scholar (born 1956) of collective intelligence and the digital virtual, a member of the Global Brain Group.",
+  "aliases": [
+    "Pierre Levy"
+  ],
+  "categories": [
+    "People",
+    "Cybernetics",
+    "Systems theory"
+  ],
+  "infobox": {
+    "Born": "2 July 1956, Tunisia",
+    "Nationality": "French",
+    "Fields": "Philosophy; cultural theory; media studies",
+    "Known for": "Collective intelligence; IEML",
+    "Notable works": "L'intelligence collective (1994); Qu'est-ce que le virtuel? (1995); Cyberculture (2001)"
+  },
+  "lead": [
+    "**Pierre Lévy** (born 1956) is a Tunisian-born French philosopher, cultural theorist and media scholar who works on the cultural and cognitive implications of digital technologies and on human collective intelligence.[1] He introduced the collective intelligence concept in his 1994 book L'intelligence collective, and developed [[Gilles Deleuze]]'s idea of the virtual in Qu'est-ce que le virtuel? (1995).[1]",
+    "In 1996 he was among the members of the Global Brain Group set up by [[Francis Heylighen]] and [[Ben Goertzel]] to discuss the [[Global brain]].[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "From 2002 to 2019 Lévy was a professor in the communication department of the University of Ottawa, where he held a Canada Research Chair in Collective Intelligence.[1] He later worked on the Information Economy MetaLanguage (IEML).[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Global brain",
+    "Francis Heylighen"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Pierre Lévy",
+      "url": "https://en.wikipedia.org/wiki/Pierre_L%C3%A9vy"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Global brain",
+      "url": "https://en.wikipedia.org/wiki/Global_brain"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis",
+      "title": "The Global Brain Group",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/GBRAIN-L.html",
+      "date": "2012-07-23"
+    }
+  ]
+}

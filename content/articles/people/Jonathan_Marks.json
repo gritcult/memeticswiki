@@ -1,0 +1,55 @@
+{
+  "title": "Jonathan Marks",
+  "type": "person",
+  "short": "American biological anthropologist who reviewed Darwinizing Culture in American Anthropologist.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "Criticism"
+  ],
+  "infobox": {
+    "Born": "1955",
+    "Nationality": "American",
+    "Fields": "Biological anthropology, genetics",
+    "Known for": "What It Means to Be 98% Chimpanzee (2002)"
+  },
+  "lead": [
+    "**Jonathan Marks** (born 1955) is an American biological anthropologist, professor at the University of North Carolina at Charlotte.[1] In the literature on memetics he is cited as the reviewer of [[Darwinizing Culture]] in American Anthropologist, one of the main journals of anthropology that reviewed the book in 2002.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Marks studied at Johns Hopkins University and took graduate degrees in genetics and anthropology at the University of Arizona, completing his doctorate in 1984.[1] He was elected a Fellow of the American Association for the Advancement of Science in 2006.[1]"
+      ]
+    },
+    {
+      "title": "Selected works",
+      "paras": [
+        "His books include What It Means to Be 98% Chimpanzee: Apes, People and their Genes (2002), Why I Am Not a Scientist (2009), Tales of the Ex-Apes (2015) and Is Science Racist? (2017).[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Darwinizing Culture"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Jonathan M. Marks",
+      "url": "https://en.wikipedia.org/wiki/Jonathan_Marks_(anthropologist)"
+    },
+    {
+      "kind": "paper",
+      "author": "Marks, Jonathan",
+      "year": 2002,
+      "title": "Darwinizing Culture: The Status of Memetics as a Science (review)",
+      "journal": "American Anthropologist",
+      "volume": "104",
+      "issue": "1",
+      "pages": "341-342",
+      "doi": "10.1525/aa.2002.104.1.341"
+    }
+  ]
+}

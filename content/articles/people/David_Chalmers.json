@@ -1,0 +1,51 @@
+{
+  "title": "David Chalmers",
+  "type": "person",
+  "short": "Australian philosopher and cognitive scientist, co-author with Andy Clark of the extended mind thesis (1998).",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "20 April 1966",
+    "Nationality": "Australian",
+    "Fields": "Philosophy of mind; cognitive science",
+    "Known for": "The extended mind thesis (with Andy Clark)"
+  },
+  "lead": [
+    "**David Chalmers** (born 1966) is an Australian philosopher and cognitive scientist.[1] Memetics and the study of [[Embodied cognition|embodied and extended cognition]] cite him for \"The Extended Mind\" (1998), written with [[Andy Clark]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "The extended mind",
+      "paras": [
+        "In \"The Extended Mind\", published in *Analysis* in 1998, Clark and Chalmers argued that a notebook used by a man with memory loss can play the role that biological memory plays for others, and so can count as part of his mind.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Embodied cognition",
+    "Andy Clark"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "David Chalmers (Q366123)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q366123"
+    },
+    {
+      "kind": "paper",
+      "author": "Clark, Andy; Chalmers, David",
+      "year": 1998,
+      "title": "The extended mind",
+      "journal": "Analysis",
+      "volume": "58",
+      "issue": "1",
+      "pages": "7-19",
+      "doi": "10.1093/analys/58.1.7"
+    }
+  ]
+}

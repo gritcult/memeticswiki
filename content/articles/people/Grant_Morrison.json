@@ -1,0 +1,60 @@
+{
+  "title": "Grant Morrison",
+  "type": "person",
+  "short": "Scottish comics writer (born 1960) who popularised a 'pop magic' approach to chaos magic and called his series The Invisibles a hypersigil.",
+  "aliases": [
+    "Morrison"
+  ],
+  "categories": [
+    "People",
+    "Occult and esoteric"
+  ],
+  "infobox": {
+    "Born": "31 January 1960, Glasgow",
+    "Nationality": "Scottish",
+    "Fields": "Comics; chaos magic",
+    "Notable works": "Animal Man; Doom Patrol; The Invisibles; All-Star Superman; Supergods (2011)"
+  },
+  "lead": [
+    "**Grant Morrison** (born 1960) is a Scottish comics writer, placed among the British writers who arrived in American comics in the 1980s, and a practitioner of [[Chaos magic]].[1] In memetics he is known for a 'pop magic' approach: he described his series *The Invisibles* as a hypersigil, an extended work of fiction used as a magical act.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Morrison took over the DC series Doom Patrol with issue 19 in 1989 and wrote *Animal Man*.[1] *The Invisibles*, published by Vertigo in three volumes and ending in April 2000, is described as his largest work.[1] *All-Star Superman*, drawn by Frank Quitely and begun in November 2005, won Eisner and Harvey Awards.[1] His analysis of superheroes, *Supergods*, appeared in 2011.[1]"
+      ]
+    },
+    {
+      "title": "Chaos magic and the hypersigil",
+      "paras": [
+        "Morrison is a believer in and practitioner of chaos magic, and his work is linked to the group Thee Temple ov Psychick Youth.[1] During the run of *The Invisibles* readers were invited to concentrate on a magical symbol, or sigil, in an attempt to raise the title's sales.[1]",
+        "He set out his approach in the chapter \"Pop Magic!\" in *Book of Lies*, edited by Richard Metzger (2003).[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Chaos magic"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Grant Morrison",
+      "url": "https://en.wikipedia.org/wiki/Grant_Morrison"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Chaos magic",
+      "url": "https://en.wikipedia.org/wiki/Chaos_magic"
+    },
+    {
+      "kind": "chapter",
+      "author": "Morrison, Grant",
+      "year": 2003,
+      "title": "Pop Magic!",
+      "journal": "Book of Lies: The Disinformation Guide to Magick and the Occult, ed. Richard Metzger",
+      "publisher": "Disinformation",
+      "place": "New York"
+    }
+  ]
+}

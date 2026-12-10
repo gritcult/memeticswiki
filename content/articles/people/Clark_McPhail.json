@@ -1,0 +1,69 @@
+{
+  "title": "Clark McPhail",
+  "type": "person",
+  "short": "Sociologist of crowds and collective behaviour, author of The Myth of the Madding Crowd (1991), who rejected the idea of the irrational crowd.",
+  "aliases": [
+    "McPhail"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "Criticism"
+  ],
+  "infobox": {
+    "Fields": "Sociology; collective behaviour",
+    "Known for": "The assembling perspective; The Myth of the Madding Crowd (1991)",
+    "Notable works": "The Myth of the Madding Crowd (1991)"
+  },
+  "lead": [
+    "**Clark McPhail** is a sociologist of crowds and collective behaviour who worked in the Department of Sociology at the University of Illinois, Urbana-Champaign.[4] In *The Myth of the Madding Crowd* (1991) he assessed the major crowd theories, including those of [[Gustave Le Bon]], [[Robert Park]] and Herbert Blumer, and argued that they share a flaw: they were developed without first examining the behaviours they set out to explain.[1]"
+  ],
+  "sections": [
+    {
+      "title": "The Myth of the Madding Crowd",
+      "paras": [
+        "Drawing on empirical studies, including his own fieldwork, McPhail gave an account of temporary gatherings, including their life cycle and a taxonomy of the forms of collective behaviour within them, and of how gatherings combine into larger events, campaigns and waves.[1] He also proposed an explanation of how purposive actors construct collective action.[1]",
+        "His approach is described as the assembling perspective. It treats people in crowds as rational actors, and it moved attention from collective behaviour as noninstitutionalised gathering to collective action driven by shared interests.[3] Critics note that the perspective pays little attention to the wider cultural context and concentrates on individual actions.[3]"
+      ]
+    },
+    {
+      "title": "Reception",
+      "paras": [
+        "His studies are cited as showing that the \"madding crowd\" does not take on a life of its own apart from the thoughts and intentions of its members, which is the opposite of Le Bon's view.[2] Alongside the social identity research of [[Stephen Reicher]], they are part of the modern case against the idea that crowds produce a new, irrational mind.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Gustave Le Bon",
+    "The Crowd: A Study of the Popular Mind"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "The Myth of the Madding Crowd",
+      "site": "Routledge",
+      "url": "https://www.routledge.com/The-Myth-of-the-Madding-Crowd/McPhail/p/book/9780202303758"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Crowd psychology",
+      "url": "https://en.wikipedia.org/wiki/Crowd_psychology"
+    },
+    {
+      "kind": "web",
+      "title": "Collective Behavior",
+      "site": "OpenStax, Introduction to Sociology 3e",
+      "url": "https://openstax.org/books/introduction-sociology-3e/pages/21-1-collective-behavior"
+    },
+    {
+      "kind": "paper",
+      "author": "McPhail, Clark; Wohlstein, Ronald T.",
+      "year": 1983,
+      "title": "Individual and collective behaviors within gatherings, demonstrations, and riots",
+      "journal": "Annual Review of Sociology",
+      "volume": "9",
+      "pages": "579-600",
+      "doi": "10.1146/annurev.so.09.080183.003051"
+    }
+  ]
+}

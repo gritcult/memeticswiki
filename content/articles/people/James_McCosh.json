@@ -1,0 +1,55 @@
+{
+  "title": "James McCosh",
+  "type": "person",
+  "short": "Scottish philosopher (1811 to 1894), president of Princeton from 1868 to 1888 and teacher of the psychologist James Mark Baldwin.",
+  "aliases": [
+    "McCosh"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "1 April 1811",
+    "Died": "16 November 1894",
+    "Nationality": "Scottish",
+    "Fields": "Philosophy",
+    "Known for": "Scottish common-sense philosophy; reconciling evolution with Christianity",
+    "Notable works": "The Intuitions of the Mind (1860); The Religious Aspect of Evolution (1888)"
+  },
+  "lead": [
+    "**James McCosh** (1811 to 1894) was a Scottish philosopher of the common-sense school and president of Princeton University from 1868 to 1888.[1] The psychologist [[James Mark Baldwin]] graduated from Princeton in 1884 under him.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Life",
+      "paras": [
+        "McCosh was born in Ayrshire, studied at Glasgow and Edinburgh, and became a Church of Scotland minister in 1834.[1] Around 1850 he became professor of logic and metaphysics at Queen's College, Belfast, and in 1868 president of the College of New Jersey, now Princeton, resigning in 1888 and continuing to teach philosophy until his death.[1]"
+      ]
+    },
+    {
+      "title": "Philosophy and evolution",
+      "paras": [
+        "He worked in the tradition of Thomas Reid, holding that beliefs about the external world accompany sensation directly rather than being inferred, and that basic principles such as causality and morality are known a priori.[1] He tried to reconcile evolution with Christianity, arguing that Darwinian findings reflected design in nature, and is described as offering the first public endorsement of evolution by an American religious leader.[1] His books include *The Intuitions of the Mind* (1860) and *The Religious Aspect of Evolution* (1888).[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "James Mark Baldwin"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "James McCosh",
+      "url": "https://en.wikipedia.org/wiki/James_McCosh"
+    },
+    {
+      "kind": "web",
+      "author": "Boring, Edwin G.",
+      "title": "Baldwin, James Mark",
+      "site": "International Encyclopedia of the Social Sciences, via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/baldwin-james-mark"
+    }
+  ]
+}

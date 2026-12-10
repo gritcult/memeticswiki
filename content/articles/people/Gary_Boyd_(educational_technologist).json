@@ -1,0 +1,63 @@
+{
+  "title": "Gary Boyd (educational technologist)",
+  "type": "person",
+  "short": "Concordia University education professor (died 2011), an editor of the Journal of Memetics and reviewer of The Meme Machine.",
+  "categories": [
+    "People",
+    "Papers and journals",
+    "Memetics"
+  ],
+  "infobox": {
+    "Died": "April 2011",
+    "Affiliation": "Concordia University, Montreal",
+    "Known for": "Editor of the Journal of Memetics; review of The Meme Machine (2001)"
+  },
+  "lead": [
+    "**Gary Boyd** was a professor of education at Concordia University who helped establish its Educational Technology programme and died in April 2011.[1][2] He was one of the editors of the [[Journal of Memetics]] and the author of an extended review of [[The Meme Machine]].[3][4]"
+  ],
+  "sections": [
+    {
+      "title": "Role in the Journal of Memetics",
+      "paras": [
+        "The journal's editors included Boyd, of Concordia University, together with [[Michael L. Best|Michael Best]], Bruce Edmonds, David Hales, Paul Marsden, Francis Heylighen, Martin de Jong, [[Hans-Cees Speel]], Mark Mills, [[Aaron Lynch]] and Mario Vaneechoutte.[3]",
+        "His review, \"The Human Agency of Meme Machines: an extended review of The Meme Machine\", appeared in the journal in 2001.[4] In it he called Susan Blackmore's book the one to give anyone who asks what memetics is about: readable, well grounded and controversial enough to spur further work.[4]",
+        "He taught at Royal Roads Canadian Military College, Sir George Williams University and Concordia.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Journal of Memetics",
+    "The Meme Machine"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Sudden death of education professor Gary Boyd",
+      "site": "Concordia University news",
+      "url": "https://www.concordia.ca/cunews/main/stories/2011/04/08/sudden-death-of-education-professor-gary-boyd.html",
+      "date": "2011-04-08"
+    },
+    {
+      "kind": "web",
+      "title": "Education professor remembered",
+      "site": "Concordia University news",
+      "url": "https://www.concordia.ca/cunews/main/stories/2011/05/24/education-professor-remembered.html",
+      "date": "2011-05-24"
+    },
+    {
+      "kind": "web",
+      "title": "Information about JoM-EMIT",
+      "site": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "url": "http://cfpm.org/jom-emit/about.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Boyd, Gary",
+      "year": 2001,
+      "title": "The Human Agency of Meme Machines: an extended review of The Meme Machine",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "5",
+      "url": "http://cfpm.org/jom-emit/2001/vol5/boyd_g.html"
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "title": "Alex Mesoudi",
+  "type": "person",
+  "short": "Cultural evolution researcher at the University of Exeter, known for transmission chain experiments and a Darwinian synthesis of the social sciences.",
+  "aliases": [
+    "Alexander Mesoudi",
+    "A. Mesoudi"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Fields": "Cultural evolution, social learning, experimental psychology",
+    "Institutions": "Queen Mary, University of London; Durham University; University of Exeter",
+    "Education": "BSc University College London; MSc University of Liverpool; PhD University of St Andrews (2005)",
+    "Known for": "Darwinian framework for cultural evolution, transmission chain experiments, models of social learning",
+    "Notable works": "Cultural Evolution: How Darwinian Theory Can Explain Human Culture and Synthesize the Social Sciences (2011)"
+  },
+  "lead": [
+    "**Alex Mesoudi** is a researcher in [[Cultural evolution|cultural evolution]] and Professor of Cultural Evolution at the University of Exeter's Penryn Campus in Cornwall.[1][2] He is known for arguing that human culture shows the key properties of Darwinian evolution, for proposing that the social sciences be unified in a framework modelled on evolutionary biology, and for laboratory experiments on how people learn from each other.[3][4][5] He was president of the [[Cultural Evolution Society]] in 2024 and 2025.[2]",
+    "Mesoudi is one of the authors most associated with the argument that a Darwinian science of culture does not need [[Meme|memes]]. With Andrew Whiten and [[Kevin Lala|Kevin Laland]] he argued in 2004 that, just as Darwin built his theory without knowing about genes, a case for cultural evolution can be made whether or not discrete cultural replicators exist, which separates the modern field from the gene-centred programme of [[Memetics|memetics]].[3]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Mesoudi studied psychology at University College London, took an MSc in evolutionary psychology at the University of Liverpool supervised by [[Robin Dunbar]], and completed a PhD titled \"The Transmission and Evolution of Human Culture\" at the University of St Andrews in 2005, supervised by [[Andrew Whiten]] with Kevin Laland as second supervisor.[2] After postdoctoral posts at the University of Missouri, the University of British Columbia and the University of Cambridge, he was a lecturer in psychology at Queen Mary, University of London from 2008, Reader in Anthropology at Durham University from 2012 and joined the University of Exeter in 2015, becoming professor in 2019.[2] He served as treasurer of the Cultural Evolution Society from 2016 to 2020 and as its president in 2024 and 2025.[2]"
+      ]
+    },
+    {
+      "title": "A Darwinian synthesis",
+      "paras": [
+        "In a 2004 paper in Evolution, Mesoudi, Whiten and Laland reviewed the evidence for cultural evolution following the structure of Darwin's Origin of Species. They argued that culture shows variation, competition, inheritance and the accumulation of modifications over time, and that adaptation, convergence and loss or change of function can all be found in it.[3] In a 2006 target article in Behavioral and Brain Sciences they argued that a science of cultural evolution should share the structure of evolutionary biology, matching cultural phylogenetics in anthropology and archaeology to biological systematics, population models to population genetics, and proposing experimental and field studies of cultural microevolution.[4] Mesoudi developed this programme for a general readership in Cultural Evolution (2011), published by the University of Chicago Press.[6]",
+        "In a 2017 review in the Proceedings of the National Academy of Sciences, he described both genetic and cultural evolution as systems of inherited variation changed by selection, migration and drift, while taking seriously the differences, such as guided variation, blending inheritance and one-to-many transmission.[7]"
+      ]
+    },
+    {
+      "title": "Experiments and models",
+      "paras": [
+        "Much of Mesoudi's research uses the transmission chain method, in which material is passed along chains of participants as in the game of telephone. With Whiten and Dunbar he found that information about social relationships, including gossip, is passed on more accurately and in greater quantity than equivalent non-social information about one person's behaviour or the physical environment.[8] Other experiments have studied when and from whom people copy, including the use of [[Prestige bias|prestige]] as a cue to success, and how technologies improve over generations of learners without the learners understanding them.[9][10] His agent-based models have examined, among other topics, copycat suicide, where he found that clusters linked to celebrity suicides arise in simulations only when social learning is weak, perhaps because people copy only prestigious or similar models.[11]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Mesoudi's framework is close to memetics in spirit: both treat culture as a Darwinian process and borrow concepts from biology.[3][12] The difference lies in the unit. Mesoudi and his co-authors argued that Darwinian cultural evolution can be studied irrespective of whether unitary cultural replicators exist, as Darwin's theory was developed before anyone knew about particulate inheritance.[3] His later work stresses features of culture, such as blending and guided variation, that a strict analogy with genes would miss.[7] With Alberto Acerbi he also tried to reconcile the replication-centred and reconstruction-centred schools of cultural evolution, treating the balance between faithful copying and transformation as an empirical question rather than a matter of principle.[13]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cultural evolution",
+    "Cumulative culture",
+    "Cultural transmission",
+    "Cultural Evolution Society",
+    "Universal Darwinism"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Mesoudi, Alex",
+      "title": "Alex Mesoudi",
+      "site": "alexmesoudi.com",
+      "url": "https://alexmesoudi.com/"
+    },
+    {
+      "kind": "web",
+      "author": "Mesoudi, Alex",
+      "title": "Curriculum Vitae",
+      "site": "alexmesoudi.com",
+      "url": "https://alexmesoudi.com/uploads/alex_mesoudi_cv.pdf"
+    },
+    {
+      "kind": "paper",
+      "author": "Mesoudi, Alex; Whiten, Andrew; Laland, Kevin N.",
+      "year": 2004,
+      "title": "Is human cultural evolution Darwinian? Evidence reviewed from the perspective of The Origin of Species",
+      "journal": "Evolution",
+      "volume": "58",
+      "issue": "1",
+      "pages": "1-11",
+      "doi": "10.1554/03-212"
+    },
+    {
+      "kind": "paper",
+      "author": "Mesoudi, Alex; Whiten, Andrew; Laland, Kevin N.",
+      "year": 2006,
+      "title": "Towards a unified science of cultural evolution",
+      "journal": "Behavioral and Brain Sciences",
+      "volume": "29",
+      "issue": "4",
+      "pages": "329-347",
+      "doi": "10.1017/S0140525X06009083"
+    },
+    {
+      "kind": "paper",
+      "author": "Mesoudi, Alex; Whiten, Andrew",
+      "year": 2008,
+      "title": "The multiple roles of cultural transmission experiments in understanding human cultural evolution",
+      "journal": "Philosophical Transactions of the Royal Society B",
+      "volume": "363",
+      "issue": "1509",
+      "pages": "3489-3501",
+      "doi": "10.1098/rstb.2008.0129"
+    },
+    {
+      "kind": "book",
+      "author": "Mesoudi, Alex",
+      "year": 2011,
+      "title": "Cultural Evolution: How Darwinian Theory Can Explain Human Culture and Synthesize the Social Sciences",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago",
+      "isbn": "978-0-226-52044-5"
+    },
+    {
+      "kind": "paper",
+      "author": "Mesoudi, Alex",
+      "year": 2017,
+      "title": "Pursuing Darwin's curious parallel: prospects for a science of cultural evolution",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "114",
+      "issue": "30",
+      "pages": "7853-7860",
+      "doi": "10.1073/pnas.1620741114"
+    },
+    {
+      "kind": "paper",
+      "author": "Mesoudi, Alex; Whiten, Andrew; Dunbar, Robin",
+      "year": 2006,
+      "title": "A bias for social information in human cultural transmission",
+      "journal": "British Journal of Psychology",
+      "volume": "97",
+      "issue": "3",
+      "pages": "405-423",
+      "doi": "10.1348/000712605X85871"
+    },
+    {
+      "kind": "paper",
+      "author": "Brand, Charlotte O.; Heap, Stephen; Morgan, Thomas J. H.; Mesoudi, Alex",
+      "year": 2020,
+      "title": "The emergence and adaptive use of prestige in an online social learning task",
+      "journal": "Scientific Reports",
+      "volume": "10",
+      "pages": "12095",
+      "doi": "10.1038/s41598-020-68982-4"
+    },
+    {
+      "kind": "paper",
+      "author": "Derex, Maxime; Bonnefon, Jean-François; Boyd, Robert; Mesoudi, Alex",
+      "year": 2019,
+      "title": "Causal understanding is not necessary for the improvement of culturally evolving technology",
+      "journal": "Nature Human Behaviour",
+      "volume": "3",
+      "issue": "5",
+      "pages": "446-452",
+      "doi": "10.1038/s41562-019-0567-9"
+    },
+    {
+      "kind": "paper",
+      "author": "Mesoudi, Alex",
+      "year": 2009,
+      "title": "The cultural dynamics of copycat suicide",
+      "journal": "PLoS ONE",
+      "volume": "4",
+      "issue": "9",
+      "pages": "e7252",
+      "doi": "10.1371/journal.pone.0007252"
+    },
+    {
+      "kind": "web",
+      "author": "Lewens, Tim; Buskell, Andrew",
+      "title": "Cultural Evolution",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/evolution-cultural/",
+      "date": "2023-05-22"
+    },
+    {
+      "kind": "paper",
+      "author": "Acerbi, Alberto; Mesoudi, Alex",
+      "year": 2015,
+      "title": "If we are all cultural Darwinians what's the fuss about? Clarifying recent disagreements in the field of cultural evolution",
+      "journal": "Biology and Philosophy",
+      "volume": "30",
+      "issue": "4",
+      "pages": "481-503",
+      "doi": "10.1007/s10539-015-9490-2"
+    }
+  ]
+}

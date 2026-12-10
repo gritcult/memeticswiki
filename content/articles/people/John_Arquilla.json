@@ -1,0 +1,62 @@
+{
+  "title": "John Arquilla",
+  "type": "person",
+  "short": "American defence analyst (born 1954) who, with David Ronfeldt, developed the concepts of cyberwar and netwar.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "1954",
+    "Nationality": "American",
+    "Fields": "International relations, defence analysis",
+    "Known for": "Cyberwar and netwar, with David Ronfeldt"
+  },
+  "lead": [
+    "**John Arquilla** (born 1954) is an American analyst and academic of international relations, who teaches at the Naval Postgraduate School and worked at RAND from 1989 to 2003.[1][2] With David Ronfeldt he wrote \"Cyberwar Is Coming!\" (1993), a founding text of thinking about [[Information warfare]].[3]"
+  ],
+  "sections": [
+    {
+      "title": "Cyberwar and netwar",
+      "paras": [
+        "The 1993 paper in Comparative Strategy separated cyberwar, conflict at the military level in which the side that knows more and can manage the fog of battle gains the edge, from netwar, lower-intensity conflict at the level of whole societies waged by actors such as terrorist groups and criminal cartels.[3] Arquilla describes netwar as the fighting style of network-organised groups, who use swarm tactics.[1] His books include In Athena's Camp (RAND, 1997) and Networks and Netwars (2001).[1]"
+      ]
+    },
+    {
+      "title": "Career",
+      "paras": [
+        "He took a doctorate in political science at Stanford in 1991 and joined the Naval Postgraduate School faculty in 1993, teaching national security affairs and defence analysis.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Information warfare",
+    "Netwar"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "John Arquilla",
+      "url": "https://en.wikipedia.org/wiki/John_Arquilla"
+    },
+    {
+      "kind": "web",
+      "title": "John Arquilla (Q6219458)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q6219458"
+    },
+    {
+      "kind": "paper",
+      "author": "Arquilla, John; Ronfeldt, David",
+      "year": 1993,
+      "title": "Cyberwar Is Coming!",
+      "journal": "Comparative Strategy",
+      "volume": "12",
+      "issue": "2",
+      "pages": "141-165",
+      "doi": "10.1080/01495939308402915",
+      "url": "https://www.rand.org/pubs/reprints/RP223.html"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Owen Holland (roboticist)",
+  "type": "person",
+  "short": "British roboticist and machine-consciousness researcher who co-wrote the 2000 simulation 'On Meme-Gene Coevolution'.",
+  "aliases": [
+    "Owen Holland",
+    "Holland"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Artificial intelligence",
+    "Memetics"
+  ],
+  "infobox": {
+    "Born": "1947",
+    "Nationality": "British",
+    "Fields": "Robotics, machine consciousness",
+    "Known for": "CRONOS robot project; co-author of \"On Meme-Gene Coevolution\" (2000)"
+  },
+  "lead": [
+    "**Owen Holland** (born 1947) is a British roboticist and researcher on machine consciousness, formerly a professor of computer science at the University of Essex and now emeritus professor of cognitive robotics at the University of Sussex.[1] Memetics cites him as a co-author, with Larry Bull and Susan Blackmore, of a 2000 simulation of [[Meme-gene coevolution]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "Contribution to memetics",
+      "paras": [
+        "In 'On Meme-Gene Coevolution' (Artificial Life, 2000), Bull, Holland and Blackmore used a version of the NKCS model of coevolution to ask what happens when a fast-evolving replicator, the meme, is added to a slower one, the gene.[2] They reported that as the rate of meme evolution rose relative to gene evolution, a transition like a phase change occurred in which memes became significantly detrimental to the evolution of genes while the memes themselves benefited sharply.[2]"
+      ]
+    },
+    {
+      "title": "Robotics",
+      "paras": [
+        "Holland is known for biologically inspired robotics and machine consciousness. In 2004 he obtained the first major funding for a machine consciousness project, CRONOS, which asked whether a human-like robot with a model of itself and of the world might show features associated with consciousness.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Meme-gene coevolution",
+    "Susan Blackmore",
+    "Memetics"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Owen Holland (academic)",
+      "url": "https://en.wikipedia.org/wiki/Owen_Holland_(academic)"
+    },
+    {
+      "kind": "paper",
+      "author": "Bull, Larry; Holland, Owen; Blackmore, Susan",
+      "year": 2000,
+      "title": "On Meme-Gene Coevolution",
+      "journal": "Artificial Life",
+      "volume": "6",
+      "issue": "3",
+      "pages": "227-235",
+      "doi": "10.1162/106454600568852"
+    }
+  ]
+}

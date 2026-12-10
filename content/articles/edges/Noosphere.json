@@ -1,0 +1,136 @@
+{
+  "title": "Noosphere",
+  "type": "concept",
+  "short": "The 'sphere of mind': a stage of Earth's development in which human thought becomes a planetary force, from Vernadsky, Teilhard de Chardin and Le Roy.",
+  "aliases": [
+    "Noösphere",
+    "Noosphères",
+    "Sphere of reason"
+  ],
+  "categories": [
+    "Philosophy",
+    "Systems theory",
+    "Memetics"
+  ],
+  "madru": "Noosphere",
+  "infobox": {
+    "From": "Greek nous, 'mind', + sphere",
+    "Coined by": "[[Pierre Teilhard de Chardin]] and Édouard Le Roy, 1920s",
+    "Developed by": "[[Vladimir Vernadsky]]",
+    "Related": "[[Global brain]], ideosphere, [[Meme pool]]"
+  },
+  "lead": [
+    "The **noosphere** (from Greek nous, 'mind') is the idea that, just as life transformed the inanimate Earth into a biosphere, human thought is transforming the biosphere into a new layer or stage, a planetary 'sphere of mind'.[1][2] The concept was worked out in Paris in the 1920s by the Jesuit palaeontologist [[Pierre Teilhard de Chardin]], the philosopher Édouard Le Roy and the Russian geochemist [[Vladimir Vernadsky]], who gave it two rather different meanings: a spiritual and evolutionary one for Teilhard, a scientific and geological one for Vernadsky.[1][3]",
+    "The noosphere is a forerunner of later ideas of a [[Global brain|global brain]] and of the internet as a single thinking network. For [[Memetics|memetics]] it supplies the image of a shared world of ideas, layered over the biosphere, in which ideas live, compete and evolve; Douglas Hofstadter's 'ideosphere' is a direct memetic analogue.[1][4]"
+  ],
+  "sections": [
+    {
+      "title": "Origin of the word",
+      "paras": [
+        "Teilhard is usually said to have first used the word in an essay of 1922, and he and Le Roy discussed it together in the following years.[1] Vernadsky, who lectured on geochemistry and biogeochemistry in Paris in the 1920s, wrote that Le Roy introduced the concept in his 1927 lectures at the Collège de France, stressing that he had reached it together with Teilhard, and Vernadsky's letters show that he drew on the part of Le Roy's Les Origines humaines et l'évolution de l'intelligence (1928) titled 'La noosphère et l'hominisation'.[2][1] Teilhard attended Vernadsky's lectures, and the historian Kendall Bailes concludes that the three men influenced one another.[1]",
+        "Teilhard himself later said, as quoted by his biographer Claude Cuénot, that the word was probably his own invention but that Le Roy had launched it.[5][6] Vernadsky, for his part, gave the idea a grounding in natural science by tying it to his own biogeochemical concept of the biosphere, which, by his account, Le Roy had taken as his starting point.[2][1]"
+      ]
+    },
+    {
+      "title": "Vernadsky's noosphere",
+      "paras": [
+        "For Vernadsky the noosphere was a new geological state. Earth's history ran from the geosphere of inanimate matter to the biosphere, in which living things reshape rocks, waters and the atmosphere, and on to a stage in which human science and technology become the main geological force.[2][1] He set out the idea in essays written during the Second World War, one of which appeared in English in American Scientist in 1945, the year of his death, under the title 'The Biosphere and the Noösphere'.[2] His noosphere was a material process, measurable in the flows of elements that human industry moves around the planet, and he saw scientific thought as its driving power.[2][1]"
+      ]
+    },
+    {
+      "title": "Teilhard's noosphere",
+      "paras": [
+        "Teilhard set the noosphere within a grand account of cosmic evolution, given most fully in The Phenomenon of Man, written in the late 1930s and published after his death (in French in 1955, in English in 1959).[3][1] He saw evolution as driven by a law of rising 'complexity-consciousness'. Matter folds into ever more complex forms, and consciousness grows with complexity, until in humans thought reflects on itself.[3] As human beings multiply and their communications thicken over a closed globe, their minds are drawn together into a single thinking envelope, the noosphere, which he expected to converge on a final point of unity he called the Omega Point.[3][1]",
+        "The biologist [[Peter Medawar]]'s review of The Phenomenon of Man in Mind (1961) attacked the book as unscientific, arguing that most of it was nonsense presented in an intoxicated, poetic style, and it became the best-known criticism of Teilhard's style of argument.[7]"
+      ]
+    },
+    {
+      "title": "Later uses",
+      "paras": [
+        "From the 1990s the noosphere was often invoked to describe the internet, and it became a reference point for the theory of the [[Global brain|global brain]], the idea that networked humans and machines form a planetary nervous system.[8][1] In Russia, Vernadsky's version inspired a long line of writing on the 'noosphere' as a goal for scientific and social planning.[1] The term has also been taken up by the Global Consciousness Project and by many New Age writers, uses that its founders' scientific readers regard as speculative.[1]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "The noosphere gives memetics a place to put ideas. If the biosphere is the domain of genes, the noosphere is the domain of ideas, and memetic writers adopted a closely related term, the ideosphere, credited to Douglas Hofstadter, for the whole ecology of memes; the MADRU wiki defined the ideosphere as the domain of memetic evolution, in the way that the biosphere is the domain of biological evolution.[4] The difference is that memetics, following Darwin, expects no direction or goal: ideas spread because they copy well, not because evolution is heading towards an Omega Point.[9] Teilhard's directed, converging noosphere is closer to the [[Metasystem transition|metasystem transitions]] of Valentin Turchin and the global brain of Francis Heylighen, which describe the emergence of new levels of control.[8]",
+        "The MADRU wiki's noosphere page, adapted from encyclopaedic sources, followed the standard account of Teilhard, Le Roy and Vernadsky.[6]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Global brain",
+    "Pierre Teilhard de Chardin",
+    "Vladimir Vernadsky",
+    "Metasystem transition",
+    "Meme pool"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Noosphere",
+      "url": "https://en.wikipedia.org/wiki/Noosphere"
+    },
+    {
+      "kind": "paper",
+      "author": "Vernadsky, W. I.",
+      "year": 1945,
+      "title": "The Biosphere and the Noösphere",
+      "journal": "American Scientist",
+      "volume": "33",
+      "issue": "1",
+      "pages": "1-12",
+      "url": "https://monoskop.org/images/5/59/Vernadsky_WI_1945_The_Biosphere_and_the_Noosphere.pdf"
+    },
+    {
+      "kind": "book",
+      "author": "Teilhard de Chardin, Pierre",
+      "year": 1959,
+      "title": "The Phenomenon of Man",
+      "publisher": "Collins",
+      "place": "London",
+      "note": "translated by Bernard Wall, introduction by Julian Huxley"
+    },
+    {
+      "kind": "madru",
+      "page": "Ideosphere"
+    },
+    {
+      "kind": "book",
+      "author": "Samson, Paul R.; Pitt, David (eds)",
+      "year": 1999,
+      "title": "The Biosphere and Noosphere Reader: Global Environment, Society and Change",
+      "publisher": "Routledge",
+      "place": "London"
+    },
+    {
+      "kind": "madru",
+      "page": "Noosphere"
+    },
+    {
+      "kind": "paper",
+      "author": "Medawar, P. B.",
+      "year": 1961,
+      "title": "Critical Notice: The Phenomenon of Man",
+      "journal": "Mind",
+      "volume": "70",
+      "issue": "277",
+      "pages": "99-106",
+      "doi": "10.1093/mind/LXX.277.99"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Global brain",
+      "url": "https://en.wikipedia.org/wiki/Global_brain"
+    },
+    {
+      "kind": "book",
+      "author": "Blackmore, Susan",
+      "year": 1999,
+      "title": "The Meme Machine",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "isbn": "978-0-19-286212-0"
+    }
+  ]
+}

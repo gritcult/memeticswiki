@@ -1,0 +1,53 @@
+{
+  "title": "Manuel DeLanda",
+  "type": "person",
+  "short": "Mexican-American philosopher, writer and artist (born 1952) who developed assemblage theory into a social theory.",
+  "aliases": [
+    "DeLanda"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Systems theory"
+  ],
+  "infobox": {
+    "Born": "1952",
+    "Nationality": "Mexican-American",
+    "Fields": "Philosophy; complexity; film",
+    "Known for": "Assemblage theory as social theory",
+    "Notable works": "A Thousand Years of Nonlinear History (1997); A New Philosophy of Society (2006)"
+  },
+  "lead": [
+    "**Manuel DeLanda** (born 1952) is a Mexican-American writer, artist and philosopher, born in Mexico City.[1] He is known for assemblage theory, which he developed from the work of [[Gilles Deleuze]] and [[Félix Guattari]], including [[A Thousand Plateaus]], and from the study of complex systems, self-organisation and nonlinear dynamics.[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "DeLanda made experimental films in Super 8 and 16mm from 1975 to 1982, and has lived in New York City since 1975.[1] He holds the Gilles Deleuze Chair and a professorship of philosophy at the European Graduate School, and has lectured on architecture at Princeton University and the University of Pennsylvania.[1]"
+      ]
+    },
+    {
+      "title": "Assemblage theory",
+      "paras": [
+        "DeLanda's books include *A Thousand Years of Nonlinear History* (1997), *Intensive Science and Virtual Philosophy* (2002) and *A New Philosophy of Society: Assemblage Theory and Social Complexity* (2006).[1] In the last of these he turned the notion of the assemblage from Deleuze and Guattari into a social theory.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "A Thousand Plateaus",
+    "Gilles Deleuze"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Manuel DeLanda",
+      "url": "https://en.wikipedia.org/wiki/Manuel_DeLanda"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "A Thousand Plateaus",
+      "url": "https://en.wikipedia.org/wiki/A_Thousand_Plateaus"
+    }
+  ]
+}

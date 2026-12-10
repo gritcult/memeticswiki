@@ -1,0 +1,204 @@
+{
+  "title": "Sociobiology",
+  "type": "field",
+  "short": "The study of the evolutionary basis of social behaviour, launched by E. O. Wilson in 1975 and fiercely disputed when applied to humans.",
+  "aliases": [
+    "Human sociobiology",
+    "Sociobiology: The New Synthesis"
+  ],
+  "categories": [
+    "Cultural evolution",
+    "Criticism"
+  ],
+  "infobox": {
+    "Named by": "John Paul Scott (1948); popularised by E. O. Wilson (1975)",
+    "Key work": "Sociobiology: The New Synthesis (1975)",
+    "Field": "Evolutionary biology, animal behaviour, anthropology",
+    "Related": "[[Gene-culture coevolution]], [[The Selfish Gene]], [[Dual inheritance theory]]"
+  },
+  "lead": [
+    "**Sociobiology** is the study of social behaviour in evolutionary terms. Its founder, the Harvard biologist [[E. O. Wilson]], defined it as the extension of population biology and evolutionary theory to social organisation, and his book Sociobiology: The New Synthesis (1975) applied that programme to animals from insects to primates and, in its final chapter, to humans.[1][2][3] The human chapter set off one of the bitterest scientific controversies of the century, over whether human behaviour and social arrangements could be explained by genes shaped by natural selection.[3][4]",
+    "Sociobiology matters to [[Memetics|memetics]] because memetics was born in the same debate. [[Richard Dawkins]]'s [[The Selfish Gene]] appeared a year after Wilson's book, popularised the same gene-centred theory of social behaviour, and ended with a chapter introducing the [[Meme|meme]] as a second replicator, so that culture need not be explained only by its benefit to genes.[5][6]"
+  ],
+  "sections": [
+    {
+      "title": "Background",
+      "paras": [
+        "The term was coined by the animal behaviour geneticist [[John Paul Scott]] at a 1948 conference.[2] The theoretical basis came in the 1960s and early 1970s, when [[W. D. Hamilton]] showed how genes for helping relatives could spread by kin selection and [[Robert Trivers]] showed how cooperation between unrelated individuals could evolve through reciprocity.[7][8] Wilson, an authority on ants, combined these ideas with population biology and a survey of animal societies.[1][3]"
+      ]
+    },
+    {
+      "title": "Sociobiology and the controversy",
+      "paras": [
+        "Most of Sociobiology dealt with animals, but its last chapter speculated that inherited tendencies underlie features of human social life such as hierarchy, and suggested that the social sciences and even ethics might eventually be brought within biology.[1][3] In November 1975 a group of Boston-area academics, including the Harvard biologists [[Richard Lewontin]] and [[Stephen Jay Gould]], published a letter in the New York Review of Books titled \"Against 'Sociobiology'\". They called the book the latest version of a biological determinism that had long been used to justify class, race and sex hierarchies, and argued that its leap from animals to humans rested on speculation rather than evidence.[4]",
+        "The dispute, described in detail by the sociologist [[Ullica Segerstråle]], divided scientists along both scientific and political lines.[9] It reached a low point in February 1978 in Washington, when members of the Committee Against Racism walked onto the stage as Wilson was about to speak at an American Association for the Advancement of Science symposium and poured water over his head.[16][3] Wilson's On Human Nature (1978), a book-length treatment of human sociobiology, won the Pulitzer Prize for General Nonfiction in 1979.[3][10]"
+      ]
+    },
+    {
+      "title": "From genes to culture",
+      "paras": [
+        "In On Human Nature Wilson summed up his view of culture with the remark that the genes hold culture on a leash.[10] With the physicist [[Charles J. Lumsden|Charles Lumsden]] he then developed a formal theory of [[Gene-culture coevolution|gene-culture coevolution]] in Genes, Mind, and Culture (1981), in which cultural units called culturgens are adopted under the bias of genetically based learning rules.[11] Critics from the emerging cultural evolution school, including [[Robert Boyd]] and [[Peter Richerson]], argued that culture is a second inheritance system that can lead behaviour away from what maximises genetic fitness.[12][13]",
+        "Over the following decades the human side of sociobiology divided into several schools. The survey Sense and Nonsense by [[Kevin Lala|Kevin Laland]] and Gillian Brown (2002; third edition 2024, with Laland as Kevin Lala) distinguishes five: human sociobiology, human behavioural ecology, evolutionary psychology, cultural evolution and gene-culture coevolution. It describes how critics charged human sociobiology with genetic determinism and mere storytelling, how social scientists rejected it, and how the later schools grew from it.[14] Many researchers stopped using the label sociobiology because of the controversy, preferring terms such as behavioural ecology.[2]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Dawkins defended Wilson during the sociobiology debate, and The Selfish Gene shares Wilson's gene-centred explanation of animal social behaviour.[3][5] But Dawkins's final chapter turned against explaining human culture by genetic advantage alone. He proposed that cultural units, memes, are replicators in their own right, and that they can spread because they are good at being copied, whether or not they help the genes of the people who carry them.[5][6] This move separated memetics from sociobiology at the start: in Wilson's picture genes keep culture in check, while in Dawkins's culture can run on its own.[10][5]",
+        "Brown and Laland's survey traces the cultural evolution school, with its debates over whether culture is replicated or reconstructed, back to the same roots.[14] Some critics of sociobiology have also questioned Darwinian theories of culture in general. Lewontin opposed what he saw as the biological determinism of sociobiology, and with Joseph Fracchia later asked what useful work is done by treating cultural history as Darwinian evolution, with cultural mutation, inheritance and selection, a criticism that applies to memetics as well.[4][15]"
+      ]
+    }
+  ],
+  "see_also": [
+    "The Selfish Gene",
+    "Gene-culture coevolution",
+    "Dual inheritance theory",
+    "Memetics",
+    "Criticism of memetics"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Wilson, Edward O.",
+      "year": 1975,
+      "title": "Sociobiology: The New Synthesis",
+      "publisher": "Belknap Press of Harvard University Press",
+      "place": "Cambridge, MA",
+      "isbn": "0-674-81621-8"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Sociobiology",
+      "url": "https://en.wikipedia.org/wiki/Sociobiology"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "E. O. Wilson",
+      "url": "https://en.wikipedia.org/wiki/E._O._Wilson"
+    },
+    {
+      "kind": "web",
+      "author": "Allen, Elizabeth; Beckwith, Barbara; Beckwith, Jon; Chorover, Steven; Culver, David; Gould, Steven; Hubbard, Ruth; Lewontin, Richard; et al.",
+      "title": "Against \"Sociobiology\"",
+      "site": "The New York Review of Books",
+      "url": "https://www.nybooks.com/articles/1975/11/13/against-sociobiology/",
+      "date": "1975-11-13"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "chapter": "11, Memes: the new replicators"
+    },
+    {
+      "kind": "web",
+      "author": "Lewens, Tim; Buskell, Andrew",
+      "title": "Cultural Evolution",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/evolution-cultural/",
+      "date": "2023-05-22"
+    },
+    {
+      "kind": "paper",
+      "author": "Hamilton, W. D.",
+      "year": 1964,
+      "title": "The genetical evolution of social behaviour. I",
+      "journal": "Journal of Theoretical Biology",
+      "volume": "7",
+      "issue": "1",
+      "pages": "1-16",
+      "doi": "10.1016/0022-5193(64)90038-4"
+    },
+    {
+      "kind": "paper",
+      "author": "Trivers, Robert L.",
+      "year": 1971,
+      "title": "The evolution of reciprocal altruism",
+      "journal": "Quarterly Review of Biology",
+      "volume": "46",
+      "issue": "1",
+      "pages": "35-57",
+      "doi": "10.1086/406755"
+    },
+    {
+      "kind": "book",
+      "author": "Segerstråle, Ullica",
+      "year": 2000,
+      "title": "Defenders of the Truth: The Battle for Science in the Sociobiology Debate and Beyond",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "isbn": "0-19-850505-1"
+    },
+    {
+      "kind": "book",
+      "author": "Wilson, Edward O.",
+      "year": 1978,
+      "title": "On Human Nature",
+      "publisher": "Harvard University Press",
+      "place": "Cambridge, MA",
+      "isbn": "0-674-63441-1"
+    },
+    {
+      "kind": "book",
+      "author": "Lumsden, Charles J.; Wilson, Edward O.",
+      "year": 1981,
+      "title": "Genes, Mind, and Culture: The Coevolutionary Process",
+      "publisher": "Harvard University Press",
+      "place": "Cambridge, MA",
+      "isbn": "0-674-34475-8"
+    },
+    {
+      "kind": "book",
+      "author": "Boyd, Robert; Richerson, Peter J.",
+      "year": 1985,
+      "title": "Culture and the Evolutionary Process",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago",
+      "isbn": "0-226-06931-1"
+    },
+    {
+      "kind": "book",
+      "author": "Richerson, Peter J.; Boyd, Robert",
+      "year": 2005,
+      "title": "Not by Genes Alone: How Culture Transformed Human Evolution",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago",
+      "isbn": "0-226-71284-2"
+    },
+    {
+      "kind": "book",
+      "author": "Brown, Gillian R.; Lala, Kevin N.",
+      "year": 2024,
+      "title": "Sense and Nonsense: Evolutionary Perspectives on Human Behaviour",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "edition": "3rd",
+      "doi": "10.1093/oso/9780198908203.001.0001"
+    },
+    {
+      "kind": "paper",
+      "author": "Fracchia, Joseph; Lewontin, R. C.",
+      "year": 1999,
+      "title": "Does culture evolve?",
+      "journal": "History and Theory",
+      "volume": "38",
+      "issue": "4",
+      "pages": "52-78",
+      "doi": "10.1111/0018-2656.00104"
+    },
+    {
+      "kind": "paper",
+      "author": "Beckwith, Jon; Lange, Bob",
+      "year": 1978,
+      "title": "AAAS: Sociobiology on the Run",
+      "journal": "Science for the People",
+      "volume": "10",
+      "issue": "2",
+      "pages": "38-39",
+      "url": "https://archive.scienceforthepeople.org/vol-10/v10n2/aaas-sociobiology-on-the-run/"
+    }
+  ]
+}

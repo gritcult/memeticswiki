@@ -1,0 +1,71 @@
+{
+  "title": "Hartry Field",
+  "type": "person",
+  "short": "American philosopher (born 1946) whose Science Without Numbers (1980) is the best-known attempt to do physics without abstract objects.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "30 November 1946",
+    "Nationality": "American",
+    "Fields": "Philosophy of mathematics, philosophy of science",
+    "Known for": "Science Without Numbers (1980); modern nominalism",
+    "Notable works": "Science Without Numbers: A Defence of Nominalism (1980)"
+  },
+  "lead": [
+    "**Hartry Field** (born 1946) is an American philosopher of mathematics and science, and Silver Professor of Philosophy at New York University.[2] He is a leading modern defender of [[Nominalism]], the view that there are no [[Abstract object|abstract objects]] such as numbers, and the author of Science Without Numbers (1980).[3]"
+  ],
+  "sections": [
+    {
+      "title": "Science Without Numbers",
+      "paras": [
+        "The standard argument for believing in numbers, associated with [[Willard Van Orman Quine]] and [[Hilary Putnam]], holds that our best scientific theories quantify over mathematical objects and cannot do without them.[3] Field challenged this indispensability premise. In Science Without Numbers he reconstructed Newtonian physics with quantification over concrete regions of space-time instead of numbers, aiming to show that mathematics is a convenient tool and not something science needs to be true.[3]",
+        "Nominalists after Field divided over how to treat mathematics itself. [[John P. Burgess|John Burgess]] and Gideon Rosen later sorted such strategies into hermeneutic nominalism, which claims to say what theories meant all along, and revolutionary nominalism, which proposes to replace them; Field's programme is usually classed as the second kind.[4][5]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Nominalism",
+    "Abstract object"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Hartry Field (Q1587666)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1587666"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Hartry Field",
+      "url": "https://en.wikipedia.org/wiki/Hartry_Field"
+    },
+    {
+      "kind": "web",
+      "author": "Falguera, José L.; Martínez-Vidal, Concha; Rosen, Gideon",
+      "title": "Abstract Objects",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/abstract-objects/",
+      "date": "2001-07-19"
+    },
+    {
+      "kind": "book",
+      "author": "Burgess, John P.; Rosen, Gideon",
+      "year": 1997,
+      "title": "A Subject with No Object: Strategies for Nominalistic Interpretation of Mathematics",
+      "publisher": "Oxford University Press",
+      "place": "Oxford"
+    },
+    {
+      "kind": "web",
+      "author": "Cowling, Sam; Giberman, Daniel",
+      "title": "Nominalism in Metaphysics",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/nominalism-metaphysics/",
+      "date": "2025-04-21"
+    }
+  ]
+}

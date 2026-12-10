@@ -1,0 +1,39 @@
+{
+  "title": "David Logan",
+  "type": "person",
+  "short": "Co-author of a 2017 chapter on organisational culture in health care framed in terms of epimemetics.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Memetics"
+  ],
+  "infobox": {
+    "Known for": "Co-authoring an epimemetic study of organisational culture in health care (2017)",
+    "Notable works": "\"Epimemetic\" Landscape Relationship of Organizational Culture, Performance, and Compliance Versus Engagement (2017, with Russell S. Gonnering)"
+  },
+  "lead": [
+    "**David Logan** is a co-author, with Russell S. Gonnering, of a chapter on organisational culture in health care that uses the vocabulary of [[Epimemetics]].[1]"
+  ],
+  "sections": [
+    {
+      "title": "Work on epimemetics",
+      "paras": [
+        "In 2017 Gonnering and Logan published \"\"Epimemetic\" Landscape Relationship of Organizational Culture, Performance, and Compliance Versus Engagement\" in the Springer volume *Innovative Healthcare Systems for the 21st Century*.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Epimemetics"
+  ],
+  "sources": [
+    {
+      "kind": "chapter",
+      "author": "Gonnering, Russell S.; Logan, David",
+      "year": 2017,
+      "title": "\"Epimemetic\" Landscape Relationship of Organizational Culture, Performance, and Compliance Versus Engagement",
+      "book": "Innovative Healthcare Systems for the 21st Century",
+      "publisher": "Springer",
+      "pages": "249-262"
+    }
+  ]
+}

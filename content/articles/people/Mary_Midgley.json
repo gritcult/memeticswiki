@@ -1,0 +1,61 @@
+{
+  "title": "Mary Midgley",
+  "type": "person",
+  "short": "British moral philosopher (1919 to 2018) who criticised memetics and scientific reductionism.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Criticism"
+  ],
+  "infobox": {
+    "Born": "13 September 1919",
+    "Died": "10 October 2018",
+    "Nationality": "British",
+    "Fields": "Moral philosophy; philosophy of science",
+    "Notable works": "Beast and Man (1978); Evolution as a Religion (1985); Science as Salvation (1992)"
+  },
+  "lead": [
+    "**Mary Midgley** (1919 to 2018) was a British philosopher known for her work on science, ethics and animal rights, and a prominent opponent of reductionism and scientism.[1][2] In the debate over [[Memetics]] she is cited as a critic of the meme idea.[3]"
+  ],
+  "sections": [
+    {
+      "title": "Criticism of memes",
+      "paras": [
+        "[[Susan Blackmore]] reported in 1997 that Midgley had called memes \"mythical entities\" that cannot have interests of their own.[3] Her objection fits a wider pattern in her writing, which discussed ideas in popular science, including those of [[Richard Dawkins]], and argued that science should not replace the humanities.[1]"
+      ]
+    },
+    {
+      "title": "Career",
+      "paras": [
+        "Midgley was a senior lecturer in philosophy at Newcastle University. She wrote her first book, Beast and Man, in 1978, when she was in her late fifties, and went on to write more than fifteen others.[1] She held honorary doctorates from Durham and Newcastle universities, and published an autobiography, The Owl of Minerva, in 2005.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Criticism of memetics",
+    "Richard Dawkins",
+    "Susan Blackmore"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Mary Midgley",
+      "url": "https://en.wikipedia.org/wiki/Mary_Midgley"
+    },
+    {
+      "kind": "web",
+      "title": "Mary Midgley (Q2898525)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2898525"
+    },
+    {
+      "kind": "web",
+      "author": "Blackmore, Susan",
+      "title": "The Power of the Meme Meme",
+      "site": "susanblackmore.uk (first published in Skeptic 5(2), 1997)",
+      "url": "https://www.susanblackmore.uk/articles/the-power-of-the-meme-meme-2/",
+      "date": "1997"
+    }
+  ]
+}

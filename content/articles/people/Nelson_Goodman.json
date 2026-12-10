@@ -1,0 +1,82 @@
+{
+  "title": "Nelson Goodman",
+  "type": "person",
+  "short": "American philosopher (1906 to 1998) who, with W. V. O. Quine, wrote the 1947 paper 'Steps Toward a Constructive Nominalism'.",
+  "aliases": [
+    "Goodman"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "7 August 1906",
+    "Died": "25 November 1998",
+    "Nationality": "American",
+    "Fields": "Philosophy",
+    "Known for": "Constructive nominalism (with Quine)",
+    "Notable works": "\"Steps Toward a Constructive Nominalism\" (1947, with W. V. O. Quine)"
+  },
+  "lead": [
+    "**Nelson Goodman** (1906 to 1998) was an American philosopher, born in Somerville, Massachusetts, who studied at Harvard and taught at the University of Pennsylvania, Brandeis University and Harvard.[1] He appears in the history of [[Nominalism]] as one of its leading modern figures, through the 1947 paper he wrote with [[Willard Van Orman Quine]].[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Constructive nominalism",
+      "paras": [
+        "In 'Steps Toward a Constructive Nominalism' (1947) Goodman and Quine tried to rebuild as much mathematics as possible without committing themselves to [[Abstract object|abstract entities]].[2][3] Quine later gave the programme up and argued instead, in 'On What There Is' (1948) and later work, that we are committed to whatever our best theories quantify over, mathematics included.[3][4] That indispensability argument became the main challenge to nominalists, and later projects such as [[Hartry Field]]'s reconstruction of physics responded to it.[5]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Nominalism",
+    "Abstract object",
+    "Problem of universals"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Nelson Goodman (Q318048)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q318048"
+    },
+    {
+      "kind": "paper",
+      "author": "Goodman, Nelson; Quine, W. V. O.",
+      "year": 1947,
+      "title": "Steps Toward a Constructive Nominalism",
+      "journal": "The Journal of Symbolic Logic",
+      "volume": "12",
+      "issue": "4",
+      "pages": "105-122",
+      "doi": "10.2307/2266485"
+    },
+    {
+      "kind": "web",
+      "author": "Falguera, José L.; Martínez-Vidal, Concha; Rosen, Gideon",
+      "title": "Abstract Objects",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/abstract-objects/",
+      "date": "2001-07-19"
+    },
+    {
+      "kind": "paper",
+      "author": "Quine, W. V. O.",
+      "year": 1948,
+      "title": "On What There Is",
+      "journal": "The Review of Metaphysics",
+      "volume": "2",
+      "issue": "5",
+      "pages": "21-38"
+    },
+    {
+      "kind": "web",
+      "author": "Cowling, Sam; Giberman, Daniel",
+      "title": "Nominalism in Metaphysics",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/nominalism-metaphysics/",
+      "date": "2025-04-21"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "title": "Keir Giles",
+  "type": "person",
+  "short": "British analyst and academic (born 1968) who writes on Russian information warfare and reflexive control.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "1968",
+    "Nationality": "British",
+    "Fields": "Russian military and security studies",
+    "Known for": "Studies of Russian information warfare and reflexive control"
+  },
+  "lead": [
+    "**Keir Giles** (born 1968) is a British academic and writer on Russian security policy.[1] He appears in work on meme warfare for two arguments: that Russian actions are best understood through Russia's own concept of information warfare, and that Russian doctrine uses [[Reflexive control]] to lead an opponent towards a chosen decision.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Information warfare",
+      "paras": [
+        "In a 2023 Chatham House paper on the war in Ukraine, Giles argues that Russian actions are best understood through a native concept of information confrontation, which a current Russian definition describes as a form of conflict between parties in which each tries to defeat or damage the other by means of informational impact.[2] The idea sits within the wider study of [[Information warfare]]."
+      ]
+    },
+    {
+      "title": "Reflexive control",
+      "paras": [
+        "A 2018 report for Defence Research and Development Canada by Giles, [[James Sherr]] and Anthony Seaboyer examined Russian reflexive control as a persistent campaign that leads an opponent, decision by decision, towards a choice between options that all favour Russia.[3][4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Information warfare",
+    "Reflexive control"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Keir Giles (Q6383797)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q6383797"
+    },
+    {
+      "kind": "paper",
+      "author": "Giles, Keir",
+      "year": 2023,
+      "title": "Russian cyber and information warfare in practice: Lessons observed from the war on Ukraine",
+      "journal": "Chatham House Research Paper, Russia and Eurasia Programme",
+      "url": "https://www.chathamhouse.org/sites/default/files/2023-12/2023-12-14-russian-cyber-info-warfare-giles.pdf"
+    },
+    {
+      "kind": "web",
+      "author": "Giles, Keir; Sherr, James; Seaboyer, Anthony",
+      "title": "Russian Reflexive Control (Contract Report DRDC-RDDC-2018-C182)",
+      "site": "Defence Research and Development Canada / Royal Military College of Canada, via Government of Canada Publications",
+      "url": "https://publications.gc.ca/site/fra/9.881883/publication.html",
+      "date": "2018-10"
+    },
+    {
+      "kind": "paper",
+      "author": "Klarić, Darijo; Mandić, Josip",
+      "year": 2024,
+      "title": "Russian Utilization of Reflexive Control: A Case Study of Serbia",
+      "journal": "National Security and the Future",
+      "volume": "25",
+      "issue": "2",
+      "pages": "75 to 104",
+      "doi": "10.37458/nstf.25.2.3"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "title": "Philip N. Howard",
+  "type": "person",
+  "short": "Canadian sociologist at the University of Oxford who, with Samuel Woolley, defined computational propaganda.",
+  "aliases": [
+    "Philip Howard"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Born": "9 December 1970",
+    "Nationality": "Canadian",
+    "Fields": "Sociology, political communication",
+    "Known for": "Defining [[Computational propaganda]] (with Samuel Woolley)"
+  },
+  "lead": [
+    "**Philip N. Howard** (born 1970) is a Canadian sociologist and political scientist, born in Montreal and educated at the London School of Economics, who works at the University of Oxford.[1] He is cited in the study of [[Propaganda]] for defining [[Computational propaganda]], with [[Samuel Woolley]], and for leading the Oxford project that studied it.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Computational propaganda",
+      "paras": [
+        "Woolley and Howard defined computational propaganda as the use of algorithms, automation and human curation to distribute misleading information on purpose over social media networks.[2] Their Computational Propaganda Research Project at the Oxford Internet Institute produced annual inventories of organised social media manipulation by governments and parties, and a 2018 report on the activity of the [[Internet Research Agency]], based on data that social media companies had given the US Senate Select Committee on Intelligence.[3][4]",
+        "Howard and Woolley edited the 2018 volume *Computational Propaganda: Political Parties, Politicians, and Political Manipulation on Social Media* (Oxford University Press).[5]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Computational propaganda",
+    "Propaganda",
+    "Samuel Woolley",
+    "Internet Research Agency"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Philip N. Howard (Q7184119)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q7184119"
+    },
+    {
+      "kind": "web",
+      "author": "Woolley, Samuel C.; Howard, Philip N.",
+      "title": "Computational Propaganda Worldwide: Executive Summary (Working Paper 2017.11)",
+      "site": "Computational Propaganda Research Project, Oxford Internet Institute",
+      "url": "https://demtech.oii.ox.ac.uk/research/posts/computational-propaganda-worldwide-executive-summary/",
+      "date": "2017-07-11"
+    },
+    {
+      "kind": "paper",
+      "author": "Woolley, Samuel C.; Howard, Philip N.",
+      "year": 2016,
+      "title": "Political Communication, Computational Propaganda, and Autonomous Agents: Introduction",
+      "journal": "International Journal of Communication",
+      "volume": "10",
+      "url": "https://ijoc.org/index.php/ijoc/article/view/6298"
+    },
+    {
+      "kind": "paper",
+      "author": "Gallwitz, Florian; Kreil, Michael",
+      "year": 2022,
+      "title": "Investigating the Validity of Botometer-Based Social Bot Studies",
+      "journal": "Disinformation in Open Online Media (Lecture Notes in Computer Science)",
+      "publisher": "Springer",
+      "doi": "10.1007/978-3-031-18253-2_5"
+    },
+    {
+      "kind": "book",
+      "author": "Woolley, Samuel C.; Howard, Philip N. (eds.)",
+      "year": 2019,
+      "title": "Computational Propaganda: Political Parties, Politicians, and Political Manipulation on Social Media",
+      "publisher": "Oxford University Press",
+      "place": "New York",
+      "isbn": "978-0-19-093141-4"
+    }
+  ]
+}

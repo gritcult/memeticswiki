@@ -1,0 +1,144 @@
+{
+  "title": "Extended phenotype",
+  "type": "concept",
+  "short": "Richard Dawkins's idea that a gene's effects reach beyond its own body, into artefacts, other organisms and the environment, as in beaver dams and parasite-controlled hosts.",
+  "aliases": [
+    "The Extended Phenotype",
+    "Extended phenotypes"
+  ],
+  "categories": [
+    "Core concepts",
+    "Memetics",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Coined by": "[[Richard Dawkins]]",
+    "First use": "1978 (paper); 1982 (book)",
+    "Field": "Evolutionary biology",
+    "Related": "[[Replicator and vehicle]], niche construction, [[Meme]]"
+  },
+  "lead": [
+    "The **extended phenotype** is the idea, set out by the biologist [[Richard Dawkins]], that the phenotypic effects of a gene should not be thought of as stopping at the edge of the body that carries it. A gene can have effects on the world outside, on artefacts the animal builds, on the behaviour of other animals and on the environment, and natural selection can favour the gene because of those effects.[1][2] Dawkins used the phrase in the title of a 1978 paper and developed the idea at length in the book The Extended Phenotype (1982).[3][1]",
+    "The book also contains the clearest early statement of Dawkins's distinction between replicators and vehicles, and his revised definition of the [[Meme|meme]] as information stored in a brain, whose outward expressions are its phenotypic effects.[1] The idea therefore matters to [[Memetics|memetics]] twice over: as part of the gene's-eye theory that memetics generalised, and as the model for treating words, artefacts and behaviour as the extended effects of memes."
+  ],
+  "sections": [
+    {
+      "title": "The book",
+      "paras": [
+        "The Extended Phenotype: The Gene as the Unit of Selection was published in 1982 by W. H. Freeman in Oxford and San Francisco.[1] Dawkins wrote it for professional biologists, as a sequel to [[The Selfish Gene]] (1976). Its early chapters defend gene selectionism against charges of genetic determinism and discuss the limits of adaptation; the middle chapters deal with the units of selection debate, including the chapter \"The Active Germ-line Replicator\" and \"Organisms, Groups and Memes: Replicators or Vehicles?\"; the last four chapters develop the extended phenotype proper, under the titles \"The Genetical Evolution of Animal Artefacts\", \"Host Phenotypes of Parasite Genes\", \"Action at a Distance\" and \"Rediscovering the Organism\".[2]",
+        "Oxford University Press issued a second edition in 1999 with the subtitle The Long Reach of the Gene and a new afterword by [[Daniel Dennett]]. In his preface to the reprint Dawkins wrote that the most useful contribution of the middle chapters was probably the replicator and vehicle distinction.[2]"
+      ]
+    },
+    {
+      "title": "The argument",
+      "paras": [
+        "A phenotype is ordinarily the set of observable traits of an organism, such as its shape or colour, produced by its genes acting through development. Dawkins argued that nothing in the logic of natural selection confines those effects to the body. If genes in a caddis-fly larva influence the colour of the stones it picks for its case, the case is as much a phenotypic expression of those genes as the larva's own skin.[2] He gave the same treatment to the beaver's dam, which can flood an area of thousands of square metres, as an effect reaching far from the genes that cause the building.[2]",
+        "The most striking examples involve one organism's genes acting through another organism's body. Dawkins cited reports that snails infected by trematode flukes grow thicker shells, which from the snail's point of view is an environmental effect but may be an adaptation of the fluke, and the lancet liver fluke Dicrocoelium dendriticum, which alters the behaviour of the ants it infects in ways that make them more likely to be eaten by sheep, its final host.[2] A robin feeding a young cuckoo is, in the same terms, expressing the cuckoo's genes.[2]",
+        "From these cases Dawkins drew what he called the central theorem of the extended phenotype: animals tend to behave in ways that maximise the survival of the genes for the behaviour, \"whether or not those genes happen to be in the body of the particular animal performing it\".[2] This replaced the familiar sociobiological assumption that animals behave so as to benefit their own inclusive fitness.[2]"
+      ]
+    },
+    {
+      "title": "Memes and the extended phenotype",
+      "paras": [
+        "In chapter six Dawkins admitted that in The Selfish Gene he had not separated the meme as replicator from its phenotypic effects or \"meme products\". He now proposed that a meme be regarded as a unit of information residing in a brain, adopting [[F. T. Cloak]]'s distinction between internal \"i-culture\" and its outward \"m-culture\". Words, music, images, styles of clothes, gestures and skills were the phenotypic effects through which memes were perceived and copied into other brains.[2][4]",
+        "He argued that a meme's success need not track the genetic fitness of the people who carry it, since a meme has its own opportunities for replication and its own effects, and he described the organism as a vehicle in which both genes and memes travel.[2] This framing, with brains as the seat of the replicator and behaviour and artefacts as its extended effects, became one side of the later argument over the [[Memotype|memotype and phemotype]].[5]"
+      ]
+    },
+    {
+      "title": "Reception and later debate",
+      "paras": [
+        "The extended phenotype became one of Dawkins's most cited ideas among biologists. In 2004 the journal Biology and Philosophy published essays by [[Kevin Lala|Kevin Laland]], [[J. Scott Turner]] and [[Eva Jablonka]] that tried to push it further, towards niche construction, the physiology of animal-built structures and non-genetic inheritance.[6][7] Turner argued that the idea contains a paradox: if an organism's environment is part of its phenotype, it is unclear how the organism can adapt to that environment. He proposed resolving it with a physiological rather than a purely genetic theory of selection and adaptation, drawing on structures such as termite mounds.[6]",
+        "Dawkins replied in the same issue under the title \"Extended Phenotype: But Not Too Extended\", defending a narrower reading in which the concept stays tied to genes and to effects that can be favoured by selection because of their influence on those genes' survival.[7] The neighbouring theory of niche construction, developed by John Odling-Smee, Kevin Laland and Marcus Feldman, holds instead that the changes organisms make to their environments are an evolutionary process in their own right, with consequences for later generations.[8]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Replicator and vehicle",
+    "Replicator",
+    "Meme",
+    "Meme's-eye view",
+    "Meme-gene coevolution"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1982,
+      "title": "The Extended Phenotype: The Gene as the Unit of Selection",
+      "publisher": "W. H. Freeman",
+      "place": "Oxford and San Francisco"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1999,
+      "title": "The Extended Phenotype: The Long Reach of the Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "edition": "revised edition with an afterword by Daniel Dennett",
+      "chapter": "6 and 13"
+    },
+    {
+      "kind": "paper",
+      "author": "Dawkins, Richard",
+      "year": 1978,
+      "title": "Replicator Selection and the Extended Phenotype",
+      "journal": "Zeitschrift für Tierpsychologie",
+      "volume": "47",
+      "issue": "1",
+      "pages": "61-76",
+      "doi": "10.1111/j.1439-0310.1978.tb01823.x"
+    },
+    {
+      "kind": "paper",
+      "author": "Cloak, F. T.",
+      "year": 1975,
+      "title": "Is a cultural ethology possible?",
+      "journal": "Human Ecology",
+      "volume": "3",
+      "issue": "3",
+      "pages": "161-182",
+      "doi": "10.1007/BF01531639"
+    },
+    {
+      "kind": "paper",
+      "author": "Álvarez, Asunción",
+      "year": 2005,
+      "title": "Three Memetic Theories of Technology",
+      "journal": "Techné: Research in Philosophy and Technology",
+      "volume": "9",
+      "issue": "2",
+      "url": "https://scholar.lib.vt.edu/ejournals/SPT/v9n2/alvarez.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Turner, J. Scott",
+      "year": 2004,
+      "title": "Extended Phenotypes and Extended Organisms",
+      "journal": "Biology and Philosophy",
+      "volume": "19",
+      "issue": "3",
+      "pages": "327-352",
+      "doi": "10.1023/B:BIPH.0000036115.65522.a1"
+    },
+    {
+      "kind": "paper",
+      "author": "Dawkins, Richard",
+      "year": 2004,
+      "title": "Extended Phenotype: But Not Too Extended. A Reply to Laland, Turner and Jablonka",
+      "journal": "Biology and Philosophy",
+      "volume": "19",
+      "issue": "3",
+      "pages": "377-396",
+      "doi": "10.1023/B:BIPH.0000036180.14904.96"
+    },
+    {
+      "kind": "book",
+      "author": "Odling-Smee, F. John; Laland, Kevin N.; Feldman, Marcus W.",
+      "year": 2003,
+      "title": "Niche Construction: The Neglected Process in Evolution",
+      "publisher": "Princeton University Press",
+      "place": "Princeton"
+    }
+  ]
+}

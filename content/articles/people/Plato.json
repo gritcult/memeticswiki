@@ -1,0 +1,94 @@
+{
+  "title": "Plato",
+  "type": "person",
+  "short": "Athenian philosopher (born about 428 BCE, died 348 or 347 BCE) whose theory of Forms began the problem of universals.",
+  "aliases": [
+    "Plato of Athens",
+    "Platonism"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "c. 428 to 423 BCE, Athens",
+    "Died": "348 or 347 BCE, Athens",
+    "Nationality": "Athenian",
+    "Fields": "Philosophy",
+    "Known for": "Theory of Forms",
+    "Notable works": "Phaedo; Meno; Timaeus; Gorgias"
+  },
+  "lead": [
+    "**Plato** was an Athenian philosopher, born between about 428 and 423 BCE and died in 348 or 347 BCE, author of dialogues including the *Phaedo*, *Meno*, *Gorgias* and *Timaeus*.[1][7] He is central to the history of [[Abstraction (philosophy)|abstraction]] because his Forms are the model for realism about universals.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Forms and universals",
+      "paras": [
+        "Plato's Forms are the model of transcendent universals, also called universals *ante rem* ('before the thing'): they exist whether or not anything instantiates them.[2] The argument for such entities goes back at least to Socrates and Plato (*Phaedo* 100c to d) and was restated by Russell in 1912 and by Armstrong in 1978.[2][4][5]",
+        "Plato's Forms resemble modern [[Abstract object|abstract objects]] in several ways, but Plato treated them as causes, which modern abstracta are generally held not to be.[3] Medieval authors in the [[Problem of universals]] accepted universal ideas in the mind of God, and none accepted Plato's mind-independent Forms.[6]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Problem of universals",
+    "Abstract object",
+    "Abstraction (philosophy)"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Plato (Q859)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q859"
+    },
+    {
+      "kind": "web",
+      "author": "Orilia, Francesco; Paolini Paoletti, Michele",
+      "title": "Properties",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/properties/",
+      "date": "1999-09-23"
+    },
+    {
+      "kind": "web",
+      "author": "Falguera, José L.; Martínez-Vidal, Concha; Rosen, Gideon",
+      "title": "Abstract Objects",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/abstract-objects/",
+      "date": "2001-07-19"
+    },
+    {
+      "kind": "book",
+      "author": "Armstrong, David M.",
+      "year": 1978,
+      "title": "Universals and Scientific Realism, Volume I: Nominalism and Realism",
+      "publisher": "Cambridge University Press",
+      "place": "Cambridge"
+    },
+    {
+      "kind": "book",
+      "author": "Russell, Bertrand",
+      "year": 1912,
+      "title": "The Problems of Philosophy",
+      "publisher": "Williams and Norgate",
+      "place": "London",
+      "pages": "chapter 9",
+      "url": "https://www.gutenberg.org/ebooks/5827"
+    },
+    {
+      "kind": "web",
+      "author": "Klima, Gyula",
+      "title": "The Medieval Problem of Universals",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/universals-medieval/",
+      "date": "2000-09-10"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Plato",
+      "url": "https://en.wikipedia.org/wiki/Plato"
+    }
+  ]
+}

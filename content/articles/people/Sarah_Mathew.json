@@ -1,0 +1,44 @@
+{
+  "title": "Sarah Mathew",
+  "type": "person",
+  "short": "Anthropologist at Arizona State University who studies the evolution of large-scale cooperation, with fieldwork among the Turkana of Kenya.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Fields": "Evolutionary anthropology",
+    "Known for": "Fieldwork on cooperation, punishment and warfare among the Turkana"
+  },
+  "lead": [
+    "**Sarah Mathew** is an associate professor in the School of Human Evolution and Social Change at Arizona State University.[1] She is a past president of the [[Cultural Evolution Society]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "Research",
+      "paras": [
+        "Mathew asks why humans, unlike other animals, cooperate in large groups that include many unrelated people, and how this connects to moral sentiments, cultural norms and warfare.[1] She combines formal evolutionary models of cooperation with fieldwork among the Turkana, a pastoral society in Kenya, and studies how collective action in warfare emerges without centralised institutions.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cultural Evolution Society"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Sarah Mathew",
+      "site": "Arizona State University",
+      "url": "https://search.asu.edu/profile/2208359"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "People",
+      "site": "Cultural Evolution Society",
+      "url": "https://culturalevolutionsociety.org/about-us/people/"
+    }
+  ]
+}

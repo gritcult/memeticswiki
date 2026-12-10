@@ -1,0 +1,72 @@
+{
+  "title": "Crispin Wright",
+  "type": "person",
+  "short": "British philosopher (born 1942) who developed the abstractionist reading of Frege's account of number.",
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "1942",
+    "Nationality": "British",
+    "Fields": "Philosophy of mathematics, philosophy of language",
+    "Notable works": "Frege's Conception of Numbers as Objects (1983)"
+  },
+  "lead": [
+    "**Crispin Wright** (born 1942) is a British philosopher.[1] Memetics-adjacent work on [[Abstraction (philosophy)|abstraction]] cites him for reviving a method of [[Gottlob Frege]]'s: defining abstract objects by means of abstraction principles.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Contribution to the study of abstraction",
+      "paras": [
+        "Frege observed that terms such as 'the direction of a' are introduced by equivalences: the direction of a equals the direction of b just in case a is parallel to b. Wright and [[Bob Hale]] suggested that abstract objects are those referred to by terms governed by such abstraction principles.[2][3][4]",
+        "In his 1983 book Frege's Conception of Numbers as Objects, published by Aberdeen University Press, Wright carried out most of the derivation of arithmetic from such a principle, a result discussed under the heading of Frege's Theorem.[3][5] Charles Parsons had noted the possibility in 1965, and [[Richard Kimberly Heck|Richard Heck]] showed in 1993 that Frege's own proofs did not depend essentially on Basic Law V.[5]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstract object",
+    "Abstraction (philosophy)"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Crispin Wright (Q445989)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q445989"
+    },
+    {
+      "kind": "web",
+      "author": "Falguera, José L.; Martínez-Vidal, Concha; Rosen, Gideon",
+      "title": "Abstract Objects",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/abstract-objects/",
+      "date": "2001-07-19"
+    },
+    {
+      "kind": "book",
+      "author": "Wright, Crispin",
+      "year": 1983,
+      "title": "Frege's Conception of Numbers as Objects",
+      "publisher": "Aberdeen University Press",
+      "place": "Aberdeen"
+    },
+    {
+      "kind": "book",
+      "author": "Hale, Bob",
+      "year": 1987,
+      "title": "Abstract Objects",
+      "publisher": "Blackwell",
+      "place": "Oxford"
+    },
+    {
+      "kind": "web",
+      "author": "Zalta, Edward N.",
+      "title": "Frege's Theorem and Foundations for Arithmetic",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/frege-theorem/",
+      "date": "1998-06-10"
+    }
+  ]
+}

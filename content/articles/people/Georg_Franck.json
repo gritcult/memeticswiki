@@ -1,0 +1,76 @@
+{
+  "title": "Georg Franck",
+  "type": "person",
+  "short": "German-born architect and theorist (born 1946) who developed an economics of attention in the late 1990s.",
+  "aliases": [
+    "Georg Franck",
+    "Georg Franck-Oberaspach"
+  ],
+  "categories": [
+    "People",
+    "Internet culture",
+    "Memes and markets"
+  ],
+  "infobox": {
+    "Born": "1946, Schwäbisch Hall",
+    "Fields": "Architecture, planning, economics, philosophy",
+    "Notable works": "Ökonomie der Aufmerksamkeit (1998); Mentaler Kapitalismus"
+  },
+  "lead": [
+    "**Georg Franck** (born 1946, also Georg Franck-Oberaspach) is an architect, planner, economist and philosopher who holds the chair of computer-aided planning and architecture at the Vienna University of Technology.[1] He is one of the first theorists of the [[Attention economy]], with the American physicist Michael Goldhaber.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "The economy of attention",
+      "paras": [
+        "In Germany Franck developed an account parallel to Goldhaber's in *Ökonomie der Aufmerksamkeit* (The Economy of Attention), published by Hanser in 1998.[3] He also wrote *Mentaler Kapitalismus* (Mental Capitalism) and *Architektonische Qualität* (Architectural Quality).[1] Modelling of social media has shown that competition for limited attention, together with network structure, can let a few [[Internet meme|memes]] dominate.[4]"
+      ]
+    },
+    {
+      "title": "Career",
+      "paras": [
+        "Franck studied philosophy, economics and architecture and holds a doctorate in economics. He became a practising architect and town planner in 1974 and has held his Vienna chair since 1994, heading its Institute of Architectural Sciences until 2015.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Attention economy",
+    "Internet meme"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Georg Franck",
+      "url": "https://en.wikipedia.org/wiki/Georg_Franck"
+    },
+    {
+      "kind": "paper",
+      "author": "Goldhaber, Michael H.",
+      "year": 1997,
+      "title": "The attention economy and the Net",
+      "journal": "First Monday",
+      "volume": "2",
+      "issue": "4",
+      "doi": "10.5210/fm.v2i4.519"
+    },
+    {
+      "kind": "book",
+      "author": "Franck, Georg",
+      "year": 1998,
+      "title": "Ökonomie der Aufmerksamkeit",
+      "publisher": "Carl Hanser",
+      "place": "Munich",
+      "isbn": "978-3-446-19348-2"
+    },
+    {
+      "kind": "paper",
+      "author": "Weng, Lilian; Flammini, Alessandro; Vespignani, Alessandro; Menczer, Filippo",
+      "year": 2012,
+      "title": "Competition among memes in a world with limited attention",
+      "journal": "Scientific Reports",
+      "volume": "2",
+      "pages": "335",
+      "doi": "10.1038/srep00335"
+    }
+  ]
+}

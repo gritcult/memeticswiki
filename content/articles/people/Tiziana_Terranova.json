@@ -1,0 +1,51 @@
+{
+  "title": "Tiziana Terranova",
+  "type": "person",
+  "short": "Italian media theorist (born 1967) at the University of Naples L'Orientale, known for the idea of free labour in the digital economy.",
+  "aliases": [
+    "Terranova"
+  ],
+  "categories": [
+    "People",
+    "Internet culture",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "1967",
+    "Nationality": "Italian",
+    "Fields": "Media theory; digital culture; political theory",
+    "Known for": "Free labour; network culture",
+    "Notable works": "Network Culture: Politics for the Information Age (2004); \"Free Labor\" (2000)"
+  },
+  "lead": [
+    "**Tiziana Terranova** (born 1967) is an Italian theorist who teaches digital media cultures and politics at the University of Naples L'Orientale.[1] She is one of the contributors to [[Accelerationism]] collected in #Accelerate: The Accelerationist Reader (2014), edited by [[Maya B. Kronic|Robin Mackay]] and [[Armen Avanessian]].[2][1]"
+  ],
+  "sections": [
+    {
+      "title": "Work",
+      "paras": [
+        "Her best-known thesis, set out in the essay \"Free Labor: Producing Culture for the Digital Economy\" (2000), holds that users' unpaid activity creates economic value in the digital economy, drawing on Italian post-workerist and autonomist theory.[1] Her book Network Culture: Politics for the Information Age appeared in 2004.[1]",
+        "Her essay \"Red Stack Attack! Algorithms, Capital and the Automation of the Common\" (2014) was published in the Accelerationist Reader.[1][2] She has argued against Benjamin Bratton's concept of the stack, and has suggested that non-hierarchical peer-to-peer networks could serve as a post-capitalist infrastructure.[1] Her later book is After the Internet: Digital Networks between the Capital and the Common (2022).[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Accelerationism"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Tiziana Terranova",
+      "url": "https://en.wikipedia.org/wiki/Tiziana_Terranova"
+    },
+    {
+      "kind": "book",
+      "author": "Mackay, Robin; Avanessian, Armen (eds)",
+      "year": 2014,
+      "title": "#Accelerate: The Accelerationist Reader",
+      "publisher": "Urbanomic",
+      "place": "Falmouth",
+      "isbn": "978-0-9575295-5-7"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "title": "Roy Medvedev",
+  "type": "person",
+  "short": "Russian historian and writer (1925 to 2026), a Soviet dissident known for his history of Stalinism, who co-signed a 1970 open letter with Valentin Turchin and Andrei Sakharov.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Cybernetics"
+  ],
+  "infobox": {
+    "Born": "14 November 1925",
+    "Died": "13 February 2026",
+    "Nationality": "Soviet, then Russian",
+    "Fields": "History; political writing",
+    "Notable works": "Let History Judge (English edition 1972)"
+  },
+  "lead": [
+    "**Roy Medvedev** (1925 to 2026) was a Russian historian and writer, born in Tbilisi, who wrote a dissident history of Stalinism and took part in the Soviet dissident movement.[1] He appears in the history of memetics and cybernetics as a co-signer, with [[Andrei Sakharov]] and [[Valentin Turchin]], of a 1970 open letter calling on the Soviet leadership to democratise.[1][2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Dissident work",
+      "paras": [
+        "His book Let History Judge was published abroad, which led to his expulsion from the Communist Party in 1969, and its English edition appeared in 1972.[1] His criticism of Stalin and Stalinism put him at odds with official propaganda.[1] In 1970 he joined Sakharov and Turchin in the open letter to the Soviet leadership.[1][3][2]",
+        "After rejoining the Communist Party in 1989 he was elected to the Congress of People's Deputies and in 1991 co-founded the Socialist Party of Working People.[1] He died in Moscow in February 2026.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Valentin Turchin"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Roy Medvedev",
+      "url": "https://en.wikipedia.org/wiki/Roy_Medvedev"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Valentin Turchin",
+      "url": "https://en.wikipedia.org/wiki/Valentin_Turchin"
+    },
+    {
+      "kind": "web",
+      "author": "Joslyn, Cliff",
+      "title": "Biographical Notes on Valentin Turchin",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/TURCBIO.html",
+      "date": "1990-01-27"
+    }
+  ]
+}

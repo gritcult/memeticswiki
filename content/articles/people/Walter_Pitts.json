@@ -1,0 +1,55 @@
+{
+  "title": "Walter Pitts",
+  "type": "person",
+  "short": "American logician and computational neuroscientist (1923 to 1969), co-author with Warren McCulloch of the 1943 paper that modelled neurons as logical switches.",
+  "aliases": [
+    "Pitts"
+  ],
+  "categories": [
+    "People",
+    "Cybernetics",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "23 April 1923",
+    "Died": "14 May 1969",
+    "Nationality": "American",
+    "Fields": "Logic; computational neuroscience",
+    "Known for": "The McCulloch-Pitts neuron",
+    "Notable works": "\"A logical calculus of the ideas immanent in nervous activity\" (1943)"
+  },
+  "lead": [
+    "**Walter Pitts** (1923 to 1969) was an American logician and computational neuroscientist.[1] With the neurophysiologist [[Warren McCulloch]] he wrote \"A Logical Calculus of the Ideas Immanent in Nervous Activity\" (1943), which modelled neurons as simple logical switches and showed how networks of them could compute, a foundation of [[Cybernetics]].[2][1]"
+  ],
+  "sections": [
+    {
+      "title": "Life and work",
+      "paras": [
+        "Pitts was born in Detroit and was largely self-taught: he never completed a degree, though the University of Chicago awarded him an associate's degree for the 1943 paper, and he studied logic under Rudolf Carnap.[1] The simplified neuron of the 1943 paper is known as the McCulloch-Pitts neuron, and the paper is regarded as the first mathematical model of a neural network.[1] It influenced cybernetics, cognitive science, artificial intelligence and neural networks.[1]",
+        "Introduced to [[Norbert Wiener]] in 1943, Pitts worked unofficially under him at MIT until the relationship ended acrimoniously in 1952.[1] In 1959 he was a co-author of \"What the Frog's Eye Tells the Frog's Brain\", which showed that the eye does part of the interpretive work of vision.[1] He died in Cambridge, Massachusetts, in 1969.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cybernetics",
+    "Norbert Wiener"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Walter Pitts",
+      "url": "https://en.wikipedia.org/wiki/Walter_Pitts"
+    },
+    {
+      "kind": "paper",
+      "author": "McCulloch, Warren S.; Pitts, Walter",
+      "year": 1943,
+      "title": "A logical calculus of the ideas immanent in nervous activity",
+      "journal": "Bulletin of Mathematical Biophysics",
+      "volume": "5",
+      "issue": "4",
+      "pages": "115-133",
+      "doi": "10.1007/BF02478259"
+    }
+  ]
+}

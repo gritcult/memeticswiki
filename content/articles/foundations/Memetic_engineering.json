@@ -1,0 +1,101 @@
+{
+  "title": "Memetic engineering",
+  "type": "term",
+  "short": "The deliberate design of memes to change how people think or behave, a term from Glenn Grant's 1990 Memetic Lexicon, whose typical practitioners were writers of manifestos and adverts.",
+  "aliases": [
+    "Memetic engineer",
+    "Meme engineering",
+    "Meme-splicing",
+    "Memetic synthesis"
+  ],
+  "categories": [
+    "Memetics",
+    "Core concepts"
+  ],
+  "madru": "Memetic engineering",
+  "infobox": {
+    "Defined in": "Glenn Grant, [[Memetic Lexicon]] (1990)",
+    "Methods": "Meme-splicing, memetic synthesis",
+    "Typical practitioners": "Writers of manifestos and commercials (Grant)",
+    "Related": "[[Memetic warfare]], [[Propaganda]], [[Viral marketing]]"
+  },
+  "lead": [
+    "**Memetic engineering** is the deliberate design of [[Meme|memes]] to change other people's behaviour. Glenn Grant's [[Memetic Lexicon]] (1990) defined a memetic engineer as \"one who consciously devises memes, through meme-splicing and memetic synthesis, with the intent of altering the behavior of others\", and added: \"Writers of manifestos and of commercials are typical memetic engineers\".[1]",
+    "The idea turns the [[Meme's-eye view|meme's-eye view]] around. Most of [[Memetics|memetics]] describes memes that spread without anyone planning them; memetic engineering asks what happens when people use knowledge of how memes spread to build ones that will.[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Design without a designer",
+      "paras": [
+        "[[Richard Dawkins]]'s meme chapter considered and set aside the idea that successful memes are designed. The threat of hell fire, he wrote, is so effective at enforcing religious observance that it might almost have been planned by a Machiavellian priesthood trained in deep psychological indoctrination; but he doubted the priests were that clever, and thought it much more likely that unconscious memes had ensured their own survival by the same pseudo-ruthlessness that successful genes display.[2]",
+        "Dawkins ended the chapter by pointing to the one human capacity that blind replicators lack, conscious foresight, and argued that people have the power to defy \"the selfish memes of our indoctrination\".[2] Memetic engineering applies the same foresight in the other direction: to design memes rather than resist them."
+      ]
+    },
+    {
+      "title": "In the Memetic Lexicon",
+      "paras": [
+        "Grant's lexicon, hosted by the [[Principia Cybernetica Project]], defined the memetic engineer and also listed a memeticist as either one who studies memetics or a memetic engineer.[1] Several of its other entries describe techniques a memetic engineer might use or meet:[1]",
+        {
+          "list": [
+            "The parts of a [[Memeplex|meme-complex]]: the bait, which promises a benefit to the host; the hook, which urges replication; the threat; and the [[Vaccime|vaccime]], which protects against rival memes. Grant's religious example made salvation the bait and spreading the word the hook.",
+            "Mimicry: an infection strategy in which a meme imitates the signs of another successful meme. Grant's examples included pseudo-science and \"subversion by forgery\", the Situationist [[Détournement|détournement]].",
+            "The retromeme: a meme that tries to splice itself into an existing meme-complex. Grant's example was Marxist-Leninists trying to co-opt other groups."
+          ]
+        },
+        "The lexicon applied its own vocabulary to itself. Its closing licence let readers copy the text only if they kept the notice, which it labelled with a cross-reference to its entry on the threat.[1]"
+      ]
+    },
+    {
+      "title": "Applications",
+      "paras": [
+        "Deliberate attempts to make messages spread, the territory of Grant's manifesto writers and advertisers, are covered in [[Propaganda]], [[Viral marketing]], [[Culture jamming]] and [[Memetic warfare]].",
+        "Selection research gives memetic engineers something to work with. [[Francis Heylighen]]'s criteria, such as novelty, simplicity, authority, conformity and proselytism, describe what tends to help a meme spread.[3] Experimental work on which content people pass on is covered in [[Memetic selection]]."
+      ]
+    },
+    {
+      "title": "In the MADRU wiki",
+      "paras": [
+        "The preserved MADRU wiki's page on memetic engineering reproduced Grant's definition, including the line about writers of manifestos and commercials.[4] MADRU's own later ideas on deliberately building memes are described in [[Memetic technology]] and [[Memetic injection]]."
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetic warfare",
+    "Propaganda",
+    "Viral marketing",
+    "Memetic selection",
+    "Memetic Lexicon",
+    "Memetic technology"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Grant, Glenn",
+      "title": "Memetic Lexicon",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/MEMLEX.html",
+      "date": "1990"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "chapter": "11, Memes: the new replicators"
+    },
+    {
+      "kind": "paper",
+      "author": "Heylighen, Francis",
+      "year": 1998,
+      "title": "What makes a meme successful? Selection criteria for cultural evolution",
+      "journal": "Proceedings of the 15th International Congress on Cybernetics, Namur",
+      "url": "https://pespmc1.vub.ac.be/Papers/MemeticsNamur.html"
+    },
+    {
+      "kind": "madru",
+      "page": "Memetic engineering"
+    }
+  ]
+}

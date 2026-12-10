@@ -1,0 +1,52 @@
+{
+  "title": "Adam McNamara",
+  "type": "person",
+  "short": "Neuroscientist at the University of Surrey who proposed in 2011 splitting memes into internal i-memes and external e-memes so that they could be studied with neuroimaging.",
+  "aliases": [
+    "McNamara"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Memetics"
+  ],
+  "infobox": {
+    "Fields": "Neuroscience; psychology",
+    "Known for": "The i-meme and e-meme distinction (2011)",
+    "Notable works": "\"Can We Measure Memes?\" (2011)"
+  },
+  "lead": [
+    "**Adam McNamara** is a neuroscientist who was in the Department of Psychology at the University of Surrey when he published \"Can We Measure Memes?\" (2011) in Frontiers in Evolutionary Neuroscience.[1][2] In it he proposed calling memes represented in the nervous system i-memes and those represented in the environment e-memes, and argued that neuroimaging could now be used to track i-memes as they change.[1]"
+  ],
+  "sections": [
+    {
+      "title": "Can We Measure Memes?",
+      "paras": [
+        "McNamara argued that cognitive neuroscience had largely ignored memes because they are hard to define and are assumed to be unmeasurable, and that a precise definition is not required for controlled experiments on how memes start and spread.[2] On his account e-memes are external forms such as media and words, while i-memes are the neural networks that encode a meme so that it can be perceived and passed on.[2]",
+        "He proposed that an i-meme must link perceptual brain regions to a motor output for communication, since a meme has to be expressed to be transmitted, and suggested the mirror neuron system, especially Broca's area, as a likely site of that link.[2] He argued that functional magnetic resonance imaging connectivity methods could track changes in i-memes during learning, and that scanning two people at once could be used to study how ideas pass between them.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Meme",
+    "Memotype"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "McNamara, Adam",
+      "year": 2011,
+      "title": "Can We Measure Memes?",
+      "journal": "Frontiers in Evolutionary Neuroscience",
+      "volume": "3",
+      "doi": "10.3389/fnevo.2011.00001"
+    },
+    {
+      "kind": "web",
+      "author": "McNamara, Adam",
+      "title": "Can We Measure Memes? (abstract)",
+      "site": "Frontiers in Evolutionary Neuroscience",
+      "url": "https://www.frontiersin.org/article/10.3389/fnevo.2011.00001/abstract"
+    }
+  ]
+}

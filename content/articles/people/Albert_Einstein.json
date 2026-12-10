@@ -1,0 +1,53 @@
+{
+  "title": "Albert Einstein",
+  "short": "German-born theoretical physicist (1879 to 1955), studied as a case of discovery by analogy in Hofstadter and Sander's Surfaces and Essences.",
+  "aliases": [],
+  "infobox": {
+    "Born": "14 March 1879",
+    "Died": "18 April 1955",
+    "Fields": "Theoretical physics",
+    "Known for": "Theories of relativity; the photoelectric effect"
+  },
+  "lead": [
+    "**Albert Einstein** (1879 to 1955) was a German-born theoretical physicist, the author of the theories of special and general relativity.[1][2] In the literature on concepts and abstraction he appears as a case study in how analogy drives scientific discovery, notably in [[Douglas Hofstadter]] and [[Emmanuel Sander]]'s book [[Surfaces and Essences]] (2013).[3]"
+  ],
+  "sections": [
+    {
+      "title": "Analogy in Hofstadter and Sander",
+      "paras": [
+        "The middle part of Surfaces and Essences follows analogy in scientific discovery, with extended studies of how [[Henri Poincaré|Henri Poincare]] and Einstein reached new ideas through chains of analogies.[3] The book's claim is that analogy-making, the same process by which a child stretches a word to a new object, is also how physicists extend a concept into a new domain, so that the thinking of a great scientist differs in scale from everyday thought and not in kind.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Surfaces and Essences",
+    "Douglas Hofstadter"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Albert Einstein (Q937)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q937"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Albert Einstein",
+      "url": "https://en.wikipedia.org/wiki/Albert_Einstein"
+    },
+    {
+      "kind": "web",
+      "author": "Cohen, Martin",
+      "title": "Surfaces and Essences: Analogy As the Fuel and Fire of Thinking, by Douglas R. Hofstadter and Emmanuel Sander",
+      "site": "Times Higher Education",
+      "url": "https://www.timeshighereducation.com/node/114457",
+      "date": "2013-07-18"
+    }
+  ],
+  "type": "person",
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Abstraction"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "title": "Edward Burnett Tylor",
+  "type": "person",
+  "short": "English anthropologist (1832 to 1917) whose Primitive Culture (1871) ranked societies on a ladder of stages.",
+  "aliases": [
+    "Edward Tylor",
+    "Tylor"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "2 October 1832",
+    "Died": "2 January 1917",
+    "Nationality": "British",
+    "Fields": "Anthropology",
+    "Known for": "Early cultural evolutionism",
+    "Notable works": "Primitive Culture (1871)"
+  },
+  "lead": [
+    "**Edward Burnett Tylor** (1832 to 1917) was an English anthropologist.[1] In the history of [[Cultural evolution|cultural evolution]] he is a leading example of the nineteenth-century approach that placed societies on a single ladder of progress.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Unilineal evolution",
+      "paras": [
+        "[[Herbert Spencer]] saw evolution as progress through fixed stages. The anthropologists Tylor, in *Primitive Culture* (1871), and [[Lewis H. Morgan|Lewis Henry Morgan]], in *Ancient Society* (1877), ranked human societies on a ladder from savagery through barbarism to civilisation, with Western societies at the top.[2][3][4] [[Franz Boas]] argued against such progress theories, and evolutionary theories of culture fell out of favour in the social sciences in the early to mid twentieth century, partly because of that rejection.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cultural evolution"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Edward Burnett Tylor (Q141037)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q141037"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "History of cultural evolution",
+      "site": "Cultural Evolution Society",
+      "url": "https://culturalevolutionsociety.org/about-cultural-evolution/history-of-cultural-evolution/"
+    },
+    {
+      "kind": "book",
+      "author": "Tylor, Edward B.",
+      "year": 1871,
+      "title": "Primitive Culture: Researches into the Development of Mythology, Philosophy, Religion, Art, and Custom",
+      "publisher": "John Murray",
+      "place": "London"
+    },
+    {
+      "kind": "book",
+      "author": "Morgan, Lewis H.",
+      "year": 1877,
+      "title": "Ancient Society",
+      "publisher": "Henry Holt",
+      "place": "New York"
+    }
+  ]
+}

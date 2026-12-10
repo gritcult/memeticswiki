@@ -1,0 +1,51 @@
+{
+  "title": "Chris Bell (researcher)",
+  "type": "person",
+  "short": "Co-author, with Chip Heath and Emily Sternberg, of the 2001 study of emotional selection in urban legends.",
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Memetics"
+  ],
+  "infobox": {
+    "Affiliation at the time": "Duke University",
+    "Known for": "\"Emotional selection in memes: The case of urban legends\" (2001)"
+  },
+  "lead": [
+    "**Chris Bell** is a researcher who co-wrote, with [[Chip Heath]] and Emily Sternberg, \"Emotional selection in memes: The case of urban legends\" (2001).[1]"
+  ],
+  "sections": [
+    {
+      "title": "Contribution to memetics",
+      "paras": [
+        "The paper appeared in the Journal of Personality and Social Psychology.[1] It reported that people preferred to pass on versions of an urban legend that evoked more disgust, and that legends containing more disgusting elements were more widely circulated online.[1][2] The authors framed the question as one of informational selection, such as truth or moral lesson, against emotional selection.[2]",
+        "Bell and Sternberg were at Duke University when the paper was written, and Heath was at Stanford.[2] It is cited in discussions of [[Meme|memes]] and [[Memetic selection]] as evidence that emotion shapes which stories spread."
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetic selection",
+    "Meme",
+    "Chip Heath"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Heath, Chip; Bell, Chris; Sternberg, Emily",
+      "year": 2001,
+      "title": "Emotional selection in memes: The case of urban legends",
+      "journal": "Journal of Personality and Social Psychology",
+      "volume": "81",
+      "issue": "6",
+      "pages": "1028-1041",
+      "doi": "10.1037/0022-3514.81.6.1028"
+    },
+    {
+      "kind": "web",
+      "author": "Heath, Chip; Bell, Chris; Sternberg, Emily",
+      "title": "Emotional selection in memes: The case of urban legends (author copy)",
+      "site": "bec.ucla.edu",
+      "url": "https://bec.ucla.edu/wp-content/uploads/sites/108/archive/papers/Heath_Emotional_Selection.pdf"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "title": "Allen Lane",
+  "short": "British publisher (1902 to 1970), founder of Penguin Books, whose Allen Lane imprint published Dennett's Darwin's Dangerous Idea in London.",
+  "aliases": [],
+  "infobox": {
+    "Born": "21 September 1902",
+    "Died": "7 July 1970",
+    "Nationality": "British",
+    "Occupation": "Publisher",
+    "Known for": "Founding Penguin Books"
+  },
+  "lead": [
+    "**Allen Lane** (1902 to 1970) was a British publisher who founded Penguin Books, the pioneer of cheap paperbacks.[1] His name is carried by Penguin's Allen Lane imprint, which published [[Daniel Dennett]]'s [[Darwin's Dangerous Idea]] in London in 1995.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Connection to Darwin's Dangerous Idea",
+      "paras": [
+        "Darwin's Dangerous Idea: Evolution and the Meanings of Life was published by Simon and Schuster in New York and by Allen Lane in London in 1995.[2][3] The book is a major philosophical defence of evolution by natural selection as a general algorithm, and it gives memes a prominent role in explaining culture.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Darwin's Dangerous Idea",
+    "Daniel Dennett"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Allen Lane (Q1263483)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1263483"
+    },
+    {
+      "kind": "book",
+      "author": "Dennett, Daniel C.",
+      "year": 1995,
+      "title": "Darwin's Dangerous Idea: Evolution and the Meanings of Life",
+      "publisher": "Simon and Schuster",
+      "place": "New York",
+      "isbn": "978-0-684-80290-9"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Darwin's dangerous idea (Allen Lane, the Penguin Press, 1995)",
+      "site": "Open Library",
+      "url": "https://openlibrary.org/isbn/0713990902"
+    }
+  ],
+  "type": "person",
+  "categories": [
+    "People",
+    "Books"
+  ]
+}

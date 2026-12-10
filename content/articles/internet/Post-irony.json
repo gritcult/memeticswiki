@@ -1,0 +1,114 @@
+{
+  "title": "Post-irony",
+  "type": "concept",
+  "short": "A state in which ironic and sincere intent are so mixed that neither can be separated out; a defining mode of much internet humour from the 2010s.",
+  "aliases": [
+    "Postirony",
+    "Post-ironic",
+    "Metairony",
+    "Ironic memes"
+  ],
+  "categories": [
+    "Internet culture",
+    "Internet memes",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Field": "Literary criticism; internet culture",
+    "Related": "[[Shitposting]], New Sincerity, [[Internet meme]]"
+  },
+  "lead": [
+    "**Post-irony** is a term for a state in which earnest and ironic intent become entangled, so that a statement or image is neither clearly a joke nor clearly sincere. In a second, less common sense it means a return from irony to sincerity, close to the literary idea of the New Sincerity.[1] The word began in literary criticism, where it was attached to writers who followed [[David Foster Wallace]]'s critique of postmodern irony, and was later taken up to describe the layered, self-referential humour of internet memes.[1][2]",
+    "In meme culture, post-ironic content typically repeats a joke so many times, or frames it with so many layers of irony, that the original target of the joke dissolves. Researchers of online extremism have stressed the other side of the same ambiguity: when no one can tell whether a message is meant, it can circulate widely while its author keeps the option of saying it was only a joke.[1][4][5]"
+  ],
+  "sections": [
+    {
+      "title": "Literary origins",
+      "paras": [
+        "In his 1993 essay \"E Unibus Pluram: Television and U.S. Fiction\", Wallace argued that irony, once a weapon against hypocrisy, had been absorbed by television and advertising and had become a defensive habit that made sincere statement embarrassing. He called for fiction that would risk sincerity again.[2] Critics have since described Wallace, [[Dave Eggers]] and later writers as postironic, and the literary scholar [[Lee Konstantinou]] examined the idea at book length in Cool Characters: Irony and American Fiction (2016).[1][3]",
+        "The term has always had sceptics. Writing in The Guardian in 2003, Zoe Williams objected that calling the age post-ironic wrongly implied that irony had ended or that people had become more ironic than before.[1]"
+      ]
+    },
+    {
+      "title": "In internet culture",
+      "paras": [
+        "Online, post-irony names humour that builds on irony rather than escaping it. A meme may be shared ironically, then shared ironically by people mocking the ironic sharers, until its meaning depends on knowing the whole history of its use. Commentators have noted that post-ironic memes often do not aim at conventional quality at all, and that their absurdity or deliberate badness is itself the point.[1] Much [[Shitposting|shitposting]] works in this mode, mixing ironic trolling with occasional sincere statements so that readers cannot easily tell which is which.[5]",
+        "Post-irony can also carry sincere feeling in disguise. Memes that frame real anxiety, loneliness or affection in absurd or self-mocking language let posters say something earnest while keeping a joking distance, which is one reason the term is applied to the humour of younger internet users.[1]"
+      ]
+    },
+    {
+      "title": "Politics and extremism",
+      "paras": [
+        "The ambiguity of post-ironic communication became a central concern after the 2016 United States election. Scholars such as Viveca Greene have analysed how far-right meme makers used satire and irony to spread their views and to draw in, or \"redpill\", ordinary internet users.[4] After the Christchurch mosque attacks of March 2019, [[Robert Evans (journalist)|Robert Evans]] of Bellingcat described the attacker's manifesto as sincere beliefs buried under layers of trolling and in-jokes, written partly to bait journalists into spreading it.[5] In such cases the uncertainty over whether a message is a joke is itself what lets it pass between audiences.[5]"
+      ]
+    },
+    {
+      "title": "Significance for memetics",
+      "paras": [
+        "For the study of memes, post-irony matters because it changes what is being copied. A post-ironic meme replicates a form and a stance (in [[Limor Shifman]]'s terms, the way the sender positions herself towards the text) while leaving its content open, so that different hosts can carry the same item with opposite intentions.[1][6] This makes post-ironic memes highly transmissible across groups that would reject each other's sincere messages."
+      ]
+    }
+  ],
+  "see_also": [
+    "Shitposting",
+    "Internet meme",
+    "Copypasta",
+    "Memetic warfare",
+    "Great Meme War"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Post-irony",
+      "url": "https://en.wikipedia.org/wiki/Post-irony"
+    },
+    {
+      "kind": "paper",
+      "author": "Wallace, David Foster",
+      "year": 1993,
+      "title": "E Unibus Pluram: Television and U.S. Fiction",
+      "journal": "Review of Contemporary Fiction",
+      "volume": "13",
+      "issue": "2",
+      "pages": "151-194"
+    },
+    {
+      "kind": "book",
+      "author": "Konstantinou, Lee",
+      "year": 2016,
+      "title": "Cool Characters: Irony and American Fiction",
+      "publisher": "Harvard University Press",
+      "place": "Cambridge, MA"
+    },
+    {
+      "kind": "paper",
+      "author": "Greene, Viveca S.",
+      "year": 2019,
+      "title": "\"Deplorable\" Satire: Alt-Right Memes, White Genocide Tweets, and Redpilling Normies",
+      "journal": "Studies in American Humor",
+      "volume": "5",
+      "issue": "1",
+      "pages": "31-69",
+      "doi": "10.5325/studamerhumor.5.1.0031"
+    },
+    {
+      "kind": "web",
+      "author": "Evans, Robert",
+      "title": "Shitposting, Inspirational Terrorism, and the Christchurch Mosque Massacre",
+      "site": "Bellingcat",
+      "url": "https://www.bellingcat.com/news/rest-of-world/2019/03/15/shitposting-inspirational-terrorism-and-the-christchurch-mosque-massacre/",
+      "date": "2019-03-15"
+    },
+    {
+      "kind": "paper",
+      "author": "Shifman, Limor",
+      "year": 2013,
+      "title": "Memes in a Digital World: Reconciling with a Conceptual Troublemaker",
+      "journal": "Journal of Computer-Mediated Communication",
+      "volume": "18",
+      "issue": "3",
+      "pages": "362-377",
+      "doi": "10.1111/jcc4.12013"
+    }
+  ]
+}

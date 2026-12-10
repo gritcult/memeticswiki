@@ -1,0 +1,141 @@
+{
+  "title": "John Laurent (historian)",
+  "type": "person",
+  "short": "Australian historian of science and economic thought (born 1947) who noted in 1999 the likeness between meme and Richard Semon's mneme.",
+  "aliases": [
+    "John Laurent",
+    "John Angus Laurent",
+    "J. Laurent"
+  ],
+  "categories": [
+    "People",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "1947, Caulfield, Victoria, Australia",
+    "Nationality": "Australian",
+    "Fields": "History of science, history of economic thought, science and technology studies",
+    "Institutions": "Griffith University",
+    "Education": "University of Queensland (BA 1976, BSc 1979); Griffith University (PhD 1984)",
+    "Known for": "Note on the origin of meme and mneme (1999); work on Darwinism and evolutionary economics",
+    "Notable works": "\"A Note on the Origin of 'Memes'/'Mnemes'\" (1999); Darwinism and Evolutionary Economics (2001, with John Nightingale); Evolutionary Economics and Human Nature (2003)"
+  },
+  "lead": [
+    "**John Laurent** (born 1947) is an Australian historian of science and of economic thought who lectured in the School of Science at Griffith University in Brisbane, where he worked on the history of evolutionary ideas and their uses in labour politics and economics.[2][3]",
+    "In memetics he is known for a short note in the [[Journal of Memetics]] in 1999 that drew attention to the resemblance between [[Richard Dawkins]]'s word meme and mneme, the German zoologist [[Richard Semon]]'s word for the memory of living things. He suggested that Dawkins, who knew the literature on termites, might have met the word through [[Maurice Maeterlinck]]'s popular book on them, though he had no direct evidence.[1]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Laurent was born in Caulfield, Victoria, in 1947. He took a BA and a BSc at the University of Queensland in 1976 and 1979, and an honours degree and then a PhD at Griffith University, completed in 1984.[2] He lectured in science and technology at Griffith and became a Fellow of the Linnean Society.[2][3] He was one of five authors of the textbook Science, Technology and Society: An Introduction (Cambridge University Press, 1998), which describes his interests as the history of ideas, including evolutionary theory, and economic history.[3]",
+        "His early research concerned science and the working class. A 1984 paper in Social Studies of Science showed that mechanics' institutes in the north of England were still very active late in the nineteenth century and that working-class students in their science classes often chose non-vocational subjects such as geology and physiology.[4] He wrote on the labour leader Tom Mann and the evolutionary socialism of the Australian labour movement, edited Tom Mann's social and economic writings (1988), and with Margaret Campbell wrote The Eye of Reason? [[Charles Darwin]] in Australasia (1987).[5][3]"
+      ]
+    },
+    {
+      "title": "Darwinism and economics",
+      "paras": [
+        "From the late 1990s Laurent turned to the place of Darwinian ideas in economic thought. With John Nightingale he edited Darwinism and Evolutionary Economics (Edward Elgar, 2001), to which he contributed chapters on Darwin and contemporary economists and on Keynes and Darwinism.[6] He edited Evolutionary Economics and Human Nature (2003), writing on Charles Darwin's view of human nature and on Augustine and the idea of economic man, and Henry George's Legacy in Economic Thought (2005), with a chapter asking whether George was an evolutionary economist.[7][8] He returned to the theme in \"Darwinism and economics\" in the journal Prometheus in 2012.[9]"
+      ]
+    },
+    {
+      "title": "Contribution to memetics",
+      "paras": [
+        "\"A Note on the Origin of 'Memes'/'Mnemes'\" appeared in the third volume of the [[Journal of Memetics]] in 1999, when Laurent was in Griffith's School of Science.[1] Dawkins had said in [[The Selfish Gene]] that he made the word meme by shortening mimeme, from a Greek root meaning to imitate. Laurent proposed a simpler possible source: [[Mneme|mneme]], from the Greek for remembering, Semon's term for the memory of living things, whose lasting traces he called engrams.[1]",
+        "He pointed out that Maeterlinck had borrowed Semon's phrase about engrams on the individual mneme in The Life of the White Ant, published in English in 1927, and that Dawkins cited the termite literature.[1] \"Nowhere does Dawkins refer to 'mneme',\" he wrote, \"but it is difficult to believe that he had not come across the term.\"[1] He also noted that Semon had used the word in a sense close to the one in which Juan Delius, whom Dawkins cited, later used meme.[1] The note offered no direct evidence that Dawkins knew Semon's word.[1] See [[History of memetics]]."
+      ]
+    }
+  ],
+  "see_also": [
+    "Mneme",
+    "Richard Semon",
+    "Meme",
+    "History of memetics"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Laurent, John",
+      "year": 1999,
+      "title": "A Note on the Origin of 'Memes'/'Mnemes'",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "3",
+      "pages": "20-21",
+      "url": "http://cfpm.org/jom-emit/1999/vol3/laurent_j.html"
+    },
+    {
+      "kind": "web",
+      "title": "Laurent, John (Angus) 1947-",
+      "site": "Contemporary Authors, via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/arts/educational-magazines/laurent-john-angus-1947"
+    },
+    {
+      "kind": "book",
+      "author": "Bridgstock, Martin; Burch, David; Forge, John; Laurent, John; Lowe, Ian",
+      "year": 1998,
+      "title": "Science, Technology and Society: An Introduction",
+      "publisher": "Cambridge University Press",
+      "place": "Cambridge",
+      "isbn": "978-0-521-58735-8",
+      "doi": "10.1017/CBO9780511620034"
+    },
+    {
+      "kind": "paper",
+      "author": "Laurent, John",
+      "year": 1984,
+      "title": "Science, Society and Politics in Late Nineteenth-Century England: A Further Look at Mechanics' Institutes",
+      "journal": "Social Studies of Science",
+      "volume": "14",
+      "issue": "4",
+      "pages": "585-619",
+      "doi": "10.1177/030631284014004004"
+    },
+    {
+      "kind": "paper",
+      "author": "Laurent, John",
+      "year": 1986,
+      "title": "Tom Mann, R. S. Ross and Evolutionary Socialism in Broken Hill, 1902-1912: Alternative Social Darwinism in the Australian Labour Movement",
+      "journal": "Labour History",
+      "issue": "51",
+      "pages": "54",
+      "doi": "10.2307/27508797"
+    },
+    {
+      "kind": "book",
+      "author": "Laurent, John; Nightingale, John (eds)",
+      "year": 2001,
+      "title": "Darwinism and Evolutionary Economics",
+      "publisher": "Edward Elgar",
+      "isbn": "978-1-84064-209-4",
+      "doi": "10.4337/9781843762942"
+    },
+    {
+      "kind": "book",
+      "author": "Laurent, John (ed.)",
+      "year": 2003,
+      "title": "Evolutionary Economics and Human Nature",
+      "publisher": "Edward Elgar",
+      "isbn": "978-1-84064-923-9",
+      "doi": "10.4337/9781035304714"
+    },
+    {
+      "kind": "book",
+      "author": "Laurent, John (ed.)",
+      "year": 2005,
+      "title": "Henry George's Legacy in Economic Thought",
+      "publisher": "Edward Elgar",
+      "isbn": "978-1-84376-885-2",
+      "doi": "10.4337/9781035351916"
+    },
+    {
+      "kind": "paper",
+      "author": "Laurent, John",
+      "year": 2012,
+      "title": "Darwinism and economics",
+      "journal": "Prometheus",
+      "volume": "30",
+      "issue": "3",
+      "doi": "10.1080/08109028.2012.703842"
+    }
+  ]
+}

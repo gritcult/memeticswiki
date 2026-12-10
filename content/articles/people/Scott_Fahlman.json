@@ -1,0 +1,56 @@
+{
+  "title": "Scott Fahlman",
+  "type": "person",
+  "short": "American computer scientist at Carnegie Mellon University who proposed the :-) emoticon in 1982.",
+  "aliases": [
+    "Fahlman",
+    "Scott E. Fahlman"
+  ],
+  "categories": [
+    "People",
+    "Internet culture",
+    "Internet memes"
+  ],
+  "infobox": {
+    "Born": "21 March 1948",
+    "Nationality": "American",
+    "Fields": "Computer science, artificial intelligence",
+    "Known for": "Proposing the :-) emoticon (1982)"
+  },
+  "lead": [
+    "**Scott Fahlman** (born 1948) is an American computer scientist and artificial intelligence researcher at Carnegie Mellon University, educated at the Massachusetts Institute of Technology.[1] He is credited in the [[History of internet memes]] with proposing the :-) emoticon in 1982.[2]"
+  ],
+  "sections": [
+    {
+      "title": "The emoticon",
+      "paras": [
+        "In 1982 Fahlman proposed typing :-) on a Carnegie Mellon bulletin board to mark messages meant as jokes.[2] Patrick Davison treats it as one of the first internet memes, and one that spread not by sending people to an original but by being used and varied everywhere.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "History of internet memes",
+    "Internet meme"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Scott Fahlman (Q92769)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q92769"
+    },
+    {
+      "kind": "chapter",
+      "author": "Davison, Patrick",
+      "year": 2012,
+      "title": "The Language of Internet Memes",
+      "book": "The Social Media Reader",
+      "editor": "Mandiberg, Michael",
+      "publisher": "New York University Press",
+      "place": "New York",
+      "pages": "120-134",
+      "doi": "10.18574/nyu/9780814764077.003.0013",
+      "url": "https://archive.org/details/TheSocialMediaReader"
+    }
+  ]
+}

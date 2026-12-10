@@ -1,0 +1,58 @@
+{
+  "title": "Julian Bigelow",
+  "type": "person",
+  "short": "American engineer and computer scientist (1913 to 2003), co-author with Wiener and Rosenblueth of the 1943 paper that explained purpose through feedback.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Cybernetics",
+    "Computing"
+  ],
+  "infobox": {
+    "Born": "19 March 1913",
+    "Died": "17 February 2003",
+    "Nationality": "American",
+    "Fields": "Engineering, computer science",
+    "Known for": "\"Behavior, Purpose and Teleology\" (1943)"
+  },
+  "lead": [
+    "**Julian Bigelow** (1913 to 2003) was an American engineer and computer scientist.[1] He is one of the three authors, with [[Norbert Wiener]] and [[Arturo Rosenblueth]], of \"Behavior, Purpose and Teleology\" (1943), a founding paper of [[Cybernetics]].[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Behavior, Purpose and Teleology",
+      "paras": [
+        "The paper, published in Philosophy of Science, argued that purposeful behaviour in animals or machines can be explained by negative feedback, in which a deviation from a goal is fed back to reduce the deviation.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cybernetics",
+    "Norbert Wiener",
+    "Arturo Rosenblueth"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Julian Bigelow (Q328632)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q328632"
+    },
+    {
+      "kind": "paper",
+      "author": "Rosenblueth, Arturo; Wiener, Norbert; Bigelow, Julian",
+      "year": 1943,
+      "title": "Behavior, Purpose and Teleology",
+      "journal": "Philosophy of Science",
+      "volume": "10",
+      "issue": "1",
+      "pages": "18-24",
+      "doi": "10.1086/286788"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Norbert Wiener",
+      "url": "https://en.wikipedia.org/wiki/Norbert_Wiener"
+    }
+  ]
+}

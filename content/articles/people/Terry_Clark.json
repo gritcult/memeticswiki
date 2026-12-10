@@ -1,0 +1,47 @@
+{
+  "title": "Terry Clark",
+  "type": "person",
+  "short": "Sociologist and editor of Gabriel Tarde's selected papers, whose encyclopaedia entry on Tarde is a standard account of his criminology.",
+  "aliases": [
+    "Terry N. Clark",
+    "Terry Nichols Clark"
+  ],
+  "categories": [
+    "People",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Fields": "Sociology",
+    "Known for": "Writing on Gabriel Tarde"
+  },
+  "lead": [
+    "**Terry Clark** is a sociologist who wrote the entry on [[Gabriel Tarde]] in the International Encyclopedia of the Social Sciences.[1] He judged Tarde's La criminalité comparée (1886), followed by La philosophie pénale, to be the most forceful criticism of [[Cesare Lombroso]]'s biological theory of crime put forward by the Italian school.[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "On Tarde",
+      "paras": [
+        "Tarde became co-director of the Archives d'anthropologie criminelle in 1893.[1][2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Gabriel Tarde"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Clark, Terry N.",
+      "title": "Tarde, Gabriel",
+      "site": "International Encyclopedia of the Social Sciences, via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/tarde-gabriel"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Gabriel Tarde (1843-1904)",
+      "site": "Histoire et patrimoine pénitentiaire, École nationale d'administration pénitentiaire",
+      "url": "https://www.enap.justice.fr/histoire/gabriel-tarde-1843-1904"
+    }
+  ]
+}

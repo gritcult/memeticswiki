@@ -1,0 +1,65 @@
+{
+  "title": "Roger Scruton",
+  "type": "person",
+  "short": "English conservative philosopher (1944 to 2020) who criticised both Deleuze and Guattari's A Thousand Plateaus and Dennett's use of meme theory.",
+  "aliases": [
+    "Scruton"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Criticism"
+  ],
+  "infobox": {
+    "Born": "27 February 1944",
+    "Died": "12 January 2020",
+    "Nationality": "British",
+    "Fields": "Aesthetics, political philosophy",
+    "Known for": "Philosophical conservatism"
+  },
+  "lead": [
+    "**Roger Scruton** (1944 to 2020) was an English philosopher and writer, working in aesthetics and conservative political thought, who held posts at Birkbeck, Boston University, Oxford and St Andrews.[1] Memetics encounters him as a critic: he objected to the reliance of [[Daniel Dennett]]'s *Breaking the Spell* on meme theory.[2]"
+  ],
+  "sections": [
+    {
+      "title": "As a critic",
+      "paras": [
+        "Critics of Dennett's *Breaking the Spell* (2006), which used evolutionary biology and memetics to suggest how religions arose from folk beliefs and why they persist, included Scruton, who objected to its reliance on meme theory.[2][3]",
+        "Scruton also dismissed Deleuze and Guattari's *[[A Thousand Plateaus]]* as unreadable.[4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Daniel Dennett",
+    "A Thousand Plateaus"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Roger Scruton (Q445939)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q445939"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Breaking the Spell: Religion as a Natural Phenomenon",
+      "url": "https://en.wikipedia.org/wiki/Breaking_the_Spell:_Religion_as_a_Natural_Phenomenon"
+    },
+    {
+      "kind": "paper",
+      "author": "Dennett, Daniel C.",
+      "year": 2001,
+      "title": "The Evolution of Culture",
+      "journal": "The Monist",
+      "volume": "84",
+      "issue": "3",
+      "pages": "305 to 324",
+      "doi": "10.5840/monist200184316"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "A Thousand Plateaus",
+      "url": "https://en.wikipedia.org/wiki/A_Thousand_Plateaus"
+    }
+  ]
+}

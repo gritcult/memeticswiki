@@ -1,0 +1,119 @@
+{
+  "title": "Meme ladder",
+  "type": "concept",
+  "short": "A chain from meme to heuristic, mental model, lattice framework and aesthetic, ordered by rising abstraction, in which the aesthetic then selects new memes.",
+  "aliases": [
+    "Meme to aesthetic ladder",
+    "Meta aesthetic",
+    "Lattice frameworks"
+  ],
+  "categories": [
+    "GRITCULT's concepts",
+    "Memetics",
+    "Abstraction"
+  ],
+  "madru": "Aesthetic",
+  "infobox": {
+    "Proposed by": "[[GRITCULT]]",
+    "First use": "7 January 2019",
+    "Steps": "Meme, heuristic, mental model, lattice framework, aesthetic",
+    "Field": "[[Memetics]], [[Abstraction]]",
+    "Related": "[[Ladder of abstraction]], [[Memeplex]], [[Abstraction theory of mind]]"
+  },
+  "lead": [
+    "The **meme ladder** is a chain of concepts running from a single [[Meme|meme]] up through heuristics, mental models and lattice frameworks to an aesthetic, with each step at a higher level of abstraction and complexity.[1] The chain was set out by [[GRITCULT]] in 2019 without a name; \"meme ladder\" is this wiki's label, and the [[Memetics Wiki]] filed it under \"meta aesthetic\" on its page Aesthetic.[1][2][3]",
+    "The ladder joins [[Memetics|memetics]] to the [[Abstraction theory of mind|abstraction theory of mind]]. Its top step loops back to the bottom: an aesthetic becomes the criterion by which a mind selects new memes.[1]"
+  ],
+  "sections": [
+    {
+      "title": "The chain",
+      "paras": [
+        "The chain in its original form reads:",
+        {
+          "quote": "meme =>heuristic => mental model => lattice like framework => Aesthetic=> (creation of selection criteria of memes) / increasing abstraction & complexity levels",
+          "cite": 1,
+          "by": "GRITCULT"
+        },
+        "Each step is built from the one below. One or more memes make a mental model, a mental model works as an axiom, one or more axioms make lattice frameworks, and one or more fluid frameworks make an aesthetic, which is thus a looser combination of frameworks.[1][3] The Memetics Wiki page added that if an aesthetic has parts, improving or changing those parts changes the whole, and that grasping an aesthetic is like learning another language.[2]"
+      ]
+    },
+    {
+      "title": "Mental models and insight",
+      "paras": [
+        "In this scheme a mental model is like a heuristic or an algorithm: a thought process that offers shortcuts to new perspectives and insights.[4] A lexicon of mental models, derived from the theory of abstraction, was planned as a companion to the ladder.[5]",
+        "The ladder also yields a definition of insight: an updating of priors, or the addition of a new mental model to the lattice of frameworks that makes up a worldview. On this view there is no unlearning, only learning.[6][7]"
+      ]
+    },
+    {
+      "title": "Related ideas",
+      "paras": [
+        "The phrase \"lattice frameworks\" recalls [[Charlie Munger]]'s 1994 talk at the University of Southern California business school, which urged students to arrange their experience \"on this latticework of models\" drawn from many fields.[8] The original statement of the chain does not name Munger.[1] The idea of steps of rising abstraction also resembles the [[Ladder of abstraction|ladder of abstraction]] in [[S. I. Hayakawa]]'s [[Language in Thought and Action]], which runs from a particular cow up to the general idea of wealth.[9]",
+        "Where Hayakawa's ladder describes words, the meme ladder describes how memes combine into larger structures, close to what memetics calls a [[Memeplex|memeplex]], and adds the return step by which an aesthetic decides which new memes are accepted.[1] In MADRU's vocabulary that selecting role makes an aesthetic an [[Epimemetics|epimeme]], a meme that acts on the uptake of other memes.[10]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Ladder of abstraction",
+    "Memeplex",
+    "Abstraction theory of mind",
+    "Abstraction clash",
+    "Memetics II"
+  ],
+  "sources": [
+    {
+      "kind": "post",
+      "id": "1082290516467830784",
+      "q": "1+ meme(s) = mental model ... 1+ fluid framework(s) = Aesthetic meme =>heuristic => mental model => lattice like framework => Aesthetic=> (creation of selection criteria of memes)"
+    },
+    {
+      "kind": "madru",
+      "page": "Aesthetic"
+    },
+    {
+      "kind": "post",
+      "id": "1412425677861707782",
+      "q": "1+ MEME(S) = MENTAL MODEL 1 MENTAL MODEL = AXIOM 1+ AXIOM(S) = LATTICE FRAMEWORKS."
+    },
+    {
+      "kind": "post",
+      "id": "1005841926887755778",
+      "q": "a mental model is like a heuristic or an algorithm, a thought process that allows you to shortcut into new perspectives and insights"
+    },
+    {
+      "kind": "post",
+      "id": "1011029964865593347",
+      "q": "note to self: create a lexicon of mental models. and mental-model-ology. derive from theory of abstraction."
+    },
+    {
+      "kind": "post",
+      "id": "1092468269683040256",
+      "q": "insight = updating of priors, new addition of mental model to lattice frameworks of worldview ... there is no unlearning, only learning."
+    },
+    {
+      "kind": "post",
+      "id": "1095979314196172800",
+      "q": "127th thread. On insight. ... An updating of lattice of mental models."
+    },
+    {
+      "kind": "web",
+      "author": "Munger, Charlie",
+      "title": "A Lesson on Elementary Worldly Wisdom As It Relates To Investment Management & Business",
+      "site": "Farnam Street",
+      "url": "https://fs.blog/great-talks/a-lesson-on-worldly-wisdom/",
+      "date": "1994"
+    },
+    {
+      "kind": "book",
+      "author": "Hayakawa, S. I.",
+      "year": 1949,
+      "title": "Language in Thought and Action",
+      "publisher": "Harcourt, Brace",
+      "place": "New York"
+    },
+    {
+      "kind": "post",
+      "id": "1098265014576840704",
+      "q": "how a meta language like aesthetics is a epimeme"
+    }
+  ]
+}

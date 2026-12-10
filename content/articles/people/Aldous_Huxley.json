@@ -1,0 +1,60 @@
+{
+  "title": "Aldous Huxley",
+  "short": "English writer (1894 to 1963), author of Brave New World, who promoted Jacques Ellul's The Technological Society.",
+  "aliases": [],
+  "infobox": {
+    "Born": "26 July 1894",
+    "Died": "22 November 1963",
+    "Nationality": "British",
+    "Fields": "Fiction, essays, philosophy",
+    "Known for": "Brave New World (1932)"
+  },
+  "lead": [
+    "**Aldous Huxley** (1894 to 1963) was a British novelist, essayist and philosopher, best known for the dystopian novel Brave New World (1932).[1][2] He appears in the memetics and propaganda literature as an early supporter of the French critic of technology [[Jacques Ellul]]."
+  ],
+  "sections": [
+    {
+      "title": "Link to Ellul",
+      "paras": [
+        "Huxley brought the French edition of Ellul's book to the attention of an English publisher, and so helped it reach English readers.[4] John Wilkinson's translation was published by Knopf in 1964 as The Technological Society, a study of how technical methods come to govern social life.[3]",
+        "Huxley's own fiction and essays dealt with the same themes of conditioning, persuasion and the management of populations by technical means, which is why his name recurs in discussions of propaganda.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Jacques Ellul",
+    "Propaganda"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Aldous Huxley (Q81447)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q81447"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Aldous Huxley",
+      "url": "https://en.wikipedia.org/wiki/Aldous_Huxley"
+    },
+    {
+      "kind": "book",
+      "author": "Ellul, Jacques",
+      "year": 1964,
+      "title": "The Technological Society",
+      "publisher": "Alfred A. Knopf",
+      "place": "New York",
+      "url": "https://archive.org/details/technologicalsoc0000ellu"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Jacques Ellul",
+      "url": "https://en.wikipedia.org/wiki/Jacques_Ellul"
+    }
+  ],
+  "type": "person",
+  "categories": [
+    "People",
+    "Philosophy"
+  ]
+}

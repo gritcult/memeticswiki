@@ -1,0 +1,64 @@
+{
+  "title": "H. P. Lovecraft",
+  "type": "person",
+  "short": "American writer of weird fiction (1890 to 1937), creator of the Cthulhu Mythos, who appears in accounts of the egregore idea.",
+  "aliases": [
+    "Lovecraft",
+    "Howard Phillips Lovecraft"
+  ],
+  "categories": [
+    "People",
+    "Occult and esoteric"
+  ],
+  "infobox": {
+    "Born": "20 August 1890, Providence, Rhode Island",
+    "Died": "15 March 1937, Providence, Rhode Island",
+    "Nationality": "American",
+    "Genre": "Weird fiction; horror",
+    "Notable works": "The Call of Cthulhu; At the Mountains of Madness; The Shadow over Innsmouth"
+  },
+  "lead": [
+    "**H. P. Lovecraft** (1890 to 1937) was an American author of horror and weird fiction, best known for the stories that later writers grouped as the Cthulhu Mythos.[1] In the literature on the [[Egregore]], the occult idea of a collective entity formed by a group's shared thought, the historian Mark Stavish includes Lovecraft among the twentieth-century writers through whom the idea passed.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Life and work",
+      "paras": [
+        "Born and dying in Providence, Rhode Island, Lovecraft was active as a writer from 1917 to 1937.[1] His best-known works include *The Call of Cthulhu*, *The Dunwich Horror*, *The Colour Out of Space*, *At the Mountains of Madness*, *The Shadow over Innsmouth*, *The Shadow Out of Time* and *The Case of Charles Dexter Ward*.[1]",
+        "The Cthulhu Mythos is a body of stories sharing a sense of cosmic insignificance, realistic settings and recurring entities and texts. The term itself was coined by later authors. The first Mythos stories appeared in 1920, and \"The Nameless City\" (1921) is the first that clearly belongs to it.[1]"
+      ]
+    },
+    {
+      "title": "Place in the egregore literature",
+      "paras": [
+        "Stavish's study traces the egregore idea from [[Éliphas Lévi]] through Martinism and the Russian esotericist Grigorii Mebes, and then to twentieth-century groups and writers including the Ancient and Mystical Order Rosae Crucis, Lovecraft, [[Julius Evola]] and [[Napoleon Hill]].[3][2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Egregore"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "H. P. Lovecraft",
+      "url": "https://en.wikipedia.org/wiki/H._P._Lovecraft"
+    },
+    {
+      "kind": "web",
+      "author": "Smoley, Richard",
+      "title": "Egregores: The Occult Entities That Watch over Human Destiny (review)",
+      "site": "Quest Magazine, Theosophical Society in America",
+      "url": "https://www.theosophical.org/publications/quest-magazine/egregores-the-occult-entities-that-watch-over-human-destiny"
+    },
+    {
+      "kind": "book",
+      "author": "Stavish, Mark",
+      "year": 2018,
+      "title": "Egregores: The Occult Entities That Watch Over Human Destiny",
+      "publisher": "Inner Traditions",
+      "place": "Rochester, Vermont",
+      "isbn": "978-1-62055-577-4"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Memetics Wiki">
+  <circle cx="32" cy="32" r="30.5" fill="#f1ede4" stroke="#54595d" stroke-width="1.5"/>
+  <g fill="none" stroke="#202122" stroke-width="2.6" stroke-linecap="round">
+    <path d="M11.5 30.5A20.5 20.5 0 0 1 45.5 16.5"/>
+    <path d="M52.5 33.5A20.5 20.5 0 0 1 18.5 47.5"/>
+  </g>
+  <path d="M49.6 12.2 48.2 21.4 41.4 16.9Z" fill="#202122"/>
+  <path d="M14.4 51.8 15.8 42.6 22.6 47.1Z" fill="#202122"/>
+  <text x="32" y="40" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#202122">M</text>
+</svg>

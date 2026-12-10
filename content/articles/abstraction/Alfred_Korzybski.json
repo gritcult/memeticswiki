@@ -1,0 +1,160 @@
+{
+  "title": "Alfred Korzybski",
+  "type": "person",
+  "short": "Polish-American engineer and philosopher (1879 to 1950) who founded general semantics and coined \"the map is not the territory\".",
+  "aliases": [
+    "Korzybski",
+    "Alfred Habdank Skarbek Korzybski"
+  ],
+  "categories": [
+    "Abstraction",
+    "People",
+    "Philosophy",
+    "Linguistics"
+  ],
+  "infobox": {
+    "Born": "3 July 1879, Warsaw",
+    "Died": "1 March 1950, Sharon, Connecticut",
+    "Nationality": "Polish; American citizen from 1940",
+    "Fields": "[[General semantics]], philosophy of language, epistemology",
+    "Known for": "[[Map and territory]], time-binding, the structural differential",
+    "Notable works": "Manhood of Humanity (1921), [[Science and Sanity]] (1933)"
+  },
+  "lead": [
+    "**Alfred Korzybski** (3 July 1879 to 1 March 1950) was a Polish-born engineer and independent scholar who founded [[General semantics|general semantics]], a discipline meant to train people to notice how language and the nervous system abstract from experience.[1] His best-known line, \"the map is not the territory\", is the founding statement of the [[Map and territory|map and territory]] distinction, and his account of orders of abstraction became, through [[S. I. Hayakawa]], the popular [[Ladder of abstraction|ladder of abstraction]].[2][3]",
+    "Korzybski set out his system in Manhood of Humanity (1921) and the much longer [[Science and Sanity]] (1933), and in 1938 set up the Institute of General Semantics, based in Chicago, to teach it.[1][4] His work influenced writers on language, psychotherapy, cybernetics and science fiction, and was also criticised as grandiose and unscientific.[5][6]"
+  ],
+  "sections": [
+    {
+      "title": "Early life and war service",
+      "paras": [
+        "Korzybski was born in Warsaw, then in the Russian Empire, to a family of the landed nobility; his father was an engineer in the Ministry of Communication.[1] He trained as a chemical engineer at the Warsaw Polytechnic Institute, taught mathematics, physics and languages at a Warsaw school, and studied in Germany and Italy.[1]",
+        "When the First World War began he volunteered for the Second Russian Army and served in the intelligence department of the General Staff, where he was wounded several times.[1] In December 1915 he was sent to Canada and the United States as an artillery inspector for the Russian army. After the Russian collapse in 1917 he worked for the French-Polish army as a recruiter and lectured for the United States government. He married the portrait painter [[Mira Edgerly-Korzybska|Mira Edgerly]] in January 1919 and stayed in America, becoming a citizen in 1940.[1]"
+      ]
+    },
+    {
+      "title": "Time-binding",
+      "paras": [
+        "Manhood of Humanity, published by E. P. Dutton in New York in 1921, proposed a functional definition of the human species.[4] Korzybski called plants \"chemistry-binding\" because they turn sunlight into stored energy, animals \"space-binding\" because they move about, and humans \"time-binding\" because each generation can begin where the previous one stopped, passing knowledge forward through symbols.[1][4] The book argued that human institutions lagged behind human technology because ethics, law and politics had not adopted the cumulative methods of science and engineering."
+      ]
+    },
+    {
+      "title": "General semantics",
+      "paras": [
+        "During the 1920s Korzybski asked why the time-binding capacity so often failed. He studied mathematics, physics and psychiatry, spending about two years observing patients at St Elizabeths Hospital in Washington under the psychiatrist [[William Alanson White]].[1] The result was Science and Sanity: An Introduction to Non-Aristotelian Systems and General Semantics, published in 1933 by the International Non-Aristotelian Library Publishing Company.[7]",
+        "The book argued that the subject and predicate structure of Indo-European languages, which Korzybski associated with [[Aristotle|Aristotelian]] logic, led people to identify words with things and to treat abstractions as fixed. In its place he proposed a \"non-Aristotelian\" system built on the premises that the map is not the territory and that no map covers all of its territory.[2][8] His teaching aid, the structural differential, was a hanging model of discs and tags showing how an event is abstracted first into an object of perception, then into a label, then into statements about labels; he applied for a patent on an early version, called the anthropometer, in 1923.[1] He also introduced \"extensional devices\", such as indexing (chair 1 is not chair 2), dating, and the use of \"etc.\", as habits to remind speakers that each thing and moment is different from the next.[9]"
+      ]
+    },
+    {
+      "title": "Institute and teaching",
+      "paras": [
+        "From 1934 Korzybski travelled to give seminars at universities and schools, and the first American Congress on General Semantics met at Ellensburg, Washington, in March 1935.[1] Private backers paid for the Institute of General Semantics, which he opened in Chicago in 1938 and moved to Lakeville, Connecticut, in 1946.[1] He taught there until his death from a coronary thrombosis on 1 March 1950. The Institute estimates that he held about 56 seminars and taught some 1,800 students.[1]"
+      ]
+    },
+    {
+      "title": "Influence and criticism",
+      "paras": [
+        "Korzybski's ideas reached a wide audience through his students and popularisers. Hayakawa's Language in Action (1939; Harcourt, Brace edition 1941), a Book-of-the-Month Club selection, turned general semantics into a textbook on clear thinking and the misuse of words.[3][11] [[Gregory Bateson]] delivered the Korzybski Memorial Lecture in 1970 and built his definition of information on the map and territory premise.[5] Later writers on [[Memetics|memetics]] and the MADRU wiki drew on Korzybski when describing how labels and slogans stand in for the things they name.[10]",
+        "Critics argued that Korzybski overstated his originality and his claims. The mathematician and writer [[Martin Gardner]] included general semantics among the pseudoscientific movements surveyed in Fads and Fallacies in the Name of Science (1957), and academic linguists and philosophers rarely accepted his sweeping account of Aristotelian language as a cause of mental illness.[6]"
+      ]
+    }
+  ],
+  "see_also": [
+    "General semantics",
+    "Science and Sanity",
+    "Map and territory",
+    "Ladder of abstraction",
+    "S. I. Hayakawa",
+    "Abstraction"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Institute of General Semantics",
+      "title": "Alfred Korzybski",
+      "site": "Institute of General Semantics",
+      "url": "https://generalsemantics.org/Alfred-Korzybski"
+    },
+    {
+      "kind": "book",
+      "author": "Korzybski, Alfred",
+      "year": 1994,
+      "title": "Science and Sanity: An Introduction to Non-Aristotelian Systems and General Semantics",
+      "edition": "5th",
+      "publisher": "Institute of General Semantics",
+      "place": "Englewood, New Jersey",
+      "pages": "58",
+      "isbn": "0-937298-01-8"
+    },
+    {
+      "kind": "web",
+      "author": "Heron, David W.",
+      "title": "Hayakawa, S(amuel) I(chiye)",
+      "site": "The Scribner Encyclopedia of American Lives, via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hayakawa-samuel-ichiye"
+    },
+    {
+      "kind": "book",
+      "author": "Korzybski, Alfred",
+      "year": 1921,
+      "title": "Manhood of Humanity: The Science and Art of Human Engineering",
+      "publisher": "E. P. Dutton",
+      "place": "New York",
+      "url": "https://archive.org/details/manhoodofhumanit00korzuoft"
+    },
+    {
+      "kind": "chapter",
+      "author": "Bateson, Gregory",
+      "year": 1972,
+      "title": "Form, Substance, and Difference",
+      "book": "Steps to an Ecology of Mind",
+      "publisher": "Chandler Publishing Company",
+      "place": "San Francisco",
+      "url": "https://faculty.washington.edu/jernel/521/Form.htm"
+    },
+    {
+      "kind": "book",
+      "author": "Gardner, Martin",
+      "year": 1957,
+      "title": "Fads and Fallacies in the Name of Science",
+      "publisher": "Dover",
+      "place": "New York"
+    },
+    {
+      "kind": "book",
+      "author": "Korzybski, Alfred",
+      "year": 1933,
+      "title": "Science and Sanity: An Introduction to Non-Aristotelian Systems and General Semantics",
+      "publisher": "International Non-Aristotelian Library Publishing Company",
+      "place": "Lancaster, Pennsylvania and New York",
+      "url": "https://archive.org/details/sciencesanityint00korz"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "About general semantics",
+      "site": "New York Society for General Semantics",
+      "url": "https://nysgs.org/About"
+    },
+    {
+      "kind": "web",
+      "author": "Kodish, Bruce I.",
+      "title": "Korzybski: A Biography (Free Online Edition), Chapter 45: Seminars, Part 3",
+      "site": "Korzybski Files",
+      "url": "https://korzybskifiles.blogspot.com/2015/02/chapter-45-seminars-part-3.html"
+    },
+    {
+      "kind": "madru",
+      "page": "Abstract"
+    },
+    {
+      "kind": "book",
+      "author": "Hayakawa, S. I.",
+      "year": 1941,
+      "title": "Language in Action: A Guide to Accurate Thinking, Reading and Writing",
+      "publisher": "Harcourt, Brace and Company",
+      "place": "New York",
+      "url": "https://archive.org/details/languageinaction00inhaya"
+    }
+  ]
+}

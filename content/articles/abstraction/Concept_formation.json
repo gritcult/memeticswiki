@@ -1,0 +1,217 @@
+{
+  "title": "Concept formation",
+  "type": "concept",
+  "short": "How people, animals and machines form general concepts from particular experiences, grouping things into categories that support inference.",
+  "aliases": [
+    "Concept learning",
+    "Category learning",
+    "Concept attainment",
+    "Categorisation"
+  ],
+  "categories": [
+    "Abstraction",
+    "Cognitive science",
+    "Philosophy"
+  ],
+  "madru": "Concept",
+  "infobox": {
+    "Field": "Cognitive psychology, developmental psychology, [[Cognitive science|cognitive science]], machine learning",
+    "Key figures": "Clark Hull, [[Lev Vygotsky]], [[Jerome Bruner]], [[Eleanor Rosch]], Douglas Medin, Gregory Murphy",
+    "Related": "[[Abstraction]], [[Abstract and concrete concepts]], [[Prototype theory]], [[Abstract ideas]]"
+  },
+  "lead": [
+    "**Concept formation** (also **concept learning** or **category learning**) is the process by which a mind comes to group different things as instances of one kind, forming a general concept such as \"dog\", \"triangle\" or \"fair\" from encounters with particular cases.[1] It is the psychological side of [[Abstraction|abstraction]]: forming a concept means keeping some features of experience and setting others aside, so that new cases can be recognised and reasoned about.[1]",
+    "Experimental study of concept formation began in the early twentieth century and passed through several theories of what a concept is: a definition, a [[Prototype theory|prototype]], a store of remembered examples, or part of a theory about the world.[1][2] The topic links the philosophical problem of [[Abstract ideas|abstract ideas]] to modern work in developmental psychology and machine learning, and to [[Memetics|memetics]], where shared concepts are among the things passed from mind to mind.[3][4]"
+  ],
+  "sections": [
+    {
+      "title": "Early experiments",
+      "paras": [
+        "The first systematic experiments were reported by the American psychologist [[Clark Hull]] in 1920. His participants learned nonsense names for Chinese characters; characters sharing a common component received the same name, and participants learned to name new characters correctly even when they could not say what the shared component was.[5] Hull treated concept formation as the gradual strengthening of a response to a common element, an approach that fitted the behaviourism of the time.[5]",
+        "The Soviet psychologist [[Lev Vygotsky]], in work published in 1934 and translated into English as Thought and Language, studied how children sorted blocks of different colours, shapes and sizes labelled with nonsense words. He described a development from unorganised heaps, through \"complexes\" held together by concrete and shifting links, to true concepts organised by a single abstract principle, and argued that word meanings and concepts develop through social use of language.[6]",
+        "In A Study of Thinking (1956), [[Jerome Bruner]], [[Jacqueline Jarrett Goodnow|Jacqueline Goodnow]] and George Austin treated concept attainment as active problem solving. Participants were shown cards varying in shape, colour, number and borders and had to discover a rule; the authors classified the strategies people used to test hypotheses, such as changing one attribute at a time.[7] This work, part of the cognitive revolution, assumed that concepts are defined by rules over features."
+      ]
+    },
+    {
+      "title": "Theories of concepts",
+      "paras": [
+        "Classical view. Since Aristotle, many philosophers and psychologists assumed that a concept is a definition: a set of features that are individually necessary and jointly sufficient for membership. [[Ludwig Wittgenstein]]'s argument that the members of categories such as \"game\" share only overlapping family resemblances, and the difficulty of finding definitions for most everyday words, undermined this view.[1]",
+        "Prototype view. In the 1970s [[Eleanor Rosch]] showed that categories have internal structure: some members are judged better examples than others, such as a robin as a more typical bird than a penguin, and typical members are recognised faster.[8] With Carolyn Mervis she related typicality to family resemblance, the degree to which an item shares features with other members.[9] Rosch and colleagues also identified a basic level of categorisation, such as \"chair\" rather than \"furniture\" or \"kitchen chair\", at which categories are most informative and are learned first by children.[10]",
+        "Exemplar view. [[Douglas Medin]] and Marguerite Schaffer proposed in 1978 that people classify a new item by its similarity to remembered examples, with no summary representation at all.[11] Exemplar models account for people's sensitivity to specific instances and correlations, and compete closely with prototype models in experiments.[2]",
+        "Theory view. Gregory Murphy and Medin argued in 1985 that similarity alone cannot explain why some groupings make sense and others do not; concepts are held together by people's background theories about causes and functions.[12] In experiments by Frank Keil, older children judged that a raccoon altered to look like a skunk was still a raccoon, reasoning from beliefs about its inner nature rather than its appearance.[2]",
+        "Many researchers now accept that people use more than one kind of representation, and Murphy's survey The Big Book of Concepts (2002) concluded that no single theory accounts for all the findings.[2]"
+      ]
+    },
+    {
+      "title": "Development and learning",
+      "paras": [
+        "Children learn concepts quickly and from few examples. Developmental psychologists have debated how much of this rests on innate core knowledge and how much on general learning; Susan Carey's The Origin of Concepts (2009) argued that children build new concepts, such as integers, by bootstrapping from innate representations with the help of language.[13] Computational work has modelled word learning as probabilistic inference: [[Fei Xu]] and [[Joshua Tenenbaum]] showed that a Bayesian learner, given a few labelled examples, generalises words to the right level of a category hierarchy in the way children do.[14]",
+        "In machine learning, concept learning from few examples remains hard. Brenden Lake, [[Ruslan Salakhutdinov]] and Tenenbaum reported in 2015 a model that learned new handwritten characters from a single example by representing them as simple programs for drawing strokes, and matched human performance on some tasks.[15] The [[Abstraction and Reasoning Corpus]] was designed to test this kind of ability, the formation of new abstractions from a handful of examples."
+      ]
+    },
+    {
+      "title": "Concepts, culture and memetics",
+      "paras": [
+        "Concepts are formed by individuals but mostly learned from others, through words that name categories a culture has already drawn. The cultural evolution theorist [[Liane Gabora]] proposed with Rosch and [[Diederik Aerts]] an \"ecological\" theory in which a concept has no fixed meaning but takes on different states in different contexts, a view intended to explain how concepts combine and change.[3]",
+        "The old MADRU wiki kept a long page on concepts describing them as the building blocks of thought, organised into superordinate, basic and subordinate levels.[16] Its page on language went further, proposing to treat a concept as a [[Meme|meme]] and describing language as a representational abstraction of memes.[4] On this view concept formation is where abstraction and memetics meet: a mind compresses experience into a concept, and the concept, once named, can be copied into other minds."
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstraction",
+    "Abstract and concrete concepts",
+    "Abstract ideas",
+    "Chunking (psychology)",
+    "Conceptual metaphor",
+    "Surfaces and Essences",
+    "Abstraction and Reasoning Corpus"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Margolis, Eric; Laurence, Stephen",
+      "title": "Concepts",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/concepts/"
+    },
+    {
+      "kind": "book",
+      "author": "Murphy, Gregory L.",
+      "year": 2002,
+      "title": "The Big Book of Concepts",
+      "publisher": "MIT Press",
+      "place": "Cambridge, Massachusetts"
+    },
+    {
+      "kind": "paper",
+      "author": "Gabora, Liane; Rosch, Eleanor; Aerts, Diederik",
+      "year": 2008,
+      "title": "Toward an ecological theory of concepts",
+      "journal": "Ecological Psychology",
+      "volume": "20",
+      "issue": "1",
+      "pages": "84-116",
+      "doi": "10.1080/10407410701766676"
+    },
+    {
+      "kind": "madru",
+      "page": "Language"
+    },
+    {
+      "kind": "paper",
+      "author": "Hull, Clark L.",
+      "year": 1920,
+      "title": "Quantitative aspects of the evolution of concepts: An experimental study",
+      "journal": "Psychological Monographs",
+      "volume": "28",
+      "issue": "1",
+      "doi": "10.1037/h0093130"
+    },
+    {
+      "kind": "book",
+      "author": "Vygotsky, Lev S.",
+      "year": 1962,
+      "title": "Thought and Language",
+      "translator": "Eugenia Hanfmann and Gertrude Vakar",
+      "publisher": "MIT Press",
+      "place": "Cambridge, Massachusetts"
+    },
+    {
+      "kind": "book",
+      "author": "Bruner, Jerome S.; Goodnow, Jacqueline J.; Austin, George A.",
+      "year": 1956,
+      "title": "A Study of Thinking",
+      "publisher": "Wiley",
+      "place": "New York"
+    },
+    {
+      "kind": "paper",
+      "author": "Rosch, Eleanor",
+      "year": 1975,
+      "title": "Cognitive representations of semantic categories",
+      "journal": "Journal of Experimental Psychology: General",
+      "volume": "104",
+      "issue": "3",
+      "pages": "192-233",
+      "doi": "10.1037/0096-3445.104.3.192"
+    },
+    {
+      "kind": "paper",
+      "author": "Rosch, Eleanor; Mervis, Carolyn B.",
+      "year": 1975,
+      "title": "Family resemblances: Studies in the internal structure of categories",
+      "journal": "Cognitive Psychology",
+      "volume": "7",
+      "issue": "4",
+      "pages": "573-605",
+      "doi": "10.1016/0010-0285(75)90024-9"
+    },
+    {
+      "kind": "paper",
+      "author": "Rosch, Eleanor; Mervis, Carolyn B.; Gray, Wayne D.; Johnson, David M.; Boyes-Braem, Penny",
+      "year": 1976,
+      "title": "Basic objects in natural categories",
+      "journal": "Cognitive Psychology",
+      "volume": "8",
+      "issue": "3",
+      "pages": "382-439",
+      "doi": "10.1016/0010-0285(76)90013-X"
+    },
+    {
+      "kind": "paper",
+      "author": "Medin, Douglas L.; Schaffer, Marguerite M.",
+      "year": 1978,
+      "title": "Context theory of classification learning",
+      "journal": "Psychological Review",
+      "volume": "85",
+      "issue": "3",
+      "pages": "207-238",
+      "doi": "10.1037/0033-295X.85.3.207"
+    },
+    {
+      "kind": "paper",
+      "author": "Murphy, Gregory L.; Medin, Douglas L.",
+      "year": 1985,
+      "title": "The role of theories in conceptual coherence",
+      "journal": "Psychological Review",
+      "volume": "92",
+      "issue": "3",
+      "pages": "289-316",
+      "doi": "10.1037/0033-295X.92.3.289"
+    },
+    {
+      "kind": "book",
+      "author": "Carey, Susan",
+      "year": 2009,
+      "title": "The Origin of Concepts",
+      "publisher": "Oxford University Press",
+      "place": "New York"
+    },
+    {
+      "kind": "paper",
+      "author": "Xu, Fei; Tenenbaum, Joshua B.",
+      "year": 2007,
+      "title": "Word learning as Bayesian inference",
+      "journal": "Psychological Review",
+      "volume": "114",
+      "issue": "2",
+      "pages": "245-272",
+      "doi": "10.1037/0033-295X.114.2.245"
+    },
+    {
+      "kind": "paper",
+      "author": "Lake, Brenden M.; Salakhutdinov, Ruslan; Tenenbaum, Joshua B.",
+      "year": 2015,
+      "title": "Human-level concept learning through probabilistic program induction",
+      "journal": "Science",
+      "volume": "350",
+      "issue": "6266",
+      "pages": "1332-1338",
+      "doi": "10.1126/science.aab3050"
+    },
+    {
+      "kind": "madru",
+      "page": "Concept"
+    }
+  ]
+}

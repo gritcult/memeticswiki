@@ -1,0 +1,62 @@
+{
+  "title": "John von Neumann",
+  "type": "person",
+  "short": "Hungarian-American mathematician (1903 to 1957) who took part in the Macy conferences on cybernetics.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Cybernetics",
+    "Computing"
+  ],
+  "infobox": {
+    "Born": "28 December 1903",
+    "Died": "8 February 1957",
+    "Nationality": "Hungarian and American",
+    "Fields": "Mathematics, physics, economics, computing",
+    "Known for": "Game theory; cellular automata and the universal constructor; the mathematical foundations of quantum mechanics"
+  },
+  "lead": [
+    "**John von Neumann** (1903 to 1957) was a Hungarian and American mathematician, physicist and computer scientist who became a US citizen in 1937.[1][2] In the history of [[Cybernetics]] he appears among the participants of the [[Macy conferences]], alongside Norbert Wiener, [[Claude Shannon]], [[Gregory Bateson]], [[Margaret Mead]] and [[Heinz von Foerster]].[3][4]"
+  ],
+  "sections": [
+    {
+      "title": "Work",
+      "paras": [
+        "Von Neumann held a tenured professorship at the Institute for Advanced Study from 1933.[2] He helped build the mathematical framework of quantum physics and contributed to game theory.[2] In computing he introduced or codified cellular automata, the universal constructor and the digital computer, and his analysis of self-replication preceded the discovery of the structure of DNA.[2]"
+      ]
+    },
+    {
+      "title": "Public service",
+      "paras": [
+        "He developed the mathematical models behind the explosive lenses used in an implosion-type nuclear weapon and served on the Atomic Energy Commission from 1955 until his death.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cybernetics",
+    "Macy conferences"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "John von Neumann",
+      "url": "https://en.wikipedia.org/wiki/John_von_Neumann"
+    },
+    {
+      "kind": "web",
+      "title": "John von Neumann (Q17455)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q17455"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Cybernetics",
+      "url": "https://en.wikipedia.org/wiki/Cybernetics"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Macy conferences",
+      "url": "https://en.wikipedia.org/wiki/Macy_conferences"
+    }
+  ]
+}

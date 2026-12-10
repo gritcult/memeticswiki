@@ -1,0 +1,132 @@
+{
+ "title": "Memetic velocity",
+ "type": "concept",
+ "short": "The speed at which memes change hands between minds and mutate, named by analogy with the velocity of money.",
+ "aliases": [
+  "Meme velocity"
+ ],
+ "categories": [
+  "GRITCULT's concepts",
+  "Memetics",
+  "Internet culture"
+ ],
+ "infobox": {
+  "Introduced by": "[[GRITCULT]]",
+  "First use": "8 August 2018",
+  "Field": "[[Memetics]]",
+  "Related": "[[Memetic entropy]], [[Memetic gravity]], [[Memetic time dilation]], [[Lindy paradox]]"
+ },
+ "lead": [
+  "**Memetic velocity** is the speed at which [[Meme|memes]] pass between minds and change as they go. The term borrows from the economists' velocity of money, since a meme, like money, has to change hands to circulate.[3] It was introduced by [[GRITCULT]] in 2018.[2][3]",
+  "The concept is linked to [[Memetic entropy]], [[Memetic gravity]] and [[Memetic time dilation]], and appears in the statement of the [[Lindy paradox]].[6][7][8]"
+ ],
+ "sections": [
+  {
+   "title": "Definition",
+   "paras": [
+    "The basic idea is that ease of replication means a higher velocity of reproduction and quicker transmission into human brains, treated as nodes in a network.[1] Low-entropy environments for communication have raised the speed at which memes evolve.[2] The name was explained by analogy with money:",
+    {
+     "quote": "i refer to it to velocity borrowing from money velocity as it needs to change hands (memes change nodes)",
+     "cite": 3,
+     "by": "GRITCULT"
+    }
+   ]
+  },
+  {
+   "title": "Measurement",
+   "paras": [
+    "Measuring memetic velocity is an open problem. Virality is one proxy, but the system is not closed: a person can be influenced, or infected, by a meme without visibly interacting with it.[4] Velocity also depends on the number of contact points between people. More contact between nodes means memes spread faster, as the growth of self-replicating video content since the early days of film shows.[5]"
+   ]
+  },
+  {
+   "title": "Connections",
+   "paras": [
+    "A low-entropy medium is one with faster iteration and more velocity; see [[Memetic time dilation]].[6] Gravity, in turn, is related to how much velocity a meme can generate.[7] Over-socialisation and memetic velocity are blamed for the loss of the common sense that once carried the idea behind the Lindy effect.[8] The [[MADRU]] Memetics Wiki page on [[Memetic drift|memetic drift]], last edited in December 2020, used the term the same way, saying that the higher memetic velocity of social media makes crowd dynamics less linear.[9][10]"
+   ]
+  },
+  {
+   "title": "Relation to established memetics",
+   "paras": [
+    "Speed of copying already had a place in memetics. [[Richard Dawkins]] named fecundity, the rate at which copies are made, as one of three properties of a successful replicator, next to copying-fidelity and longevity, and applied the same reasoning to memes; see [[Fidelity, fecundity and longevity]].[11] Memetic velocity adds the idea of circulation through a population, taken from economics.[3]",
+    "Empirical work has since measured something similar. A 2019 study in *Nature Communications* found that cultural items now gain and lose collective attention faster than in earlier decades, which its authors attributed to the rising production and consumption of content.[12] It did not use the term memetic velocity."
+   ]
+  }
+ ],
+ "see_also": [
+  "Memetic entropy",
+  "Memetic time dilation",
+  "Fidelity, fecundity and longevity",
+  "Virality",
+  "Attention economy"
+ ],
+ "sources": [
+  {
+   "kind": "post",
+   "id": "966699688727597056",
+   "q": "ease of replication means higher velocity of reproduction and quicker it is transmitted into human brains (nodes in a sense)"
+  },
+  {
+   "kind": "post",
+   "id": "1027188496556072960",
+   "q": "considering memetic velocity of transference how quick a meme evolves, now more true than ever thanks to low entropy environments for communication"
+  },
+  {
+   "kind": "post",
+   "id": "1030715915824975872",
+   "q": "memetime is a good point, i refer to it to velocity borrowing from money velocity as it needs to change hands (memes change nodes)"
+  },
+  {
+   "kind": "post",
+   "id": "1036654368433557504",
+   "q": "meme volatility => memetic velocity how to quantify memetic velocity via virality problem not a closed system someone can be influenced \"infected\" by a meme and not interact"
+  },
+  {
+   "kind": "post",
+   "id": "1039635776592592897",
+   "q": "node contact => memetice velocity how quick memes spread or able to spread all idea transmission is increasing it self"
+  },
+  {
+   "kind": "post",
+   "id": "1032692487322775560",
+   "q": "low entropy = faster iteration, more velocity"
+  },
+  {
+   "kind": "post",
+   "id": "1061444173864321025",
+   "q": "Gravity. Is related to how much velocity a meme can generate."
+  },
+  {
+   "kind": "post",
+   "id": "1086140077326172160",
+   "q": "Caveat would be it had existed and was called common sense. But due to over socialisation it's lost due to Memetic velocity."
+  },
+  {
+   "kind": "madru",
+   "page": "Memetic Drift"
+  },
+  {
+   "kind": "archive",
+   "title": "Memetic Drift (MADRU Memetics Wiki, archived copy)",
+   "site": "Internet Archive",
+   "url": "https://web.archive.org/web/20240810162959/https://memetics.miraheze.org/wiki/Memetic_Drift"
+  },
+  {
+   "kind": "book",
+   "author": "Dawkins, Richard",
+   "year": 1976,
+   "title": "The Selfish Gene",
+   "publisher": "Oxford University Press",
+   "place": "Oxford"
+  },
+  {
+   "kind": "paper",
+   "author": "Lorenz-Spreen, Philipp; Mønsted, Bjarke Mørch; Hövel, Philipp; Lehmann, Sune",
+   "year": 2019,
+   "title": "Accelerating dynamics of collective attention",
+   "journal": "Nature Communications",
+   "volume": "10",
+   "pages": "1759",
+   "doi": "10.1038/s41467-019-09311-w"
+  }
+ ]
+}

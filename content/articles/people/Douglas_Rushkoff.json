@@ -1,0 +1,51 @@
+{
+  "title": "Douglas Rushkoff",
+  "type": "person",
+  "short": "American writer and media theorist who described 'media viruses' in his 1994 book Media Virus!.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Internet culture",
+    "Memes and markets"
+  ],
+  "infobox": {
+    "Born": "18 February 1961",
+    "Nationality": "American",
+    "Fields": "Media theory; writing",
+    "Known for": "The 'media virus' idea",
+    "Notable works": "Media Virus! Hidden Agendas in Popular Culture (1994)"
+  },
+  "lead": [
+    "**Douglas Rushkoff** (born 1961) is an American writer and media theorist.[1] He is cited in the history of [[Viral marketing]] for his 1994 book *Media Virus!*, which described media events that spread like infections.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Media Virus!",
+      "paras": [
+        "Rushkoff described \"media viruses\" as media events that carry hidden ideological content and spread through conversation and imitation.[2] The book appeared from Ballantine Books in 1994.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Viral marketing",
+    "Media virus"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Douglas Rushkoff (Q717884)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q717884"
+    },
+    {
+      "kind": "book",
+      "author": "Rushkoff, Douglas",
+      "year": 1994,
+      "title": "Media Virus! Hidden Agendas in Popular Culture",
+      "publisher": "Ballantine Books",
+      "place": "New York",
+      "isbn": "978-0-345-38276-4",
+      "url": "https://rushkoff.com/books/media-virus"
+    }
+  ]
+}

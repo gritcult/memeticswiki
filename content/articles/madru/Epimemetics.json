@@ -1,0 +1,179 @@
+{
+  "title": "Epimemetics",
+  "type": "concept",
+  "short": "The study of epimemes, memes that decide whether and how other memes are taken up; used in MADRU's memetics by analogy with epigenetics.",
+  "aliases": [
+    "Epi-memetics",
+    "Epimeme",
+    "Epimemes",
+    "Epi-meme",
+    "Epimemetic selector"
+  ],
+  "categories": [
+    "GRITCULT's concepts",
+    "MADRU",
+    "Memetics"
+  ],
+  "madru": "Epimemetics",
+  "infobox": {
+    "Earlier use": "Russell Wright (about 2010)",
+    "Taken up by": "[[GRITCULT]], [[MADRU]]",
+    "First use": "2018 (in MADRU's sense)",
+    "Field": "[[Memetics]]",
+    "Related": "[[Vaccime]], [[Memetic selection]], [[Memetic immunity]]"
+  },
+  "lead": [
+    "**Epimemetics** is the study of epimemes: [[Meme|memes]] that act on other memes, deciding whether and in what form they are taken up.[1][2] The word had been promoted since about 2010 by Russell Wright, a search engine optimisation consultant, and was taken up by [[GRITCULT]] in 2018, who defined its subject as \"memes that affect the uptake and shape of other memes\".[3][4][5][1]",
+    "Two pages of the [[Memetics Wiki|MADRU wiki]], \"Epimemetics\" and \"Epimeme\", developed the idea by analogy with [[Epigenetics|epigenetics]], giving the scientific method, mathematics and the [[Vaccime|vaccime]] as examples of epimemes.[2][5]"
+  ],
+  "sections": [
+    {
+      "title": "Source of the term",
+      "paras": [
+        "The MADRU \"Epimemetics\" page credits the term to Wright, quoting his site to the effect that he proposed a \"meta-theory of epimemetics\" in 2011 and that it was accepted as a topic in the Freebase database in 2014.[5][6] An essay on the Laetus in Praesens site says Wright co-created a keyword tool called Theme Zoom and lists videos of his from 2010 with titles such as \"Unmapping the Web: genes, memes, temes and epimemes\".[4]",
+        "By 2018 Wright appeared to have set the topic aside.[3] His formulation that truth is a weak selector for memes but a strong selector for epimemes carried over into MADRU usage, where epimemes were glossed as long-term selectors of other memes.[7] The adjective also appears in the title of a 2017 chapter by Russell S. Gonnering and [[David Logan]] on organisational culture in health care.[8]"
+      ]
+    },
+    {
+      "title": "Examples of epimemes",
+      "paras": [
+        "Truth is treated as a subset of memes in general, since a meme does not have to be true to exist; the selectors that decide which memes a host accepts are themselves memes.[1] Mathematics carries built-in epimemes, such as logic and truth, which select among mathematical memes, a process described as intramemetic selection.[9] The [[Vaccime|vaccime]] is an epimeme that selects for other memes, and so are aesthetics, treated as a meta language, and rationality.[10][11][12]",
+        "The idea also applies to online content. A mismatch between a user and the content shown to them is compared to epigenetics, because not every meme suits every host.[13]"
+      ]
+    },
+    {
+      "title": "On the MADRU wiki",
+      "paras": [
+        "The \"Epimeme\" page, last edited in April 2019, states the analogy as genetics is to epigenetics as memetics is to epimemetics. It defines epigenetics as heritable change in gene function without change to the DNA sequence, and epimemetics as the study of the principles and mechanisms by which memes actively select other memes, over and above the ordinary [[Vector (memetics)|vectors]] of transmission. Its examples are the scientific method, which selects scientific memes by experiment, observation and consensus; the vaccime, as memetic inoculation; Luddism, which rejects memes about advanced technology; and mathematics, with logic and truth as built-in selectors.[2][15]",
+        "The shorter \"Epimemetics\" page, last edited on 20 February 2019, calls the field the study of \"epimemetic selectors\" and more Lamarckian than memetics. It orders the layers as epimemetics, memetics, epigenetics and genetics, and speculates that memetic expression might alter brain pathways through methylation, citing an earlier note on an epi-psychology in which environment affects phenotypes and brain patterns.[5][14]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "The biological model is C. H. Waddington's concept of the epigenotype, published in 1942, which dealt with the developmental processes that lie between genotype and phenotype.[16] Within [[Memetics|memetics]] the nearest older idea is the meta-meme: Glenn Grant's 1990 *Memetic Lexicon* defined a meta-meme as \"Any meme about memes\" and a vaccime as a meta-meme that confers resistance to other memes.[17] Epimemetics differs in its stress on selection, since an epimeme is defined by what it lets in or keeps out. In [[Francis Heylighen]]'s model of meme replication, in which a meme must be assimilated, retained, expressed and transmitted, such filters would act mainly at assimilation, the stage at which a host notices, understands and accepts a meme or fails to.[18]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Vaccime",
+    "Memetic selection",
+    "Memetic immunity",
+    "Memetic Lexicon",
+    "Meme ladder"
+  ],
+  "sources": [
+    {
+      "kind": "post",
+      "id": "1065954201925287936",
+      "q": "epi-memetics : memes that affect the uptake and shape of other memes"
+    },
+    {
+      "kind": "madru",
+      "page": "Epimeme"
+    },
+    {
+      "kind": "post",
+      "id": "1057404106564874240",
+      "q": "i will try to read as much on epimemetics by russel...he has abandoned it"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Psychosocial Implication in Gamma Animation (Part #8)",
+      "site": "Laetus in Praesens",
+      "url": "https://kairos.laetusinpraesens.org/gamma_m_h_8"
+    },
+    {
+      "kind": "madru",
+      "page": "Epimemetics"
+    },
+    {
+      "kind": "archive",
+      "title": "Epimemetics (MADRU Memetics Wiki, archived copy)",
+      "site": "Internet Archive",
+      "url": "https://web.archive.org/web/20240625083156/https://memetics.miraheze.org/wiki/Epimemetics",
+      "date": "2024-06-25"
+    },
+    {
+      "kind": "post",
+      "id": "1070986006608908288",
+      "q": "\"Truth is not a strong selector for memes, but Truth is a strong selector for Epimemes\" R Wright Epimemes = meta meme selectors (long term)"
+    },
+    {
+      "kind": "chapter",
+      "author": "Gonnering, Russell S.; Logan, David",
+      "year": 2017,
+      "title": "\"Epimemetic\" Landscape Relationship of Organizational Culture, Performance, and Compliance Versus Engagement",
+      "book": "Innovative Healthcare Systems for the 21st Century",
+      "publisher": "Springer",
+      "pages": "249-262",
+      "doi": "10.1007/978-3-319-55774-8_9"
+    },
+    {
+      "kind": "post",
+      "id": "1074556603347689472",
+      "q": "Math has inbuilt Epimemes. Memetic selectors. Such as logic, truth et al Intramemetic selection"
+    },
+    {
+      "kind": "post",
+      "id": "1092249353639682050",
+      "q": "Vaccime :: Memetic inoculation and security patches. a epimeme that selects for other memes"
+    },
+    {
+      "kind": "post",
+      "id": "1098265014576840704",
+      "q": "how a meta language like aesthetics is a epimeme"
+    },
+    {
+      "kind": "post",
+      "id": "1100062779506151424",
+      "q": "rationality is a epi-meme that selects for other memes"
+    },
+    {
+      "kind": "post",
+      "id": "1195813684225941505",
+      "q": "user/content mismatch is like epigenetics it is \"epi-memetics\"...not all memes are suited to you."
+    },
+    {
+      "kind": "post",
+      "id": "1018172442987106304",
+      "q": "epi-psychology (subset of evolutionary psychology and game theory, notion of costs) environment affects phenotypes and brain patterns"
+    },
+    {
+      "kind": "archive",
+      "title": "Epimeme (MADRU Memetics Wiki, archived copy)",
+      "site": "Internet Archive",
+      "url": "https://web.archive.org/web/20240625094909/https://memetics.miraheze.org/wiki/Epimeme",
+      "date": "2024-06-25"
+    },
+    {
+      "kind": "paper",
+      "author": "Waddington, C. H.",
+      "year": 2012,
+      "title": "The Epigenotype",
+      "journal": "International Journal of Epidemiology",
+      "volume": "41",
+      "issue": "1",
+      "pages": "10-13",
+      "doi": "10.1093/ije/dyr184",
+      "note": "Reprint of the 1942 paper in Endeavour"
+    },
+    {
+      "kind": "web",
+      "author": "Grant, Glenn",
+      "title": "Memetic Lexicon",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/MEMLEX.html",
+      "date": "1990"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis",
+      "title": "Meme replication: the memetic life-cycle",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/MEMEREP.html",
+      "date": "2001-11-23"
+    }
+  ]
+}

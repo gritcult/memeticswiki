@@ -1,0 +1,145 @@
+{
+  "title": "Host (memetics)",
+  "type": "term",
+  "short": "A person who carries a meme. The epidemiological vocabulary of hosts, infection and carriers, and the objections to it.",
+  "aliases": [
+    "Host",
+    "Meme host",
+    "Memetic host",
+    "Membot",
+    "Memeoid",
+    "Memetic infection",
+    "Infection (memetics)"
+  ],
+  "categories": [
+    "Memetics",
+    "Core concepts"
+  ],
+  "madru": "Host",
+  "infobox": {
+    "Defined in": "Glenn Grant, [[Memetic Lexicon]] (1990)",
+    "Definition": "A person who has been successfully infected by a meme",
+    "Related terms": "Infection, membot, memeoid, [[Vector (memetics)|vector]]",
+    "Field": "[[Memetics]]"
+  },
+  "lead": [
+    "A **host**, in [[Memetics|memetics]], is a person who carries a [[Meme|meme]]. Glenn Grant's [[Memetic Lexicon]] (1990) defined a host as \"a person who has been successfully infected by a meme\", part of a vocabulary of infection, carriers and immunity borrowed from epidemiology.[1]",
+    "The term comes from the picture of memes as parasites, which goes back to [[Richard Dawkins]]'s first account of memes in 1976.[2] It was central to the [[Mind virus|mind virus]] strand of memetics, and it was criticised by memeticists who thought the split between meme and host was itself a mistake.[3]"
+  ],
+  "sections": [
+    {
+      "title": "Origin of the image",
+      "paras": [
+        "In The Selfish Gene Dawkins quoted his colleague N. K. Humphrey, who had summed up an earlier draft by saying that memes should be regarded as living structures in a technical sense, and that \"when you plant a fertile meme in my mind you literally parasitize my brain, turning it into a vehicle for the meme's propagation\", as a virus parasitises the genetic machinery of a host cell.[2]",
+        "[[Susan Blackmore]] put the same idea in terms of the [[Meme's-eye view|meme's-eye view]]: from that view, every human is a machine for making more memes, \"a vehicle for propagation, an opportunity for replication and a resource to compete for\".[4]"
+      ]
+    },
+    {
+      "title": "In the Memetic Lexicon",
+      "paras": [
+        "Grant's lexicon built a detailed vocabulary around the host.[1]",
+        {
+          "list": [
+            "Infection: the successful encoding of a meme in a person's memory. An infection is inactive if the host does not feel inclined to pass the meme on, and active if it makes the host want to infect others. Someone exposed to a meme who does not remember it, consciously or otherwise, is not infected; but a host can be infected unconsciously and pass on a meme without knowing it, as many social norms are passed on.",
+            "Belief: Grant noted that some memeticists used infection as a synonym for belief, and objected that people often pass on memes they do not believe in, such as songs, jokes and fantasies.",
+            "Membot: a person whose whole life has become subordinated to spreading a meme, robotically and at any opportunity.",
+            "Memeoid: a person, in [[Keith Henson]]'s words, \"whose behavior is so strongly influenced by a [meme] that their own survival becomes inconsequential in their own minds\". Grant stressed that hosts and membots are not necessarily memeoids.",
+            "Belief-space: since a person can carry and pass on only a limited number of memes, memes compete for niches in the belief-space of individuals and societies (after Henson).",
+            "Immuno-depressants: conditions that lower a host's resistance to new memes, such as travel, exhaustion, isolation, loneliness and repeated exposure. See [[Memetic immunity]]."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The host in selection theory",
+      "paras": [
+        "[[Francis Heylighen]] made the host the site of the first two stages of meme replication. A meme must first be assimilated, meaning that the potential host notices it, understands it and accepts it, and then retained in the host's memory, before it can be expressed and passed on.[5] On this model the host is not a passive container: whether a meme is understood and accepted depends on what the host already knows and believes."
+      ]
+    },
+    {
+      "title": "Criticism",
+      "paras": [
+        "[[Derek Gatherer]] argued in 1998 that the most widely accepted definition of the meme, as a unit of information residing in a brain, implies a duality of meme and host on which the idea of thought contagion and the critique of religion as a mind virus had been built. He objected that the idea of a transmitted belief, as opposed to transmitted information, is highly problematic, and that the meme-host duality is equally suspect, and proposed that memetics count only observable behaviour and artefacts as memes.[3]",
+        "Later critics objected to the passivity the word implies. The 2023 Stanford Encyclopedia of Philosophy entry on cultural evolution notes that in memetics memes are individuated independently of the interests of the people who carry them, who are treated as mere hosts or scaffolds; Rosa Cao argued that cultural traits should instead mostly be individuated by the interests and capacities of the people who learn and pass them on.[6]"
+      ]
+    },
+    {
+      "title": "In the MADRU wiki",
+      "paras": [
+        "The preserved MADRU wiki defined a host as \"a person who has been successfully infected by a meme\", pointing on to pages on infection, the memebot and the memeoid, and to its own [[NPC (memetics)|NPC]] concept.[7] Its page on memetic infection added that a successful infection occurs when the host accepts and integrates the information the meme carries.[8] The idea is developed further in [[We Are Hosts for Memes]]."
+      ]
+    }
+  ],
+  "see_also": [
+    "Vector (memetics)",
+    "Mind virus",
+    "Memetic immunity",
+    "NPC (memetics)",
+    "We Are Hosts for Memes"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Grant, Glenn",
+      "title": "Memetic Lexicon",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/MEMLEX.html",
+      "date": "1990"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "chapter": "11, Memes: the new replicators"
+    },
+    {
+      "kind": "paper",
+      "author": "Gatherer, Derek",
+      "year": 1998,
+      "title": "Why the 'Thought Contagion' Metaphor is Retarding the Progress of Memetics",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "2",
+      "pages": "135-158",
+      "url": "http://cfpm.org/jom-emit/1998/vol2/gatherer_d.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Blackmore, Susan",
+      "year": 2000,
+      "title": "The Power of Memes",
+      "journal": "Scientific American",
+      "volume": "283",
+      "issue": "4",
+      "pages": "64-73",
+      "doi": "10.1038/scientificamerican1000-64",
+      "url": "https://www.susanblackmore.uk/articles/the-power-of-memes/"
+    },
+    {
+      "kind": "paper",
+      "author": "Heylighen, Francis",
+      "year": 1998,
+      "title": "What makes a meme successful? Selection criteria for cultural evolution",
+      "journal": "Proceedings of the 15th International Congress on Cybernetics, Namur",
+      "url": "https://pespmc1.vub.ac.be/Papers/MemeticsNamur.html"
+    },
+    {
+      "kind": "web",
+      "author": "Lewens, Tim; Buskell, Andrew",
+      "title": "Cultural Evolution",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/evolution-cultural/",
+      "date": "2023-05-22"
+    },
+    {
+      "kind": "madru",
+      "page": "Host"
+    },
+    {
+      "kind": "madru",
+      "page": "Memetic infection"
+    }
+  ]
+}

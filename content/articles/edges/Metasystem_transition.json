@@ -1,0 +1,159 @@
+{
+  "title": "Metasystem transition",
+  "type": "theory",
+  "short": "Valentin Turchin's term for the evolutionary emergence of a new, higher level of control over many copies of an existing system.",
+  "aliases": [
+    "Metasystem transitions",
+    "MST",
+    "Metasystem transition theory",
+    "Metasystem Transition Theory"
+  ],
+  "categories": [
+    "Cybernetics",
+    "Systems theory",
+    "Cultural evolution"
+  ],
+  "madru": "Metasystem transition",
+  "infobox": {
+    "Coined by": "[[Valentin Turchin]]",
+    "First use": "The Phenomenon of Science (Russian manuscript 1960s; English 1977)",
+    "Developed by": "[[Principia Cybernetica Project]] ([[Francis Heylighen]], Cliff Joslyn, Turchin)",
+    "Field": "Evolutionary cybernetics",
+    "Related": "Major transitions in evolution, [[Global brain]]"
+  },
+  "lead": [
+    "A **metasystem transition** (MST) is the evolutionary emergence of a higher level of organisation or control: many copies of a system are joined into a new system, which includes a mechanism that controls the behaviour and production of those copies.[1][2] The idea was introduced by the Soviet and later American cybernetician [[Valentin Turchin]] in The Phenomenon of Science, written in the Soviet Union in the 1960s and published in English in 1977, and was developed into a general theory by the [[Principia Cybernetica Project]].[3][2]",
+    "Standard examples include the origin of multicellular organisms from single cells and the emergence of human society from individuals.[1][2] Turchin treated thought and culture as the latest metasystem transitions in a sequence running back to the first animals, which makes the theory a framework for placing [[Memetics|memetics]] and cultural evolution within the history of life.[3][2]"
+  ],
+  "sections": [
+    {
+      "title": "Definition",
+      "paras": [
+        "Turchin and [[Cliff Joslyn]] gave the definition in functional terms. Take a system S of any kind. Suppose copies of it can be made, possibly with variation, and that these copies are united into a new system S′ which contains the S-type systems as subsystems and also an additional mechanism that controls their behaviour and production. Then S′ is a metasystem with respect to S, and its creation is a metasystem transition.[1] Repeated transitions produce a multilevel hierarchy of control.[1]",
+        "Each transition creates a new kind of activity: if A is the activity at the top level of a system, the transition adds a new activity, 'control of A'.[1] This lets one spot a metasystem transition even when the physical structure involved is unknown.[1]"
+      ]
+    },
+    {
+      "title": "Examples",
+      "paras": [
+        "Turchin described the evolution of animals as a ladder of such transitions, each one a 'quantum' of evolution:[2]",
+        {
+          "list": [
+            "Control of position = movement.",
+            "Control of movement = irritability, the simple reaction to a stimulus.",
+            "Control of irritability = reflex, the coordination of several reactions.",
+            "Control of reflexes = association, learning new links between stimuli and actions.",
+            "Control of association = thought, working out new routines by symbolic reasoning instead of experience.",
+            "Control of thought = culture, in which symbols and concepts themselves evolve.[2][3]"
+          ]
+        },
+        "Outside biology, Turchin and Joslyn cited the formation of an army from individual conscripts, and in computing [[John von Neumann]]'s idea of storing programs as data, which added a level of control above arithmetic, followed by machine-independent programming languages, which added another above the program.[1] Turchin also applied the idea to computer science itself, in his work on supercompilation, a method of program transformation.[2]"
+      ]
+    },
+    {
+      "title": "Development",
+      "paras": [
+        "Turchin's book first took shape in Russia in the 1960s. It was favourably reviewed but rejected for publication there because of his dissident activities, and appeared in English from Columbia University Press in 1977, around the time he was forced to emigrate.[3] Turchin and Cliff Joslyn started the Principia Cybernetica Project in the United States in 1989, and [[Francis Heylighen]] joined them from Belgium a year later; the project made the metasystem transition the centre of its evolutionary-cybernetic philosophy.[10][1] In 1995 Heylighen and Joslyn introduced a special issue of the journal World Futures devoted to the theory.[4]",
+        "Heylighen classified the main transitions in the history of evolution and argued that each one constrains the variation of the systems it controls.[5] In the same year, the biologists [[John Maynard Smith]] and [[Eörs Szathmáry]] published their influential account of the 'major transitions in evolution', such as the origin of chromosomes, of eukaryotic cells and of language, which overlaps with Turchin's idea while being grounded in population biology.[6][2]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Metasystem transition theory gives memetics a place in the history of life. On Turchin's account culture arises when thought itself comes under a higher level of control, so that concepts and symbols are no longer fixed but evolve; the units of that evolution correspond to what memetics calls [[Meme|memes]].[2][3] Heylighen and the psychologist Donald T. Campbell examined how selection at the level of society could produce such a transition among humans, and what obstacles, such as individual selfishness, stand in its way.[7]",
+        "The theory also underlies the idea of the [[Global brain|global brain]], which Heylighen describes as an emerging metasystem in which the internet becomes a control level coordinating human society.[8] The MADRU wiki introduced the term through the Principia Cybernetica pages, describing it as a bottom-up evolutionary feedback loop in which, as complexity rises, emerging patterns are used to impose a new layer of order, until either another layer is added or the system falls into chaos.[9]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Valentin Turchin",
+    "Principia Cybernetica Project",
+    "Global brain",
+    "Cybernetics",
+    "Francis Heylighen"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Turchin, Valentin; Joslyn, Cliff",
+      "title": "The Metasystem Transition",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/MST.html",
+      "date": "1999-07-19"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Metasystem transition",
+      "url": "https://en.wikipedia.org/wiki/Metasystem_transition"
+    },
+    {
+      "kind": "book",
+      "author": "Turchin, Valentin F.",
+      "year": 1977,
+      "title": "The Phenomenon of Science: A Cybernetic Approach to Human Evolution",
+      "publisher": "Columbia University Press",
+      "place": "New York",
+      "url": "http://pespmc1.vub.ac.be/POSBOOK.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Heylighen, Francis; Joslyn, Cliff",
+      "year": 1995,
+      "title": "Towards a theory of metasystem transitions: Introduction to the special issue",
+      "journal": "World Futures",
+      "volume": "45",
+      "issue": "1-4",
+      "pages": "1-4",
+      "doi": "10.1080/02604027.1995.9972552"
+    },
+    {
+      "kind": "paper",
+      "author": "Heylighen, Francis",
+      "year": 1995,
+      "title": "(Meta)systems as constraints on variation: a classification and natural history of metasystem transitions",
+      "journal": "World Futures",
+      "volume": "45",
+      "issue": "1-4",
+      "pages": "59-85",
+      "doi": "10.1080/02604027.1995.9972554"
+    },
+    {
+      "kind": "paper",
+      "author": "Szathmáry, Eörs; Maynard Smith, John",
+      "year": 1995,
+      "title": "The major evolutionary transitions",
+      "journal": "Nature",
+      "volume": "374",
+      "issue": "6519",
+      "pages": "227-232",
+      "doi": "10.1038/374227a0"
+    },
+    {
+      "kind": "paper",
+      "author": "Heylighen, Francis; Campbell, Donald T.",
+      "year": 1995,
+      "title": "Selection of organization at the social level: Obstacles and facilitators of metasystem transitions",
+      "journal": "World Futures",
+      "volume": "45",
+      "issue": "1-4",
+      "pages": "181-212",
+      "doi": "10.1080/02604027.1995.9972560"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis",
+      "title": "The Social Superorganism and its Global Brain",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/SUPORGLI.html"
+    },
+    {
+      "kind": "madru",
+      "page": "Metasystem transition"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Principia Cybernetica",
+      "url": "https://en.wikipedia.org/wiki/Principia_Cybernetica"
+    }
+  ]
+}

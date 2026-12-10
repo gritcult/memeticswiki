@@ -1,0 +1,54 @@
+{
+  "title": "Bernardo Huberman",
+  "type": "person",
+  "short": "Argentine American physicist and computer scientist (born 1943) who co-authored a large study of recommendation networks and viral marketing.",
+  "aliases": [
+    "Huberman"
+  ],
+  "categories": [
+    "People",
+    "Memes and markets",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Born": "1943",
+    "Nationality": "American",
+    "Fields": "Physics, computer science",
+    "Known for": "Studies of information spread in networks; \"The dynamics of viral marketing\" (2007)"
+  },
+  "lead": [
+    "**Bernardo Huberman** (born 1943) is an Argentine American physicist and computer scientist who has taught at university level.[1] He is cited in the study of [[Viral marketing]] as a co-author, with [[Jure Leskovec]] and [[Lada Adamic]], of a large empirical analysis of how product recommendations spread."
+  ],
+  "sections": [
+    {
+      "title": "The dynamics of viral marketing",
+      "paras": [
+        "Leskovec, Adamic and Huberman analysed a network of 4 million people who made 16 million recommendations about half a million products.[2] On average, recommendations were not very effective at prompting purchases and did not spread far.[2] The authors did identify some communities, products and price categories for which viral marketing seemed to work well.[2]",
+        "The paper appeared in ACM Transactions on the Web in 2007.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Viral marketing",
+    "Lada Adamic"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Bernardo Huberman (Q4893914)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4893914"
+    },
+    {
+      "kind": "paper",
+      "author": "Leskovec, Jure; Adamic, Lada A.; Huberman, Bernardo A.",
+      "year": 2007,
+      "title": "The dynamics of viral marketing",
+      "journal": "ACM Transactions on the Web",
+      "volume": "1",
+      "issue": "1",
+      "pages": "5",
+      "doi": "10.1145/1232722.1232727"
+    }
+  ]
+}

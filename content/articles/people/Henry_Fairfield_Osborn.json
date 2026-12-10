@@ -1,0 +1,70 @@
+{
+  "title": "Henry Fairfield Osborn",
+  "type": "person",
+  "short": "American palaeontologist (1857 to 1935), president of the American Museum of Natural History, who published the principle later called the Baldwin effect independently of James Mark Baldwin.",
+  "aliases": [
+    "Osborn",
+    "H. F. Osborn"
+  ],
+  "categories": [
+    "People",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "8 August 1857, Fairfield, Connecticut",
+    "Died": "6 November 1935, Garrison, New York",
+    "Nationality": "American",
+    "Fields": "Palaeontology; vertebrate anatomy",
+    "Known for": "Organic selection; presidency of the American Museum of Natural History (1908 to 1933)",
+    "Notable works": "The Age of Mammals (1910); The Origin and Evolution of Life (1916)"
+  },
+  "lead": [
+    "**Henry Fairfield Osborn** (1857 to 1935) was an American palaeontologist and president of the American Museum of Natural History from 1908 to 1933.[1] He is one of those who published, independently of [[James Mark Baldwin]], the principle of organic selection later known as the Baldwin effect.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Organic selection",
+      "paras": [
+        "Baldwin acknowledged that [[Conwy Lloyd Morgan]] and Osborn had published the same principle independently, and the palaeontologist George Gaylord Simpson's 1953 paper \"The Baldwin Effect\" fixed the name now used.[2][3] Osborn became a proponent of what he called organic selection, also known as the Baldwin effect, after abandoning the neo-Lamarckism of Edward Drinker Cope.[1] He also favoured orthogenesis, which he called aristogenesis, and argued that mutation and natural selection played no creative role in evolution.[1]"
+      ]
+    },
+    {
+      "title": "Career",
+      "paras": [
+        "Osborn was a professor at Columbia University, led the New York Zoological Society from 1909 to 1925 and co-founded the American Eugenics Society in 1922.[1] His books include *From the Greeks to Darwin* (1894), *Evolution of Mammalian Molar Teeth* (1907), *The Age of Mammals* (1910), *The Origin and Evolution of Life* (1916) and *Aristogenesis* (1934).[1]",
+        "His reputation was later damaged by his support for eugenics and racial theories, and by errors such as his 1922 identification of Nebraska Man, later identified as a peccary.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "James Mark Baldwin"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Henry Fairfield Osborn",
+      "url": "https://en.wikipedia.org/wiki/Henry_Fairfield_Osborn"
+    },
+    {
+      "kind": "book",
+      "author": "Baldwin, James Mark",
+      "year": 1902,
+      "title": "Development and Evolution",
+      "publisher": "Macmillan",
+      "place": "New York",
+      "pages": "39 to 40, 53 to 54",
+      "url": "https://archive.org/details/developmentande00baldgoog"
+    },
+    {
+      "kind": "paper",
+      "author": "Simpson, George Gaylord",
+      "year": 1953,
+      "title": "The Baldwin Effect",
+      "journal": "Evolution",
+      "volume": "7",
+      "issue": "2",
+      "pages": "110 to 117",
+      "doi": "10.1111/j.1558-5646.1953.tb00069.x"
+    }
+  ]
+}

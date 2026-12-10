@@ -1,0 +1,306 @@
+{
+  "title": "Criticism of memetics",
+  "type": "concept",
+  "short": "The main objections to memetics, from Dawkins's own doubts to Sperber, Atran, Kuper, Boyd and Richerson, Gould and Edmonds, and the replies of its defenders.",
+  "aliases": [
+    "Critiques of memetics",
+    "Objections to memetics",
+    "Criticism of meme theory"
+  ],
+  "categories": [
+    "Memetics",
+    "Criticism",
+    "Cultural evolution"
+  ],
+  "madru": null,
+  "infobox": {
+    "Subject": "[[Memetics]]",
+    "Main critics": "[[Dan Sperber]], Scott Atran, [[Adam Kuper]], Robert Boyd and Peter Richerson, [[Stephen Jay Gould]], [[Bruce Edmonds]]",
+    "Main defenders": "[[Richard Dawkins]], [[Daniel Dennett]], [[Susan Blackmore]]",
+    "Key texts": "[[Darwinizing Culture]] (2000); Edmonds, \"The revealed poverty of the gene-meme analogy\" (2005)"
+  },
+  "lead": [
+    "**Criticism of memetics** has come from anthropology, psychology, biology and philosophy, and from within memetics itself. The main objections are that culture is not copied but reconstructed, so that there is no cultural replicator; that cultural items do not form clear lineages; that culture cannot be cut into separate units; that the gene analogy adds nothing to explanations in terms of psychology; and that memetics produced no substantial empirical results.[1][2][3]",
+    "Some of these objections were raised by [[Richard Dawkins]] when he first developed the idea, and many were aired at the 1999 Cambridge conference that produced the book [[Darwinizing Culture]].[4][5] By 2005 [[Bruce Edmonds]], publisher of the [[Journal of Memetics]], had concluded that memetics in the narrow, gene-like sense had failed.[3] Defenders, notably [[Daniel Dennett]], replied by loosening what counts as a meme or by limiting memetics to the cultural traits that are in fact copied.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Dawkins's own doubts",
+      "paras": [
+        "In The Extended Phenotype (1982) Dawkins listed ways memes differ from genes: they are not strung out along chromosomes and may not compete for discrete loci or have identifiable alleles; their copying is probably much less precise; they may blend; their mutations may be directed rather than random; and there may be Lamarckian causal arrows from phenotype back to replicator. These differences, he wrote, \"may prove sufficient to render the analogy with genetic natural selection worthless or even positively misleading\". He suggested that the main value of the idea might lie in sharpening understanding of genetic selection rather than of culture.[4]",
+        "Dawkins also reported objections from his sociobiologist colleagues, who held that the ultimate test of a meme's success must be its contribution to genetic fitness, since brains are receptive to memes only because natural selection made them so. He rejected this, arguing that there is nothing magic about Darwinian fitness in the genetic sense: fitness is only a way of talking about the survival of replicators.[4]"
+      ]
+    },
+    {
+      "title": "Culture is reconstructed, not copied",
+      "paras": [
+        "The most influential objection came from the anthropologist [[Dan Sperber]]. In his 1985 paper proposing an [[Epidemiology of representations|epidemiology of representations]] he argued that representations tend to be transformed each time they are passed on: a listener does not reproduce the speaker's thoughts but builds thoughts of their own more or less close to them, so that faithful reproduction is a limiting case of transformation.[6] He doubted that standard epidemiological models could simply be borrowed to model cultural transmission, and said the same applied to other biological models of culture, such as Dawkins's.[6]",
+        "His chapter in Darwinizing Culture, \"An Objection to the Memetic Approach to Culture\", set out three minimal conditions for true replication: B must be caused by A, B must be similar to A in relevant respects, and the process that produces B must take the information that makes B similar to A from A itself. Much cultural recurrence meets the first two but not the third. His example was laughter, which is set off by the laughter of others but draws on a motor programme the laugher already has. In the same way, he argued, much cultural learning works by triggering and by inference from evolved, domain-specific dispositions rather than by copying.[5]",
+        "Sperber concluded that memetics would only be a reasonable research programme if copying played the major role in shaping most of culture, and that no psychologist believed cultural learning was essentially imitation. The idea of a meme, he wrote, was theoretically interesting and imitation was worth studying, but the larger project of memetics was on the wrong track.[5] His alternative, later developed with Nicolas Claidière and others as [[Cultural attraction theory|cultural attraction theory]], explains the stability of cultural traits by reconstruction that is biased by shared patterns of thought towards certain forms.[2]",
+        "The anthropologist [[Scott Atran]] made a similar case in 2001. He argued that the cognitive study of the modular human mind undermines memetics, because in culture, unlike in genetic replication, high-fidelity transmission is the exception and not the rule. Information mutates constantly as it is communicated, yet the results still conform to the input conditions of mental modules, and the information that suits those modules best is the easiest for children to learn and the most likely to spread, survive and recur across cultures.[7]"
+      ]
+    },
+    {
+      "title": "No clear lineages",
+      "paras": [
+        "[[Robert Boyd]] and [[Peter Richerson]] contributed the chapter \"Memes: Universal Acid or a Better Mousetrap?\" to Darwinizing Culture.[8] A central point, later taken up by [[Peter Godfrey-Smith]], is that a copy of a gene can be traced back to a single parent, whereas ideas are rarely copied from a single source. A person usually acquires a belief in God from several believers around them, not from one earlier token, which makes it unlikely that anything like Mendel's laws will be found for culture.[2][9]",
+        "The philosopher [[William C. Wimsatt|William Wimsatt]] pressed the point in 1999. On the Stanford Encyclopedia of Philosophy's reading, he argued that because people are creative and inferential, an idea or technology can have a fluctuating number of cultural parents, and that there is no stable analogue of a genome or germ line: the plan for a pot, the potter's actions and the finished pot can each act as the replicator, depending on what the next artisan attends to.[2][10]"
+      ]
+    },
+    {
+      "title": "Culture is not made of units",
+      "paras": [
+        "A third objection is that culture cannot be divided into discrete, separately transmitted traits. Ideas stand in logical relations to each other, and believing one often requires understanding many others.[2] [[Adam Kuper]], in his contribution to Darwinizing Culture, wrote: \"Unlike genes, cultural traits are not particulate.\" He gave the example of an idea about God, which cannot be separated from the other ideas it is bound up with in a particular religion.[11][2]",
+        "Rosa Cao argued in 2020 that cultural traits should mostly be individuated by the interests and capacities of the people who learn and pass them on. The authors of the Stanford Encyclopedia entry note that this is cold comfort for memeticists, whose memes are supposed to be individuated independently of the interests of their hosts.[2][12]"
+      ]
+    },
+    {
+      "title": "Nothing added",
+      "paras": [
+        "A fourth line of criticism accepts that culture evolves but denies that the meme adds anything. Jeremy Kendal and [[Kevin Lala|Kevin Laland]] argued in 2000 that memetics had developed in near isolation from the population-genetic models of cultural transmission already built by Luigi Luca Cavalli-Sforza, Marcus Feldman, Boyd and Richerson, and rejected the claim that there were meaningful differences between memetics and those population-genetic methods.[13] The Stanford Encyclopedia entry puts a related worry in general terms: being told that some ideas spread more successfully than others explains nothing until one says what makes them fitter, and the answer is likely to come from ordinary psychology, such as consumer psychology in the case of clothes fashions. It traces versions of this worry to [[Elliott Sober]] (1991) and to Joseph Fracchia and [[Richard Lewontin]] (1999).[2]",
+        "[[Kim Sterelny]] suggested that whether the meme is a useful concept depends on what is gained by distinguishing meme-like cultural inheritance from inheritance that is not meme-like.[2][14]"
+      ]
+    },
+    {
+      "title": "Metaphor and rhetoric",
+      "paras": [
+        "Some critics dismissed memes as a figure of speech. [[Susan Blackmore]] reported in 1997 that the philosopher [[Mary Midgley]] had called memes \"mythical entities\" that cannot have interests of their own, and that [[Stephen Jay Gould]] had called the idea of memes a \"meaningless metaphor\" in a radio debate and wished that the term cultural evolution itself would fall out of use. Blackmore placed Gould at one end of a continuum, with Dawkins and [[F. T. Cloak]] at the other as the only writers who treated their cultural unit as a true replicator; most researchers in between, she said, accepted cultural evolution but not a second replicator.[1]",
+        "The viral strand of memetics drew separate objections. [[Derek Gatherer]] argued in 1998 that the \"thought contagion\" or [[Mind virus|mind virus]] metaphor, and the split between meme and host on which it rests, were holding memetics back.[15] Limor Shifman, reviewing the standing objections in 2013, criticised the viral metaphor for presenting people as passive carriers.[16]"
+      ]
+    },
+    {
+      "title": "Failure to deliver",
+      "paras": [
+        "The most damaging criticism came from inside the field. In 2002 Bruce Edmonds set memetics three challenges: a conclusive case study of a cultural process that is evolutionary in the narrow sense, a theory of when memetic models are appropriate, and a simulation in which a memetic process emerges. If they were not met, he wrote, memetics would be increasingly ignored until it became a minor footnote in the history of science.[17]",
+        "In 2005, announcing that the Journal of Memetics had ceased for lack of quality submissions, Edmonds judged that the challenges had not been met. In \"The revealed poverty of the gene-meme analogy\" he argued that memetics in the narrow sense had failed because it provided no extra explanatory or predictive power beyond what was available without the analogy, and that the field had been marked by theorising at an extreme of abstraction, such as attempts to explain religion in general or consciousness before evidence or causal models were available. Evolutionary modelling of social processes in the broad sense, he said, would continue under other names.[3]"
+      ]
+    },
+    {
+      "title": "Replies",
+      "paras": [
+        "Dawkins answered the fidelity objection in his foreword to Blackmore's [[The Meme Machine]] (1999) with a thought experiment comparing two ways of passing on a Chinese junk: copying a drawing of one, or folding an origami junk after being shown how. In the origami case, he argued, what is passed on is a set of instructions that correct themselves as they are followed, so individual mistakes are not inherited; he concluded that this probably removes the objection that memes are copied with too little fidelity.[18][5] Sperber replied that the stability of the instructions is the very thing that needs explaining: people can infer what a demonstrator is aiming at only because they bring a great deal of prior knowledge to the task.[5]",
+        "Defenders have offered two broader responses to the reconstruction objection. The first, associated with Dennett's From Bacteria to Bach and Back (2017), loosens the requirements for being a meme: memes are ways of doing or making something, passed on perceptually, and faithful resemblance is enough, even when it is achieved by Sperber's attraction rather than strict copying. The second, suggested by Dennett and by Cao, accepts that not all cultural recurrence is replication but holds that some, perhaps much, of it is, and that the difference between meme-like and other cultural inheritance is worth studying.[2][19]",
+        "Against the claim that culture is not made of units, [[Michael J. O'Brien (archaeologist)|Michael O'Brien]] and colleagues argued in 2010 that a more mature view of genes restores the parallel: genes too must be studied alongside other genes and their developmental settings, and a DNA sequence can have different effects in different organisms.[2][20] Against the claim that memetics adds nothing to psychology, Dennett warned against assuming that ideas spread because people understand and endorse them; cultural selection, like the early stages of domestication, can be unconscious.[2]"
+      ]
+    },
+    {
+      "title": "Assessment",
+      "paras": [
+        "The 2023 Stanford Encyclopedia of Philosophy entry on cultural evolution concludes that memetics has not become well established in science, and that error-prone imitation and non-replicative recurrence raise serious problems for its generality: not all cultural traits are replicators, so not all are memes.[2] Most research on culture as an evolutionary process now uses looser analogies, such as [[Dual inheritance theory|dual inheritance theory]] and cultural attraction theory, which do not assume that cultural inheritance works like genetic inheritance.[2] The history of the debate is covered in [[Memetics]] and [[History of memetics]]."
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetics",
+    "Meme",
+    "Cultural attraction theory",
+    "Dual inheritance theory",
+    "Epidemiology of representations",
+    "Darwinizing Culture"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Blackmore, Susan",
+      "title": "The Power of the Meme Meme",
+      "site": "susanblackmore.uk (first published in Skeptic 5(2), 1997)",
+      "url": "https://www.susanblackmore.uk/articles/the-power-of-the-meme-meme-2/",
+      "date": "1997"
+    },
+    {
+      "kind": "web",
+      "author": "Lewens, Tim; Buskell, Andrew",
+      "title": "Cultural Evolution",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/evolution-cultural/",
+      "date": "2023-05-22"
+    },
+    {
+      "kind": "paper",
+      "author": "Edmonds, Bruce",
+      "year": 2005,
+      "title": "The revealed poverty of the gene-meme analogy: why memetics per se has failed to produce substantive results",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "9",
+      "url": "http://cfpm.org/jom-emit/2005/vol9/edmonds_b.html"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1999,
+      "title": "The Extended Phenotype: The Long Reach of the Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "edition": "revised edition (first published 1982)",
+      "chapter": "6, Organisms, groups and memes: replicators or vehicles?"
+    },
+    {
+      "kind": "chapter",
+      "author": "Sperber, Dan",
+      "year": 2000,
+      "title": "An Objection to the Memetic Approach to Culture",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "editor": "Robert Aunger",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "pages": "163-173"
+    },
+    {
+      "kind": "paper",
+      "author": "Sperber, Dan",
+      "year": 1985,
+      "title": "Anthropology and Psychology: Towards an Epidemiology of Representations",
+      "journal": "Man",
+      "volume": "20",
+      "issue": "1",
+      "pages": "73-89",
+      "doi": "10.2307/2802222"
+    },
+    {
+      "kind": "paper",
+      "author": "Atran, Scott",
+      "year": 2001,
+      "title": "The trouble with memes: Inference versus imitation in cultural creation",
+      "journal": "Human Nature",
+      "volume": "12",
+      "issue": "4",
+      "pages": "351-381",
+      "doi": "10.1007/s12110-001-1003-0"
+    },
+    {
+      "kind": "chapter",
+      "author": "Boyd, Robert; Richerson, Peter J.",
+      "year": 2000,
+      "title": "Memes: Universal Acid or a Better Mousetrap?",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "editor": "Robert Aunger",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "pages": "143-162"
+    },
+    {
+      "kind": "paper",
+      "author": "Godfrey-Smith, Peter",
+      "year": 2012,
+      "title": "Darwinism and cultural change",
+      "journal": "Philosophical Transactions of the Royal Society B: Biological Sciences",
+      "volume": "367",
+      "issue": "1599",
+      "pages": "2160-2170",
+      "doi": "10.1098/rstb.2012.0118"
+    },
+    {
+      "kind": "paper",
+      "author": "Wimsatt, William C.",
+      "year": 1999,
+      "title": "Genes, Memes, and Cultural Heredity",
+      "journal": "Biology and Philosophy",
+      "volume": "14",
+      "issue": "2",
+      "pages": "279-310",
+      "doi": "10.1023/A:1006646703557"
+    },
+    {
+      "kind": "chapter",
+      "author": "Kuper, Adam",
+      "year": 2000,
+      "title": "If Memes Are the Answer, What Is the Question?",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "editor": "Robert Aunger",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "pages": "174-188"
+    },
+    {
+      "kind": "paper",
+      "author": "Cao, Rosa",
+      "year": 2020,
+      "title": "Crowding out Memetic Explanation",
+      "journal": "Philosophy of Science",
+      "volume": "87",
+      "issue": "5",
+      "pages": "1160-1171",
+      "doi": "10.1086/710518"
+    },
+    {
+      "kind": "paper",
+      "author": "Kendal, Jeremy R.; Laland, Kevin N.",
+      "year": 2000,
+      "title": "Mathematical Models for Memetics",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "4",
+      "url": "http://cfpm.org/jom-emit/2000/vol4/kendal_jr&laland_kn.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Sterelny, Kim",
+      "year": 2006,
+      "title": "Memes Revisited",
+      "journal": "The British Journal for the Philosophy of Science",
+      "volume": "57",
+      "issue": "1",
+      "pages": "145-165",
+      "doi": "10.1093/bjps/axi157"
+    },
+    {
+      "kind": "paper",
+      "author": "Gatherer, Derek",
+      "year": 1998,
+      "title": "Why the 'Thought Contagion' Metaphor is Retarding the Progress of Memetics",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "2",
+      "pages": "135-158",
+      "url": "http://cfpm.org/jom-emit/1998/vol2/gatherer_d.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Shifman, Limor",
+      "year": 2013,
+      "title": "Memes in a Digital World: Reconciling with a Conceptual Troublemaker",
+      "journal": "Journal of Computer-Mediated Communication",
+      "volume": "18",
+      "issue": "3",
+      "pages": "362-377",
+      "doi": "10.1111/jcc4.12013"
+    },
+    {
+      "kind": "paper",
+      "author": "Edmonds, Bruce",
+      "year": 2002,
+      "title": "Three Challenges for the Survival of Memetics",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "6",
+      "url": "http://cfpm.org/jom-emit/2002/vol6/edmonds_b_letter.html"
+    },
+    {
+      "kind": "chapter",
+      "author": "Dawkins, Richard",
+      "year": 1999,
+      "title": "Foreword",
+      "book": "The Meme Machine, by Susan Blackmore",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "pages": "xii"
+    },
+    {
+      "kind": "book",
+      "author": "Dennett, Daniel C.",
+      "year": 2017,
+      "title": "From Bacteria to Bach and Back: The Evolution of Minds",
+      "publisher": "W. W. Norton",
+      "place": "New York",
+      "pages": "206"
+    },
+    {
+      "kind": "paper",
+      "author": "O'Brien, Michael J.; Lyman, R. Lee; Mesoudi, Alex; VanPool, Todd L.",
+      "year": 2010,
+      "title": "Cultural traits as units of analysis",
+      "journal": "Philosophical Transactions of the Royal Society B: Biological Sciences",
+      "volume": "365",
+      "issue": "1559",
+      "pages": "3797-3806",
+      "doi": "10.1098/rstb.2010.0012"
+    }
+  ]
+}

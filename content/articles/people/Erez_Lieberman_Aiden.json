@@ -1,0 +1,59 @@
+{
+  "title": "Erez Lieberman Aiden",
+  "type": "person",
+  "short": "American scientist (born 1980) whose 2007 study with Martin Nowak measured how fast English irregular verbs regularise.",
+  "aliases": [
+    "Erez Lieberman"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "Linguistics"
+  ],
+  "infobox": {
+    "Born": "1980, Brooklyn, New York",
+    "Nationality": "American",
+    "Fields": "Applied mathematics, molecular biology, biophysics",
+    "Known for": "Hi-C; culturomics; quantifying language change"
+  },
+  "lead": [
+    "**Erez Lieberman Aiden** (born Erez Lieberman, 1980) is an American scientist who works in applied mathematics, molecular biology and biophysics.[1] Memetics cites him for a 2007 study of how English verbs change, and for culturomics, the quantitative analysis of large collections of digitised books.[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Contribution to cultural evolution",
+      "paras": [
+        "With Jean-Baptiste Michel, Joe Jackson, Tina Tang and Martin Nowak, Lieberman tracked 177 Old English irregular verbs and found that the half-life of an irregular verb scales with the square root of how often it is used, so that a verb used 100 times less often regularises ten times as fast. The result appeared in Nature in 2007 under the title \"Quantifying the evolutionary dynamics of language\".[2] The finding is discussed under [[Memetic drift]], the random change of cultural variants over time.",
+        "In 2011 a Science paper with colleagues analysed about 5 million digitised books, contributing to the field of culturomics; his work also fed into the Google Ngram Viewer, released in December 2010.[1]"
+      ]
+    },
+    {
+      "title": "Career",
+      "paras": [
+        "Lieberman Aiden is a professor of biosciences at Rice University and chair of biochemistry and molecular biology at the University of Texas Medical Branch, and was a member of the Harvard Society of Fellows.[1] His best-known work in biology is Hi-C, a method for mapping the three-dimensional structure of the genome, introduced in a 2009 Science paper that proposed a fractal globule model of how human DNA folds.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetic drift",
+    "Cultural evolution"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Erez Lieberman Aiden",
+      "url": "https://en.wikipedia.org/wiki/Erez_Lieberman_Aiden"
+    },
+    {
+      "kind": "paper",
+      "author": "Lieberman, Erez; Michel, Jean-Baptiste; Jackson, Joe; Tang, Tina; Nowak, Martin A.",
+      "year": 2007,
+      "title": "Quantifying the evolutionary dynamics of language",
+      "journal": "Nature",
+      "volume": "449",
+      "issue": "7163",
+      "pages": "713-716",
+      "doi": "10.1038/nature06137"
+    }
+  ]
+}

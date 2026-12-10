@@ -1,0 +1,58 @@
+{
+  "title": "Nicholas Blincoe",
+  "type": "person",
+  "short": "English novelist and critic who studied under Nick Land at Warwick and later wrote about his work.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "1965",
+    "Nationality": "English",
+    "Fields": "Fiction; criticism; screenwriting",
+    "Known for": "Novelist; essay Nick Land: the alt-writer (2017)"
+  },
+  "lead": [
+    "**Nicholas Blincoe** (born 1965) is an English author, critic and screenwriter.[1][2] He is cited in writing on [[Nick Land]] because he studied under him at the University of Warwick and in 2017 described Land's later work as a right-wing critique of liberal humanism that had admirers on the alt-right.[3]"
+  ],
+  "sections": [
+    {
+      "title": "Writing",
+      "paras": [
+        "Blincoe took his PhD in philosophy at Warwick in 1993, with Land as his adviser, and has since denounced Land.[2] He wrote crime novels, among them Acid Casuals (1995), Manchester Slingback (1998) and Burning Paris (2004), and Manchester Slingback won the Crime Writers' Association Silver Dagger in 1998.[2] He was a founding member of the New Puritans and in 2017 published Bethlehem: Biography of a Town.[2]"
+      ]
+    },
+    {
+      "title": "On Nick Land",
+      "paras": [
+        "In the Prospect article \"Nick Land: the alt-writer\" (2017), Blincoe, writing as a former student, described Land's later writing as a right-wing critique of liberal humanism that the alt-right admired.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Nick Land",
+    "Accelerationism"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Nicholas Blincoe (Q15463185)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q15463185"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Nicholas Blincoe",
+      "url": "https://en.wikipedia.org/wiki/Nicholas_Blincoe"
+    },
+    {
+      "kind": "web",
+      "author": "Blincoe, Nicholas",
+      "title": "Nick Land: the alt-writer",
+      "site": "Prospect",
+      "url": "https://prospectmagazine.co.uk/philosophy/nick-land-the-alt-writer",
+      "date": "2017-05-18"
+    }
+  ]
+}

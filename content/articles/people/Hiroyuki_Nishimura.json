@@ -1,0 +1,60 @@
+{
+  "title": "Hiroyuki Nishimura",
+  "type": "person",
+  "short": "Japanese internet entrepreneur (born 1976), founder of the forum 2channel and, since 2015, owner of 4chan.",
+  "aliases": [
+    "Nishimura",
+    "hiroyuki"
+  ],
+  "categories": [
+    "People",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Born": "16 November 1976, Sagamihara",
+    "Nationality": "Japanese",
+    "Occupation": "Internet entrepreneur; webmaster",
+    "Known for": "2channel; ownership of 4chan"
+  },
+  "lead": [
+    "**Hiroyuki Nishimura** (born 1976) is a Japanese internet entrepreneur and webmaster, the founder of the Japanese forum 2channel and, since 2015, the owner of the imageboard [[4chan]].[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "2channel",
+      "paras": [
+        "Nishimura opened 2channel in May 1999.[1] After a domain seizure in 2014 he lost administrative control of it and now runs the competing site 2ch.sc.[1]"
+      ]
+    },
+    {
+      "title": "Ownership of 4chan",
+      "paras": [
+        "He bought 4chan from its founder [[Christopher Poole]] on 21 September 2015, at a price that was not disclosed.[1][2] The news agency AFP reported it as the sale of 4chan to the founder of a hit Japanese message board.[2]"
+      ]
+    },
+    {
+      "title": "Other work",
+      "paras": [
+        "Nishimura founded Tokyo Access LP in 1998 and co-founded Irregulars and Partners KK in 2001, which he later left.[1] He advised Niwango, the company behind the video site niconico, until February 2013.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "4chan"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Hiroyuki Nishimura",
+      "url": "https://en.wikipedia.org/wiki/Hiroyuki_Nishimura"
+    },
+    {
+      "kind": "web",
+      "author": "Agence France-Presse",
+      "title": "4chan sold to founder of hit Japanese message board",
+      "site": "Phys.org",
+      "url": "https://phys.org/news/2015-09-4chan-sold-founder-japanese-message.html",
+      "date": "2015-09-21"
+    }
+  ]
+}

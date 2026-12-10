@@ -1,0 +1,60 @@
+{
+  "title": "John Bargh",
+  "type": "person",
+  "short": "American social psychologist known for research on automaticity and priming, and co-author of the 1999 paper naming the chameleon effect.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "1955",
+    "Nationality": "American",
+    "Fields": "Social psychology",
+    "Known for": "Automaticity; priming; the chameleon effect"
+  },
+  "lead": [
+    "**John Bargh** (born 1955) is an American social psychologist, emeritus professor at Yale University, whose research concerns automaticity and unconscious processing.[1][2] With Tanya Chartrand he named the \"chameleon effect\" in 1999, the unconscious mimicry of a partner's posture, mannerisms and expressions, and found that being mimicked made people like their partner more.[3]"
+  ],
+  "sections": [
+    {
+      "title": "Priming and automaticity",
+      "paras": [
+        "Bargh is known for work showing that exposure to certain words or concepts can shape later behaviour.[1] In a 1996 study, participants exposed to words linked with old age walked more slowly afterwards, but later replication attempts largely failed, which fed a wider debate over priming research.[1]"
+      ]
+    },
+    {
+      "title": "Selected works",
+      "paras": [
+        "His book Before You Know It: The Unconscious Reasons We Do What We Do appeared in 2017.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetic chimerism"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "John Bargh",
+      "url": "https://en.wikipedia.org/wiki/John_Bargh"
+    },
+    {
+      "kind": "web",
+      "title": "John Bargh (Q1699046)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1699046"
+    },
+    {
+      "kind": "paper",
+      "author": "Chartrand, Tanya L.; Bargh, John A.",
+      "year": 1999,
+      "title": "The chameleon effect: The perception-behavior link and social interaction",
+      "journal": "Journal of Personality and Social Psychology",
+      "volume": "76",
+      "issue": "6",
+      "pages": "893-910",
+      "doi": "10.1037/0022-3514.76.6.893"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "title": "Godwin's law",
+  "type": "concept",
+  "short": "The 1990 Usenet adage that as an online discussion grows longer, a comparison to Nazis or Hitler becomes ever more likely; launched as a deliberate counter-meme.",
+  "aliases": [
+    "Godwin's Law of Nazi Analogies",
+    "Godwin's rule of Nazi analogies"
+  ],
+  "categories": [
+    "Internet culture",
+    "Internet memes",
+    "Memetics"
+  ],
+  "infobox": {
+    "Coined by": "[[Mike Godwin]]",
+    "First use": "1990, Usenet",
+    "Field": "Internet culture",
+    "Related": "Reductio ad Hitlerum, [[Memetic engineering]]"
+  },
+  "lead": [
+    "**Godwin's law** is an adage of internet culture holding that as an online discussion grows longer, the probability that someone compares a person or idea to Nazis or Hitler approaches one.[2] The American lawyer [[Mike Godwin]] put it into circulation on [[Usenet]] in 1990.[2][3] He has described it as an exercise in [[Memetic engineering|memetic engineering]]: a counter-meme designed to make people notice, and think harder about, glib comparisons with the Holocaust.[1][2]",
+    "The law is an early case of someone setting out to launch a piece of internet folklore on purpose, and of a commentator using [[Richard Dawkins]]'s word [[Meme|meme]] to describe how ideas move through online networks.[1][2] It has since mutated well beyond its author's intent, and empirical work on large comment datasets has questioned whether the pattern it describes holds at all.[5]"
+  ],
+  "sections": [
+    {
+      "title": "Origin",
+      "paras": [
+        "Godwin was an early user of computer bulletin-board systems in the 1980s and later of Usenet, the distributed discussion network that preceded the web. He noticed that heated exchanges in these forums often reached for comparisons to Hitler or the Nazis, and that the comparisons were usually careless rather than considered.[2] He has said that reading [[Primo Levi]]'s memoir of Auschwitz sharpened his discomfort with this habit, and that an article about memes in the Whole Earth Review gave him the idea of fighting one idea with another.[2]",
+        "In 1990 he began posting a short law in the style of a law of nature, first named \"Godwin's Law of Nazi Analogies\" to give it a mock-official air. Its Usenet form ran: \"As a Usenet discussion grows longer, the probability of a comparison involving Nazis or Hitler approaches one.\"[2] Whenever he saw a casual Nazi comparison, he would cite the law, and before long other users were citing it without him.[2] The later, platform-neutral version replaces \"a Usenet discussion\" with \"an online discussion\".[2]"
+      ]
+    },
+    {
+      "title": "A deliberate counter-meme",
+      "paras": [
+        "Godwin explained the experiment in an October 1994 column for Wired titled \"Meme, Counter-meme\".[1] There he called the law \"a project in memetic engineering\" and argued that the way to weaken a bad meme was to release a counter-meme that made its carriers aware of what they were repeating.[1][2] He reported that, on the boards he frequented, careless Hitler comparisons had become noticeably rarer, and judged the project a success.[2]",
+        "The column is an early document in the popular use of memetics to describe online culture. Godwin treated forum participants as carriers of an idea and the law itself as a second, competing idea that could be seeded and left to spread on its own.[1][2] The framing is close to the vocabulary of [[Mind virus|mind viruses]] and [[Memetic immunity|memetic immunity]] found in the popular memetics books of the 1990s."
+      ]
+    },
+    {
+      "title": "Mutation and misuse",
+      "paras": [
+        "As the law spread it picked up corollaries that Godwin did not write. The best known is the forum rule that a thread is over once someone mentions Hitler, and that the person who made the comparison has lost the argument.[2][5] Godwin has said he never meant the law as a ruling on who wins a debate, nor as a claim that every Nazi comparison is a fallacy. In a 2017 interview he called reflexive Hitler comparisons lazy, but said that a comparison made after real thought was fair, adding: \"If you think the comparison is valid, and you've given it some thought, do it.\"[3]",
+        "He made the same point publicly in August 2017, after the white nationalist rally in Charlottesville, Virginia, where marchers carried swastika flags: he told social media users that comparing the marchers to Nazis was entirely appropriate.[4]",
+        "The law has an older cousin in philosophy. [[Leo Strauss]] used the Latin-style phrase reductio ad Hitlerum in Natural Right and History (1953) for the fallacy of rejecting a view because Hitler happened to hold it.[6] Godwin's law is a different kind of claim: it describes how online arguments tend to go, not whether an argument is valid."
+      ]
+    },
+    {
+      "title": "Empirical tests",
+      "paras": [
+        "In 2021 Gabriele Fariello, [[Dariusz Jemielniak]] and Adam Sulkowski tested the law against 199 million posts on [[Reddit]]. They found that, past a certain point, the chance of a thread containing \"Nazi\" or \"Hitler\" fell rather than rose as threads grew longer, and that introducing those words was followed by longer conversations, not shorter ones. They concluded that Nazi comparisons are neither inevitable nor conversation-killers, contrary to both the law and its popular corollary.[5] The authors also point out that the law, read literally, cannot be observed at all: any term becomes likely in a conversation of unlimited length, and real threads are always finite.[5]"
+      ]
+    },
+    {
+      "title": "Significance for memetics",
+      "paras": [
+        "Godwin's law is often cited in histories of [[Internet meme|internet memes]] because its author both used the vocabulary of memetics and documented the result of an intentional release.[1][2] It illustrates several ideas from the theory: an idea spread by imitation without central control, it changed meaning as it was copied, and it ended up carrying a sense (the thread is over, you lose) that its originator had tried to avoid.[2][3][5]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Mike Godwin",
+    "Internet meme",
+    "History of internet memes",
+    "Memetic engineering",
+    "Meme",
+    "Copypasta"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Godwin, Mike",
+      "year": 1994,
+      "title": "Meme, Counter-meme",
+      "journal": "Wired",
+      "volume": "2",
+      "issue": "10",
+      "url": "https://www.wired.com/1994/10/godwin-if-2/"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "The Nazis, Hitler, the Internet, and Godwin's Law",
+      "site": "Today I Found Out",
+      "url": "https://www.todayifoundout.com/index.php/2016/12/nazis-hitler-origin-godwins-law/",
+      "date": "2016-12"
+    },
+    {
+      "kind": "web",
+      "author": "Hoffman, Ashley",
+      "title": "Should You Call Someone Hitler? Here's What the Man Behind Godwin's Law Thinks",
+      "site": "Time",
+      "url": "https://time.com/4837881/godwin-law-interview-2017/",
+      "date": "2017-06-29"
+    },
+    {
+      "kind": "web",
+      "author": "Mandelbaum, Ryan F.",
+      "title": "Godwin of Godwin's Law: 'By All Means, Compare These Shitheads to the Nazis'",
+      "site": "Gizmodo",
+      "url": "https://gizmodo.com/godwin-of-godwins-law-by-all-means-compare-these-shi-1797807646",
+      "date": "2017-08-13"
+    },
+    {
+      "kind": "paper",
+      "author": "Fariello, Gabriele; Jemielniak, Dariusz; Sulkowski, Adam",
+      "year": 2021,
+      "title": "Does Godwin's law (rule of Nazi analogies) apply in observable reality? An empirical study of selected words in 199 million Reddit posts",
+      "journal": "New Media & Society",
+      "volume": "26",
+      "issue": "1",
+      "pages": "389-404",
+      "doi": "10.1177/14614448211062070"
+    },
+    {
+      "kind": "book",
+      "author": "Strauss, Leo",
+      "year": 1953,
+      "title": "Natural Right and History",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago"
+    }
+  ]
+}

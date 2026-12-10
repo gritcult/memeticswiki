@@ -1,0 +1,54 @@
+{
+  "title": "Germaine Greer",
+  "type": "person",
+  "short": "Australian writer and academic (born 1939), author of The Female Eunuch (1970), named in a review comparing Sadie Plant's influence with hers.",
+  "aliases": [
+    "Greer"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "29 January 1939, Melbourne",
+    "Nationality": "Australian",
+    "Fields": "Feminist writing; English literature",
+    "Notable works": "The Female Eunuch (1970); The Whole Woman (1999)"
+  },
+  "lead": [
+    "**Germaine Greer** (born 1939) is an Australian writer, academic and broadcaster, best known as a major voice of second-wave feminism and as the author of *The Female Eunuch* (1970).[1] She appears in the memetics literature as a yardstick: a 1997 review in The Irish Times said that [[Sadie Plant]] had been tipped to do for the 1990s what Greer had done for the 1970s.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Born in Melbourne, Greer worked as an academic in English and women's literature, as a newspaper and magazine columnist and as a Shakespeare scholar, and she founded the journal Tulsa Studies in Women's Literature.[1] *The Female Eunuch* became an international bestseller and is regarded as a landmark of the feminist movement.[1]",
+        "Her later books include *Sex and Destiny* (1984), *The Change* (1991), *The Whole Woman* (1999), *The Boy* (2003) and *White Beech: The Rainforest Years* (2013).[1]"
+      ]
+    },
+    {
+      "title": "Place in the memetics literature",
+      "paras": [
+        "The reviewer's comparison treats Greer as the standard for a writer whose ideas shape public debate in her decade, and the same review found the structure of Plant's book hard going.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Sadie Plant"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Germaine Greer",
+      "url": "https://en.wikipedia.org/wiki/Germaine_Greer"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "A loom with a view",
+      "site": "The Irish Times",
+      "url": "https://www.irishtimes.com/culture/a-loom-with-a-view-1.113972",
+      "date": "1997-10-09"
+    }
+  ]
+}

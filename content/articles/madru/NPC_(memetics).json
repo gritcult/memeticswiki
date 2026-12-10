@@ -1,0 +1,194 @@
+{
+  "title": "NPC (memetics)",
+  "type": "concept",
+  "short": "A memetic reading of the NPC meme: an NPC is a person controlled by the memes they carry, a PC one who controls them.",
+  "aliases": [
+    "PC (memetics)",
+    "Non-player character (memetics)",
+    "NPC typology"
+  ],
+  "categories": [
+    "GRITCULT's concepts",
+    "Memetics",
+    "Internet memes"
+  ],
+  "madru": "NPC",
+  "infobox": {
+    "Memetic reading by": "[[GRITCULT]]",
+    "First use": "March 2018 (definition: 31 August 2018)",
+    "Based on": "[[NPC (meme)]]",
+    "Related": "[[Memetic chimerism]], [[Abstraction theory of mind]], [[Memetic transference]]"
+  },
+  "lead": [
+    "In [[Memetics|memetics]] an **NPC**, from the video-game term non-player character, is a person controlled by the [[Meme|memes]] they carry, and a **PC**, or player character, is one who has control over them.[1] This reading was introduced by [[GRITCULT]] in 2018, shortly before the [[NPC (meme)|NPC meme]] became widely known.[1][2][3] The [[Memetics Wiki]] kept it as a short page, which defined a PC as \"A host with awareness and control over his memes\".[4] NPC-ness is treated as a matter of degree that applies to almost everyone, with a warning against treating NPCs as less than human.[5][6]"
+  ],
+  "sections": [
+    {
+      "title": "Definition",
+      "paras": [
+        "The earliest uses were jokes: bots as the NPCs of an online game, people who only like and repost as the NPCs of social media, and an update of Epictetus's advice to avoid non-philosophers.[22][2][7] The term was then tied to the inner monologue and to abstraction: some people have no inner dialogue, some cannot imagine things, and some have little ability to abstract.[8] A checklist for telling whether one is an NPC asks about life goals, the ability to visualise and abstract, and control over emotions and impulses.[9] The memetic definition is short:",
+        {
+          "quote": "npc = victims to memes / pc = has control over memes",
+          "cite": 1,
+          "by": "GRITCULT"
+        },
+        "The contrast is between the philosopher, who controls memes, and the ideological NPC, whom memes control.[10] The Memetics Wiki page added that an NPC is \"Also known as a non playable character, or a p-zombie\" and pointed to the membot and memeoid of Glenn Grant's 1990 memetic lexicon, where a membot is a person whose life has become \"subordinated to the propagation of a meme\".[4][11]"
+      ]
+    },
+    {
+      "title": "Degrees and typology",
+      "paras": [
+        "NPC-ness varies and is not linear, and the degree of automaticity is what distinguishes types of NPC.[5][12] Almost everyone has NPC traits; the true non-NPC is the contrarian, and becoming a PC is a reality-breaking moment akin to ego death.[13][14][15]",
+        "The memetic reading also pushes back against harsher uses of the term: some NPC talk has bordered on the genocidal, and NPCs are still human.[16][6] On this view the idea is much older than the meme, reaching back to the long-standing figure of the blissfully ignorant.[17]"
+      ]
+    },
+    {
+      "title": "Later developments",
+      "paras": [
+        "Later developments hold that the right memes can jailbreak the mind of an NPC, and predict a slow rise of NPC culture in which people willingly depersonalise themselves for money, through the gig economy, OnlyFans and real-time NPCs on TikTok.[18][19] Most people, on this view, are NPCs in their own lives.[20]"
+      ]
+    },
+    {
+      "title": "Relation to the NPC meme",
+      "paras": [
+        "The NPC meme grew out of a July 2016 thread on 4chan's video-game board claiming that most people are soulless followers of group-think; in the autumn of 2018 it was revived on /pol/ through the claim that not everyone has an inner monologue, and drawn as a grey, blank-faced Wojak.[23][21] It spread widely in October 2018, when supporters of [[Donald Trump]] used it to mock opponents as unthinking, and Twitter suspended about 1,500 accounts that had posed as NPCs, according to the BBC.[3][23] The memetic reading turned on the same inner-monologue idea but recast it in memetic terms, as a question of who controls whom, the person or the meme.[1][8]"
+      ]
+    }
+  ],
+  "see_also": [
+    "NPC (meme)",
+    "Memetic infection",
+    "Abstraction theory of mind",
+    "Memetic chimerism",
+    "GRITCULT"
+  ],
+  "sources": [
+    {
+      "kind": "post",
+      "id": "1035603839209091073",
+      "q": "npc = victims to memes pc = has control over memes"
+    },
+    {
+      "kind": "post",
+      "id": "990913470928490496",
+      "q": "twitter NPCs: who only RT and like, dont post anything"
+    },
+    {
+      "kind": "web",
+      "author": "Roose, Kevin",
+      "title": "What Is NPC, the Pro-Trump Internet's New Favorite Insult?",
+      "site": "The New York Times",
+      "url": "https://www.nytimes.com/2018/10/16/us/politics/npc-twitter-ban.html",
+      "date": "2018-10-16"
+    },
+    {
+      "kind": "madru",
+      "page": "NPC"
+    },
+    {
+      "kind": "post",
+      "id": "1034801118973517824",
+      "q": "I don't think it is linear either it can vary ... how NPC are you"
+    },
+    {
+      "kind": "post",
+      "id": "1039043956242362371",
+      "q": "hypermodern/metamodern update on Epictetus : avoid fraternising with NPCs ... an inside joke ofcourse NPCs are still human"
+    },
+    {
+      "kind": "post",
+      "id": "991246175180414977",
+      "q": "Avoid fraternizing with non-philosophers. - Epictetus or NPCs"
+    },
+    {
+      "kind": "post",
+      "id": "1027498308841947138",
+      "q": "some people have no inner dialogue, some cannot imagine things, and some have low abstraction ability NPCs,"
+    },
+    {
+      "kind": "post",
+      "id": "1034797056060268544",
+      "q": "Schrodinger's inner dialogue are you sure you are not a NPC ? ... life goals ? ability to visualise ? ability to abstract"
+    },
+    {
+      "kind": "post",
+      "id": "1036409933674291200",
+      "q": "Control memes : A Philosopher(true definition : seeker of truth) Memes control you : Ideological NPC"
+    },
+    {
+      "kind": "web",
+      "author": "Grant, Glenn",
+      "title": "Memetic Lexicon",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/MEMLEX.html",
+      "date": "1990"
+    },
+    {
+      "kind": "post",
+      "id": "1047658630332518400",
+      "q": "Degree of automacity is important In differentiating NPC typologies"
+    },
+    {
+      "kind": "post",
+      "id": "1039495889834913792",
+      "q": "almost everyone has NPC traits"
+    },
+    {
+      "kind": "post",
+      "id": "1036781346197254144",
+      "q": "the true Non-NPC is the contrarian"
+    },
+    {
+      "kind": "post",
+      "id": "1039146544346394624",
+      "q": "when a NPC becomes a PC a earth shattering moment akin to : reality breaking ego death"
+    },
+    {
+      "kind": "post",
+      "id": "1039043709093011456",
+      "q": "i do think the NPC tawk has bordered on genocidal"
+    },
+    {
+      "kind": "post",
+      "id": "1053455379944882177",
+      "q": "the NPC \"meme\" is a lot older than you may realise there has always been a notion of the blissful ignorant"
+    },
+    {
+      "kind": "post",
+      "id": "1637233851977154560",
+      "q": "the right memes will jailbreak the mind of an NPC"
+    },
+    {
+      "kind": "post",
+      "id": "1682095337207373839",
+      "q": "i predict that there will be a slow rise of NPC culture in the sense that people will willingly become NPCs and depersonalize themselves in pursuit for financial gain"
+    },
+    {
+      "kind": "post",
+      "id": "1875231648943603944",
+      "q": "Most people are NPCs in their own lives."
+    },
+    {
+      "kind": "web",
+      "title": "NPC Wojak",
+      "site": "Know Your Meme",
+      "url": "https://knowyourmeme.com/memes/npc-wojak",
+      "date": "2018"
+    },
+    {
+      "kind": "post",
+      "id": "970356661532717058",
+      "q": "Bots = bots/NPCs."
+    },
+    {
+      "kind": "paper",
+      "author": "Gallagher, Rob; Topinka, Robert",
+      "year": 2023,
+      "title": "The politics of the NPC meme: Reactionary subcultural practice and vernacular theory",
+      "journal": "Big Data & Society",
+      "volume": "10",
+      "issue": "1",
+      "doi": "10.1177/20539517231172422"
+    }
+  ]
+}

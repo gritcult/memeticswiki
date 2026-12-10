@@ -1,0 +1,61 @@
+{
+  "title": "Thomas Laycock",
+  "type": "person",
+  "short": "English physician and neurophysiologist (1812 to 1876) whom Richard Semon cited among the forerunners of his theory of organic memory.",
+  "aliases": [
+    "Laycock"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "10 August 1812",
+    "Died": "21 September 1876",
+    "Nationality": "English",
+    "Fields": "Medicine; neurophysiology; physiological psychology",
+    "Known for": "Arguing that the brain works by reflex action",
+    "Notable works": "Mind and Brain (1860)"
+  },
+  "lead": [
+    "**Thomas Laycock** (1812 to 1876) was an English physician and neurophysiologist, counted among the founders of physiological psychology.[1] He appears in the history of memetics because the biologist [[Richard Semon]] named him, with the physiologist [[Ewald Hering]] and the novelist [[Samuel Butler]], among the predecessors of his own theory of organic memory, which he called the [[Mneme]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "Life and work",
+      "paras": [
+        "Laycock trained as an apprentice surgeon-apothecary, studied at University College London and in Paris, and took his doctorate at the University of Göttingen in 1839.[1] He practised at the York Dispensary and lectured at the York Medical School before being chosen in 1855 for the chair of medicine at the University of Edinburgh.[1] In 1869 he became president of the Medico-Psychological Association.[1]",
+        "His central claim was that the brain obeys the same laws of reflex action as the rest of the nervous system, which set him against Marshall Hall's view that reflexes belonged to the spinal cord and were separate from the cerebrum.[1] His books included Religio Medicorum (1848) and Mind and Brain (1860).[1] His pupil John Hughlings Jackson developed his ideas about the continuity of the nervous system.[1]"
+      ]
+    },
+    {
+      "title": "Place in the history of memetics",
+      "paras": [
+        "Semon's The Mneme (1921, a translation of his 1904 book) credited Laycock, Hering and Butler as earlier writers whose ideas about memory and heredity it built on.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Mneme",
+    "Richard Semon"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Thomas Laycock (physiologist)",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Laycock_(physiologist)"
+    },
+    {
+      "kind": "book",
+      "author": "Semon, Richard",
+      "year": 1921,
+      "title": "The Mneme",
+      "publisher": "George Allen and Unwin",
+      "place": "London",
+      "pages": "9 to 13, 24, 27, 148",
+      "url": "https://archive.org/details/cu31924100387210",
+      "note": "Translated by Louis Simon from Die Mneme als erhaltendes Prinzip im Wechsel des organischen Geschehens (1904)"
+    }
+  ]
+}

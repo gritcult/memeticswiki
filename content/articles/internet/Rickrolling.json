@@ -1,0 +1,103 @@
+{
+  "title": "Rickrolling",
+  "type": "meme",
+  "short": "Bait-and-switch prank, begun on 4chan in 2007, in which a disguised link or surprise leads to the video for Rick Astley's 1987 song 'Never Gonna Give You Up'.",
+  "aliases": [
+    "Rickroll",
+    "Rick roll",
+    "Rick-roll",
+    "Rickrolled",
+    "Duckroll",
+    "Duckrolling"
+  ],
+  "categories": [
+    "Internet memes",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Origin": "[[4chan]], May 2007",
+    "Predecessor": "Duckrolling (4chan, 2006)",
+    "Song": "\"Never Gonna Give You Up\" (Rick Astley, 1987)",
+    "Peak": "2008",
+    "Related": "[[Copypasta]], [[Shitposting]], [[Internet meme]]"
+  },
+  "lead": [
+    "**Rickrolling** is an internet prank in which someone is tricked into watching the music video for \"Never Gonna Give You Up\", the 1987 hit by the English singer [[Rick Astley]], usually by clicking a link that promises something else. It is a form of bait and switch. The prank began on [[4chan]] in May 2007, reached a mass audience in 2008, and has remained in use for far longer than most [[Internet meme|internet memes]].[1][2][3]",
+    "Rickrolling gave the song and its singer a second career. Astley at first kept his distance from the joke, then took part in it, and by July 2021 the official YouTube upload of the video had passed one billion views, many of them presumably from people who had not meant to watch it.[1][4]"
+  ],
+  "sections": [
+    {
+      "title": "Origin",
+      "paras": [
+        "Rickrolling grew out of an earlier 4chan prank called duckrolling. In 2006 the site's administrator, [[Christopher Poole]], added a word filter that replaced \"egg\" with \"duck\" as a joke, so that \"eggroll\" appeared as \"duckroll\". Users began posting links with tempting titles that led instead to a picture of a duck on wheels, and anyone who clicked had been \"duckrolled\".[1][2]",
+        "In May 2007 a 4chan user posted a link that claimed to lead to a preview of the eagerly awaited video game Grand Theft Auto IV but instead led to Astley's music video. This is usually regarded as the first, or one of the first, rickrolls, and the new target quickly replaced the duck.[1] The academic study of 4chan by Michael Bernstein and colleagues lists rickrolling among the well-known memes that originated on the site.[3] A Michigan man has said that he played the song on a local radio phone-in in 2006 as a prank, but Know Your Meme's editor Don Caldwell has said there is no confirmation that this influenced the 4chan practice.[1]"
+      ]
+    },
+    {
+      "title": "Spread in 2008",
+      "paras": [
+        "For roughly its first year rickrolling stayed mostly within 4chan.[1] It reached a wider public in 2008. On 10 February 2008 members of the online collective [[Anonymous (hacker group)|Anonymous]] played the song on portable stereos at protests against the Church of Scientology.[1] On 1 April 2008 YouTube made every video on its front page an April Fools' rickroll, which Caldwell credits with pushing the prank into the mainstream, and on 8 April the New York Mets played the song at Shea Stadium after an online campaign won a fan vote for it.[1]",
+        "Later that year fans voted Astley \"Best Act Ever\" at the MTV Europe Music Awards. On 27 November 2008 he appeared without warning during the Macy's Thanksgiving Day Parade in New York and performed the song for a national television audience, an event VanHooker's oral history of the meme calls the high point of rickrolling.[1]"
+      ]
+    },
+    {
+      "title": "Astley's response",
+      "paras": [
+        "Astley, who had retired from music in 1994, learned of the prank when a friend sent him a series of rickroll emails.[2] Speaking to the Los Angeles Times in 2008, he described it as one of those odd things that people pick up and run with.[1] He later said he had been unhappy about it at first, but that his daughter persuaded him that the meme had kept him known long after his chart success; when the video passed one billion views on 28 July 2021 he called the figure \"mind-blowing\".[4]"
+      ]
+    },
+    {
+      "title": "Longevity",
+      "paras": [
+        "Unlike most memes of its era, rickrolling has remained in use for well over fifteen years. Caldwell contrasted it with later memes, saying that \"the volume of memes these days means that none of them have any longevity\", while rickrolling has become a nostalgic reference to an older internet.[1] The prank has been used by politicians, sports teams, musicians and government accounts, and Astley himself has rickrolled audiences.[1][2]"
+      ]
+    },
+    {
+      "title": "As a meme",
+      "paras": [
+        "Rickrolling differs from image memes in that what is copied is a procedure, a trick with a fixed payload, rather than a picture or phrase. The disguise changes every time, which gives the prank endless variation, while the destination stays the same, so the shared reference is preserved.[1][2] Its success shows how a meme can rescue an unrelated cultural product from obscurity: a song that had fallen out of fashion was given a new function as the punchline of a game, and in the process became one of the most-watched music videos online.[1][4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "4chan",
+    "Copypasta",
+    "Shitposting",
+    "Lolcats",
+    "Internet meme",
+    "History of internet memes"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "VanHooker, Brian",
+      "title": "An Oral History of Rickrolling",
+      "site": "MEL Magazine",
+      "url": "https://melmagazine.com/en-us/story/an-oral-history-of-rickrolling",
+      "date": "2020-01-09"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Rickrolling",
+      "url": "https://en.wikipedia.org/wiki/Rickrolling"
+    },
+    {
+      "kind": "paper",
+      "author": "Bernstein, Michael S.; Monroy-Hernández, Andrés; Harry, Drew; André, Paul; Panovich, Katrina; Vargas, Greg",
+      "year": 2011,
+      "title": "4chan and /b/: An Analysis of Anonymity and Ephemerality in a Large Online Community",
+      "journal": "Proceedings of the International AAAI Conference on Web and Social Media",
+      "volume": "5",
+      "pages": "50-57",
+      "doi": "10.1609/icwsm.v5i1.14134"
+    },
+    {
+      "kind": "web",
+      "author": "Fingas, Jon",
+      "title": "YouTubers have been rickrolled over a billion times",
+      "site": "Engadget",
+      "url": "https://www.engadget.com/rick-astley-rickroll-video-1-billion-youtube-views-135247969.html",
+      "date": "2021-07-29"
+    }
+  ]
+}

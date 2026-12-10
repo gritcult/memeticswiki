@@ -1,0 +1,203 @@
+{
+  "title": "Abstraction layer",
+  "type": "concept",
+  "short": "A level in a computer system that hides the details of the levels beneath it and offers a simpler interface to the levels above.",
+  "aliases": [
+    "Abstraction layers",
+    "Layer of abstraction",
+    "Level of abstraction (computing)",
+    "Layered architecture"
+  ],
+  "categories": [
+    "Abstraction",
+    "Computing"
+  ],
+  "infobox": {
+    "Field": "Computer science, systems design",
+    "First use": "THE multiprogramming system (1968)",
+    "Examples": "Hardware abstraction layer, OSI model, TCP/IP suite, virtual machines",
+    "Related": "[[Abstraction (computer science)]], [[Leaky abstraction]], [[Edsger W. Dijkstra]]"
+  },
+  "lead": [
+    "An **abstraction layer** is a level in a computer system that hides how the levels below it work and presents a simpler interface to the levels above. Each layer uses only the services of the layer beneath it, so a change inside one layer need not disturb the others. Operating systems, network protocols, virtual machines and most large programs are built as stacks of such layers.[1][2][3]",
+    "Layering is the most visible form of [[Abstraction (computer science)|abstraction in computing]]. It also has known costs: lower layers can leak through the interfaces above them, and strict layering can make a system slower or harder to optimise.[4][5]"
+  ],
+  "sections": [
+    {
+      "title": "The THE system",
+      "paras": [
+        "An early and influential layered design was [[Edsger W. Dijkstra]]'s THE multiprogramming system, built at the Technische Hogeschool Eindhoven and described in 1968. Its levels were stacked so that each one removed a detail from view.[1] Level 0 allocated the processor among processes and handled the clock interrupt. Above it, Dijkstra wrote, \"Our first abstraction has been achieved\": higher levels no longer needed to know how many processors were shared. Level 1 managed the paging of memory to a drum, so that higher levels saw segments of information rather than physical pages. Level 2 handled the operator's console, level 3 buffered input and output and replaced physical devices with logical units, level 4 held the user programs and level 5 was the human operator.[6]",
+        "Dijkstra stressed a second benefit: the system could be tested one level at a time, each new level being added only after the one below had been thoroughly checked.[6] Later accounts credited the system with starting a long line of research on multilevel system architecture and with making levels of abstraction and programming in layers part of the everyday vocabulary of programmers.[7]"
+      ]
+    },
+    {
+      "title": "Examples",
+      "level": 2,
+      "paras": []
+    },
+    {
+      "title": "Hardware abstraction layers",
+      "level": 3,
+      "paras": [
+        "Operating systems that run on many kinds of machine often isolate the hardware-specific code in a thin layer. Microsoft's documentation for Windows calls its version the hardware abstraction layer (HAL): a layer of software between the hardware and the rest of the operating system that hides low-level hardware details from drivers and from the system itself, so that the same system can run on different machine configurations.[2]"
+      ]
+    },
+    {
+      "title": "Network protocol stacks",
+      "level": 3,
+      "paras": [
+        "Network software is the textbook case of layering. The Open Systems Interconnection (OSI) reference model, developed within the International Organization for Standardization and described by [[Hubert Zimmermann]] in 1980, divides communication into seven layers: physical, data link, network, transport, session, presentation and application. Each layer offers services to the one above it and relies on the one below.[3] The protocols of the Internet are usually described with fewer layers. RFC 1122, the 1989 specification of requirements for Internet hosts, names four: link, internet, transport and application.[8] In this scheme TCP provides a reliable connection on top of IP, which delivers packets without guarantees, a relationship [[Joel Spolsky]] used as his main example of an abstraction that leaks when the network fails.[4]"
+      ]
+    },
+    {
+      "title": "Virtual machines",
+      "level": 3,
+      "paras": [
+        "A virtual machine is a layer that imitates a computer. [[Gerald J. Popek|Gerald Popek]] and Robert Goldberg set out formal conditions in 1974 under which a machine can host a virtual machine monitor that gives programs an efficient, faithful copy of the real hardware while keeping control of its resources.[9] [[James E. Smith|James Smith]] and Ravi Nair described the modern variety of virtual machines in 2005 in terms of the interfaces at which they sit, from process virtual machines that run a single program on a foreign platform to system virtual machines that host whole operating systems.[10]"
+      ]
+    },
+    {
+      "title": "Criticism and limits",
+      "paras": [
+        "Strict layering trades efficiency for clarity. In 1984 [[Jerry Saltzer|Jerome Saltzer]], [[David P. Reed|David Reed]] and [[David D. Clark|David Clark]] argued, in what became known as the end-to-end argument, that functions such as reliable delivery often cannot be completed correctly in the lower layers of a network and are better placed at the endpoints, so that building them into lower layers can add cost without adding correctness.[11] An informational RFC by [[Randy Bush (computer scientist)|Randy Bush]] and [[David Meyer (networking)|David Meyer]] in 2002 included a section titled \"Layering Considered Harmful\", which argued that because each layer must finish its work before passing data on, layers have to be optimised separately, and that multiplexing and segmentation can hide information that lower layers need.[5]",
+        "The other standing problem is leakage. Spolsky's law of leaky abstractions holds that every non-trivial abstraction lets some of the hidden detail through, so that a programmer working at a high layer still sometimes has to understand the layers beneath.[4] Timothy Colburn and Gary Shute describe layering as one form of the information hiding that distinguishes abstraction in computing from abstraction in mathematics: the lower layers do not disappear, they are placed out of sight.[12]"
+      ]
+    },
+    {
+      "title": "Wider use",
+      "paras": [
+        "The image of stacked layers has been borrowed well outside computing. The MADRU wiki used it for [[Memetics|memetics]], describing high-level abstractions such as economics as memeplexes that depend on many lower abstractions, and suggesting that all of these layers can be compounded into [[Meme|memes]] whatever their complexity.[13] [[GRITCULT]] argued in 2018 that treating every belief system as a set of memes places an abstraction layer between a person's identity and their ideology.[14]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstraction (computer science)",
+    "Leaky abstraction",
+    "Edsger W. Dijkstra",
+    "Abstraction",
+    "Ladder of abstraction"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Dijkstra, Edsger W.",
+      "year": 1968,
+      "title": "The structure of the \"THE\"-multiprogramming system",
+      "journal": "Communications of the ACM",
+      "volume": "11",
+      "issue": "5",
+      "pages": "341-346",
+      "doi": "10.1145/363095.363143"
+    },
+    {
+      "kind": "web",
+      "author": "Microsoft",
+      "title": "Windows Kernel-Mode HAL Library",
+      "site": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/windows-kernel-mode-hal-library"
+    },
+    {
+      "kind": "paper",
+      "author": "Zimmermann, H.",
+      "year": 1980,
+      "title": "OSI Reference Model: The ISO Model of Architecture for Open Systems Interconnection",
+      "journal": "IEEE Transactions on Communications",
+      "volume": "28",
+      "issue": "4",
+      "pages": "425-432",
+      "doi": "10.1109/TCOM.1980.1094702"
+    },
+    {
+      "kind": "web",
+      "author": "Spolsky, Joel",
+      "title": "The Law of Leaky Abstractions",
+      "site": "Joel on Software",
+      "url": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/",
+      "date": "2002-11-11"
+    },
+    {
+      "kind": "web",
+      "author": "Bush, R.; Meyer, D.",
+      "title": "RFC 3439: Some Internet Architectural Guidelines and Philosophy",
+      "site": "RFC Editor",
+      "url": "https://www.rfc-editor.org/rfc/rfc3439",
+      "date": "2002-12"
+    },
+    {
+      "kind": "web",
+      "author": "Dijkstra, Edsger W.",
+      "title": "The structure of the THE multiprogramming system (EWD196, transcription)",
+      "site": "E. W. Dijkstra Archive, University of Texas at Austin",
+      "url": "https://www.cs.utexas.edu/users/EWD/transcriptions/EWD01xx/EWD196.html"
+    },
+    {
+      "kind": "web",
+      "author": "Misra, Jayadev; Richards, Hamilton",
+      "title": "In Memoriam: Edsger Wybe Dijkstra (1930-2002), Memorial Resolution",
+      "site": "The University of Texas at Austin",
+      "url": "https://www.cs.utexas.edu/~EWD/MemRes(USLtr).pdf",
+      "date": "2003-08-25"
+    },
+    {
+      "kind": "web",
+      "author": "Braden, R. (editor)",
+      "title": "RFC 1122: Requirements for Internet Hosts, Communication Layers",
+      "site": "RFC Editor",
+      "url": "https://www.rfc-editor.org/rfc/rfc1122",
+      "date": "1989-10"
+    },
+    {
+      "kind": "paper",
+      "author": "Popek, Gerald J.; Goldberg, Robert P.",
+      "year": 1974,
+      "title": "Formal requirements for virtualizable third generation architectures",
+      "journal": "Communications of the ACM",
+      "volume": "17",
+      "issue": "7",
+      "pages": "412-421",
+      "doi": "10.1145/361011.361073"
+    },
+    {
+      "kind": "paper",
+      "author": "Smith, J. E.; Nair, Ravi",
+      "year": 2005,
+      "title": "The architecture of virtual machines",
+      "journal": "Computer",
+      "volume": "38",
+      "issue": "5",
+      "pages": "32-38",
+      "doi": "10.1109/MC.2005.173"
+    },
+    {
+      "kind": "paper",
+      "author": "Saltzer, J. H.; Reed, D. P.; Clark, D. D.",
+      "year": 1984,
+      "title": "End-to-end arguments in system design",
+      "journal": "ACM Transactions on Computer Systems",
+      "volume": "2",
+      "issue": "4",
+      "pages": "277-288",
+      "doi": "10.1145/357401.357402"
+    },
+    {
+      "kind": "paper",
+      "author": "Colburn, Timothy; Shute, Gary",
+      "year": 2007,
+      "title": "Abstraction in Computer Science",
+      "journal": "Minds and Machines",
+      "volume": "17",
+      "issue": "2",
+      "pages": "169-184",
+      "doi": "10.1007/s11023-007-9061-7"
+    },
+    {
+      "kind": "madru",
+      "page": "Abstraction, High level"
+    },
+    {
+      "kind": "post",
+      "id": "1068850805082652672",
+      "q": "creates a abstraction layer between your identity and ideology"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "title": "Thoughtform",
+  "type": "concept",
+  "short": "In Theosophy and later occultism, a shape in subtle matter said to be created by a thought or emotion, able to persist and affect other minds.",
+  "aliases": [
+    "Thought-form",
+    "Thought form",
+    "Thoughtforms",
+    "Thought-Forms"
+  ],
+  "categories": [
+    "Occult and esoteric",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Popularised by": "Annie Besant and C. W. Leadbeater",
+    "Key text": "Thought-Forms (London, 1905)",
+    "Tradition": "Theosophy",
+    "Related": "[[Tulpa]], [[Egregore]], [[Meme]]"
+  },
+  "lead": [
+    "A **thoughtform** (or thought-form) is, in Theosophical and later occult belief, a form made of subtle matter that a thought or feeling is said to create, which can float free of the thinker, last for a time and influence other people.[1][2] The idea was set out most fully by the Theosophists Annie Besant and [[Charles Webster Leadbeater]] in their illustrated book Thought-Forms, which claimed to record what they saw clairvoyantly.[1][2]",
+    "The book's claim that thoughts \"tend to reproduce themselves\" in other minds makes it an occult forerunner of the idea of ideas as replicators later formalised in [[Memetics|memetics]], although its method, clairvoyant observation, has no standing in science.[2][3] The thoughtform shaped the later occult notions of the [[Tulpa|tulpa]] and the [[Egregore|egregore]], and influenced the early abstract painters.[1][4]"
+  ],
+  "sections": [
+    {
+      "title": "Besant and Leadbeater",
+      "paras": [
+        "Besant and Leadbeater began their investigation in the mid 1890s, and Besant announced it in the Theosophical journal Lucifer in 1896.[1] The book Thought-Forms: A Record of Clairvoyant Investigation was published in London by the Theosophical Publishing Society; the first edition is usually dated 1905, although some later printings give 1901.[1][2] Its colour plates were painted by [[John Varley (artist)|John Varley]] and other artists from the authors' descriptions.[1]",
+        "The authors set out three principles: \"Quality of thought determines colour\", \"Nature of thought determines form\" and \"Definiteness of thought determines clearness of outline\".[2] They sorted thoughtforms into three classes: those that take the image of the thinker, those that take the image of some material object, and those that take a form entirely their own, expressing their inner qualities.[2] Plates show forms said to arise from feelings such as affection, anger, fear and devotion, from events such as a shipwreck or a funeral, and from music by Mendelssohn, Gounod and Wagner.[1]"
+      ]
+    },
+    {
+      "title": "Thoughts as living things",
+      "paras": [
+        "The book describes a strong thought as becoming \"for the time a kind of living creature\", and calls forms driven by desire \"artificial elementals\".[2] Such a form was said to drift towards the person it concerned, or towards a sympathetic mind, which would absorb it; if it found none, it would fall apart once its energy was spent.[2] Even ordinary thoughts, the authors held, radiate vibrations that tend to reproduce themselves in the minds of others, so that a person's thinking affects everyone nearby.[2]",
+        "Later occult writers built on this picture. The idea of a thought-made being lies behind the Western notion of the [[Tulpa|tulpa]], which [[Alexandra David-Néel]]'s accounts of Tibet popularised from 1929, and behind the [[Egregore|egregore]], a thoughtform said to be created and fed by a whole group.[4][5] [[Peter J. Carroll]], a founder of [[Chaos magic|chaos magic]], went on to write of egregores as the psychic forms of whole species.[5][6]"
+      ]
+    },
+    {
+      "title": "Influence on art",
+      "paras": [
+        "Thought-Forms is often cited in histories of abstract art. [[Wassily Kandinsky]] owned a German translation, and scholars have linked the book's coloured, non-figurative forms to the turn towards abstraction by Kandinsky, František Kupka and painters drawn to Theosophy, such as [[Piet Mondrian]].[1]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "The Theosophical thoughtform and the [[Meme|meme]] share a structure: an idea is pictured as a unit with a life of its own, which leaves one mind, enters another and either takes hold or dies out. Besant and Leadbeater even described thoughts that reproduce themselves in other minds and are absorbed by those already disposed to them, a picture close to the later language of [[Host (memetics)|hosts]] and [[Thought Contagion|thought contagion]].[2][3]",
+        "The difference lies in mechanism and evidence. Memetics locates ideas in brains, behaviour and artefacts, and explains their spread by copying and selection; the Theosophists located them in an unseen subtle matter known only by clairvoyance.[3][1] Sceptics class thoughtforms as pseudoscience for this reason.[1] For the history of memetics the book is a vivid case of the older intuition that ideas behave like organisms, an intuition that [[Richard Dawkins]] later restated in Darwinian terms.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Tulpa",
+    "Egregore",
+    "Chaos magic",
+    "Meme",
+    "Thought Contagion"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Thought-Forms",
+      "url": "https://en.wikipedia.org/wiki/Thought-Forms"
+    },
+    {
+      "kind": "book",
+      "author": "Besant, Annie; Leadbeater, C. W.",
+      "year": 1905,
+      "title": "Thought-Forms: A Record of Clairvoyant Investigation",
+      "publisher": "Theosophical Publishing Society",
+      "place": "London",
+      "url": "https://www.gutenberg.org/files/16269/16269-h/16269-h.htm"
+    },
+    {
+      "kind": "book",
+      "author": "Blackmore, Susan",
+      "year": 1999,
+      "title": "The Meme Machine",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "isbn": "978-0-19-286212-0"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Tulpa",
+      "url": "https://en.wikipedia.org/wiki/Tulpa"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Egregore",
+      "url": "https://en.wikipedia.org/wiki/Egregore"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Chaos magic",
+      "url": "https://en.wikipedia.org/wiki/Chaos_magic"
+    }
+  ]
+}

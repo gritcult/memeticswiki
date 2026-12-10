@@ -1,0 +1,45 @@
+{
+  "title": "Robert K. Merton",
+  "type": "person",
+  "short": "American sociologist (1910 to 2003) who introduced Jacques Ellul's The Technological Society to English readers.",
+  "aliases": [
+    "Robert King Merton",
+    "Merton"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "4 July 1910",
+    "Died": "23 February 2003",
+    "Nationality": "American",
+    "Fields": "Sociology",
+    "Known for": "Self-fulfilling prophecy; sociology of science"
+  },
+  "lead": [
+    "**Robert King Merton** (1910 to 2003) was an American sociologist, considered a founding father of modern sociology, who spent most of his career at Columbia University.[1] He founded the sociology of science and in 1994 received the National Medal of Science.[1]",
+    "He popularised concepts including unintended consequences, the reference group and role strain, and is best known for the terms role model and self-fulfilling prophecy, a false definition of a situation that evokes behaviour making the false belief come true.[1]",
+    "He wrote the introduction to John Wilkinson's English translation of [[Jacques Ellul]]'s The Technological Society (Knopf, 1964), which made Ellul known in American universities.[2]"
+  ],
+  "sections": [],
+  "see_also": [
+    "Jacques Ellul"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Robert K. Merton",
+      "url": "https://en.wikipedia.org/wiki/Robert_K._Merton"
+    },
+    {
+      "kind": "book",
+      "author": "Ellul, Jacques",
+      "year": 1964,
+      "title": "The Technological Society",
+      "publisher": "Alfred A. Knopf",
+      "place": "New York",
+      "url": "https://archive.org/details/technologicalsoc0000ellu"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Oscar Hertwig",
+  "type": "person",
+  "short": "German embryologist and zoologist (1849 to 1922), under whom Richard Semon worked as an assistant at Jena.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "21 April 1849",
+    "Died": "25 October 1922",
+    "Nationality": "German",
+    "Fields": "Embryology; zoology"
+  },
+  "lead": [
+    "**Oscar Hertwig** (1849 to 1922) was a German embryologist and zoologist known for research in developmental biology and evolution.[1] He is credited as the first person to observe sexual reproduction at the cellular level, in sea urchin cells under the microscope.[1]",
+    "His place in the history of memetics is indirect. After a survey journey to West Africa in 1885 and a period at the Naples Zoological Station, [[Richard Semon]], became Hertwig's assistant at the anatomical institute in Jena, qualified as a lecturer in 1887 and was made associate professor in 1891.[2]"
+  ],
+  "sections": [],
+  "see_also": [
+    "Richard Semon"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Oscar Hertwig",
+      "url": "https://en.wikipedia.org/wiki/Oscar_Hertwig"
+    },
+    {
+      "kind": "web",
+      "author": "Hoßfeld, Uwe",
+      "title": "Semon, Richard",
+      "site": "Neue Deutsche Biographie 24 (2010), pp. 241 to 242, via Deutsche Biographie",
+      "url": "https://www.deutsche-biographie.de/sfz121204.html",
+      "date": "2010"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "title": "Lolcats",
+  "type": "meme",
+  "short": "Photos of cats captioned in a deliberately broken English (lolspeak); one of the first mass-market internet memes, popularised by I Can Has Cheezburger? from 2007.",
+  "aliases": [
+    "LOLcats",
+    "Lolcat",
+    "LOLcat",
+    "Lolspeak",
+    "I Can Has Cheezburger?"
+  ],
+  "categories": [
+    "Internet memes",
+    "Internet culture"
+  ],
+  "infobox": {
+    "First use": "c. 2005 on 4chan (\"Caturday\"); mass spread from 2007",
+    "Format": "[[Image macro]]",
+    "Related": "[[Image macro]], [[Know Your Meme]], [[4chan]], [[Doge (meme)]]"
+  },
+  "lead": [
+    "**Lolcats** are photographs of cats overlaid with captions written in lolspeak, a deliberately ungrammatical, babyish English presented as the cat's own voice. The genre took shape on [[4chan]] in the mid-2000s and reached a mass audience in 2007 through the blog I Can Has Cheezburger?, whose name came from one of the best-known examples.[1][2] It is often cited as the first image macro genre to cross from a subculture into the mainstream.[3][4]",
+    "Lolcats became the founding product of the Cheezburger network, which later bought [[Know Your Meme]].[2][5] The communication scholar Kate Miltner's audience study of lolcat fans is one of the first detailed studies of who enjoys an internet meme and why, and of the conflict that follows when a meme moves from a niche group to a wide public.[6]"
+  ],
+  "sections": [
+    {
+      "title": "Precursors and origin",
+      "paras": [
+        "Captioned pictures of animals long predate the internet. In the early twentieth century the American photographer [[Harry Whittier Frees]] posed small animals, including cats, in costume and sold the pictures as postcards, often with captions of his own.[1]",
+        "The modern genre emerged on 4chan around 2005, where users posted random cat photographs with captions in a pidgin English and, by mid-2006, called them lolcats; the board kept a weekly theme day for them known as Caturday.[1] The captions followed the conventions of the [[Image macro|image macro]], with bold text laid over the picture.[3]"
+      ]
+    },
+    {
+      "title": "I Can Has Cheezburger?",
+      "paras": [
+        "In January 2007 [[Eric Nakagawa]], a software programmer in Honolulu, had a bad day at work, and his friend Kari Unebasami, a web editor, sent him cat pictures from her collection to cheer him up.[2] Nakagawa registered a domain named after one of them, a photo of a grinning grey cat originally taken for a Russian cat-food advertisement and captioned \"I can has cheezburger?\". The site collected existing animal photos, tagged them and invited readers to add captions and comments.[2]",
+        "Traffic grew quickly. In spring 2007, during a pet-food contamination scare, the site linked to a story on a page run by the Seattle entrepreneur [[Ben Huh]], and the resulting surge took his server down; that contact led Huh and a group of investors to buy the site in September 2007, for a price Time magazine reported as $2 million.[1][2] Within a year the founders were receiving two to three thousand submissions a day, a sister site for dogs had been launched, and a book of lolcats was published by Gotham Books in October 2008 with a first printing of 75,000 copies.[2]",
+        "Under Huh the company became the Cheezburger network, a group of humour sites built on user submissions that added FAIL Blog and in 2011 bought Know Your Meme.[2][5]"
+      ]
+    },
+    {
+      "title": "Lolspeak",
+      "paras": [
+        "Lolspeak is the genre's most distinctive feature. Its misspellings and broken grammar, such as \"can has\" and \"cheezburger\", are conventional rather than random, and taking part means learning them; [[Limor Shifman]] uses lolcats as an example of a meme genre that requires its own language, which is part of how such genres mark insiders from outsiders.[4][7] The style spread beyond cat pictures into general online slang and inspired the joke programming language LOLCODE.[1]"
+      ]
+    },
+    {
+      "title": "Research",
+      "paras": [
+        "Miltner interviewed 36 lolcat enthusiasts for a study published in First Monday in 2014. She found that the same meme served very different groups for building identity and for policing who belonged, and that as lolcats moved from 4chan's subculture to a mainstream audience, the meme became a site of conflict between groups each claiming the true form of it.[6] [[Andrew Peck (media scholar)|Andrew Peck]] has drawn on her findings to argue that early meme culture often treated the arrival of women and other newcomers as a corruption of its texts.[8]",
+        "For memetics, the lolcat is a well-documented case of a meme that changed its host population. A format born as an in-joke in an anonymous forum was commercialised, standardised by captioning sites and adopted by a mass audience, after which its older and newer audiences disputed what the meme was and who it belonged to.[2][6] Peck traces a similar pattern of subcultural origin, mainstream adoption and in-group rejection in the later history of [[Doge (meme)|doge]].[8]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Image macro",
+    "Internet meme",
+    "History of internet memes",
+    "Know Your Meme",
+    "Doge (meme)",
+    "4chan"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "",
+      "title": "The Origin of the LOLCat Meme",
+      "site": "Today I Found Out",
+      "url": "https://todayifoundout.com/?p=747",
+      "date": "2011-08-01"
+    },
+    {
+      "kind": "web",
+      "author": "Engle, Erika",
+      "title": "Hawaii entrepreneurs sitting in catbird seat",
+      "site": "Honolulu Star-Bulletin",
+      "url": "https://archives.starbulletin.com/2008/09/21/business/story01.html",
+      "date": "2008-09-21"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Image macro",
+      "url": "https://en.wikipedia.org/wiki/Image_macro"
+    },
+    {
+      "kind": "book",
+      "author": "Shifman, Limor",
+      "year": 2013,
+      "title": "Memes in Digital Culture",
+      "publisher": "MIT Press",
+      "place": "Cambridge, MA",
+      "isbn": "978-0-262-52543-5"
+    },
+    {
+      "kind": "web",
+      "author": "Tsotsis, Alexia",
+      "title": "When LOLs Collide: Cheezburger Network Buys Know Your Meme",
+      "site": "TechCrunch",
+      "url": "https://techcrunch.com/2011/03/28/when-lols-collide-cheezburger-network-buys-know-your-meme/",
+      "date": "2011-03-28"
+    },
+    {
+      "kind": "paper",
+      "author": "Miltner, Kate M.",
+      "year": 2014,
+      "title": "\"There's no place for lulz on LOLCats\": The role of genre, gender, and group identity in the interpretation and enjoyment of an Internet meme",
+      "journal": "First Monday",
+      "volume": "19",
+      "issue": "8",
+      "doi": "10.5210/fm.v19i8.5391"
+    },
+    {
+      "kind": "web",
+      "author": "Miller, Jennifer Roth",
+      "title": "Review of Memes in Digital Culture by Limor Shifman",
+      "site": "Enculturation",
+      "url": "https://www.enculturation.net/memes-in-digital-culture",
+      "date": "2016-02-04"
+    },
+    {
+      "kind": "thesis",
+      "author": "Peck, Andrew",
+      "year": 2017,
+      "title": "The Memetic Vernacular: Everyday Argument in the Digital Age",
+      "publisher": "University of Wisconsin-Madison",
+      "degree": "PhD dissertation",
+      "url": "https://asset.library.wisc.edu/1711.dl/ZPZFB6YGYWVDS8I/R/file-5655b.pdf"
+    }
+  ]
+}

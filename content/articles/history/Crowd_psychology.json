@@ -1,0 +1,238 @@
+{
+  "title": "Crowd psychology",
+  "type": "field",
+  "short": "The study of how people think and act in crowds, from the contagion theories of the 1890s to modern social identity research.",
+  "aliases": [
+    "Mob psychology",
+    "Mass psychology",
+    "Psychology of crowds"
+  ],
+  "categories": [
+    "History of memetics",
+    "Cognitive science",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Also called": "mob psychology, mass psychology",
+    "Founders": "[[Scipio Sighele]], [[Gabriel Tarde]], [[Gustave Le Bon]]",
+    "First use": "1890s",
+    "Key works": "[[The Crowd: A Study of the Popular Mind|Psychologie des foules]] (1895), Group Psychology and the Analysis of the Ego (1921)",
+    "Related": "[[Social contagion]], [[Propaganda]], [[Memetics]]"
+  },
+  "lead": [
+    "**Crowd psychology** is the study of how people feel, think and behave when they are part of a crowd. It took shape in France and Italy in the 1890s, when [[Scipio Sighele]], [[Gabriel Tarde]] and above all [[Gustave Le Bon]] argued that individuals in a crowd lose their reason and personality and are swept along by suggestion and contagion.[1][3][7]",
+    "The classical theory was highly influential in the first half of the twentieth century, in sociology and psychology and in thinking about propaganda and mass politics, and it gave later writers the idea of beliefs and emotions spreading from mind to mind like a disease, a forerunner of [[Social contagion|social contagion]] research and of [[Memetics|memetics]].[2][3][4] Since the 1980s, research on real crowds has largely overturned it, showing that crowd behaviour is shaped by shared social identity and norms rather than by a loss of mind.[5][6][3]"
+  ],
+  "sections": [
+    {
+      "title": "Origins",
+      "paras": [
+        "Crowd psychology grew out of the political anxieties of late nineteenth-century France. Christian Borch's history of the field shows how early French sociologists treated crowds as a threat to social order that could drive individuals to irrational behaviour, and how the crowd became a disputed border between sociology and psychology.[2] The writers on crowds borrowed the medical ideas of hypnosis and suggestion to explain why people in groups seemed to obey and imitate without thought; Freud later observed that suggestion was the explanation every authority on the subject offered.[1][10]",
+        "The Italian jurist Scipio Sighele wrote on the criminal crowd in the early 1890s and asked how far an individual could be held responsible for what a mob does.[7][10] Tarde, whose [[The Laws of Imitation]] (1890) had made imitation the basic social fact, later described the public, a dispersed set of separate people exposed to the same newspapers, as a modern successor to the crowd in L'opinion et la foule (1901).[8] Le Bon's Psychologie des foules (1895) gathered these ideas into a short, forceful book that became the best known statement of the theory, and who had founded the field was argued over in 1895 itself.[1][3][9]"
+      ]
+    },
+    {
+      "title": "The classical theory",
+      "paras": [
+        "Le Bon's account set the pattern. He held that a psychological crowd forms a single collective mind, governed by what he called the law of the mental unity of crowds, in which conscious personality fades and feelings and ideas turn in one direction.[1] He traced this to anonymity and the sense of power that numbers give, to contagion, and to a suggestibility comparable to hypnosis, and he claimed that leaders sway crowds through affirmation, repetition, contagion and prestige rather than argument.[1]",
+        "The idea of contagion was central. Le Bon wrote that ideas, feelings and beliefs pass between people in a crowd as readily as microbes, and the image of the crowd as a site of infection became the model for what Gerhard Thonhauser calls the disease model of emotion transfer.[1][3]"
+      ]
+    },
+    {
+      "title": "Freud, McDougall and Trotter",
+      "paras": [
+        "The English psychologist William McDougall's The Group Mind (1920) and the surgeon [[Wilfred Trotter]]'s Instincts of the Herd in Peace and War (1916) carried the theory into British psychology, Trotter explaining group behaviour through a herd instinct.[10] [[Sigmund Freud]]'s Group Psychology and the Analysis of the Ego (1921) opened with a long commentary on Le Bon, discussed McDougall and Trotter, and argued that the bonds of a group are libidinal ties of identification with a leader.[10] Freud also remarked that suggestion was the one explanation every authority offered, under different names: Tarde called it imitation.[10]"
+      ]
+    },
+    {
+      "title": "Twentieth-century revisions",
+      "paras": [
+        "American social psychology soon rejected the group mind. Floyd Allport's Social Psychology (1924) argued that a crowd adds nothing new to the individual and merely intensifies tendencies already present: \"The individual in the crowd behaves just as he would behave alone, only more so.\"[11] Sociologists of collective behaviour, notably Ralph Turner and Lewis Killian in Collective Behavior (1957), proposed that crowds develop new norms on the spot, which members then follow.[12]",
+        "Experimental psychology recast Le Bon's loss of self as deindividuation. [[Leon Festinger]], Albert Pepitone and [[Theodore Newcomb]] introduced the term in 1952 for the reduced inner restraint people show when they feel submerged in a group.[13]"
+      ]
+    },
+    {
+      "title": "Social identity and the modern view",
+      "paras": [
+        "From the 1980s British researchers built an alternative on social identity theory. [[Stephen Reicher]]'s study of the 1980 riot in the St Pauls district of Bristol found that the crowd's actions had clear limits, being aimed at the police and at symbols of outside authority rather than at the local community, which he explained by a shared social identity that set the bounds of what members would do.[5] [[Clifford Stott]], Reicher and [[John Drury]] developed this into an account of how crowd conflict escalates through the interaction of crowds and police, and of how collective action changes the identities of those involved.[6][14]",
+        "The sociologist [[Clark McPhail]]'s The Myth of the Madding Crowd (1991) argued from observation that the irrational, homogeneous crowd of classical theory does not exist, and Thonhauser concludes that the crowd as Le Bon defined it does not correspond to any real phenomenon.[15][3] Psychologists have kept a narrower notion of emotional contagion, the tendency to mimic and synchronise with other people's expressions and so to converge emotionally, studied by [[Elaine Hatfield]], [[John T. Cacioppo|John Cacioppo]] and [[Richard Rapson]] among others.[16]"
+      ]
+    },
+    {
+      "title": "Crowd psychology and memetics",
+      "paras": [
+        "Historians of memetics count the crowd psychologists among its forerunners because they described beliefs and behaviours as things that spread between people, often regardless of their truth.[4][8] [[Paul Marsden (psychologist)|Paul Marsden]], writing in the [[Journal of Memetics]] in 1998, traced the social contagion tradition back to Le Bon, Tarde and [[James Mark Baldwin]] and argued that it and memetics were complementary: a body of evidence without theory and a body of theory without evidence.[4] Later ideas such as the [[Mind virus|mind virus]], [[Virality|virality]] and online [[Information cascade|information cascades]] inherit the classical vocabulary of contagion, though not its claim that crowds have a single mind.[4][3] See [[History of memetics]]."
+      ]
+    }
+  ],
+  "see_also": [
+    "Gustave Le Bon",
+    "The Crowd: A Study of the Popular Mind",
+    "Gabriel Tarde",
+    "Social contagion",
+    "Propaganda",
+    "Virality"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Le Bon, Gustave",
+      "year": 1896,
+      "title": "The Crowd: A Study of the Popular Mind",
+      "publisher": "T. Fisher Unwin",
+      "place": "London",
+      "url": "https://www.gutenberg.org/ebooks/445"
+    },
+    {
+      "kind": "book",
+      "author": "Borch, Christian",
+      "year": 2012,
+      "title": "The Politics of Crowds: An Alternative History of Sociology",
+      "publisher": "Cambridge University Press",
+      "place": "Cambridge",
+      "doi": "10.1017/CBO9780511842160"
+    },
+    {
+      "kind": "paper",
+      "author": "Thonhauser, Gerhard",
+      "year": 2022,
+      "title": "A critique of the crowd psychological heritage in early sociology, classic phenomenology and recent social psychology",
+      "journal": "Continental Philosophy Review",
+      "volume": "55",
+      "issue": "3",
+      "pages": "371 to 389",
+      "doi": "10.1007/s11007-022-09566-z",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8919694"
+    },
+    {
+      "kind": "paper",
+      "author": "Marsden, Paul",
+      "year": 1998,
+      "title": "Memetics and Social Contagion: Two Sides of the Same Coin?",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "2",
+      "pages": "171-185",
+      "url": "http://cfpm.org/jom-emit/1998/vol2/marsden_p.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Reicher, Stephen D.",
+      "year": 1984,
+      "title": "The St. Pauls' riot: An explanation of the limits of crowd action in terms of a social identity model",
+      "journal": "European Journal of Social Psychology",
+      "volume": "14",
+      "issue": "1",
+      "pages": "1 to 21",
+      "doi": "10.1002/ejsp.2420140102"
+    },
+    {
+      "kind": "paper",
+      "author": "Stott, Clifford; Reicher, Stephen",
+      "year": 1998,
+      "title": "Crowd action as intergroup process: introducing the police perspective",
+      "journal": "European Journal of Social Psychology",
+      "volume": "28",
+      "issue": "4",
+      "pages": "509 to 529",
+      "doi": "10.1002/(SICI)1099-0992(199807/08)28:4<509::AID-EJSP877>3.0.CO;2-C"
+    },
+    {
+      "kind": "book",
+      "author": "Sighele, Scipio",
+      "year": 2018,
+      "title": "The Criminal Crowd and Other Writings on Mass Society",
+      "publisher": "University of Toronto Press",
+      "place": "Toronto",
+      "note": "Edited by Nicoletta Pireddu",
+      "url": "https://muse.jhu.edu/book/107749"
+    },
+    {
+      "kind": "web",
+      "author": "Clark, Terry N.",
+      "title": "Tarde, Gabriel",
+      "site": "International Encyclopedia of the Social Sciences, via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/tarde-gabriel"
+    },
+    {
+      "kind": "paper",
+      "author": "van Ginneken, Jaap",
+      "year": 1985,
+      "title": "The 1895 debate on the origins of crowd psychology",
+      "journal": "Journal of the History of the Behavioral Sciences",
+      "volume": "21",
+      "issue": "4",
+      "pages": "375 to 382",
+      "doi": "10.1002/1520-6696(198510)21:4<375::AID-JHBS2300210408>3.0.CO;2-L"
+    },
+    {
+      "kind": "book",
+      "author": "Freud, Sigmund",
+      "year": 1922,
+      "title": "Group Psychology and the Analysis of the Ego",
+      "publisher": "International Psycho-Analytical Press",
+      "place": "London and Vienna",
+      "url": "https://www.gutenberg.org/ebooks/35877",
+      "note": "Translated by James Strachey from Massenpsychologie und Ich-Analyse (1921)"
+    },
+    {
+      "kind": "chapter",
+      "author": "Allport, Floyd Henry",
+      "year": 1924,
+      "title": "Response to Social Stimulation in the Crowd",
+      "book": "Social Psychology",
+      "publisher": "Houghton Mifflin",
+      "place": "Boston",
+      "pages": "292 to 319",
+      "url": "https://brocku.ca/MeadProject/Allport/1924/1924_12.html"
+    },
+    {
+      "kind": "book",
+      "author": "Turner, Ralph H.; Killian, Lewis M.",
+      "year": 1957,
+      "title": "Collective Behavior",
+      "publisher": "Prentice-Hall",
+      "place": "Englewood Cliffs, New Jersey"
+    },
+    {
+      "kind": "paper",
+      "author": "Festinger, Leon; Pepitone, Albert; Newcomb, Theodore",
+      "year": 1952,
+      "title": "Some consequences of de-individuation in a group",
+      "journal": "Journal of Abnormal and Social Psychology",
+      "volume": "47",
+      "issue": "2, supplement",
+      "pages": "382 to 389",
+      "doi": "10.1037/h0057906"
+    },
+    {
+      "kind": "paper",
+      "author": "Drury, John; Reicher, Stephen",
+      "year": 2000,
+      "title": "Collective action and psychological change: The emergence of new social identities",
+      "journal": "British Journal of Social Psychology",
+      "volume": "39",
+      "issue": "4",
+      "pages": "579 to 604",
+      "doi": "10.1348/014466600164642"
+    },
+    {
+      "kind": "book",
+      "author": "McPhail, Clark",
+      "year": 1991,
+      "title": "The Myth of the Madding Crowd",
+      "publisher": "Aldine de Gruyter",
+      "place": "New York"
+    },
+    {
+      "kind": "paper",
+      "author": "Hatfield, Elaine; Cacioppo, John T.; Rapson, Richard L.",
+      "year": 1993,
+      "title": "Emotional Contagion",
+      "journal": "Current Directions in Psychological Science",
+      "volume": "2",
+      "issue": "3",
+      "pages": "96 to 100",
+      "doi": "10.1111/1467-8721.ep10770953"
+    }
+  ]
+}

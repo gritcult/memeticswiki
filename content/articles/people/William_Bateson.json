@@ -1,0 +1,48 @@
+{
+  "title": "William Bateson",
+  "type": "person",
+  "short": "English biologist (1861 to 1926), advocate of Mendelism who proposed the word genetics, and father of the anthropologist Gregory Bateson.",
+  "aliases": [
+    "Bateson"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "8 August 1861",
+    "Died": "8 February 1926",
+    "Nationality": "English",
+    "Fields": "Biology; genetics",
+    "Known for": "Naming genetics; defending Mendel's work",
+    "Notable works": "Materials for the Study of Variation (1894); Mendel's Principles of Heredity (1902)"
+  },
+  "lead": [
+    "**William Bateson** (1861 to 1926) was an English biologist and a leading champion of Mendelian heredity, who proposed the word \"genetics\".[1] He is also the father of [[Gregory Bateson]], the youngest of his sons.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Life and work",
+      "paras": [
+        "Bateson was born in Whitby, Yorkshire, and studied at Rugby School and St John's College, Cambridge.[1] He began in embryology, then turned to evolution and heredity, and his Materials for the Study of Variation (1894) was an early statement of discontinuous variation.[1] After the rediscovery of Mendel's work in 1900 he defended it in Mendel's Principles of Heredity: A Defence (1902) and was nicknamed \"Mendel's bulldog\".[1]",
+        "He proposed the word genetics in a letter of 1905 and first used it publicly at a London conference on plant hybridisation in 1906.[1] He co-founded the Journal of Genetics in 1910 and became director of the John Innes Horticultural Institution the same year.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Gregory Bateson"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "William Bateson",
+      "url": "https://en.wikipedia.org/wiki/William_Bateson"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Gregory Bateson",
+      "url": "https://en.wikipedia.org/wiki/Gregory_Bateson"
+    }
+  ]
+}

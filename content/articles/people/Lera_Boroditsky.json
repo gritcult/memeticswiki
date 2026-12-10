@@ -1,0 +1,54 @@
+{
+  "title": "Lera Boroditsky",
+  "type": "person",
+  "short": "American cognitive scientist at the University of California, San Diego, who studies how language shapes thought, including how people think about time through space.",
+  "aliases": [
+    "Boroditsky"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Linguistics"
+  ],
+  "infobox": {
+    "Nationality": "American (born in Belarus)",
+    "Fields": "Cognitive science",
+    "Education": "PhD, Stanford (2001)",
+    "Known for": "Research on language and thought"
+  },
+  "lead": [
+    "**Lera Boroditsky** is an American cognitive scientist and professor at the University of California, San Diego, who earned her PhD at Stanford in 2001 and previously taught at MIT and Stanford.[1] Her research examines how the languages people speak shape their thinking, drawing on linguistics, psychology, neuroscience and anthropology.[1]",
+    "She figures in the study of [[Conceptual metaphor]] through her experiments on how people use space to think about time."
+  ],
+  "sections": [
+    {
+      "title": "Research",
+      "paras": [
+        "Boroditsky was born in Belarus and moved to the United States at the age of 12, learning English as a second language.[1] Her cross-language studies suggest that English speakers picture time horizontally while Mandarin speakers often link it to vertical movement.[1] She argues that native languages influence cognition without fully determining it, and she has examined how metaphors shape reasoning about crime.[1]",
+        "With Daniel Casasanto she found in 2008 that people's judgements of how long something lasted were affected by irrelevant information about spatial length, but not the other way round, which they took as evidence that people use space to think about time in the asymmetric way metaphor theory predicts.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Conceptual metaphor",
+    "Embodied cognition"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Lera Boroditsky",
+      "url": "https://en.wikipedia.org/wiki/Lera_Boroditsky"
+    },
+    {
+      "kind": "paper",
+      "author": "Casasanto, Daniel; Boroditsky, Lera",
+      "year": 2008,
+      "title": "Time in the mind: Using space to think about time",
+      "journal": "Cognition",
+      "volume": "106",
+      "issue": "2",
+      "pages": "579-593",
+      "doi": "10.1016/j.cognition.2007.03.004"
+    }
+  ]
+}

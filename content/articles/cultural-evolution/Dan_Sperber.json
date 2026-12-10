@@ -1,0 +1,147 @@
+{
+  "title": "Dan Sperber",
+  "type": "person",
+  "short": "French anthropologist and cognitive scientist who proposed the epidemiology of representations and became the leading critic of meme replication.",
+  "aliases": [
+    "Sperber"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "Cognitive science",
+    "Criticism"
+  ],
+  "infobox": {
+    "Born": "20 June 1942, Cagnes-sur-Mer, France",
+    "Nationality": "French",
+    "Fields": "Anthropology, cognitive science, philosophy",
+    "Known for": "Epidemiology of representations, cultural attraction theory, relevance theory",
+    "Notable works": "Explaining Culture (1996); Relevance (1986, with Deirdre Wilson); The Enigma of Reason (2017, with Hugo Mercier)"
+  },
+  "lead": [
+    "**Dan Sperber** (born 1942) is a French anthropologist, philosopher and cognitive scientist. He spent his career at the French national research centre, the CNRS, and later taught at the Central European University in Budapest.[1][2] In cultural evolution he is known for the [[Epidemiology of representations|epidemiology of representations]], a programme he set out in 1985, and for the idea of cultural attraction that grew from it.[3][4]",
+    "Sperber is one of the best-known critics of the [[Meme|meme]] idea from inside the naturalistic study of culture. He accepts that culture can be explained by the spread of ideas through populations, but he argues that ideas are rarely copied: each person rebuilds them, and the results cluster around stable forms because minds and environments pull them that way. For that reason he holds that [[Memetics|memetics]] mistakes a rare case for the normal one.[5][6]"
+  ],
+  "sections": [
+    {
+      "title": "Life and career",
+      "paras": [
+        "Sperber was born in Cagnes-sur-Mer on 20 June 1942. He studied at the Sorbonne from 1959 to 1963 and at Nuffield College, Oxford, from 1963 to 1965, taking a licence ès lettres in 1962 and a B.Litt. at Oxford in 1968.[1]",
+        "He joined the CNRS in 1965, first at its laboratory of African studies and then at the ethnology laboratory at Nanterre, where he became a director of research in 1971. From 1988 he worked at CREA, the applied epistemology centre, and from 2001 at the Institut Jean Nicod in Paris. In 2010 the Central European University in Budapest appointed him to a joint professorship in cognitive science and philosophy.[1] He held visiting posts at Princeton, the University of Michigan, the London School of Economics, University College London and the University of Chicago, among others.[1]",
+        "His honours include the Rivers Memorial Medal of the Royal Anthropological Institute (1991), the CNRS silver medal (2002), and in 2009 both the first Claude Lévi-Strauss Prize and the Mind and Brain Prize. The American Academy of Arts and Sciences made him a foreign honorary member in 2007, and the British Academy elected him a corresponding fellow the following year.[1]"
+      ]
+    },
+    {
+      "title": "Work",
+      "paras": [
+        "Sperber trained in anthropology and began as an ethnographer. His first books in English were Rethinking Symbolism (1975) and On Anthropological Knowledge (1985), both published by Cambridge University Press.[2]",
+        "With the linguist [[Deirdre Wilson]] he developed [[Relevance theory|relevance theory]], an account of how hearers infer what speakers mean, published as Relevance: Communication and Cognition in 1986.[2][7] With [[Hugo Mercier]] he later proposed that human reasoning evolved mainly for producing and judging arguments, the thesis of The Enigma of Reason (2017).[2]",
+        "His 1985 paper in Man, \"Anthropology and psychology: towards an epidemiology of representations\", proposed that anthropology explain cultural facts as distributions of mental and public representations across a population, in the way epidemiology explains the distribution of a disease.[3] The essays collected in Explaining Culture: A Naturalistic Approach (1996) developed this into a full research programme.[4]"
+      ]
+    },
+    {
+      "title": "Critique of memetics",
+      "paras": [
+        "Sperber's best-known statement on memes is his chapter \"An objection to the memetic approach to culture\" in [[Darwinizing Culture]] (2000), the volume edited by [[Robert Aunger]] on whether memetics could be a science.[5] He argued that for one item to replicate another, the copy must be caused by the original, must resemble it, and must take the information that makes it similar from the original. Most cultural transmission, he said, fails the last test: a listener who retells a story or a child who learns a word mostly reconstructs the content from fragmentary input and from what they already know.[5]",
+        "If transmission is mostly reconstruction, then the stability of culture cannot come from copying fidelity, as [[Richard Dawkins]] and later memeticists assumed. Sperber's answer was that reconstruction is biased in shared directions, so that many independent imperfect transmissions converge on the same forms. He and Nicolas Claidière called these forms cultural attractors, and the approach became known as [[Cultural attraction theory|cultural attraction theory]].[6]",
+        "The critique was influential. A 2014 paper by Claidière, Thom Scott-Phillips and Sperber described replicator models as the narrowest of several nested ways to study culture in population terms, and argued that selection among faithful copies is a limiting case rather than the normal one.[8] Defenders of selection-based models, including [[Robert Boyd]] and [[Peter Richerson]], replied that their own models had never required faithful replicators in the first place.[9]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Epidemiology of representations",
+    "Cultural attraction theory",
+    "Criticism of memetics",
+    "Darwinizing Culture",
+    "Cultural evolution"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Sperber, Dan",
+      "title": "Curriculum Vitae (2021)",
+      "site": "dan.sperber.fr",
+      "url": "https://www.dan.sperber.fr/wp-content/uploads/CV-Eng-2021.pdf"
+    },
+    {
+      "kind": "web",
+      "author": "Sperber, Dan",
+      "title": "Dan Sperber: biography and books",
+      "site": "dan.sperber.fr",
+      "url": "https://www.dan.sperber.fr/?page_id=2"
+    },
+    {
+      "kind": "paper",
+      "author": "Sperber, Dan",
+      "year": 1985,
+      "title": "Anthropology and psychology: towards an epidemiology of representations",
+      "journal": "Man (New Series)",
+      "volume": "20",
+      "issue": "1",
+      "pages": "73-89",
+      "doi": "10.2307/2802222"
+    },
+    {
+      "kind": "book",
+      "author": "Sperber, Dan",
+      "year": 1996,
+      "title": "Explaining Culture: A Naturalistic Approach",
+      "publisher": "Blackwell",
+      "place": "Oxford",
+      "isbn": "0-631-20045-2"
+    },
+    {
+      "kind": "chapter",
+      "author": "Sperber, Dan",
+      "year": 2000,
+      "title": "An objection to the memetic approach to culture",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "editor": "Aunger, Robert",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "pages": "163-173",
+      "doi": "10.1093/acprof:oso/9780192632449.003.0008"
+    },
+    {
+      "kind": "paper",
+      "author": "Claidière, Nicolas; Sperber, Dan",
+      "year": 2007,
+      "title": "The role of attraction in cultural evolution",
+      "journal": "Journal of Cognition and Culture",
+      "volume": "7",
+      "issue": "1-2",
+      "pages": "89-111",
+      "doi": "10.1163/156853707X171829"
+    },
+    {
+      "kind": "book",
+      "author": "Sperber, Dan; Wilson, Deirdre",
+      "year": 1986,
+      "title": "Relevance: Communication and Cognition",
+      "publisher": "Blackwell",
+      "place": "Oxford"
+    },
+    {
+      "kind": "paper",
+      "author": "Claidière, Nicolas; Scott-Phillips, Thomas C.; Sperber, Dan",
+      "year": 2014,
+      "title": "How Darwinian is cultural evolution?",
+      "journal": "Philosophical Transactions of the Royal Society B",
+      "volume": "369",
+      "issue": "1642",
+      "pages": "20130368",
+      "doi": "10.1098/rstb.2013.0368"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph; Boyd, Robert; Richerson, Peter J.",
+      "year": 2008,
+      "title": "Five misunderstandings about cultural evolution",
+      "journal": "Human Nature",
+      "volume": "19",
+      "issue": "2",
+      "pages": "119-137",
+      "doi": "10.1007/s12110-008-9037-1"
+    }
+  ]
+}

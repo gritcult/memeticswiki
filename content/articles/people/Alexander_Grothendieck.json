@@ -1,0 +1,59 @@
+{
+  "title": "Alexander Grothendieck",
+  "short": "French mathematician (1928 to 2014) whose categorical approach to algebraic geometry made category theory central to modern mathematics.",
+  "aliases": [],
+  "infobox": {
+    "Born": "28 March 1928",
+    "Died": "13 November 2014",
+    "Nationality": "French",
+    "Fields": "Mathematics",
+    "Known for": "Abelian categories; categorical algebraic geometry"
+  },
+  "lead": [
+    "**Alexander Grothendieck** (1928 to 2014) was a German-born French mathematician and one of the most influential figures in twentieth-century mathematics.[1] In the study of abstraction he is cited as a leading example of how raising the level of generality can reorganise a whole field, and he is a main figure in the history of [[Category theory]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "Categories and abstraction",
+      "paras": [
+        "Grothendieck's 1957 paper \"Sur quelques points d'algebre homologique\", published in the Tohoku Mathematical Journal, used categories as objects of study in their own right and introduced abelian categories.[3] His later work in algebraic geometry was built in categorical language, in which a mathematical structure is understood through its relations to other structures and not through its internal elements.[3][2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Category theory"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Alexander Grothendieck (Q77141)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q77141"
+    },
+    {
+      "kind": "web",
+      "author": "Marquis, Jean-Pierre",
+      "title": "Category Theory",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/category-theory/",
+      "date": "2019-08-29"
+    },
+    {
+      "kind": "paper",
+      "author": "Grothendieck, Alexander",
+      "year": 1957,
+      "title": "Sur quelques points d'algèbre homologique, I",
+      "journal": "Tôhoku Mathematical Journal",
+      "volume": "9",
+      "issue": "2",
+      "pages": "119-221",
+      "doi": "10.2748/tmj/1178244839"
+    }
+  ],
+  "type": "person",
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ]
+}

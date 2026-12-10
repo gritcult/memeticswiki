@@ -1,0 +1,178 @@
+{
+  "title": "Attention economy",
+  "type": "concept",
+  "short": "The idea that when information is abundant, human attention becomes the scarce resource for which media, advertisers, platforms and memes compete.",
+  "aliases": [
+    "Economy of attention",
+    "Attention economics",
+    "Economics of attention",
+    "Attention merchants"
+  ],
+  "categories": [
+    "Internet culture",
+    "Memes and markets",
+    "Memetics"
+  ],
+  "infobox": {
+    "Field": "Economics, media studies, information science",
+    "Early writers": "Herbert A. Simon (1971), Michael H. Goldhaber (1997), Georg Franck (1998)",
+    "Key idea": "Information consumes attention, so a wealth of information makes attention scarce",
+    "Related": "[[Virality]], [[Memetracker]], [[Information cascade]], [[Viral marketing]], [[Meme stock]]"
+  },
+  "lead": [
+    "The **attention economy** is the idea that, in a world where information is plentiful, human attention becomes the scarce resource that publishers, advertisers, platforms and individuals compete for. The term covers both a way of analysing that competition and the business model built on it, in which information and entertainment are offered in exchange for people's attention, which is then sold to advertisers.[3][6]",
+    "The starting point is usually traced to [[Herbert A. Simon]], who observed in a lecture published in 1971 that \"a wealth of information creates a poverty of attention\".[1] The idea was developed in the 1990s by Michael H. Goldhaber, who argued that the internet was producing an economy organised around attention rather than information, and by [[Georg Franck]] in Germany.[2][3][4] In the study of online culture, limited attention is the pressure under which [[Internet meme|internet memes]] compete: modelling of social media has shown that competition for attention, together with network structure, can make a few [[Meme|memes]] go [[Virality|viral]] while most fade, without any of them being intrinsically better.[7]"
+  ],
+  "sections": [
+    {
+      "title": "Simon's information-rich world",
+      "paras": [
+        "Simon, then professor of computer science and psychology at Carnegie-Mellon University, set out the argument in \"Designing Organizations for an Information-Rich World\", a session published in Computers, Communications, and the Public Interest, edited by Martin Greenberger.[1] He began with an analogy: a world rich in rabbits is a world poor in lettuce. In the same way, he argued, a wealth of information means a scarcity of whatever information consumes, and what it consumes is the attention of its recipients. Abundant information therefore leaves attention scarce, and that scarce attention has to be shared out among all the sources bidding for it.[1]",
+        "Simon rejected the bit as a measure of attention, because how much information a person can take in depends on how it is encoded, and suggested instead that the attention a message consumes could be measured by the time its recipient spends on it.[1] From this he drew a design principle: a new computer system or office reduces the demand on an organisation's attention only if it absorbs more information than it produces, so the crucial question about any such system is how much information it allows to be withheld from the attention of others.[1] In a note added to the published discussion he wrote that \"the information overload is in the mind of the reader\" and that filtering by intelligent programs was the main part of the answer.[1]"
+      ]
+    },
+    {
+      "title": "Goldhaber and the Net",
+      "paras": [
+        "In 1997 Michael H. Goldhaber published \"The attention economy and the Net\" in the online journal First Monday. He argued that economies are governed by what is scarce, and that information on the internet was not scarce but overflowing, so the new economy could not be an information economy: \"What counts most is what is most scarce now, namely attention.\"[2] Attention, in his account, flows through the network in the opposite direction from information.[2]",
+        "Goldhaber predicted that the attention economy would bring its own kind of wealth, its own class divisions between stars and fans, and its own forms of property, and that it would prove incompatible with the industrial, money-based economy it was set to replace.[2] He described the sense of being personally addressed that audiences feel towards a performer as \"illusory attention\", and suggested that organisations in a full attention economy would mostly be temporary, often forming as entourages of fans around one or a few stars.[2]"
+      ]
+    },
+    {
+      "title": "Franck and attention capital",
+      "paras": [
+        "The German theorist Georg Franck developed a parallel account in his book Ökonomie der Aufmerksamkeit (The Economy of Attention), published by Hanser in 1998.[4] Summarising the theory in 2019, he described the mass media as exchanging information and entertainment for attention, which is in turn turned into money through advertising.[3] He called the field of celebrity a \"vanity fair\" that works as a stock exchange of attention capital, measured in circulation and viewing figures, ratings, likes and visits, and argued that society has entered an era of \"mental capitalism\" in which ideas, rather than material goods, have become the driving economic force.[3]"
+      ]
+    },
+    {
+      "title": "Business and media",
+      "paras": [
+        "The idea was taken up in management writing, for example in The Attention Economy: Understanding the New Currency of Business (2001) by [[Thomas H. Davenport]] and [[John C. Beck]].[5] Tim Wu's The Attention Merchants (2016) treats the capture and resale of human attention as a defining industry of the age. Wu traces the model from Benjamin Day's penny newspaper in the nineteenth century through radio and television to internet companies such as Google and Facebook, each of which, in his account, became commercially viable by becoming an advertising platform.[6]",
+        "Where Goldhaber had expected attention to displace money, Franck and Wu describe a system in which the two are linked: content is given away to win attention, and that attention is then sold.[2][3][6]"
+      ]
+    },
+    {
+      "title": "Attention and the spread of memes",
+      "paras": [
+        "Online data allowed researchers to study the competition for attention directly. In the [[Memetracker]] project, [[Jure Leskovec]], [[Lars Backstrom]] and [[Jon Kleinberg]] followed quoted phrases through 90 million news and blog articles in 2008 and found that the rise and fall of phrases could be reproduced by a model combining imitation of other sources with a preference for recent stories, so that new phrases constantly displaced old ones.[8] Jaewon Yang and Leskovec later identified six typical shapes in which online content gains and loses attention.[9]",
+        "In 2012 Lilian Weng, Alessandro Flammini, [[Alessandro Vespignani]] and [[Filippo Menczer]] published a model in which agents share messages on a social network but can attend to only part of what they receive. In the resulting dynamics a few memes went viral while most did not, a pattern consistent with data from Twitter. The authors concluded that the very unequal popularity and persistence of memes could be explained by competition for limited attention and the structure of the network, \"without the need to assume different intrinsic values among ideas\".[7] A later paper co-written by Flammini and Menczer on limited attention and the online virality of low-quality information was retracted in 2019 in a note signed by its authors.[10]"
+      ]
+    },
+    {
+      "title": "Relevance to memetics",
+      "paras": [
+        "The attention economy supplies the selective environment that memetic accounts of online culture take for granted. If attention is finite, memes are in competition for it, and the Weng model suggests that which ones win may depend as much on chance and network position as on their content.[7] Simon's proposal to measure attention by time spent, and Franck's list of circulation, ratings, likes and visits, describe the quantities that platforms now count when they rank content, and that writers on [[Virality|virality]], [[Viral marketing|viral marketing]] and [[Meme stock|meme stocks]] treat as the measure of a meme's success.[1][3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Virality",
+    "Memetracker",
+    "Information cascade",
+    "Social contagion",
+    "Viral marketing",
+    "Meme stock",
+    "Memecoin"
+  ],
+  "sources": [
+    {
+      "kind": "chapter",
+      "author": "Simon, Herbert A.",
+      "year": 1971,
+      "title": "Designing Organizations for an Information-Rich World",
+      "book": "Computers, Communications, and the Public Interest",
+      "editor": "Greenberger, Martin",
+      "publisher": "Johns Hopkins Press",
+      "place": "Baltimore",
+      "pages": "37-72"
+    },
+    {
+      "kind": "paper",
+      "author": "Goldhaber, Michael H.",
+      "year": 1997,
+      "title": "The attention economy and the Net",
+      "journal": "First Monday",
+      "volume": "2",
+      "issue": "4",
+      "doi": "10.5210/fm.v2i4.519"
+    },
+    {
+      "kind": "paper",
+      "author": "Franck, Georg",
+      "year": 2019,
+      "title": "The economy of attention",
+      "journal": "Journal of Sociology",
+      "volume": "55",
+      "issue": "1",
+      "pages": "8-19",
+      "doi": "10.1177/1440783318811778"
+    },
+    {
+      "kind": "book",
+      "author": "Franck, Georg",
+      "year": 1998,
+      "title": "Ökonomie der Aufmerksamkeit",
+      "publisher": "Carl Hanser",
+      "place": "Munich",
+      "isbn": "978-3-446-19348-2"
+    },
+    {
+      "kind": "book",
+      "author": "Davenport, Thomas H.; Beck, John C.",
+      "year": 2001,
+      "title": "The Attention Economy: Understanding the New Currency of Business",
+      "publisher": "Harvard Business School Press",
+      "place": "Boston",
+      "isbn": "978-1-57851-441-0"
+    },
+    {
+      "kind": "book",
+      "author": "Wu, Tim",
+      "year": 2016,
+      "title": "The Attention Merchants: The Epic Scramble to Get Inside Our Heads",
+      "publisher": "Alfred A. Knopf",
+      "place": "New York",
+      "isbn": "978-0-385-35201-7",
+      "url": "https://www.penguinrandomhouse.com/books/234876/the-attention-merchants-by-tim-wu/"
+    },
+    {
+      "kind": "paper",
+      "author": "Weng, Lilian; Flammini, Alessandro; Vespignani, Alessandro; Menczer, Filippo",
+      "year": 2012,
+      "title": "Competition among memes in a world with limited attention",
+      "journal": "Scientific Reports",
+      "volume": "2",
+      "pages": "335",
+      "doi": "10.1038/srep00335"
+    },
+    {
+      "kind": "paper",
+      "author": "Leskovec, Jure; Backstrom, Lars; Kleinberg, Jon",
+      "year": 2009,
+      "title": "Meme-tracking and the dynamics of the news cycle",
+      "journal": "Proceedings of the 15th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+      "pages": "497-506",
+      "doi": "10.1145/1557019.1557077"
+    },
+    {
+      "kind": "paper",
+      "author": "Yang, Jaewon; Leskovec, Jure",
+      "year": 2011,
+      "title": "Patterns of temporal variation in online media",
+      "journal": "Proceedings of the Fourth ACM International Conference on Web Search and Data Mining",
+      "pages": "177-186",
+      "doi": "10.1145/1935826.1935863"
+    },
+    {
+      "kind": "paper",
+      "author": "Qiu, Xiaoyan; Oliveira, Diego F. M.; Sahami Shirazi, Alireza; Flammini, Alessandro; Menczer, Filippo",
+      "year": 2019,
+      "title": "Retraction Note: Limited individual attention and online virality of low-quality information",
+      "journal": "Nature Human Behaviour",
+      "volume": "3",
+      "issue": "1",
+      "pages": "102",
+      "doi": "10.1038/s41562-018-0507-0"
+    }
+  ]
+}

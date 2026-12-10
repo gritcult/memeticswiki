@@ -1,0 +1,49 @@
+{
+  "title": "Ludolf von Krehl",
+  "type": "person",
+  "short": "German internist (1861 to 1937), director of the Heidelberg medical clinic and the physician whose former wife married the memory theorist Richard Semon.",
+  "aliases": [
+    "Ludolf Krehl",
+    "Albrecht Ludolf Krehl"
+  ],
+  "categories": [
+    "People",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "1861, Leipzig",
+    "Died": "1937",
+    "Nationality": "German",
+    "Fields": "Internal medicine; pathological physiology"
+  },
+  "lead": [
+    "**Ludolf von Krehl** (born Albrecht Ludolf Krehl, 1861 to 1937) was a German internist and physiologist, director of the medical clinic at Heidelberg from 1907 to 1932.[1] He appears in the biography of [[Richard Semon]], the author of the theory of the engram: in 1899 Semon married Maria, Krehl's former wife.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Krehl was born in Leipzig, the son of the orientalist Christoph Krehl, and was ennobled in 1904.[1] He studied at Heidelberg and Leipzig, worked at the Leipzig medical clinic and qualified as a university lecturer in 1888.[1] He then led medical clinics at Jena, Marburg, Greifswald, Tübingen and Strasbourg before taking charge at Heidelberg, where Viktor von Weizsäcker was among his assistants.[1]",
+        "His specialty was internal medicine, with contributions to cardiac pathology and metabolic disease. His textbook on pathological physiology, first published in 1893, went through fourteen editions, and he helped found what became the Max Planck Institute for Medical Research in Heidelberg.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Richard Semon"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Ludolf von Krehl",
+      "url": "https://en.wikipedia.org/wiki/Ludolf_von_Krehl"
+    },
+    {
+      "kind": "web",
+      "author": "Hoßfeld, Uwe",
+      "title": "Semon, Richard",
+      "site": "Neue Deutsche Biographie 24 (2010), pp. 241 to 242, via Deutsche Biographie",
+      "url": "https://www.deutsche-biographie.de/sfz121204.html",
+      "date": "2010"
+    }
+  ]
+}

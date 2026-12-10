@@ -1,0 +1,220 @@
+{
+  "title": "David Hull (philosopher)",
+  "type": "person",
+  "short": "American philosopher of biology (1935 to 2010) who coined the interactor, gave an evolutionary account of science and urged memeticists to do memetics.",
+  "aliases": [
+    "David Hull",
+    "David L. Hull",
+    "David Lee Hull"
+  ],
+  "categories": [
+    "People",
+    "Memetics",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "15 June 1935",
+    "Died": "11 August 2010, Chicago",
+    "Nationality": "American",
+    "Fields": "Philosophy of biology, systematics, evolutionary epistemology",
+    "Institutions": "University of Wisconsin-Milwaukee; Northwestern University",
+    "Known for": "Replicator and interactor; species as individuals; Science as a Process",
+    "Notable works": "\"Individuality and Selection\" (1980); Science as a Process (1988); \"Taking memetics seriously\" (2000)"
+  },
+  "lead": [
+    "**David Lee Hull** (1935 to 2010) was an American philosopher of biology who taught at the University of Wisconsin-Milwaukee and Northwestern University, and is regarded as one of the founders of the philosophy of biology as a field.[1][2] His distinction between replicators and interactors, drawn in 1980, became one of the basic tools for thinking about selection outside genetics, memetics included.[3][4]",
+    "He sat on the advisory board of the [[Journal of Memetics]], contributed to [[Darwinizing Culture]], and gave the field its most quoted piece of advice: at the 1999 Cambridge conference on memetics he urged participants to stop talking about memetics and start doing it.[5][6][7]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Hull took a first degree in biology at Illinois Wesleyan University and a doctorate in the history and philosophy of science at Indiana University, then taught for about twenty years at Milwaukee and twenty more at Northwestern, where he became Dressler Professor in the Humanities.[1][2] He served as president of the Philosophy of Science Association, the International Society for the History, Philosophy, and Social Studies of Biology and the Society for Systematic Biology.[1] His best-known thesis in philosophy of biology is that species are not classes or sets but individuals, extended in space and time, with a beginning and an end.[1][8]"
+      ]
+    },
+    {
+      "title": "Replicators and interactors",
+      "paras": [
+        "In \"Individuality and Selection\" (1980) Hull separated two roles that [[Richard Dawkins]]'s gene-centred account had brought together. A replicator passes on its structure largely intact through successive copying; an interactor is an entity that interacts as a whole with its environment in a way that makes replication differential.[3] Dawkins acknowledged that Hull had seen much the same point as his own [[Replicator and vehicle|vehicle]], but kept his own term.[9] Later writers have treated Hull's term as the more general of the two, since interactors are active causes of selection while vehicles are carriers; see [[Replicator]].[4]",
+        "The distinction matters to memetics because it does not tie selection to genes and organisms. At the 1999 Cambridge conference Hull proposed a test for telling a replicator from its interactor in any system: how hard it is to rebuild the replicator from the interactor, a generalisation of the principle that one cannot work back from a protein to its gene.[7] With the immunologist Rodney Langman and the behaviour analyst Sigrid Glenn he set out a general account of selection in 2001, built on replication, variation and environmental interaction, and tested it on biological evolution, the immune system and operant learning.[10]"
+      ]
+    },
+    {
+      "title": "Contribution to memetics",
+      "paras": [
+        "Hull's Science as a Process (1988) was itself an evolutionary account of cultural change. It treated the growth of science as a selection process among ideas and the scientists who use and cite them, and drew on a detailed history of the disputes between rival schools of biological classification in the 1960s and 1970s.[11][1] Accounts of [[Evolutionary epistemology|evolutionary epistemology]] place it beside the work of [[Karl Popper]] and [[Stephen Toulmin]], while noting that Hull himself called it only a first step towards a tested selectionist model of science.[12]",
+        "When the Journal of Memetics was launched in 1997 Hull was one of its six advisory board members, with [[Susan Blackmore]], [[Gary Cziko]], Dawkins, [[Daniel Dennett]] and [[Liane Gabora]], and its first issue carried his endorsement.[5][13] In a 1999 commentary there on Nick Rose's \"Controversies in Meme Theory\", he agreed that memeticists should for now leave conscious agency and intention out of their models, as Darwinians had once worked around development, while denying that intentional selection was anything mysterious: plant and animal breeders had always selected on purpose.[14]",
+        "His chapter in Darwinizing Culture (2000), \"Taking memetics seriously: memetics will be what we make it\", argued that memeticists would not know what their science was until they formed general hypotheses about conceptual change and tested them, and that the grip of genes and organisms on biological thinking had harmed memetics.[6] At the Cambridge meeting that produced the book he argued that uncertainty over how to define the meme should not block progress, as it had not blocked genetics early in the twentieth century.[7] [[Bruce Edmonds]] later quoted his call to stop talking about memetics and start doing it when he set the field three challenges in 2002.[15]",
+        "Hull also co-signed a 2008 defence of generalised Darwinism for social and economic evolution, arguing that applying Darwinian principles beyond biology is a generalisation, not an analogy, and does not imply biological reductionism; see [[Universal Darwinism]].[16]"
+      ]
+    },
+    {
+      "title": "Selected works",
+      "paras": [
+        {
+          "list": [
+            "\"Are species really individuals?\", Systematic Zoology 25, no. 2 (1976).[8]",
+            "\"Individuality and Selection\", Annual Review of Ecology and Systematics 11 (1980), pp. 311 to 332.[3]",
+            "Science as a Process: An Evolutionary Account of the Social and Conceptual Development of Science (University of Chicago Press, 1988).[11]",
+            "\"Strategies in Meme Theory\", Journal of Memetics 3 (1999).[14]",
+            "\"Taking memetics seriously: Memetics will be what we make it\", in Darwinizing Culture (2000), pp. 43 to 67.[6]",
+            "With R. E. Langman and S. S. Glenn, \"A general account of selection: Biology, immunology, and behavior\", Behavioral and Brain Sciences 24, no. 3 (2001), pp. 511 to 528.[10]"
+          ]
+        }
+      ]
+    }
+  ],
+  "see_also": [
+    "Replicator and vehicle",
+    "Replicator",
+    "Universal Darwinism",
+    "Darwinizing Culture",
+    "Evolutionary epistemology"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "David Hull (philosopher)",
+      "url": "https://en.wikipedia.org/wiki/David_Hull_(philosopher)"
+    },
+    {
+      "kind": "web",
+      "title": "David Hull (Q4495105)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4495105"
+    },
+    {
+      "kind": "paper",
+      "author": "Hull, David L.",
+      "year": 1980,
+      "title": "Individuality and Selection",
+      "journal": "Annual Review of Ecology and Systematics",
+      "volume": "11",
+      "pages": "311-332",
+      "doi": "10.1146/annurev.es.11.110180.001523"
+    },
+    {
+      "kind": "web",
+      "author": "Wilkins, John S.; Bourrat, Pierrick",
+      "title": "Replication and Reproduction",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/replication/",
+      "date": "2022-10-27"
+    },
+    {
+      "kind": "web",
+      "title": "Information about JoM-EMIT",
+      "site": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "url": "http://cfpm.org/jom-emit/about.html"
+    },
+    {
+      "kind": "chapter",
+      "author": "Hull, David L.",
+      "year": 2000,
+      "title": "Taking memetics seriously: Memetics will be what we make it",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "publisher": "Oxford University Press",
+      "pages": "43-67",
+      "doi": "10.1093/acprof:oso/9780192632449.003.0003"
+    },
+    {
+      "kind": "paper",
+      "author": "Aunger, Robert",
+      "year": 1999,
+      "title": "A Report on the Conference \"Do Memes Account for Culture?\" Held at King's College, Cambridge",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "3",
+      "pages": "123-131",
+      "url": "http://cfpm.org/jom-emit/1999/vol3/cambridge_conference.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Hull, David L.",
+      "year": 1976,
+      "title": "Are Species Really Individuals?",
+      "journal": "Systematic Zoology",
+      "volume": "25",
+      "issue": "2",
+      "pages": "174-191",
+      "doi": "10.2307/2412744"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1999,
+      "title": "The Extended Phenotype: The Long Reach of the Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "chapter": "5 and 6",
+      "edition": "revised edition (first published 1982)"
+    },
+    {
+      "kind": "paper",
+      "author": "Hull, David L.; Langman, Rodney E.; Glenn, Sigrid S.",
+      "year": 2001,
+      "title": "A general account of selection: Biology, immunology, and behavior",
+      "journal": "Behavioral and Brain Sciences",
+      "volume": "24",
+      "issue": "3",
+      "pages": "511-528",
+      "doi": "10.1017/S0140525X01004162"
+    },
+    {
+      "kind": "book",
+      "author": "Hull, David L.",
+      "year": 1988,
+      "title": "Science as a Process: An Evolutionary Account of the Social and Conceptual Development of Science",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago",
+      "doi": "10.7208/chicago/9780226360492.001.0001"
+    },
+    {
+      "kind": "web",
+      "author": "Bradie, Michael; Harms, William",
+      "title": "Evolutionary Epistemology",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/epistemology-evolutionary/",
+      "date": "2020-01-21"
+    },
+    {
+      "kind": "paper",
+      "author": "The Editors",
+      "year": 1997,
+      "title": "Editorial",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "1",
+      "pages": "1-2",
+      "url": "http://cfpm.org/jom-emit/1997/vol1/editorial.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Hull, David L.",
+      "year": 1999,
+      "title": "Strategies in Meme Theory",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "3",
+      "pages": "70-72",
+      "url": "http://cfpm.org/jom-emit/1999/vol3/hull_dl.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Edmonds, Bruce",
+      "year": 2002,
+      "title": "Three Challenges for the Survival of Memetics",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "6",
+      "url": "http://cfpm.org/jom-emit/2002/vol6/edmonds_b_letter.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Aldrich, Howard E.; Hodgson, Geoffrey M.; Hull, David L.; Knudsen, Thorbjørn; Mokyr, Joel; Vanberg, Viktor J.",
+      "year": 2008,
+      "title": "In defence of generalized Darwinism",
+      "journal": "Journal of Evolutionary Economics",
+      "volume": "18",
+      "issue": "5",
+      "pages": "577-596",
+      "doi": "10.1007/s00191-008-0110-z"
+    }
+  ]
+}

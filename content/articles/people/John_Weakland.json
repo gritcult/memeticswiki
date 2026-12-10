@@ -1,0 +1,57 @@
+{
+  "title": "John Weakland",
+  "type": "person",
+  "short": "American family therapist (1919 to 1995), the first recruit to Gregory Bateson's Palo Alto research project and co-author of the 1956 double bind paper.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Systems theory",
+    "Cybernetics"
+  ],
+  "infobox": {
+    "Born": "8 January 1919",
+    "Died": "18 July 1995",
+    "Nationality": "American",
+    "Fields": "Family therapy, brief therapy",
+    "Known for": "The Bateson project; the Brief Therapy Center"
+  },
+  "lead": [
+    "**John Weakland** (1919 to 1995) was an American family therapist and one of the founders of brief and family psychotherapy.[1][2] He was the first person [[Gregory Bateson]] recruited for his Palo Alto research project, and he co-authored with Bateson, Donald Jackson and [[Jay Haley]] the 1956 paper \"Toward a Theory of Schizophrenia\", which argued that schizophrenia could arise in families where a person repeatedly receives contradictory messages at different levels and cannot escape or comment on the contradiction.[1][3]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Weakland took a degree in chemical engineering at Cornell and worked as a chemical engineer before studying anthropology at Columbia.[1] He joined the Mental Research Institute in the early 1960s and, with Paul Watzlawick and Richard Fisch, founded its Brief Therapy Center, which he co-directed.[1] The three men wrote Change: Principles of Problem Formation and Problem Resolution (1974).[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Gregory Bateson",
+    "Jay Haley"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "John Weakland",
+      "url": "https://en.wikipedia.org/wiki/John_Weakland"
+    },
+    {
+      "kind": "web",
+      "title": "John Weakland (Q163367)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q163367"
+    },
+    {
+      "kind": "paper",
+      "author": "Bateson, Gregory; Jackson, Don D.; Haley, Jay; Weakland, John",
+      "year": 1956,
+      "title": "Toward a theory of schizophrenia",
+      "journal": "Behavioral Science",
+      "volume": "1",
+      "issue": "4",
+      "pages": "251-264",
+      "doi": "10.1002/bs.3830010402"
+    }
+  ]
+}

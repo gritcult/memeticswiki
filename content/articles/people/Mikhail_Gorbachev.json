@@ -1,0 +1,60 @@
+{
+  "title": "Mikhail Gorbachev",
+  "type": "person",
+  "short": "Last leader of the Soviet Union (1931 to 2022), to whom the US complained in 1987 about the Soviet-backed AIDS disinformation story.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "2 March 1931",
+    "Died": "30 August 2022",
+    "Nationality": "Soviet and Russian",
+    "Fields": "Politics",
+    "Known for": "Last leader of the Soviet Union (1985 to 1991)"
+  },
+  "lead": [
+    "**Mikhail Gorbachev** (1931 to 2022) was the last leader of the Soviet Union, General Secretary of the Communist Party from 1985 until the state's dissolution in 1991.[1][2] In the history of [[Disinformation|disinformation]] he appears in the Cold War campaign claiming that the United States had created AIDS, a story the US raised with him directly.[3]"
+  ],
+  "sections": [
+    {
+      "title": "The AIDS disinformation campaign",
+      "paras": [
+        "By late 1987, the claim had appeared in the media of 80 countries, in over 200 periodicals and in 25 languages. On 23 October 1987 the US Secretary of State George Shultz complained to Gorbachev about it, and shortly afterwards the Soviet Academy of Sciences disavowed the claim in Izvestia.[3] In 1992 [[Yevgeny Primakov]], then head of Russian foreign intelligence, confirmed the KGB's part in the campaign.[3]"
+      ]
+    },
+    {
+      "title": "Career",
+      "paras": [
+        "Gorbachev's policies of glasnost (openness) and perestroika (restructuring) allowed greater freedom of speech and the press and tried to decentralise economic decisions.[2] He won the Nobel Peace Prize and, after resigning, set up the Gorbachev Foundation.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Disinformation"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Mikhail Gorbachev (Q30487)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q30487"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Mikhail Gorbachev",
+      "url": "https://en.wikipedia.org/wiki/Mikhail_Gorbachev"
+    },
+    {
+      "kind": "paper",
+      "author": "Boghardt, Thomas",
+      "year": 2009,
+      "title": "Operation INFEKTION: Soviet Bloc Intelligence and Its AIDS Disinformation Campaign",
+      "journal": "Studies in Intelligence",
+      "volume": "53",
+      "issue": "4",
+      "url": "https://www.cia.gov/resources/csi/static/1-Operation_INFEKTION_Soviet_Bloc_AIDS_Disinformation_Campaign.pdf"
+    }
+  ]
+}

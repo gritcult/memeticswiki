@@ -1,0 +1,55 @@
+{
+  "title": "Peter Dodds (mathematician)",
+  "type": "person",
+  "short": "Australian-born American applied mathematician, co-author of the 2006 'music market' experiment on cultural success.",
+  "aliases": [
+    "Peter Sheridan Dodds",
+    "Peter Dodds"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Nationality": "Australian-born, American-based",
+    "Fields": "Applied mathematics, complex systems",
+    "Known for": "Co-author of Salganik, Dodds and Watts (2006)"
+  },
+  "lead": [
+    "**Peter Sheridan Dodds** is an Australian-born mathematician and complex-systems researcher at the University of Vermont, educated at the Massachusetts Institute of Technology.[1] He is cited in studies of [[Virality]] and the [[Information cascade]] as a co-author, with [[Matthew J. Salganik|Matthew Salganik]] and Duncan Watts, of the 2006 'music market' experiment.[2]"
+  ],
+  "sections": [
+    {
+      "title": "The music market experiment",
+      "paras": [
+        "In 'Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market' (Science, 2006), Salganik, Dodds and Watts built an online market in which 14,341 participants chose among previously unknown songs, either with or without seeing how often others had downloaded them.[2] Letting participants see what others had downloaded made success both more unequal and less predictable.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Virality",
+    "Information cascade",
+    "Duncan J. Watts",
+    "Matthew J. Salganik"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Peter Dodds (mathematician) (Q42772652)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q42772652"
+    },
+    {
+      "kind": "paper",
+      "author": "Salganik, Matthew J.; Dodds, Peter Sheridan; Watts, Duncan J.",
+      "year": 2006,
+      "title": "Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market",
+      "journal": "Science",
+      "volume": "311",
+      "issue": "5762",
+      "pages": "854-856",
+      "doi": "10.1126/science.1121066"
+    }
+  ]
+}

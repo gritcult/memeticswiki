@@ -1,0 +1,58 @@
+{
+  "title": "James H. Fowler",
+  "type": "person",
+  "short": "American social scientist (born 1970), co-author with Nicholas Christakis of Framingham studies on the spread of obesity, smoking and happiness through social ties.",
+  "aliases": [
+    "James Fowler",
+    "Fowler"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "1970",
+    "Nationality": "American",
+    "Fields": "Social network analysis; political science; genopolitics",
+    "Known for": "Framingham network studies; Connected (2009)"
+  },
+  "lead": [
+    "**James H. Fowler** (born 1970) is an American social scientist who is a professor of medical genetics and of political science at the University of California, San Diego.[1] With Nicholas Christakis he published a series of studies of the Framingham Heart Study network, including a 2007 paper reporting that obesity appears to spread through social ties; the findings bear on [[Social contagion]].[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Framingham studies",
+      "paras": [
+        "In 2007 Christakis and Fowler analysed a network of 12,067 people followed from 1971 to 2003 in the Framingham Heart Study. They reported that a person's chance of becoming obese rose by 57 per cent if a friend became obese, by 40 per cent if a sibling did and by 37 per cent if a spouse did, and concluded that obesity appears to spread through social ties.[2]",
+        "The pair followed this with Framingham papers on smoking (2008) and happiness (2008 and 2009).[1] Their book *Connected* (2009) proposes a three degrees of influence rule for social networks.[1]"
+      ]
+    },
+    {
+      "title": "Other work",
+      "paras": [
+        "Fowler studied at Harvard, taking a bachelor's degree in 1992 and a PhD in 2003, with a master's degree from Yale in 1997.[1] His research also covers cooperation, political participation and genopolitics, the genetic basis of political behaviour, including the paper \"Two Genes Predict Voter Turnout\" (2008).[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Social contagion"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "James H. Fowler",
+      "url": "https://en.wikipedia.org/wiki/James_H._Fowler"
+    },
+    {
+      "kind": "paper",
+      "author": "Christakis, Nicholas A.; Fowler, James H.",
+      "year": 2007,
+      "title": "The Spread of Obesity in a Large Social Network over 32 Years",
+      "journal": "New England Journal of Medicine",
+      "volume": "357",
+      "issue": "4",
+      "pages": "370-379",
+      "doi": "10.1056/NEJMsa066082"
+    }
+  ]
+}

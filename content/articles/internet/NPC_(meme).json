@@ -1,0 +1,102 @@
+{
+  "title": "NPC (meme)",
+  "type": "meme",
+  "short": "Insult and meme, from the video game term 'non-player character', for people said to lack independent thought; spread with a grey Wojak avatar in 2018.",
+  "aliases": [
+    "NPC meme",
+    "NPC Wojak",
+    "Non-player character (meme)",
+    "NPC streaming"
+  ],
+  "categories": [
+    "Internet memes",
+    "Internet culture",
+    "Meme warfare and propaganda"
+  ],
+  "madru": "NPC",
+  "infobox": {
+    "From": "Video game term \"non-player character\"",
+    "First use as insult": "July 2016, 4chan /v/ board",
+    "Image": "Grey, expressionless [[Wojak]] (September 2018)",
+    "Peak": "October 2018",
+    "Related": "[[Wojak]], [[NPC (memetics)]], [[4chan]], [[Great Meme War]]"
+  },
+  "lead": [
+    "**NPC** is an internet meme and insult that borrows the video game term for a non-player character, a computer-controlled figure whose speech and actions are fixed by its programming. Applied to people, it implies that the target has no inner life or independent thought and only repeats what they have absorbed.[1][2] The idea circulated on [[4chan]] from 2016, gained a visual form in September 2018 as a grey, expressionless version of the [[Wojak]] drawing, and in October 2018 became a widely reported pro-Trump meme mocking liberals, shortly before Twitter suspended about 1,500 accounts that had used it to impersonate left-wing activists.[1][2]",
+    "The word later took on other meanings online, including a 2023 genre of TikTok livestreams in which creators act like game characters in response to viewers' gifts.[3] A related idea in memetics, of a person who passes on memes without awareness of them, is covered in [[NPC (memetics)]].[4]"
+  ],
+  "sections": [
+    {
+      "title": "Origin",
+      "paras": [
+        "In video games, non-player characters are the bystanders, shopkeepers and other figures that a player meets but does not control, and which repeat set lines of dialogue.[2][3] According to Rob Gallagher and Robert Topinka, in July 2016 a user of 4chan's video games board /v/ posted a thread asking \"Are you an NPC?\", which put forward a theory that most people simply follow group opinion and repeat the same buzzwords, like game characters who give the same lines when spoken to twice. The post met resistance, but the term caught on as shorthand for people supposedly unable to think for themselves.[1]",
+        "The idea revived in September 2018, when a user of 4chan's politics board /pol/ cited a Psychology Today article about people who do not experience inner speech as proof that NPCs existed. Within days the term had a face, a grey, hard-edged redrawing of Wojak, and users began turning out NPC memes in large numbers.[1]"
+      ]
+    },
+    {
+      "title": "The 2018 wave",
+      "paras": [
+        "On /pol/ some NPC memes mocked \"normies\" for conforming to social conventions, while others used the figure in racist and antisemitic ways. Many targeted liberals and leftists, depicting them as repeating progressive slogans without thought, and in this form the meme was adopted by users of the pro-Trump subreddit r/The_Donald.[1] A Kotaku article published on 5 October 2018 that called the memes dehumanising was taken by many users as proof that the meme annoyed its targets.[1]",
+        "In mid-October 2018, with the United States midterm elections approaching, users of r/The_Donald created Twitter accounts that role-played as left-wing NPCs, with Wojak avatars, activist hashtags and exaggerated political identities.[1] When some of these accounts began posting false information about the date of the election, Twitter suspended them, in a move reported to have affected about 1,500 accounts, citing its rules on intentionally misleading election-related content.[1][2] Many on the right saw the suspensions as censorship, and the episode drew wide coverage, including in The New York Times and The Verge.[1][2]"
+      ]
+    },
+    {
+      "title": "Amplification and decline",
+      "paras": [
+        "Gallagher and Topinka traced mentions of the term across 4chan, 8chan and Reddit. They found that NPC references on /pol/ peaked at 3,177 in a single day in mid-October 2018, the day before Kevin Roose's story on the meme appeared in The New York Times, while mentions on r/The_Donald had peaked a week earlier; on both, mentions fell sharply once the mainstream press had covered the meme.[1] They conclude that mainstream attention both amplified the meme and reduced its appeal within the subcultures that had made it, and that it never regained its late-2018 popularity, though the term remained in use.[1] They also argue that, although the NPC meme carried antidemocratic bigotry, the image of people reciting scripts may still offer a vocabulary for criticising how online platforms shape speech.[1]"
+      ]
+    },
+    {
+      "title": "NPC streaming",
+      "paras": [
+        "In 2023 \"NPC\" acquired a new, largely non-political meaning on TikTok. In NPC streams, creators broadcast themselves acting like game characters: each virtual gift a viewer sends, bought with coins that the creator can later convert into money, triggers a fixed phrase or gesture that is repeated identically every time.[3] Creators who play anime-style personas were among the first to use the format, and in mid-2023 the creator Pinkydoll drew wide attention for repeating \"ice cream so good\" whenever she was sent a virtual ice cream cone.[3] Here the joke is reversed: performers choose to behave like scripted characters, and the audience controls them.[3]"
+      ]
+    },
+    {
+      "title": "In memetics",
+      "paras": [
+        "The NPC image overlaps with older memetic ideas of people as hosts who pass on ideas without examining them. The MADRU wiki, in a 2019 entry, defined an NPC as a person at the mercy of the memes they carry, and contrasted it with a player character, a host who is aware of and in control of their memes; this sense is discussed in [[NPC (memetics)]].[4] As an insult, though, the meme is usually aimed at political opponents, and Gallagher and Topinka note that it divides supposed insiders who see through conventions from outsiders cast as unthinking.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Wojak",
+    "NPC (memetics)",
+    "4chan",
+    "Great Meme War",
+    "Memetic warfare",
+    "Social bot"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Gallagher, Rob; Topinka, Robert",
+      "year": 2023,
+      "title": "The politics of the NPC meme: Reactionary subcultural practice and vernacular theory",
+      "journal": "Big Data & Society",
+      "volume": "10",
+      "issue": "1",
+      "doi": "10.1177/20539517231172422"
+    },
+    {
+      "kind": "web",
+      "author": "The Week Staff",
+      "title": "What are NPCs and why has Twitter banned them?",
+      "site": "The Week",
+      "url": "https://theweek.com/97291/what-are-npcs-and-why-has-twitter-banned-them",
+      "date": "2018-10-23"
+    },
+    {
+      "kind": "web",
+      "author": "Yang, Angela",
+      "title": "How TikTok creators are making money off a peculiar new genre of live streaming",
+      "site": "NBC News",
+      "url": "https://www.nbcnews.com/pop-culture/viral/pinkydoll-ice-cream-so-good-npc-streaming-tiktok-rcna95188",
+      "date": "2023-07-19"
+    },
+    {
+      "kind": "madru",
+      "page": "NPC"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Ray Solomonoff",
+  "type": "person",
+  "short": "American mathematician (1926 to 2009) who invented algorithmic probability and helped found algorithmic information theory.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Artificial intelligence"
+  ],
+  "infobox": {
+    "Born": "25 July 1926",
+    "Died": "7 December 2009",
+    "Nationality": "American",
+    "Fields": "Mathematics; artificial intelligence",
+    "Known for": "Algorithmic probability; universal inductive inference"
+  },
+  "lead": [
+    "**Ray Solomonoff** (1926 to 2009) was an American mathematician who invented algorithmic probability and his general theory of inductive inference, and was a founder of algorithmic information theory.[1] He was an originator of the branch of artificial intelligence based on machine learning, prediction and probability, and circulated the first report on non-semantic machine learning in 1956.[1]",
+    "He first described algorithmic probability in 1960, in a Caltech conference talk and a February 1960 report, and set out the ideas more fully in two 1964 papers.[1] Algorithmic probability combines Occam's razor with the principle of multiple explanations, giving the simplest hypothesis, the shortest program, the highest probability.[1]",
+    "The [[Hutter Prize]] site traces its central idea from [[William of Ockham]]'s razor through Solomonoff's introduction of algorithmic probability in 1964 and on to [[Marcus Hutter]]'s AIXI model.[2]"
+  ],
+  "sections": [],
+  "see_also": [
+    "Hutter Prize"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Ray Solomonoff",
+      "url": "https://en.wikipedia.org/wiki/Ray_Solomonoff"
+    },
+    {
+      "kind": "web",
+      "author": "Hutter, Marcus",
+      "title": "500'000 euro Prize for Compressing Human Knowledge",
+      "site": "Hutter Prize",
+      "url": "http://prize.hutter1.net/"
+    }
+  ]
+}

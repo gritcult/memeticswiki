@@ -1,0 +1,153 @@
+{
+  "title": "Meme's-eye view",
+  "type": "concept",
+  "short": "The habit of explaining culture by asking what makes an idea or practice good at getting itself copied, rather than what it does for the people who hold it.",
+  "aliases": [
+    "Meme's eye view",
+    "Memes-eye view",
+    "Meme's-eye perspective",
+    "Selfish meme"
+  ],
+  "categories": [
+    "Memetics",
+    "Core concepts",
+    "Philosophy"
+  ],
+  "madru": null,
+  "infobox": {
+    "Modelled on": "The gene's-eye view of [[Richard Dawkins]], The Selfish Gene (1976)",
+    "Main exponents": "Richard Dawkins, [[Daniel Dennett]], [[Susan Blackmore]]",
+    "Field": "[[Memetics]]",
+    "Related": "[[Replicator]], [[Mind virus]], [[Memetic selection]]"
+  },
+  "lead": [
+    "The **meme's-eye view** is the central move of [[Memetics|memetics]]: explaining why an idea, belief, tune or practice spreads by asking what makes it good at getting itself copied, whether or not it benefits the people who carry it. It applies to culture the gene's-eye view that [[Richard Dawkins]] made famous in [[The Selfish Gene]] (1976), in which organisms are treated as vehicles that genes build to get themselves copied.[1][2]",
+    "[[Susan Blackmore]] summed it up in 2000: from the meme's-eye view, every human is a machine for making more memes.[2] Critics reply that the same events can be told just as well in terms of people choosing ideas for reasons, and that the selfish-meme framing adds little.[3]"
+  ],
+  "sections": [
+    {
+      "title": "Origins",
+      "paras": [
+        "In the meme chapter of The Selfish Gene Dawkins asked: \"Can we, in exactly the same spirit, look for selfish or ruthless memes?\" His answer was that memes, like genes, are selected for what makes them good at replicating, so that a meme's success need not track the interests of its carriers. He also insisted that humans, alone among animals, can resist: \"We, alone on earth, can rebel against the tyranny of the selfish replicators.\"[1]",
+        "In The Extended Phenotype (1982) he defended the idea against sociobiologists who held that a meme's success must ultimately be measured by its contribution to the genetic fitness of its carriers. There is nothing magic about Darwinian fitness in the genetic sense, he replied; fitness is just a way of talking about the survival of replicators. A meme's success depends on the social and biological climate, which genes help shape, but also on the memes already common in the meme pool, and success need not go to the memes that favour their carriers' genes. A meme that leads people to kill themselves is at a grave disadvantage, he wrote, but not necessarily a fatal one, as when a well-publicised martyrdom inspires others to die for a cause.[4]"
+      ]
+    },
+    {
+      "title": "Development",
+      "paras": [
+        "[[Daniel Dennett]] made the meme's-eye view a recurring theme of his work on mind and culture, from a 1990 paper on memes and the imagination to From Bacteria to Bach and Back (2017).[5][3]",
+        "Blackmore built the view into a theory of human evolution. In her 2000 Scientific American article she argued that memes are not slaves to the genes that built the brains that copy them, against [[E. O. Wilson]]'s image of genes holding culture on a leash, but serve their own ends, replicating whenever they can and shaping minds and cultures as they go, whatever their effect on genes. Viral memes such as chain letters, which combine a copy-me instruction with threats and promises, were her clearest examples; but she stressed that most memes are not viruses, and that languages, science and technology are memes too.[2]",
+        "She also tried to keep the language literal. Memes, she wrote, are merely bits of information that either get copied or do not, and only in that sense can they be called selfish.[2] [[Francis Heylighen]] listed meme-centred selection criteria, such as self-justification, self-reinforcement, intolerance of rival memes and proselytism, which favour memes for their own spread rather than for any value to their hosts.[6]"
+      ]
+    },
+    {
+      "title": "Uses",
+      "paras": [
+        "The meme's-eye view underlies the [[Mind virus|mind virus]] strand of memetics, the analysis of [[Memeplex|memeplexes]] as co-adapted groups of memes, and Blackmore's theory of [[Meme-gene coevolution|meme-gene coevolution]].[2] Outside memetics proper, the 2023 Stanford Encyclopedia of Philosophy entry on cultural evolution singles out work by the archaeologist [[Stephen Shennan]] as significant research that takes the meme's-eye view.[3]",
+        "[[Bruce Edmonds]] made the view the subject of one of his three challenges to memetics in 2002. One of the chief explanatory claims of memetics, he wrote, is that memes evolve for their own sake more than as a result of choices made in the interest of their hosts; memetics needed a theory of when this is so, comparing a meme's contribution to its own fitness with its contribution to the fitness of the people who carry it.[7]"
+      ]
+    },
+    {
+      "title": "Criticism",
+      "paras": [
+        "The Stanford Encyclopedia entry argues that the meme's-eye view does not by itself show that people are manipulated by selfish replicators. Scientific change can be described as a struggle between selfish memes, but the same process can be described as scientists accepting or rejecting theories for their explanatory power and elegance; the apparent loss of human control is, in the entry's words, \"an incidental feature of the metaphor\".[3] A related worry is that once one asks why some ideas are fitter than others, the answer comes from ordinary psychology, leaving the meme's-eye view as a new idiom for old explanations.[3]",
+        "Dennett's reply, in From Bacteria to Bach and Back (2017), is that the critics assume too rational a picture of culture. Ideas are not always adopted because people understand and endorse them, and technologies do not always improve because their users or designers understand why; just as Darwin argued that early domestication could be unconscious, cultural selection can be unconscious too.[3][8] Rosa Cao noted that if cultural traits are individuated by the interests and capacities of the people who pass them on, as she argued they should be, this sits badly with the memetic picture of hosts as mere scaffolds for memes.[3][9] Further objections are covered in [[Criticism of memetics]]."
+      ]
+    }
+  ],
+  "see_also": [
+    "Replicator",
+    "Mind virus",
+    "Memetic selection",
+    "Meme-gene coevolution",
+    "Criticism of memetics"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "chapter": "11, Memes: the new replicators"
+    },
+    {
+      "kind": "paper",
+      "author": "Blackmore, Susan",
+      "year": 2000,
+      "title": "The Power of Memes",
+      "journal": "Scientific American",
+      "volume": "283",
+      "issue": "4",
+      "pages": "64-73",
+      "doi": "10.1038/scientificamerican1000-64",
+      "url": "https://www.susanblackmore.uk/articles/the-power-of-memes/"
+    },
+    {
+      "kind": "web",
+      "author": "Lewens, Tim; Buskell, Andrew",
+      "title": "Cultural Evolution",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/evolution-cultural/",
+      "date": "2023-05-22"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1999,
+      "title": "The Extended Phenotype: The Long Reach of the Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "edition": "revised edition (first published 1982)",
+      "chapter": "6, Organisms, groups and memes: replicators or vehicles?"
+    },
+    {
+      "kind": "paper",
+      "author": "Dennett, Daniel C.",
+      "year": 1990,
+      "title": "Memes and the Exploitation of Imagination",
+      "journal": "The Journal of Aesthetics and Art Criticism",
+      "volume": "48",
+      "issue": "2",
+      "pages": "127-135",
+      "doi": "10.2307/430902"
+    },
+    {
+      "kind": "paper",
+      "author": "Heylighen, Francis",
+      "year": 1998,
+      "title": "What makes a meme successful? Selection criteria for cultural evolution",
+      "journal": "Proceedings of the 15th International Congress on Cybernetics, Namur",
+      "url": "https://pespmc1.vub.ac.be/Papers/MemeticsNamur.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Edmonds, Bruce",
+      "year": 2002,
+      "title": "Three Challenges for the Survival of Memetics",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "6",
+      "url": "http://cfpm.org/jom-emit/2002/vol6/edmonds_b_letter.html"
+    },
+    {
+      "kind": "book",
+      "author": "Dennett, Daniel C.",
+      "year": 2017,
+      "title": "From Bacteria to Bach and Back: The Evolution of Minds",
+      "publisher": "W. W. Norton",
+      "place": "New York"
+    },
+    {
+      "kind": "paper",
+      "author": "Cao, Rosa",
+      "year": 2020,
+      "title": "Crowding out Memetic Explanation",
+      "journal": "Philosophy of Science",
+      "volume": "87",
+      "issue": "5",
+      "pages": "1160-1171",
+      "doi": "10.1086/710518"
+    }
+  ]
+}

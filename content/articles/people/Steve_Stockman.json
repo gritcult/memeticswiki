@@ -1,0 +1,52 @@
+{
+  "title": "Steve Stockman",
+  "type": "person",
+  "short": "American Republican politician whose 2013 campaign tweeted a doge-style image and was mocked for it.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Internet memes"
+  ],
+  "infobox": {
+    "Born": "14 November 1956",
+    "Nationality": "American",
+    "Fields": "Politics"
+  },
+  "lead": [
+    "**Steve Stockman** (born 1956) is an American Republican politician who represented Texas in the US House of Representatives from 1995 to 1997 and from 2013 to 2015.[1] He appears in the history of the [[Doge (meme)]] because his campaign tweeted a doge-style image in December 2013.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Doge post",
+      "paras": [
+        "On 23 December 2013 Stockman's campaign tweeted a doge-style image attacking his Senate primary opponent.[2] Andrew Peck records that internet users mocked it as a public relations team's attempt to look hip, and a Daily Dot writer bid the meme farewell with the words \"RIP, doge.\"[2]"
+      ]
+    },
+    {
+      "title": "Politics",
+      "paras": [
+        "Stockman held the 9th district of Texas and later the 36th.[1] In the 2014 Republican Senate primary he finished second to John Cornyn with about 19.2 per cent of the vote.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Doge (meme)"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Steve Stockman",
+      "url": "https://en.wikipedia.org/wiki/Steve_Stockman"
+    },
+    {
+      "kind": "thesis",
+      "author": "Peck, Andrew",
+      "year": 2017,
+      "title": "The Memetic Vernacular: Everyday Argument in the Digital Age",
+      "publisher": "University of Wisconsin-Madison",
+      "degree": "PhD dissertation",
+      "pages": "140-153",
+      "url": "https://asset.library.wisc.edu/1711.dl/ZPZFB6YGYWVDS8I/R/file-5655b.pdf"
+    }
+  ]
+}

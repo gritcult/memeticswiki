@@ -1,0 +1,45 @@
+{
+ "title": "John McAfee",
+ "type": "person",
+ "short": "British-American programmer and businessman (1945 to 2021), founder of McAfee Associates, who was also a prominent social-media figure.",
+ "aliases": [
+  "McAfee"
+ ],
+ "categories": [
+  "People",
+  "Internet culture",
+  "Computing"
+ ],
+ "infobox": {
+  "Born": "18 September 1945",
+  "Died": "23 June 2021",
+  "Nationality": "British-American",
+  "Known for": "Founding McAfee Associates; antivirus software"
+ },
+ "lead": [
+  "**John McAfee** (1945 to 2021) was a British-American computer programmer and businessman who created one of the first commercial antivirus programs in 1987 and founded the company McAfee Associates.[1] In later years he was a prolific social-media personality who frequently promoted cryptocurrency and made public predictions about the price of bitcoin.[1]"
+ ],
+ "sections": [
+  {
+   "title": "Wyoming Research Institute log",
+   "paras": [
+    "A log entry dated 16 February 2019, kept by the [[Wyoming Research Institute]] and preserved on the MADRU wiki, records that 4chan and Reddit had been seeded with a paid-for video featuring an internet actor for hire, and claims that McAfee saw the video and responded to it.[2] The claim rests on the institute's own log; no independent source confirms it."
+   ]
+  }
+ ],
+ "see_also": [
+  "Wyoming Research Institute",
+  "Internet meme"
+ ],
+ "sources": [
+  {
+   "kind": "wikipedia",
+   "title": "John McAfee",
+   "url": "https://en.wikipedia.org/wiki/John_McAfee"
+  },
+  {
+   "kind": "madru",
+   "page": "Wyoming Research Institute"
+  }
+ ]
+}

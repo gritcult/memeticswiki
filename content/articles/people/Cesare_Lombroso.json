@@ -1,0 +1,61 @@
+{
+  "title": "Cesare Lombroso",
+  "type": "person",
+  "short": "Italian physician and criminologist (1835 to 1909), founder of the Italian school of criminology, criticised by Gabriel Tarde.",
+  "aliases": [
+    "Lombroso"
+  ],
+  "categories": [
+    "People",
+    "History of memetics",
+    "Criticism"
+  ],
+  "infobox": {
+    "Born": "6 November 1835",
+    "Died": "19 October 1909",
+    "Nationality": "Italian",
+    "Fields": "Psychiatry, criminology, medicine",
+    "Known for": "Biological theory of crime; the Italian school"
+  },
+  "lead": [
+    "**Cesare Lombroso** (1835 to 1909) was an Italian psychiatrist, physician and criminologist, regarded as the founder of the Italian school of criminology.[1][4] He appears in the history of social imitation theory as the main target of [[Gabriel Tarde]]'s criticism, which argued that crime is learned and spread by imitation within society, not inherited."
+  ],
+  "sections": [
+    {
+      "title": "Debate with Gabriel Tarde",
+      "paras": [
+        "Tarde's La criminalité comparée (1886), followed by La philosophie pénale, mounted what the sociologist [[Terry Clark]] called the most forceful criticism of the biological theory of crime put forward by Lombroso and the Italian school.[2] In 1893 Tarde became co-director of the Archives d'anthropologie criminelle, a journal of criminal anthropology.[2][3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Gabriel Tarde"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Cesare Lombroso (Q202420)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q202420"
+    },
+    {
+      "kind": "web",
+      "author": "Clark, Terry N.",
+      "title": "Tarde, Gabriel",
+      "site": "International Encyclopedia of the Social Sciences, via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/tarde-gabriel"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Gabriel Tarde (1843-1904)",
+      "site": "Histoire et patrimoine pénitentiaire, École nationale d'administration pénitentiaire",
+      "url": "https://www.enap.justice.fr/histoire/gabriel-tarde-1843-1904"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Cesare Lombroso",
+      "url": "https://en.wikipedia.org/wiki/Cesare_Lombroso"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "title": "Floyd Henry Allport",
+  "type": "person",
+  "short": "American psychologist (1890 to 1978) who argued in 1924 that a crowd adds nothing new to the individual.",
+  "categories": [
+    "People",
+    "Cognitive science",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "22 August 1890",
+    "Died": "15 October 1978",
+    "Nationality": "American",
+    "Fields": "Social psychology",
+    "Known for": "Critique of crowd mind theories",
+    "Notable works": "Social Psychology (1924)"
+  },
+  "lead": [
+    "**Floyd Henry Allport** (1890 to 1978) was an American psychologist and university teacher.[6][7] In his book Social Psychology (1924) he rejected the idea of a crowd mind, arguing that a crowd adds nothing new to the individual and only intensifies what is already there.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Critique of Le Bon",
+      "paras": [
+        "The chapter \"Response to Social Stimulation in the Crowd\" appeared in Social Psychology, published by Houghton Mifflin in Boston, in 1924.[2] It answered [[Gustave Le Bon]], author of [[The Crowd: A Study of the Popular Mind]].[3]",
+        "Later critics took the argument further. [[Clark McPhail]]'s The Myth of the Madding Crowd (1991) called the irrational crowd a myth, and [[Stephen Reicher]]'s 1984 study of the St Pauls riot in Bristol found that crowd members act within limits set by a shared social identity.[3][4][5]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Gustave Le Bon",
+    "The Crowd: A Study of the Popular Mind"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Floyd Henry Allport (Q1430352)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1430352"
+    },
+    {
+      "kind": "chapter",
+      "author": "Allport, Floyd Henry",
+      "year": 1924,
+      "title": "Response to Social Stimulation in the Crowd",
+      "book": "Social Psychology",
+      "publisher": "Houghton Mifflin",
+      "place": "Boston",
+      "pages": "292 to 319",
+      "url": "https://brocku.ca/MeadProject/Allport/1924/1924_12.html"
+    },
+    {
+      "kind": "chapter",
+      "author": "Allport, Floyd Henry",
+      "year": 1924,
+      "title": "Response to Social Stimulation in the Crowd",
+      "book": "Social Psychology",
+      "publisher": "Houghton Mifflin",
+      "place": "Boston",
+      "pages": "292 to 319",
+      "url": "https://brocku.ca/MeadProject/Allport/1924/1924_12.html"
+    },
+    {
+      "kind": "book",
+      "author": "McPhail, Clark",
+      "year": 1991,
+      "title": "The Myth of the Madding Crowd",
+      "publisher": "Aldine de Gruyter",
+      "place": "New York"
+    },
+    {
+      "kind": "paper",
+      "author": "Reicher, Stephen D.",
+      "year": 1984,
+      "title": "The St. Pauls' riot: An explanation of the limits of crowd action in terms of a social identity model",
+      "journal": "European Journal of Social Psychology",
+      "volume": "14",
+      "issue": "1",
+      "pages": "1 to 21",
+      "doi": "10.1002/ejsp.2420140102"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Floyd Henry Allport",
+      "url": "https://en.wikipedia.org/wiki/Floyd_Henry_Allport"
+    },
+    {
+      "kind": "paper",
+      "author": "Katz, Daniel",
+      "year": 1979,
+      "title": "Obituary: Floyd H. Allport (1890-1978)",
+      "journal": "American Psychologist",
+      "volume": "34",
+      "issue": "4",
+      "pages": "351-353",
+      "doi": "10.1037/h0078276"
+    }
+  ]
+}

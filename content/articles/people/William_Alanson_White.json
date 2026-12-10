@@ -1,0 +1,52 @@
+{
+  "title": "William Alanson White",
+  "type": "person",
+  "short": "American psychiatrist (1870 to 1937), long-time superintendent of St Elizabeths Hospital, under whom Alfred Korzybski observed patients.",
+  "aliases": [
+    "William A. White",
+    "White"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Systems theory"
+  ],
+  "infobox": {
+    "Born": "24 January 1870",
+    "Died": "7 March 1937",
+    "Nationality": "American",
+    "Fields": "Psychiatry; neurology; psychoanalysis",
+    "Known for": "Superintendent of St Elizabeths Hospital; reform of psychiatric care",
+    "Notable works": "Mental Mechanisms (1911); Outlines of Psychiatry (1915)"
+  },
+  "lead": [
+    "**William Alanson White** (1870 to 1937) was an American neurologist and psychiatrist.[1] He enters the history of general semantics because [[Alfred Korzybski]] spent about two years observing patients at St Elizabeths Hospital in Washington under him while studying mathematics, physics and psychiatry.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "White took his medical degree in 1891 at Long Island College Hospital and spent nine years as an assistant physician at Binghamton State Hospital.[1] In 1903 he became superintendent of the Government Hospital for the Insane in Washington, later renamed St Elizabeths, where he stayed for the rest of his career and introduced reforms such as ending the use of straitjackets and adding occupational therapy and psychotherapy.[1]",
+        "He co-founded The Psychoanalytic Review in 1913, was twice president of the American Psychoanalytic Society, and was president of the American Psychiatric Association in 1924 and 1925.[1] His books include Mental Mechanisms (1911), Outlines of Psychiatry (1915) and The Meaning of Disease (1926).[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Alfred Korzybski",
+    "General semantics"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "William Alanson White",
+      "url": "https://en.wikipedia.org/wiki/William_Alanson_White"
+    },
+    {
+      "kind": "web",
+      "author": "Institute of General Semantics",
+      "title": "Alfred Korzybski",
+      "site": "Institute of General Semantics",
+      "url": "https://generalsemantics.org/Alfred-Korzybski"
+    }
+  ]
+}

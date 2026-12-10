@@ -1,0 +1,86 @@
+{
+  "title": "Javier Milei",
+  "type": "person",
+  "short": "Argentine economist and president since 2023; his February 2025 promotion of the LIBRA token is a prominent memecoin episode.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Memes and markets"
+  ],
+  "infobox": {
+    "Born": "22 October 1970",
+    "Nationality": "Argentine",
+    "Fields": "Economics, politics",
+    "Known for": "President of Argentina since 10 December 2023"
+  },
+  "lead": [
+    "**Javier Milei** (born 1970) is an Argentine economist, author and politician who has been president of Argentina since 10 December 2023.[1][2] He appears in the study of [[Memecoin|memecoins]] because of a token called LIBRA that he promoted on social media in February 2025.[3]"
+  ],
+  "sections": [
+    {
+      "title": "The LIBRA token",
+      "paras": [
+        "The LIBRA token was created on 14 February 2025, and a few minutes later Milei promoted it in a post on X.[3][6] Its market value rose to about 4.6 billion dollars and then collapsed within hours as large holders sold; about 84 per cent of the coins were held by three users on the development team.[4][6] Hours after the launch Milei deleted his post, saying he had not known the details of the project and had no connection to it.[4]"
+      ]
+    },
+    {
+      "title": "Investigations",
+      "paras": [
+        "Lawyers in Argentina filed more than 100 fraud complaints against Milei, and the presidency said it would bring in the Anti-Corruption Office to look for improper conduct.[5][4] A congressional commission reported in November 2025 that he had used his role as president to spread an alleged scam; the report was not a criminal investigation, and commission members from his party, La Libertad Avanza, and from PRO questioned its conclusions.[6] In October 2026 the federal judge Marcelo Martínez de Giorgi dropped the criminal investigation into Milei, finding that the reported events did not constitute a criminal offence.[7]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Memecoin"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Javier Milei",
+      "url": "https://en.wikipedia.org/wiki/Javier_Milei"
+    },
+    {
+      "kind": "web",
+      "title": "Javier Milei (Q52395487)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q52395487"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "$Libra cryptocurrency scandal",
+      "url": "https://en.wikipedia.org/wiki/$Libra_cryptocurrency_scandal"
+    },
+    {
+      "kind": "web",
+      "author": "Biederman, Nicolás (AFP)",
+      "title": "Cryptocurrency promoted by Argentina's Milei crashes",
+      "site": "The Philippine Star",
+      "url": "https://www.philstar.com/business/2025/02/16/2421985/cryptocurrency-promoted-argentinas-milei-crashes/amp/",
+      "date": "2025-02-16"
+    },
+    {
+      "kind": "web",
+      "author": "Weiss, Ben",
+      "title": "Argentine President Javier Milei endorsed a memecoin that lost $4 billion in hours. Now a judge is investigating him for fraud",
+      "site": "Fortune",
+      "url": "https://fortune.com/crypto/2025/02/18/javier-milei-memecoin-libra-cryptocurrency-crash-argentina-federal-judge-investigation/",
+      "date": "2025-02-18"
+    },
+    {
+      "kind": "web",
+      "author": "Jaureguy, Martina",
+      "title": "$LIBRA scandal: Milei used presidential role to spread 'scam,' commission concludes",
+      "site": "Buenos Aires Herald",
+      "url": "https://buenosairesherald.com/politics/libra-crypto-scandal-milei-used-presidential-role-to-spread-alleged-scam-congress-report-concludes",
+      "date": "2025-11-19"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Argentinian judge drops fraud investigation into Milei over crypto scandal",
+      "site": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/10/24/argentinian-judge-drops-fraud-investigation-into-milei-over-crypto-scandal",
+      "date": "2026-10-24"
+    }
+  ]
+}

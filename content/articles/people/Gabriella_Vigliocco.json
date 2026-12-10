@@ -1,0 +1,52 @@
+{
+  "title": "Gabriella Vigliocco",
+  "type": "person",
+  "short": "Italian psycholinguist, professor at University College London, who studies how word meanings are grounded in experience and emotion.",
+  "aliases": [
+    "Gabriella Vigliocco"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Linguistics"
+  ],
+  "infobox": {
+    "Nationality": "Italian",
+    "Fields": "Psycholinguistics, experimental psychology",
+    "Notable works": "\"The representation of abstract words: Why emotion matters\" (2011, with Kousta and others)"
+  },
+  "lead": [
+    "**Gabriella Vigliocco** is an Italian psychologist and professor of psychology and language sciences at University College London, where she leads the Language and Cognition Lab.[1] Her work is cited in research on [[Abstract and concrete concepts]] for evidence that emotion helps ground abstract words.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Research",
+      "paras": [
+        "With Stavroula-Thaleia Kousta and colleagues, Vigliocco found that when imageability and context availability were controlled, abstract words were processed faster than concrete ones. The authors argued that abstract words carry more emotional content, which helps ground them.[2]",
+        "Her other themes include how word meanings are grounded in sensorimotor experience, iconicity in spoken and signed languages, multimodal language learning with gesture and intonation, and early language acquisition.[1] Her fields include experimental psychology, psycholinguistics, neuroscience and computational modelling.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstract and concrete concepts",
+    "Embodied cognition"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Gabriella Vigliocco",
+      "url": "https://en.wikipedia.org/wiki/Gabriella_Vigliocco"
+    },
+    {
+      "kind": "paper",
+      "author": "Kousta, Stavroula-Thaleia; Vigliocco, Gabriella; Vinson, David P.; Andrews, Mark; Del Campo, Elena",
+      "year": 2011,
+      "title": "The representation of abstract words: Why emotion matters",
+      "journal": "Journal of Experimental Psychology: General",
+      "volume": "140",
+      "issue": "1",
+      "pages": "14-34",
+      "doi": "10.1037/a0021446"
+    }
+  ]
+}

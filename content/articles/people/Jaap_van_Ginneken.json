@@ -1,0 +1,60 @@
+{
+  "title": "Jaap van Ginneken",
+  "type": "person",
+  "short": "Dutch psychologist and historian of science (born 1943), who studied the 1895 dispute over the origins of crowd psychology.",
+  "aliases": [
+    "van Ginneken"
+  ],
+  "categories": [
+    "People",
+    "History of memetics",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "8 September 1943, Hilversum",
+    "Nationality": "Dutch",
+    "Fields": "History of science; social and mass psychology; media studies",
+    "Notable works": "Crowds, Psychology and Politics (1992); Mass Movements (2007)"
+  },
+  "lead": [
+    "**Jaap van Ginneken** (born 1943) is a Dutch psychologist and historian of science, for many years associate professor at the University of Amsterdam.[1] He wrote on the history of crowd psychology, including a 1985 article on the 1895 dispute between [[Gustave Le Bon]] and [[Gabriel Tarde]] over who founded the field.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Work on crowd psychology",
+      "paras": [
+        "His article \"The 1895 debate on the origins of crowd psychology\" appeared in the Journal of the History of the Behavioral Sciences (volume 21, issue 4, pages 375 to 382).[2] It is cited for its account of the rivalry between Le Bon and Tarde.[2]",
+        "His book *Crowds, Psychology and Politics* (1992) deals with the same history.[1]"
+      ]
+    },
+    {
+      "title": "Career",
+      "paras": [
+        "Van Ginneken's fields include the history of science, social, political and mass psychology, and media images of other cultures.[1] His other books include *Understanding Global News* (1998) and *Mass Movements* (2007).[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Gustave Le Bon",
+    "Gabriel Tarde",
+    "Crowd psychology"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Jaap van Ginneken",
+      "url": "https://en.wikipedia.org/wiki/Jaap_van_Ginneken"
+    },
+    {
+      "kind": "paper",
+      "author": "van Ginneken, Jaap",
+      "year": 1985,
+      "title": "The 1895 debate on the origins of crowd psychology",
+      "journal": "Journal of the History of the Behavioral Sciences",
+      "volume": "21",
+      "issue": "4",
+      "pages": "375 to 382",
+      "doi": "10.1002/1520-6696(198510)21:4<375::AID-JHBS2300210408>3.0.CO;2-L"
+    }
+  ]
+}

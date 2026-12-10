@@ -1,0 +1,48 @@
+{
+  "title": "Peter Thiel",
+  "type": "person",
+  "short": "German-American entrepreneur and venture capitalist (born 1967), mentioned in memetics as the former employer of Jeff Giesea.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "11 October 1967",
+    "Nationality": "German-New Zealand-American",
+    "Fields": "Entrepreneurship; venture capital",
+    "Known for": "Co-founding PayPal, Palantir Technologies and Founders Fund"
+  },
+  "lead": [
+    "**Peter Thiel** (born 1967) is a German-born entrepreneur, venture capitalist and political activist, a co-founder of PayPal, Palantir Technologies and Founders Fund, and the first outside investor in Facebook.[1]",
+    "His appearance in the literature on [[Memetic warfare|meme warfare]] is as a connection of [[Jeff Giesea]], a former employee of Thiel's hedge fund, Thiel Capital Management, who in 2017 was described as an influential organiser on the alt-right and helped organise the DeploraBall, an unofficial inaugural party held in January 2017.[2][3]",
+    "Thiel founded Thiel Capital Management in 1996.[1]"
+  ],
+  "sections": [],
+  "see_also": [
+    "Jeff Giesea"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Peter Thiel",
+      "url": "https://en.wikipedia.org/wiki/Peter_Thiel"
+    },
+    {
+      "kind": "web",
+      "author": "Siegel, Jacob",
+      "title": "Is America Prepared for Meme Warfare?",
+      "site": "Vice (Motherboard)",
+      "url": "https://www.vice.com/en/article/meme-warfare/",
+      "date": "2017-01-31"
+    },
+    {
+      "kind": "web",
+      "author": "Gray, Rosie; Mac, Ryan",
+      "title": "Peter Thiel Met With The Racist Fringe As He Went All In On Trump",
+      "site": "BuzzFeed News",
+      "url": "https://www.buzzfeednews.com/article/rosiegray/peter-thiel-donald-trump-white-nationalist-support",
+      "date": "2020-09-11"
+    }
+  ]
+}

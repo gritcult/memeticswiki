@@ -1,0 +1,59 @@
+{
+  "title": "Julius Evola",
+  "type": "person",
+  "short": "Italian traditionalist philosopher and esotericist (1898 to 1974), cited in modern accounts of the egregore among writers on occult collective entities.",
+  "aliases": [
+    "Evola"
+  ],
+  "categories": [
+    "People",
+    "Occult and esoteric",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "19 May 1898, Rome",
+    "Died": "11 June 1974, Rome",
+    "Nationality": "Italian",
+    "Fields": "Philosophy; esotericism",
+    "Notable works": "Revolt Against the Modern World (1934); The Hermetic Tradition"
+  },
+  "lead": [
+    "**Julius Evola** (Giulio Cesare Andrea Evola, 1898 to 1974) was an Italian philosopher and writer who espoused traditionalist, aristocratic and anti-egalitarian values.[1] He wrote on Western esotericism, Hermeticism, alchemy, magic and Tantra, and in 1927 co-founded the Ur Group with Arturo Reghini.[1]",
+    "Memetics-related writing on the [[Egregore]] places him in a lineage of twentieth-century writers on the idea of a collective entity formed by minds thinking alike, as traced by Mark Stavish.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Life and work",
+      "paras": [
+        "Evola served as an artillery officer in the First World War and briefly worked as a Dada painter before turning to philosophy in the 1920s.[1] He developed a doctrine he called magical idealism, and his writings blend German idealism, Eastern doctrines, traditionalism and the Conservative Revolution of the interwar period.[1] His major works include Revolt Against the Modern World (1934), The Mystery of the Grail (1937) and The Doctrine of Awakening (1943).[1]",
+        "He was associated with Fascist Italy, had ties to Nazi Germany and supported Italy's racial laws, and after 1945 he influenced Italian neo-fascist movements.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Egregore"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Julius Evola",
+      "url": "https://en.wikipedia.org/wiki/Julius_Evola"
+    },
+    {
+      "kind": "book",
+      "author": "Stavish, Mark",
+      "year": 2018,
+      "title": "Egregores: The Occult Entities That Watch Over Human Destiny",
+      "publisher": "Inner Traditions",
+      "place": "Rochester, Vermont",
+      "isbn": "978-1-62055-577-4"
+    },
+    {
+      "kind": "web",
+      "author": "Smoley, Richard",
+      "title": "Egregores: The Occult Entities That Watch over Human Destiny (review)",
+      "site": "Quest Magazine, Theosophical Society in America",
+      "url": "https://www.theosophical.org/publications/quest-magazine/egregores-the-occult-entities-that-watch-over-human-destiny"
+    }
+  ]
+}

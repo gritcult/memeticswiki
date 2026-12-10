@@ -1,0 +1,53 @@
+{
+  "title": "Alan Perlis",
+  "short": "American computer scientist (1922 to 1990), first winner of the Turing Award and co-author of a critique of program verification attacked by Dijkstra.",
+  "aliases": [],
+  "infobox": {
+    "Born": "1 April 1922",
+    "Died": "7 February 1990",
+    "Nationality": "American",
+    "Fields": "Computer science, mathematics",
+    "Known for": "Early work on programming languages; first Turing Award (1966)"
+  },
+  "lead": [
+    "**Alan Perlis** (1922 to 1990) was an American mathematician and computer scientist.[1] He is known for his work on programming languages and for receiving the first Turing Award in 1966.[2] Memetics meets him at the edge of its subject, through the long dispute over whether programs and mathematical proofs are objective objects or products of a social process.[3]"
+  ],
+  "sections": [
+    {
+      "title": "The verification debate",
+      "paras": [
+        "With Richard DeMillo and [[Richard Lipton]], Perlis wrote a well-known paper on program verification, which argued that the acceptance of mathematical proof depends on a social process among mathematicians and that formal verification of programs could not replace it.[2][3] [[Edsger W. Dijkstra]], a champion of formal derivation of programs, attacked the paper as \"a political pamphlet from the Middle Ages\".[3]",
+        "Perlis is also remembered for a set of short sayings about programming, the Epigrams on Programming, published in 1982.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Edsger W. Dijkstra"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Alan Perlis (Q62861)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q62861"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Alan Perlis",
+      "url": "https://en.wikipedia.org/wiki/Alan_Perlis"
+    },
+    {
+      "kind": "web",
+      "author": "Misra, Jayadev; Richards, Hamilton",
+      "title": "In Memoriam: Edsger Wybe Dijkstra (1930-2002), Memorial Resolution",
+      "site": "The University of Texas at Austin",
+      "url": "https://www.cs.utexas.edu/~EWD/MemRes(USLtr).pdf",
+      "date": "2003-08-25"
+    }
+  ],
+  "type": "person",
+  "categories": [
+    "People",
+    "Computing"
+  ]
+}

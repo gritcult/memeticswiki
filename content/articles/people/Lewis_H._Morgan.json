@@ -1,0 +1,66 @@
+{
+  "title": "Lewis H. Morgan",
+  "type": "person",
+  "short": "American anthropologist and social theorist (1818 to 1881) whose Ancient Society ranked societies through savagery, barbarism and civilisation.",
+  "aliases": [
+    "Lewis Henry Morgan",
+    "Morgan"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "21 November 1818",
+    "Died": "17 December 1881",
+    "Nationality": "American",
+    "Fields": "Anthropology; kinship studies",
+    "Notable works": "Systems of Consanguinity and Affinity of the Human Family (1871); Ancient Society (1877)"
+  },
+  "lead": [
+    "**Lewis Henry Morgan** (1818 to 1881) was an American anthropologist and social theorist who also worked as a railroad lawyer.[1] He is known for his study of kinship and social structure, his ethnography of the Haudenosaunee (Iroquois) and his theory of social evolution.[1]",
+    "In the history of [[Cultural evolution]] he stands with [[Edward Burnett Tylor|Edward Tylor]] as a nineteenth-century thinker who ranked human societies on a ladder from savagery through barbarism to civilisation, with Western societies at the top, in Ancient Society (1877).[2][3][4]"
+  ],
+  "sections": [
+    {
+      "title": "Stages of society",
+      "paras": [
+        "In Ancient Society Morgan proposed that human history passed through three stages, savagery, barbarism and civilisation, which he defined largely by technological inventions: fire and pottery in savagery, agriculture and metalworking in barbarism, and writing in civilisation.[1] He also argued that the earliest human domestic institution was the matrilineal clan, not the patriarchal family.[1]",
+        "His 1871 Systems of Consanguinity and Affinity of the Human Family is considered a foundational study of kinship, and Karl Marx and Friedrich Engels later drew on his work.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cultural evolution"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Lewis H. Morgan",
+      "url": "https://en.wikipedia.org/wiki/Lewis_H._Morgan"
+    },
+    {
+      "kind": "book",
+      "author": "Morgan, Lewis H.",
+      "year": 1877,
+      "title": "Ancient Society",
+      "publisher": "Henry Holt",
+      "place": "New York"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "History of cultural evolution",
+      "site": "Cultural Evolution Society",
+      "url": "https://culturalevolutionsociety.org/about-cultural-evolution/history-of-cultural-evolution/"
+    },
+    {
+      "kind": "book",
+      "author": "Tylor, Edward B.",
+      "year": 1871,
+      "title": "Primitive Culture: Researches into the Development of Mythology, Philosophy, Religion, Art, and Custom",
+      "publisher": "John Murray",
+      "place": "London"
+    }
+  ]
+}

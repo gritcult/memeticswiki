@@ -1,0 +1,51 @@
+{
+  "title": "Adriaan de Groot",
+  "type": "person",
+  "short": "Dutch psychologist and chess player (1914 to 2006) whose studies of chess masters showed memory for meaningful chunks.",
+  "aliases": [
+    "de Groot",
+    "Adriaan D. de Groot"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "26 October 1914",
+    "Died": "14 August 2006",
+    "Nationality": "Dutch",
+    "Fields": "Psychology",
+    "Known for": "Research on chess expertise",
+    "Notable works": "Thought and Choice in Chess (1965)"
+  },
+  "lead": [
+    "**Adriaan de Groot** (1914 to 2006) was a Dutch psychologist and chess player who studied at and taught at the University of Amsterdam.[1] He is cited in the history of [[Chunking (psychology)|chunking]] for his finding that chess masters can reproduce a game position almost perfectly after seeing it for a few seconds.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Chess and chunking",
+      "paras": [
+        "De Groot found in the 1940s that chess masters could reproduce a game position almost perfectly after seeing it for a few seconds, while weaker players could not.[2] His book on the subject was published in English as *Thought and Choice in Chess* (Mouton, 1965).[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Chunking (psychology)"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Adriaan de Groot (Q188394)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q188394"
+    },
+    {
+      "kind": "book",
+      "author": "de Groot, Adriaan D.",
+      "year": 1965,
+      "title": "Thought and Choice in Chess",
+      "publisher": "Mouton",
+      "place": "The Hague"
+    }
+  ]
+}

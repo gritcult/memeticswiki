@@ -1,0 +1,67 @@
+{
+  "title": "Mouni Sadhu",
+  "type": "person",
+  "short": "Polish-born occult writer (1897 to 1971) whose account of the egregore as a collective thought-entity is cited by Mark Stavish.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Occult and esoteric"
+  ],
+  "infobox": {
+    "Born": "17 August 1897",
+    "Died": "24 December 1971",
+    "Nationality": "Polish-born, Australian",
+    "Fields": "Occultism; Hermeticism; spirituality",
+    "Known for": "Account of the egregore; writings on Western and Eastern esotericism"
+  },
+  "lead": [
+    "**Mouni Sadhu** was the pen name of Mieczysław Demetriusz Sudowski (1897 to 1971), a Polish-born author who wrote on Western and Eastern spirituality, occultism, Hermeticism and yoga.[1][2] In the study of the [[Egregore|egregore]] he is cited as a pupil of Grigorii Mebes and as the author of an account in which a group of people thinking along the same lines gives an idea an astral body of its own.[3][4]"
+  ],
+  "sections": [
+    {
+      "title": "The egregore",
+      "paras": [
+        "Mark Stavish traces the idea from [[Éliphas Lévi]] through Martinism to Grigorii Mebes and his pupils Mouni Sadhu and [[Valentin Tomberg]].[3] In Sadhu's account, as Stavish presents it, a circle of people who keep thinking along the same lines gives an idea growing strength, until it develops an astral body of its own and becomes a collective entity.[3] His examples were nations, states and religions, to which the reviewer [[Richard Smoley]] adds political parties and fandoms.[3]"
+      ]
+    },
+    {
+      "title": "Life",
+      "paras": [
+        "Sadhu was interested in Theosophy from the age of 25 and belonged to a Rosicrucian Hermetic order in Europe between 1926 and 1933.[2] He lived in Brazil from 1946 to 1948, then settled in Melbourne, Australia, where he died.[1][2] The name is commonly translated from Sanskrit as \"silent monk\".[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Egregore",
+    "Valentin Tomberg"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Mouni Sadhu (Q3556038)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3556038"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Mouni Sadhu",
+      "url": "https://en.wikipedia.org/wiki/Mouni_Sadhu"
+    },
+    {
+      "kind": "web",
+      "author": "Smoley, Richard",
+      "title": "Egregores: The Occult Entities That Watch over Human Destiny (review)",
+      "site": "Quest Magazine, Theosophical Society in America",
+      "url": "https://www.theosophical.org/publications/quest-magazine/egregores-the-occult-entities-that-watch-over-human-destiny"
+    },
+    {
+      "kind": "book",
+      "author": "Stavish, Mark",
+      "year": 2018,
+      "title": "Egregores: The Occult Entities That Watch Over Human Destiny",
+      "publisher": "Inner Traditions",
+      "place": "Rochester, Vermont",
+      "isbn": "978-1-62055-577-4"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "title": "James E. Smith",
+  "type": "person",
+  "short": "American computer engineer, emeritus professor at the University of Wisconsin-Madison and co-author with Ravi Nair of Virtual Machines (2005).",
+  "aliases": [
+    "James Smith",
+    "J. E. Smith"
+  ],
+  "categories": [
+    "People",
+    "Computing",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Nationality": "American",
+    "Fields": "Computer architecture",
+    "Known for": "Branch prediction; Virtual Machines (2005), with Ravi Nair"
+  },
+  "lead": [
+    "**James E. Smith** is a computer engineer and emeritus professor at the University of Wisconsin-Madison, who joined its electrical and computer engineering faculty in 1976.[1] In the history of the [[Abstraction layer]] he is cited as co-author, with Ravi Nair of IBM, of the 2005 book Virtual Machines, which described the modern varieties of virtual machine in terms of the interfaces at which they sit.[3][2][4]"
+  ],
+  "sections": [
+    {
+      "title": "Virtual machines",
+      "paras": [
+        "The 2005 account distinguished process virtual machines, which run a single program on a foreign platform, from system virtual machines, which host whole operating systems.[3] Elsevier's catalogue lists the first edition as published on 12 July 2005 and gives Smith's affiliation as the University of Wisconsin and Nair's as the IBM Thomas J. Watson Research Center.[2]"
+      ]
+    },
+    {
+      "title": "Computer architecture",
+      "paras": [
+        "Smith's work concerns high-performance microarchitecture, and his 1999 Eckert-Mauchly Award cited his work on branch prediction and reorder buffers.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstraction layer"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "James E. Smith (engineer)",
+      "url": "https://en.wikipedia.org/wiki/James_E._Smith_(engineer)"
+    },
+    {
+      "kind": "web",
+      "author": "Smith, James E.; Nair, Ravi",
+      "title": "Virtual Machines: Versatile Platforms for Systems and Processes",
+      "site": "Elsevier",
+      "url": "https://shop.elsevier.com/books/catalog/isbn/9781558609105",
+      "date": "2005-07-12"
+    },
+    {
+      "kind": "paper",
+      "author": "Smith, J. E.; Nair, Ravi",
+      "year": 2005,
+      "title": "The architecture of virtual machines",
+      "journal": "Computer",
+      "volume": "38",
+      "issue": "5",
+      "pages": "32-38",
+      "doi": "10.1109/MC.2005.173"
+    },
+    {
+      "kind": "web",
+      "author": "Smith, James E.; Nair, Ravi",
+      "title": "The architecture of virtual machines (College of Engineering Publications record)",
+      "site": "MINDS@UW, University of Wisconsin-Madison",
+      "url": "https://minds.wisc.edu/items/5152760a-b243-4177-b6a9-17e268c7c008/full"
+    }
+  ]
+}

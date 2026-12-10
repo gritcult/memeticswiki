@@ -1,0 +1,50 @@
+{
+  "title": "Thomas H. Davenport",
+  "type": "person",
+  "short": "American academic and writer on knowledge management and analytics, co-author of The Attention Economy (2001).",
+  "aliases": [
+    "Thomas Davenport",
+    "Tom Davenport"
+  ],
+  "categories": [
+    "People",
+    "Memes and markets"
+  ],
+  "infobox": {
+    "Born": "17 October 1954",
+    "Nationality": "American",
+    "Fields": "Business analytics; knowledge management",
+    "Notable works": "The Attention Economy (2001, with John C. Beck); Competing on Analytics (2007)"
+  },
+  "lead": [
+    "**Thomas H. Davenport** (born 1954) is an American academic and writer, President's Distinguished Professor in Information Technology and Management at Babson College.[1] With [[John C. Beck]] he wrote The Attention Economy: Understanding the New Currency of Business (Harvard Business School Press, 2001), which took the [[Attention economy]] idea into management writing.[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Work",
+      "paras": [
+        "His fields are business analytics, knowledge management, business process innovation and artificial intelligence.[1] With Jeanne G. Harris he wrote Competing on Analytics: The New Science of Winning (2007).[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Attention economy",
+    "John C. Beck"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Thomas H. Davenport",
+      "url": "https://en.wikipedia.org/wiki/Thomas_H._Davenport"
+    },
+    {
+      "kind": "book",
+      "author": "Davenport, Thomas H.; Beck, John C.",
+      "year": 2001,
+      "title": "The Attention Economy: Understanding the New Currency of Business",
+      "publisher": "Harvard Business School Press",
+      "place": "Boston",
+      "isbn": "978-1-57851-441-0"
+    }
+  ]
+}

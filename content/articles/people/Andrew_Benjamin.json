@@ -1,0 +1,46 @@
+{
+  "title": "Andrew Benjamin",
+  "short": "Australian philosopher (born 1952), described in a 1999 account of the Cybernetic Culture Research Unit as telling its journalist that the unit officially never existed.",
+  "aliases": [],
+  "infobox": {
+    "Born": "1952",
+    "Nationality": "Australian",
+    "Fields": "Philosophy"
+  },
+  "lead": [
+    "**Andrew Benjamin** (born 1952) is an Australian philosopher and university teacher.[1] He is mentioned in the history of the [[Cybernetic Culture Research Unit]] as a senior philosopher at the University of Warwick when the unit's members were working there.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Role in the CCRU story",
+      "paras": [
+        "In Simon Reynolds's account, written in 1999 as an unpublished feature for Lingua Franca, Benjamin, then director of graduate studies in Warwick's philosophy department, told Reynolds that because Sadie Plant left before the unit was formally approved, it had officially never existed.[2] Reynolds also reported that the work of [[Nick Land]]'s circle was not considered philosophy and so was not counted in any departmental assessment.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cybernetic Culture Research Unit",
+    "Nick Land"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Andrew Benjamin (Q4756325)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4756325"
+    },
+    {
+      "kind": "web",
+      "author": "Reynolds, Simon",
+      "title": "Renegade Academia: The Cybernetic Culture Research Unit",
+      "site": "Energy Flash (director's cut of an unpublished 1999 feature for Lingua Franca)",
+      "url": "https://energyflashbysimonreynolds.blogspot.com/2009/11/renegade-academia-cybernetic-culture.html",
+      "date": "2009-11-03"
+    }
+  ],
+  "type": "person",
+  "categories": [
+    "People",
+    "Philosophy"
+  ]
+}

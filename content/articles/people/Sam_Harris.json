@@ -1,0 +1,44 @@
+{
+  "title": "Sam Harris",
+  "type": "person",
+  "short": "American neuroscientist, philosopher and author (born 1967), grouped with Dawkins, Dennett and Hitchens as one of the four horsemen of the New Atheism.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "9 April 1967",
+    "Nationality": "American",
+    "Fields": "Neuroscience; philosophy",
+    "Known for": "New Atheism; The End of Faith (2004)",
+    "Notable works": "The End of Faith (2004); The Moral Landscape (2010); Waking Up (2014)"
+  },
+  "lead": [
+    "**Sam Harris** (born 1967) is an American author, philosopher and neuroscientist who hosts the podcast Making Sense.[1] He is named alongside [[Richard Dawkins]], [[Christopher Hitchens]] and [[Daniel Dennett]] as one of the four horsemen of the New Atheism.[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Harris took a BA in philosophy at Stanford in 2000 and a PhD in cognitive neuroscience at UCLA in 2009.[1] His books include The End of Faith (2004), The Moral Landscape (2010) and Waking Up: A Guide to Spirituality Without Religion (2014).[1] His podcast, first titled Waking Up, began in September 2013.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Daniel Dennett",
+    "Richard Dawkins"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Sam Harris",
+      "url": "https://en.wikipedia.org/wiki/Sam_Harris"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Daniel Dennett",
+      "url": "https://en.wikipedia.org/wiki/Daniel_Dennett"
+    }
+  ]
+}

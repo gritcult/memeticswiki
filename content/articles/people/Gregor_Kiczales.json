@@ -1,0 +1,52 @@
+{
+  "title": "Gregor Kiczales",
+  "type": "person",
+  "short": "American computer scientist (born 1961) who argued in 1996 for open implementation as a remedy for the limits of black-box abstraction.",
+  "categories": [
+    "People",
+    "Computing",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "1961",
+    "Nationality": "American",
+    "Fields": "Computer science",
+    "Notable works": "\"Beyond the black box: open implementation\" (1996)"
+  },
+  "lead": [
+    "**Gregor Kiczales** (born 1961) is an American computer scientist and university teacher.[1] He wrote a 1996 IEEE Software article arguing that black-box abstractions conceal implementation choices that clients sometimes need to control.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Contribution to the study of abstraction",
+      "paras": [
+        "In \"Beyond the black box: open implementation\" Kiczales argued that a module may hide decisions about matters such as memory use or performance that the programs using it still need to influence.[2] His remedy, open implementation, has the module expose a controlled view of those decisions.[2]",
+        "The argument is an early statement of the limits of hiding information, a concern later discussed under the heading of leaky abstractions.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstraction (computer science)",
+    "Leaky abstraction",
+    "David Parnas"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Gregor Kiczales (Q5606656)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5606656"
+    },
+    {
+      "kind": "paper",
+      "author": "Kiczales, Gregor",
+      "year": 1996,
+      "title": "Beyond the black box: open implementation",
+      "journal": "IEEE Software",
+      "volume": "13",
+      "issue": "1",
+      "pages": "8-11",
+      "doi": "10.1109/52.476280"
+    }
+  ]
+}

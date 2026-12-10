@@ -1,0 +1,70 @@
+{
+  "title": "Bob Hale",
+  "type": "person",
+  "short": "British philosopher (1945 to 2017) who with Crispin Wright developed the neo-Fregean account of abstract objects.",
+  "aliases": [
+    "Hale",
+    "Robert Hale (philosopher)",
+    "Bob Hale (philosopher)"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "1945",
+    "Died": "2017",
+    "Nationality": "British",
+    "Fields": "Philosophy of mathematics, philosophy of language, modality",
+    "Known for": "Neo-Fregean (neo-logicist) philosophy of mathematics",
+    "Notable works": "Abstract Objects (1987)"
+  },
+  "lead": [
+    "**Bob Hale** (1945 to 2017) was a British philosopher, known for helping to develop the neo-Fregean or neo-logicist philosophy of mathematics in collaboration with [[Crispin Wright]], and for work on modality and the philosophy of language.[1] In the theory of [[Abstract object|abstract objects]] he is cited for a criterion that defines them through abstraction principles."
+  ],
+  "sections": [
+    {
+      "title": "Abstraction principles",
+      "paras": [
+        "Frege observed that terms such as \"the direction of a\" are introduced by equivalences: the direction of a equals the direction of b just in case a is parallel to b. Wright and Hale suggested that abstract objects are those referred to by terms governed by such abstraction principles.[2][3][4]",
+        "Hale set out his version in the book Abstract Objects (Blackwell, 1987), which followed Wright's Frege's Conception of Numbers as Objects (1983).[3][4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstract object",
+    "Crispin Wright"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Bob Hale (philosopher)",
+      "url": "https://en.wikipedia.org/wiki/Bob_Hale_(philosopher)"
+    },
+    {
+      "kind": "web",
+      "author": "Falguera, José L.; Martínez-Vidal, Concha; Rosen, Gideon",
+      "title": "Abstract Objects",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/abstract-objects/",
+      "date": "2001-07-19"
+    },
+    {
+      "kind": "book",
+      "author": "Wright, Crispin",
+      "year": 1983,
+      "title": "Frege's Conception of Numbers as Objects",
+      "publisher": "Aberdeen University Press",
+      "place": "Aberdeen"
+    },
+    {
+      "kind": "book",
+      "author": "Hale, Bob",
+      "year": 1987,
+      "title": "Abstract Objects",
+      "publisher": "Blackwell",
+      "place": "Oxford"
+    }
+  ]
+}

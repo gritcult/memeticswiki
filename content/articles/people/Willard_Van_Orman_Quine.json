@@ -1,0 +1,131 @@
+{
+  "title": "Willard Van Orman Quine",
+  "type": "person",
+  "short": "American philosopher and logician (1908 to 2000) whose criterion of ontological commitment shaped modern debate about abstract objects and nominalism.",
+  "aliases": [
+    "W. V. O. Quine",
+    "W. V. Quine",
+    "Quine"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "25 June 1908, Akron, Ohio",
+    "Died": "25 December 2000, Boston, Massachusetts",
+    "Nationality": "American",
+    "Fields": "Logic, philosophy of language, ontology, epistemology",
+    "Institutions": "Harvard University",
+    "Education": "Oberlin College (BA); Harvard University (PhD, 1932)",
+    "Known for": "Ontological commitment; critique of the analytic and synthetic distinction; indeterminacy of translation; naturalised epistemology",
+    "Notable works": "\"Steps Toward a Constructive Nominalism\" (1947, with Goodman); \"On What There Is\" (1948); \"Two Dogmas of Empiricism\" (1951); Word and Object (1960)"
+  },
+  "lead": [
+    "**Willard Van Orman Quine** (1908 to 2000) was an American philosopher and logician who taught at Harvard University for more than forty years.[1][2]",
+    "His place in the study of [[Abstraction|abstraction]] rests on the question of what exists. With [[Nelson Goodman]] he tried in 1947 to rebuild mathematics without [[Abstract object|abstract objects]], then abandoned the attempt and argued from 1948 that we are committed to whatever our best theories quantify over, mathematics included. That argument became the main challenge to modern [[Nominalism|nominalism]].[3][4][5][6] [[Daniel Dennett]] chose to study at Harvard after reading Quine's From a Logical Point of View, and was his student there.[7]"
+  ],
+  "sections": [
+    {
+      "title": "Life",
+      "paras": [
+        "Quine was born in Akron, Ohio, on 25 June 1908. He majored in mathematics at Oberlin College from 1926 to 1930 and wrote his Harvard doctorate, completed in 1932, on Whitehead and [[Bertrand Russell]]'s Principia Mathematica.[2][1] After three years as a Junior Fellow of Harvard's Society of Fellows he taught at Harvard from 1936 until 1978, becoming a full professor in 1948.[2] He died in Boston on 25 December 2000.[1][2]"
+      ]
+    },
+    {
+      "title": "Abstract objects and nominalism",
+      "paras": [
+        "In \"Steps Toward a Constructive Nominalism\", published in the Journal of Symbolic Logic in 1947, Goodman and Quine set out to reconstruct as much mathematics as possible without abstract entities.[5][6][4] Quine soon gave it up. In \"On What There Is\" (1948) and later work he argued that a theory is committed to the existence of whatever its variables must range over, and that our best scientific theories cannot do without mathematics; it follows that we should accept the mathematical objects they quantify over.[3][4][6] This indispensability argument became the main challenge for nominalists, and [[Hartry Field]]'s Science Without Numbers (1980) was an attempt to answer it.[6][4]",
+        "Quine's mature ontology admitted physical objects and sets, and rejected properties and propositions, under the maxim \"no entity without identity\": he would accept only things for which clear conditions of sameness could be given.[2] In 1948 he used \"abstract\" and \"universal\" interchangeably, a usage that is now rare.[4][3] Because he denied that shared properties need any further metaphysical explanation, he is often counted the leading austere nominalist about universals, even though he accepted sets.[6][2]"
+      ]
+    },
+    {
+      "title": "Other work",
+      "paras": [
+        "\"Two Dogmas of Empiricism\" (1951) attacked the distinction between analytic and synthetic truths as Rudolf Carnap used it, and Quine held that most single sentences do not face experience on their own; larger bodies of theory do.[8][2] In Word and Object (1960) he argued for the indeterminacy of translation, illustrated with the problem of translating a speaker's word for a rabbit.[9][2] He later proposed that epistemology be naturalised, treated as a chapter of psychology within natural science.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstract object",
+    "Nominalism",
+    "Problem of universals",
+    "Nelson Goodman",
+    "Hartry Field"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Willard Van Orman Quine (Q214969)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q214969"
+    },
+    {
+      "kind": "web",
+      "title": "Willard Van Orman Quine",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/quine/"
+    },
+    {
+      "kind": "paper",
+      "author": "Quine, W. V. O.",
+      "year": 1948,
+      "title": "On What There Is",
+      "journal": "The Review of Metaphysics",
+      "volume": "2",
+      "issue": "5",
+      "pages": "21-38"
+    },
+    {
+      "kind": "web",
+      "author": "Falguera, José L.; Martínez-Vidal, Concha; Rosen, Gideon",
+      "title": "Abstract Objects",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/abstract-objects/",
+      "date": "2001-07-19"
+    },
+    {
+      "kind": "paper",
+      "author": "Goodman, Nelson; Quine, W. V.",
+      "year": 1947,
+      "title": "Steps toward a constructive nominalism",
+      "journal": "Journal of Symbolic Logic",
+      "volume": "12",
+      "issue": "4",
+      "pages": "105-122",
+      "doi": "10.2307/2266485"
+    },
+    {
+      "kind": "web",
+      "author": "Cowling, Sam; Giberman, Daniel",
+      "title": "Nominalism in Metaphysics",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/nominalism-metaphysics/",
+      "date": "2025-04-21"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Daniel Dennett",
+      "url": "https://en.wikipedia.org/wiki/Daniel_Dennett"
+    },
+    {
+      "kind": "paper",
+      "author": "Quine, W. V.",
+      "year": 1951,
+      "title": "Two Dogmas of Empiricism",
+      "journal": "The Philosophical Review",
+      "volume": "60",
+      "issue": "1",
+      "doi": "10.2307/2181906"
+    },
+    {
+      "kind": "book",
+      "author": "Quine, Willard Van Orman",
+      "year": 1960,
+      "title": "Word and Object",
+      "publisher": "Technology Press of the Massachusetts Institute of Technology",
+      "place": "Cambridge, Massachusetts"
+    }
+  ]
+}

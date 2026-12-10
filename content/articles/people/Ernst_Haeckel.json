@@ -1,0 +1,56 @@
+{
+  "title": "Ernst Haeckel",
+  "type": "person",
+  "short": "German zoologist (1834 to 1919) who popularised Darwin in Germany and taught Richard Semon at Jena.",
+  "aliases": [
+    "Ernst Haeckel"
+  ],
+  "categories": [
+    "People",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "16 February 1834, Potsdam",
+    "Died": "9 August 1919, Jena",
+    "Nationality": "German",
+    "Fields": "Zoology, philosophy",
+    "Notable works": "Natürliche Schöpfungsgeschichte (1868); Die Welträthsel (1899)"
+  },
+  "lead": [
+    "**Ernst Haeckel** (1834 to 1919) was a German zoologist, physician and philosopher who promoted [[Charles Darwin]]'s ideas in Germany.[1] He appears in the history of memetics as the Jena teacher of [[Richard Semon]], who studied zoology under him from 1879.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Life and work",
+      "paras": [
+        "Haeckel was professor of zoology at the University of Jena from 1862 to 1909.[1] He presented his own form of Darwinism to a wide public in *Natürliche Schöpfungsgeschichte* (1868) and became Germany's best-known supporter of monism, helping to found the Monist League in 1906.[1] He coined or proposed terms including ecology, phylum, phylogeny and ontogeny.[1]",
+        "His recapitulation theory, summed up as \"ontogeny recapitulates phylogeny\", has been refuted in the form he gave it, and his embryo drawings were inaccurate; he also promoted scientific racism and social Darwinism.[1]"
+      ]
+    },
+    {
+      "title": "Link to Semon",
+      "paras": [
+        "Semon studied under Haeckel at Jena, took his doctorate in philosophy there in 1883 and qualified as a physician in the mid-1880s.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Richard Semon",
+    "Charles Darwin"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Ernst Haeckel",
+      "url": "https://en.wikipedia.org/wiki/Ernst_Haeckel"
+    },
+    {
+      "kind": "web",
+      "author": "Hoßfeld, Uwe",
+      "title": "Semon, Richard",
+      "site": "Neue Deutsche Biographie 24 (2010), pp. 241 to 242, via Deutsche Biographie",
+      "url": "https://www.deutsche-biographie.de/sfz121204.html",
+      "date": "2010"
+    }
+  ]
+}

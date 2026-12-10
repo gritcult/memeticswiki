@@ -1,0 +1,58 @@
+{
+  "title": "James Mason (neo-Nazi)",
+  "type": "person",
+  "short": "American neo-Nazi writer (born 1952), author of the newsletter and book Siege, cited as a main source of the accelerationist strand of violent extremism.",
+  "aliases": [
+    "James Mason"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "25 July 1952, Chillicothe, Ohio",
+    "Nationality": "American",
+    "Known for": "Siege (newsletter, 1980 to 1986; book, 1992)"
+  },
+  "lead": [
+    "**James Mason** (born 1952) is an American neo-Nazi writer and the author of *Siege*, a newsletter he revived in 1980 and published until 1986, which was later collected as a book.[1] Journalists and researchers describe *Siege* as the main source of the violent accelerationist current in the far right, promoted by the Iron March forum and by the group Atomwaffen Division.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Siege",
+      "paras": [
+        "*Siege: The Collected Writings of James Mason* was first published in 1992 by Michael J. Moynihan's Storm Books, with a second edition in 2003 from Black Sun Publications.[1] The book advocates lone-wolf terrorism.[1]",
+        "Mason's writings form a large part of the ideological foundation of Atomwaffen Division, and he is described as an ideologue for the group.[1] The group said it had disbanded in March 2020 and reorganised as the National Socialist Order in August 2020.[1] Canada listed Mason as a terrorist entity in June 2021.[1]"
+      ]
+    },
+    {
+      "title": "Role in accelerationism",
+      "paras": [
+        "In the account of [[Accelerationism]] given by Vox in 2019, the strand of accelerationism taken up by white supremacist killers drew its main source not from continental philosophy but from *Siege*.[3][2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Accelerationism"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "James Mason (neo-Nazi)",
+      "url": "https://en.wikipedia.org/wiki/James_Mason_(neo-Nazi)"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Accelerationism",
+      "url": "https://en.wikipedia.org/wiki/Accelerationism"
+    },
+    {
+      "kind": "web",
+      "author": "Beauchamp, Zack",
+      "title": "Accelerationism: the obscure idea inspiring white supremacist killers around the world",
+      "site": "Vox",
+      "url": "https://www.vox.com/the-highlight/2019/11/11/20882005/accelerationism-white-supremacy-christchurch",
+      "date": "2019-11-11"
+    }
+  ]
+}

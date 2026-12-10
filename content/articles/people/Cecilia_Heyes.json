@@ -1,0 +1,54 @@
+{
+  "title": "Cecilia Heyes",
+  "type": "person",
+  "short": "Experimental psychologist whose 1994 paper reorganised the categories used to describe social learning in animals.",
+  "aliases": [
+    "Heyes",
+    "C. M. Heyes"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "6 March 1960",
+    "Fields": "Experimental psychology",
+    "Known for": "Mechanism-based account of social learning; \"Social learning in animals: categories and mechanisms\" (1994)"
+  },
+  "lead": [
+    "**Cecilia Heyes** (born 1960) is an experimental psychologist.[1] She is a researcher in [[Social learning|social learning]], the study of how animals and humans acquire behaviour from others, and a critic of categories that classify social learning without saying what mental process is involved."
+  ],
+  "sections": [
+    {
+      "title": "Social learning categories and mechanisms",
+      "paras": [
+        "In 1994 Heyes argued that the standard categories of social learning had been defined by mechanisms nobody understood.[2] She proposed instead to align them with the standard categories of asocial learning: stimulus enhancement with learning about a single stimulus, observational conditioning with Pavlovian conditioning, and observational learning with instrumental learning.[2]",
+        "Her paper, \"Social learning in animals: categories and mechanisms\", appeared in Biological Reviews.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Social learning",
+    "Imitation (memetics)"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Cecilia Heyes (Q16225831)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q16225831"
+    },
+    {
+      "kind": "paper",
+      "author": "Heyes, C. M.",
+      "year": 1994,
+      "title": "Social learning in animals: categories and mechanisms",
+      "journal": "Biological Reviews",
+      "volume": "69",
+      "issue": "2",
+      "pages": "207-231",
+      "doi": "10.1111/j.1469-185X.1994.tb01506.x"
+    }
+  ]
+}

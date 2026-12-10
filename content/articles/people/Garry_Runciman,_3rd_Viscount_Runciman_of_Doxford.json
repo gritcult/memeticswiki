@@ -1,0 +1,59 @@
+{
+  "title": "Garry Runciman, 3rd Viscount Runciman of Doxford",
+  "type": "person",
+  "short": "British sociologist (1934 to 2020) who applied neo-Darwinian selection theory to social and cultural change.",
+  "aliases": [
+    "W. G. Runciman",
+    "Garry Runciman",
+    "Walter Garrison Runciman"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "Criticism"
+  ],
+  "infobox": {
+    "Born": "10 November 1934",
+    "Died": "10 December 2020",
+    "Nationality": "British",
+    "Fields": "Historical and comparative sociology",
+    "Notable works": "A Treatise on Social Theory (1983, 1989, 1997); The Social Animal (1998)"
+  },
+  "lead": [
+    "**Walter Garrison \"Garry\" Runciman**, 3rd Viscount Runciman of Doxford (1934 to 2020), was a British sociologist and a senior research fellow of Trinity College, Cambridge from 1971.[1] His main interest was the application of neo-Darwinian evolutionary theory to cultural and social selection.[1] In 1999 he reviewed Susan Blackmore's [[The Meme Machine]] in the London Review of Books.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Works",
+      "paras": [
+        "Runciman's books include *Relative Deprivation and Social Justice* (1966), *A Critique of [[Max Weber]]'s Philosophy of Social Science* (1972), the three-volume *A Treatise on Social Theory* (1983, 1989 and 1997) and *The Social Animal* (1998).[1]"
+      ]
+    },
+    {
+      "title": "Review of The Meme Machine",
+      "paras": [
+        "In \"Darwinian Soup\" Runciman accepted that culture evolves through heritable variation and selection, but judged that the book's claims on language, altruism, religion and consciousness went far beyond the evidence.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "The Meme Machine",
+    "Susan Blackmore",
+    "Cultural evolution"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Garry Runciman, 3rd Viscount Runciman of Doxford",
+      "url": "https://en.wikipedia.org/wiki/Garry_Runciman,_3rd_Viscount_Runciman_of_Doxford"
+    },
+    {
+      "kind": "web",
+      "author": "Runciman, W. G.",
+      "title": "Darwinian Soup",
+      "site": "London Review of Books, vol. 21 no. 12",
+      "url": "https://www.lrb.co.uk/the-paper/v21/n12/w.g.-runciman/darwinian-soup",
+      "date": "1999-06-10"
+    }
+  ]
+}

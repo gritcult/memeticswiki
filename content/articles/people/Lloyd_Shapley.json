@@ -1,0 +1,52 @@
+{
+  "title": "Lloyd Shapley",
+  "type": "person",
+  "short": "American mathematician and economist (1923 to 2016), inventor of the Shapley value and 2012 Nobel laureate in economics.",
+  "aliases": [
+    "Lloyd Stowell Shapley",
+    "Shapley"
+  ],
+  "categories": [
+    "People",
+    "Computing",
+    "Memes and markets"
+  ],
+  "infobox": {
+    "Born": "1923, Cambridge, Massachusetts",
+    "Died": "2016, Tucson, Arizona",
+    "Nationality": "American",
+    "Fields": "Game theory; mathematical economics",
+    "Known for": "The Shapley value; the core; stable allocations"
+  },
+  "lead": [
+    "**Lloyd Stowell Shapley** (1923 to 2016) was an American mathematician and economist whose work centred on game theory and mathematical economics.[1] He introduced the Shapley value in 1953, a way of dividing the payoff of a cooperative game among players according to their contributions, and which is cited in the discussion of [[Proof of weight]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Shapley took his PhD at Princeton in 1953, and his thesis and postdoctoral work introduced both the Shapley value and the core solution concept.[1] Many consider him the most important game theorist since von Neumann and Morgenstern.[1] He spent much of his career at the RAND Corporation and joined UCLA in 1981.[1]",
+        "In 2012 he shared the Nobel Memorial Prize in Economic Sciences with Alvin E. Roth for the theory of stable allocations and the practice of market design.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Proof of weight"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Lloyd Shapley",
+      "url": "https://en.wikipedia.org/wiki/Lloyd_Shapley"
+    },
+    {
+      "kind": "paper",
+      "author": "Shapley, L. S.",
+      "year": 1953,
+      "title": "A Value for n-Person Games",
+      "journal": "Contributions to the Theory of Games, Volume II (Annals of Mathematics Studies 28)",
+      "pages": "307-318",
+      "doi": "10.1515/9781400881970-018"
+    }
+  ]
+}

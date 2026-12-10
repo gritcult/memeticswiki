@@ -1,0 +1,53 @@
+{
+  "title": "Fernand Gobet",
+  "type": "person",
+  "short": "Swiss psychologist and chess master (born 1962) who extended chunking theory with templates and built the CHREST model.",
+  "aliases": [
+    "Fernand Gobet"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "12 February 1962",
+    "Nationality": "Swiss",
+    "Fields": "Cognitive psychology; expertise",
+    "Notable works": "Moves in Mind (2004); The Psychology of Chess (2018); Understanding Expertise (2015)"
+  },
+  "lead": [
+    "**Fernand Gobet** (born 1962) is a Swiss cognitive psychologist and FIDE International Master of chess, professor of cognitive psychology at the University of Roehampton and a research fellow at the London School of Economics.[1] He is known for the study of expertise and for extending the theory of [[Chunking (psychology)]] with Herbert Simon.[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Chunking and templates",
+      "paras": [
+        "In a 1996 paper Gobet and [[Herbert A. Simon]] proposed templates, larger structures with open slots that can be filled quickly, to explain why chess masters can recall several boards at once and why some recall is faster than simple chunk theory predicts.[2] Gobet also developed CHREST (Chunk Hierarchy and REtrieval STructures), a cognitive architecture for human learning and perception.[1]",
+        "His books include *Perception and Memory in Chess* (1996, with [[Adriaan de Groot]]), *Moves in Mind* (2004), *Understanding Expertise* (2015) and *The Psychology of Chess* (2018).[1] As a player he reached a peak rating of 2401 and played for the Swiss national team.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Chunking (psychology)",
+    "Herbert A. Simon",
+    "Adriaan de Groot"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Fernand Gobet",
+      "url": "https://en.wikipedia.org/wiki/Fernand_Gobet"
+    },
+    {
+      "kind": "paper",
+      "author": "Gobet, Fernand; Simon, Herbert A.",
+      "year": 1996,
+      "title": "Templates in chess memory: A mechanism for recalling several boards",
+      "journal": "Cognitive Psychology",
+      "volume": "31",
+      "issue": "1",
+      "pages": "1-40",
+      "doi": "10.1006/cogp.1996.0011"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "title": "Palmer Luckey",
+  "type": "person",
+  "short": "American entrepreneur (born 1992), founder of Oculus VR, whose funding of the pro-Trump meme group Nimble America was reported in September 2016.",
+  "aliases": [
+    "Palmer Freeman Luckey",
+    "Luckey",
+    "Nimble America"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "19 September 1992, Long Beach, California",
+    "Nationality": "American",
+    "Occupation": "Entrepreneur, inventor",
+    "Known for": "Founding Oculus VR and Anduril Industries; funding Nimble America (2016)"
+  },
+  "lead": [
+    "**Palmer Luckey** (born 1992) is an American entrepreneur who founded the virtual reality company Oculus VR, sold it to Facebook in 2014, and in 2017 co-founded the defence technology company Anduril Industries.[1][2]",
+    "He figures in the history of [[Memetic warfare|meme warfare]] because in September 2016 The Daily Beast reported that he had funded Nimble America, a small pro-Trump group that promoted [[Shitposting|shitposting]] and memes attacking [[Hillary Clinton]] during the presidential campaign, an episode of the [[Great Meme War]].[3][4]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Luckey was born in Long Beach, California.[1] He founded Oculus VR in April 2012 to run a Kickstarter campaign for the Oculus Rift headset, which raised 2.4 million US dollars, and Facebook bought the company in March 2014 for about 2 billion dollars.[2] He left Facebook in March 2017, and in June that year co-founded Anduril Industries with Trae Stephens, Matt Grimm, Brian Schimpf and Joseph Chen to build autonomous drones and sensors for military use.[2]"
+      ]
+    },
+    {
+      "title": "Nimble America",
+      "paras": [
+        "Nimble America announced itself on the pro-Trump Reddit forum r/The_Donald in September 2016. It described itself as a 501(c)(4) social welfare non-profit, one of its co-founders was a moderator of the forum, and it raised money there, declaring that it had \"proven that shitposting is powerful and meme magic is real\", a reference to the idea of [[Meme magic|meme magic]].[5][3][6] Its website listed 2,711 dollars spent on Facebook advertisements and billboards, and it took credit for a billboard outside Pittsburgh showing a caricature of Clinton with the slogan \"Too Big to Jail\".[5][4]",
+        "On 22 September 2016 The Daily Beast reported that the group's financial backer was Luckey, who had allegedly posted in the forum as \"NimbleRichMan\" and pledged to match donations.[3][4][5] In an interview with the paper he said that money was not his issue and that he would not keep funding the group if he saw no results.[4] The Daily Beast reported his contribution as 10,000 dollars; in a 2025 interview he put it at 9,000 dollars.[2] He then apologised in a statement on Facebook, saying he was deeply sorry that his actions were hurting Oculus and its partners and that he had acted independently, not on behalf of Oculus. Some developers temporarily withdrew their support for Oculus over the affair.[2]"
+      ]
+    },
+    {
+      "title": "Departure from Facebook",
+      "paras": [
+        "When Luckey left Facebook in March 2017, neither side gave a reason, and the company later said that his departure was not due to his political views; Mark Zuckerberg told the United States Senate the same in April 2018.[2] In November 2018 The Wall Street Journal reported internal emails suggesting that his support for Trump had been discussed at the highest levels of the company, that executives had pressed him to declare support for the Libertarian candidate Gary Johnson instead, and that he had negotiated a payout of at least 100 million dollars after leaving.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Great Meme War",
+    "Meme magic",
+    "Shitposting",
+    "Memetic warfare",
+    "Peter Thiel"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Palmer Luckey (Q16269109)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q16269109"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Palmer Luckey",
+      "url": "https://en.wikipedia.org/wiki/Palmer_Luckey"
+    },
+    {
+      "kind": "web",
+      "author": "Collins, Ben; Resnick, Gideon",
+      "title": "Palmer Luckey: The Facebook Near-Billionaire Secretly Funding Trump's Meme Machine",
+      "site": "The Daily Beast",
+      "url": "https://www.thedailybeast.com/articles/2016/09/22/palmer-luckey-the-facebook-billionaire-secretly-funding-trump-s-meme-machine.html",
+      "date": "2016-09-22"
+    },
+    {
+      "kind": "web",
+      "author": "Reisinger, Don",
+      "title": "Why the Founder of Facebook's Oculus Is Fueling Trump's 'Meme Machine'",
+      "site": "Fortune",
+      "url": "https://fortune.com/2016/09/23/palmer-luckey-trump/",
+      "date": "2016-09-23"
+    },
+    {
+      "kind": "web",
+      "author": "Link, Taylor",
+      "title": "\"Meme magic is real\": Silicon Valley whiz kid is financing an assembly line for alt-right clickbait",
+      "site": "Salon",
+      "url": "https://salon.com/2016/09/23/meme-magic-is-real-silicon-valley-whiz-kid-is-financing-an-assembly-line-for-alt-right-clickbait",
+      "date": "2016-09-23"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Shitposting",
+      "url": "https://en.wikipedia.org/wiki/Shitposting"
+    }
+  ]
+}

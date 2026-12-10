@@ -1,0 +1,66 @@
+{
+  "title": "Roger Sperry",
+  "type": "person",
+  "short": "American neuroscientist (1913 to 1994) whom Hofstadter named in tracing the idea of competing self-replicating ideas.",
+  "aliases": [
+    "Roger Wolcott Sperry",
+    "Roger W. Sperry",
+    "Sperry"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "20 August 1913",
+    "Died": "17 April 1994",
+    "Nationality": "American",
+    "Fields": "Neuropsychology",
+    "Known for": "Split-brain research; a 1965 statement of competing ideas"
+  },
+  "lead": [
+    "**Roger Sperry** (1913 to 1994) was an American neuroscientist, born in Hartford, Connecticut, who worked at the University of Chicago and the California Institute of Technology.[1] He appears in the early history of [[Memetics]] because Douglas Hofstadter traced the idea of competing self-replicating ideas back through Sperry's 1965 work.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Place in the history of memetics",
+      "paras": [
+        "In his 1983 column on viral sentences, Hofstadter traced the idea of competing self-replicating ideas through Sperry (1965) and the molecular biologist [[Jacques Monod]]'s *Chance and Necessity* (1970).[2] He went on to propose the name 'ideosphere' for the space of ideas, by analogy with the biosphere, and then summarised Dawkins's meme at length.[3] The column was reprinted in *Metamagical Themas* (1985).[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetics",
+    "Viral sentence",
+    "Douglas Hofstadter"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Roger Wolcott Sperry (Q232305)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q232305"
+    },
+    {
+      "kind": "chapter",
+      "author": "Hofstadter, Douglas R.",
+      "year": 1985,
+      "title": "On Viral Sentences and Self-Replicating Structures",
+      "book": "Metamagical Themas: Questing for the Essence of Mind and Pattern",
+      "publisher": "Basic Books",
+      "place": "New York",
+      "chapter": "3"
+    },
+    {
+      "kind": "chapter",
+      "author": "Hofstadter, Douglas R.",
+      "year": 1985,
+      "title": "On Viral Sentences and Self-Replicating Structures",
+      "book": "Metamagical Themas: Questing for the Essence of Mind and Pattern",
+      "publisher": "Basic Books",
+      "place": "New York",
+      "chapter": "3"
+    }
+  ]
+}

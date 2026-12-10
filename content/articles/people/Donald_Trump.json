@@ -1,0 +1,220 @@
+{
+  "title": "Donald Trump",
+  "type": "person",
+  "short": "American businessman and politician (born 1946), president of the United States, whose 2016 campaign was the focus of the online Great Meme War.",
+  "aliases": [
+    "Donald J. Trump",
+    "Donald John Trump",
+    "Trump"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda",
+    "Internet memes"
+  ],
+  "infobox": {
+    "Born": "14 June 1946, Queens, New York City",
+    "Nationality": "American",
+    "Occupation": "Businessman, television personality, politician",
+    "Office": "President of the United States (2017-2021; since 2025)",
+    "Known for": "Focus of the 2016 [[Great Meme War]]; sharing a Pepe the Frog image of himself (2015); the $TRUMP memecoin (2025)"
+  },
+  "lead": [
+    "**Donald Trump** (born 1946) is an American businessman, television personality and politician who was president of the United States from 2017 to 2021 and again from 2025.[1]",
+    "He belongs in the history of [[Memetics|memetics]] less for anything he wrote about memes than as the figure around whom the best-known political meme campaign took shape. His supporters on [[4chan]] and Reddit called their online campaign for him in the 2016 election the [[Great Meme War]], and later claimed to have \"meme'd\" him into office, a boast scholars of the episode report in quotation marks.[2] The campaign drew [[Pepe the Frog]] into national politics and prompted scholarly work on [[Memetic warfare|meme warfare]] and online 'meme magic',[2][3][4] and in 2025 an official memecoin was launched in his name.[5]"
+  ],
+  "sections": [
+    {
+      "title": "The 2016 election",
+      "paras": [
+        "Pro-Trump users of 4chan's /pol/ board and Reddit's r/The_Donald forum gave the name Great Meme War to their campaign of memes, jokes and harassment during the 2016 presidential election. The scholar Maxime Dafaure reads it as part of an alt-right self-image in which memes were weapons in a struggle over culture.[2] [[Alice Marwick]] and Rebecca Lewis's 2017 report for Data & Society described r/The_Donald as a large and active Reddit community devoted to Trump, and set out how such groups produced image macros in volume, kept the ones that spread, and used them to influence news coverage.[6]",
+        "Trump's own part was mostly as an amplifier. On 13 October 2015 his Twitter account shared a cartoon that merged Pepe the Frog with an image of Trump as president.[7] In September 2016 his son [[Donald Trump Jr.]] and the adviser [[Roger Stone]] posted a parody film poster, \"The Deplorables\", that showed Pepe among Trump and his allies, and later that month the Anti-Defamation League added the frog to its database of hate symbols.[8][9] The researchers Rodney Taveira and Emma Balfour noted that Trump never made memes of his own but retweeted alt-right content, which they argued brought the movement into public view. They put his success down to his perceived authenticity and his use of alt-right language, rather than to memes as such.[10] Marwick and Lewis used a July 2016 image posted by his account, deleted after criticism and then traced to an earlier post by an openly racist account, as a case study in how press coverage can carry fringe material to a far larger audience.[6]",
+        "Separately, the Russian [[Internet Research Agency]] ran fake American accounts and pages that by early 2016 favoured Trump and attacked [[Hillary Clinton]]. The Special Counsel's report recorded that members of the Trump campaign shared some of this content, and found no evidence that any American knowingly coordinated with the agency.[11]"
+      ]
+    },
+    {
+      "title": "Meme magic and the occult",
+      "paras": [
+        "During the campaign, posters on 4chan spoke half-ironically of 'meme magic', the idea that repeating images of Pepe and invoking an Egyptian frog god, Kek, could change real events.[3] The historian of religion Egil Asprem describes this Cult of Kek as a politicised use of [[Chaos magic|chaos magic]] ideas, with Pepe treated as an [[Egregore|egregore]]-like thoughtform. He places it in a wider 'magic war' that also included a widely publicised binding spell cast against Trump and his supporters, and he reads the religious turn among parts of the online alt-right as a partly deliberate attempt to rally a movement around a charismatic authority.[3] The writer [[Gary Lachman]] examined the same episode in Dark Star Rising: Magick and Power in the Age of Trump (2018).[12]"
+      ]
+    },
+    {
+      "title": "Later episodes",
+      "paras": [
+        "In October 2018 the [[NPC (memetics)|NPC]] meme, which pictures opponents as computer-game characters repeating scripted lines, spread among Trump's supporters as an insult for liberals, and Twitter suspended about 1,500 accounts that had used it to pose as left-wing activists.[13][14]",
+        "In January 2025, about three days before his second inauguration, an official $TRUMP [[Memecoin|memecoin]] was launched. Reuters reported that it rose above $70 within two days and then fell to about $17.[5] The following month the Securities and Exchange Commission's Division of Corporation Finance described meme coins as typically bought for entertainment or cultural reasons and compared them to collectibles.[15]"
+      ]
+    },
+    {
+      "title": "Reception",
+      "paras": [
+        "Economists have studied the wider effect of his rise on what people are willing to say in public. In experiments around the 2016 election, Leonardo Bursztyn, Georgy Egorov and Stefano Fiorin found that his rise and victory made people more willing to express xenophobic views publicly, and that such views were judged less harshly where they were believed to be popular.[16]",
+        "Book-length accounts of the meme politics around his campaigns include Angela Nagle's Kill All Normies (2017), which traces online culture wars from Tumblr and 4chan to the alt-right and Trump, and Meme Wars (2022) by [[Joan Donovan]], Emily Dreyfuss and Brian Friedberg.[17][18]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Great Meme War",
+    "Pepe the Frog",
+    "Memetic warfare",
+    "Donald Trump Jr.",
+    "Internet Research Agency",
+    "Overton window"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Donald Trump (Q22686)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q22686"
+    },
+    {
+      "kind": "paper",
+      "author": "Dafaure, Maxime",
+      "year": 2020,
+      "title": "The \"Great Meme War:\" the Alt-Right and its Multifarious Enemies",
+      "journal": "Angles: New Perspectives on the Anglophone World",
+      "volume": "10",
+      "doi": "10.4000/angles.369",
+      "url": "https://journals.openedition.org/angles/369"
+    },
+    {
+      "kind": "paper",
+      "author": "Asprem, Egil",
+      "year": 2020,
+      "title": "The Magical Theory of Politics: Memes, Magic, and the Enchantment of Social Forces in the American Magic War",
+      "journal": "Nova Religio",
+      "volume": "23",
+      "issue": "4",
+      "pages": "15-42",
+      "doi": "10.1525/nr.2020.23.4.15"
+    },
+    {
+      "kind": "web",
+      "author": "Anti-Defamation League",
+      "title": "Pepe the Frog",
+      "site": "ADL Hate Symbols Database",
+      "url": "https://www.adl.org/resources/hate-symbol/pepe-frog"
+    },
+    {
+      "kind": "web",
+      "author": "Howcroft, Elizabeth; Elliott, Lucinda; Lang, Hannah (Reuters)",
+      "title": "Politician-linked meme coins backfire after Libra scandal",
+      "site": "Irish Examiner",
+      "url": "https://www.irishexaminer.com/business/companies/arid-41578990.html",
+      "date": "2025-02-21"
+    },
+    {
+      "kind": "web",
+      "author": "Marwick, Alice; Lewis, Rebecca",
+      "year": 2017,
+      "title": "Media Manipulation and Disinformation Online",
+      "site": "Data & Society Research Institute",
+      "url": "https://datasociety.net/library/media-manipulation-and-disinfo-online/",
+      "date": "2017-05-15"
+    },
+    {
+      "kind": "web",
+      "author": "Dickson, Caitlin",
+      "title": "Trump's son, adviser share image featuring white nationalists' favorite cartoon frog",
+      "site": "Yahoo News",
+      "url": "https://www.yahoo.com/news/trumps-son-adviser-share-image-featuring-white-nationalists-favorite-cartoon-frog-170540004.html",
+      "date": "2016-09-12"
+    },
+    {
+      "kind": "web",
+      "author": "Vitali, Ali",
+      "title": "Trump Adviser, Son Post Image of Trump's 'Deplorables' Featuring White Nationalist Symbol",
+      "site": "NBC News",
+      "url": "https://www.nbcnews.com/politics/2016-election/trump-adviser-son-post-image-trump-s-deplorables-featuring-white-n646431",
+      "date": "2016-09-11"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Pepe the Frog meme added to ADL hate database",
+      "site": "Jewish Telegraphic Agency",
+      "url": "https://www.jta.org/2016/09/28/default/pepe-the-frog-meme-added-to-adl-hate-database",
+      "date": "2016-09-28"
+    },
+    {
+      "kind": "web",
+      "author": "Taveira, Rodney; Balfour, Emma",
+      "title": "How Donald Trump won the 2016 meme wars",
+      "site": "The Conversation",
+      "url": "https://theconversation.com/how-donald-trump-won-the-2016-meme-wars-68580",
+      "date": "2016-11-30"
+    },
+    {
+      "kind": "web",
+      "author": "Mueller, Robert S., III",
+      "title": "Report on the Investigation into Russian Interference in the 2016 Presidential Election, Volume I",
+      "site": "U.S. Department of Justice",
+      "url": "https://www.justice.gov/archives/sco/file/1373816/dl",
+      "date": "2019-03",
+      "pages": "4, 14 to 29"
+    },
+    {
+      "kind": "book",
+      "author": "Lachman, Gary",
+      "year": 2018,
+      "title": "Dark Star Rising: Magick and Power in the Age of Trump",
+      "publisher": "TarcherPerigee",
+      "place": "New York"
+    },
+    {
+      "kind": "web",
+      "author": "Roose, Kevin",
+      "title": "What Is NPC, the Pro-Trump Internet's New Favorite Insult?",
+      "site": "The New York Times",
+      "url": "https://www.nytimes.com/2018/10/16/us/politics/npc-twitter-ban.html",
+      "date": "2018-10-16"
+    },
+    {
+      "kind": "paper",
+      "author": "Gallagher, Rob; Topinka, Robert",
+      "year": 2023,
+      "title": "The politics of the NPC meme: Reactionary subcultural practice and vernacular theory",
+      "journal": "Big Data & Society",
+      "volume": "10",
+      "issue": "1",
+      "doi": "10.1177/20539517231172422"
+    },
+    {
+      "kind": "web",
+      "author": "Division of Corporation Finance",
+      "title": "Staff Statement on Meme Coins",
+      "site": "US Securities and Exchange Commission",
+      "url": "https://www.sec.gov/newsroom/speeches-statements/staff-statement-meme-coins",
+      "date": "2025-02-27"
+    },
+    {
+      "kind": "paper",
+      "author": "Bursztyn, Leonardo; Egorov, Georgy; Fiorin, Stefano",
+      "year": 2020,
+      "title": "From Extreme to Mainstream: The Erosion of Social Norms",
+      "journal": "American Economic Review",
+      "volume": "110",
+      "issue": "11",
+      "pages": "3522 to 3548",
+      "doi": "10.1257/aer.20171175"
+    },
+    {
+      "kind": "book",
+      "author": "Nagle, Angela",
+      "year": 2017,
+      "title": "Kill All Normies: Online Culture Wars from Tumblr and 4chan to the Alt-Right and Trump",
+      "publisher": "Zero Books",
+      "place": "Winchester",
+      "isbn": "978-1-78535-543-1"
+    },
+    {
+      "kind": "book",
+      "author": "Donovan, Joan; Dreyfuss, Emily; Friedberg, Brian",
+      "year": 2022,
+      "title": "Meme Wars: The Untold Story of the Online Battles Upending Democracy in America",
+      "publisher": "Bloomsbury Publishing",
+      "place": "New York"
+    }
+  ]
+}

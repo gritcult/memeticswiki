@@ -1,0 +1,359 @@
+{
+  "title": "Journal of Memetics",
+  "type": "work",
+  "short": "Free online peer-reviewed journal of memetics, published 1997 to 2005 from the Centre for Policy Modelling in Manchester; its archive is still online.",
+  "aliases": [
+    "Journal of Memetics: Evolutionary Models of Information Transmission",
+    "JoM-EMIT",
+    "JoM"
+  ],
+  "categories": [
+    "Papers and journals",
+    "History of memetics",
+    "Memetics"
+  ],
+  "infobox": {
+    "Full title": "Journal of Memetics: Evolutionary Models of Information Transmission",
+    "Abbreviation": "JoM-EMIT",
+    "Discipline": "[[Memetics]], evolutionary models of culture",
+    "Publisher": "[[Bruce Edmonds]], Centre for Policy Modelling, Manchester Metropolitan University",
+    "History": "1997 to 2005 (9 volumes)",
+    "Access": "Free online, no subscription",
+    "ISSN": "1366-4786",
+    "Website": "cfpm.org/jom-emit"
+  },
+  "lead": [
+    "The **Journal of Memetics: Evolutionary Models of Information Transmission** (JoM-EMIT) was a peer-reviewed academic journal devoted to [[Memetics|memetics]], published free of charge on the web from May 1997 until 2005.[1][2][3] It was hosted by the Centre for Policy Modelling at Manchester Metropolitan University, whose researcher [[Bruce Edmonds]] acted as publisher, and it was sponsored jointly by that centre and the [[Principia Cybernetica Project]].[1][2] Over nine volumes it carried the main technical debates of the memetics research programme: what a [[Meme|meme]] is, whether memes are ideas, behaviours or artefacts, how imitation differs from other social learning, and how memetic change could be modelled and tested.[4]",
+    "The journal closed in 2005 for lack of quality submissions. Its final issue looked back on eight years of work and included Edmonds's paper arguing that memetics in the narrow sense had failed to produce substantive results.[5][6] The full archive of papers remains freely available at its original address.[1]"
+  ],
+  "sections": [
+    {
+      "title": "Founding",
+      "paras": [
+        "The journal grew out of the network around the Principia Cybernetica Project, an online collaborative project in evolutionary and cybernetic philosophy based at the Free University of Brussels. The project's own history lists the Journal of Memetics among the spin-off groups it helped to start, and [[Francis Heylighen]], one of the project's editors, describes himself as having co-founded the journal in 1996.[7][8] An earlier periodical, the Journal of Ideas, had published memetics papers in the early 1990s, including work by [[Aaron Lynch]] and Heylighen.[9]",
+        "The opening editorial, posted in May 1997, said the editors had spent some fourteen months finding editors, advisers, reviewers and authors, and setting up a web server, and that it was now up to readers, authors and editors to make the journal an established and respected channel for scientific publication.[3] It also noted the risk authors took in submitting to an online journal at a time when web-based journals were not yet widely accepted.[3] The first issue contained four papers and a review, and was accompanied by endorsements from the philosopher of biology [[David Hull (philosopher)|David Hull]] and from Lynch.[3][10]",
+        "The journal's stated aims were to develop the memetic perspective and to discuss evolutionary mechanisms, philosophical questions about epistemology and evolution, the limits of the evolutionary approach, empirical research and attempts to structure memetics as a science. Comparisons between different models of evolution were singled out as especially welcome.[2]"
+      ]
+    },
+    {
+      "title": "Editors and organisation",
+      "paras": [
+        "The journal was peer reviewed by an editorial board backed by an advisory board.[2] Its information page lists the editors as Michael Best (MIT Media Lab), [[Gary Boyd (educational technologist)|Gary Boyd]] (Concordia University), Bruce Edmonds (also publisher), David Hales and [[Paul Marsden (psychologist)|Paul Marsden]] (co-managing editors), Francis Heylighen (Free University of Brussels), Martin de Jong and [[Hans-Cees Speel]] (Delft University of Technology), [[Mark Mills (computer consultant)|Mark Mills]], Aaron Lynch, and Mario Vaneechoutte (University Hospital, Ghent).[2] The advisory board was [[Susan Blackmore]], [[Gary Cziko]], [[Richard Dawkins]], [[Daniel Dennett]], [[Liane Gabora]] and David Hull.[2]",
+        "Issues appeared roughly twice a year. Volume 4 ran across 2000 and 2001, and its second issue was a special issue on computational memetics edited by Best and Edmonds.[4][11] The journal also experimented with open peer commentary: selected target papers, such as Nick Rose's \"Controversies in Meme Theory\" and [[Derek Gatherer]]'s critique of the thought contagion metaphor, were followed by published commentaries and replies from other memeticists.[12][13]"
+      ]
+    },
+    {
+      "title": "Symposium on Memetics",
+      "paras": [
+        "In August 1998 the journal and the Principia Cybernetica Project organised a Symposium on Memetics within the 15th International Congress on Cybernetics in Namur, Belgium, chaired by Heylighen and Vaneechoutte.[14] Its call described the field as an unstructured scatter of books and papers across many disciplines that lacked a general framework, and it planned a panel on memetics as a science with the journal's editors.[14] A report of that panel discussion was published in volume 2.[12] The following year the journal carried [[Robert Aunger]]'s report on the June 1999 conference \"Do Memes Account for Culture?\" at King's College, Cambridge, the meeting that produced the book [[Darwinizing Culture]].[15]"
+      ]
+    },
+    {
+      "title": "Notable papers",
+      "paras": [
+        "The journal published around 45 full papers, plus letters, commentaries, reviews and reports.[16] Among the most cited and discussed are the following.",
+        {
+          "list": [
+            "[[William H. Calvin]], \"The Six Essentials? Minimal Requirements for the Darwinian Bootstrapping of Quality\" (1997), listing the ingredients a full Darwinian process needs.[17]",
+            "Liane Gabora, \"The Origin and Evolution of Culture and Creativity\" (1997), treating creativity as the source of cultural variation.[18]",
+            "[[Michael L. Best]], \"Models for Interacting Populations of Memes: Competition and Niche Behavior\" (1997), which used text analysis of Usenet posts to track competing clusters of memes.[19]",
+            "[[John S. Wilkins]], \"What's in a Meme? Reflections from the perspective of the history and philosophy of evolutionary biology\" (1998), arguing for a strict analogy between biological and memetic evolution.[20]",
+            "Aaron Lynch, \"Units, Events and Dynamics in Memetic Evolution\" (1998), a formal treatment introducing the term \"mnemon\" and differential equations for meme host populations.[21]",
+            "Bruce Edmonds, \"On Modelling in Memetics\" (1998), on how memetic models should be validated against data.[22]",
+            "Derek Gatherer, \"Why the 'Thought Contagion' Metaphor is Retarding the Progress of Memetics\" (1998), proposing a behaviourist definition of the meme.[23]",
+            "Susan Blackmore, \"Imitation and the Definition of a Meme\" (1998), arguing that a meme is whatever is passed on by true imitation.[24]",
+            "Simon Reader and [[Kevin Lala|Kevin Laland]], \"Do Animals Have Memes?\" (1999), replying that any social learning faithful enough to replicate information will do.[25]",
+            "Jeremy Kendal and Kevin Laland, \"Mathematical Models for Memetics\" (2000), pointing memeticists to existing gene-culture coevolution theory.[26]",
+            "Paul Marsden, \"Forefathers of Memetics: Gabriel Tarde and the Laws of Imitation\" (2000), recovering [[Gabriel Tarde]] as a precursor.[27]",
+            "Paul Marsden, \"Is Suicide Contagious? A Case Study in Applied Memetics\" (2001), an experimental study of suicide contagion.[28]",
+            "Andrew Lord and If Price, \"Reconstruction of organisational phylogeny from memetic similarity analysis: Proof of feasibility\" (2001), which reconstructed the descent of post-Reformation churches from their present-day traits.[29]",
+            "Bruce Edmonds, \"Three Challenges for the Survival of Memetics\" (2002).[30]",
+            "[[Michael Lissack]], \"The Redefinition of Memes: Ascribing Meaning to an Empty Cliché\" (2004), a reply to Edmonds's challenges.[31]",
+            "Bruce Edmonds, \"The Revealed Poverty of the Gene-Meme Analogy: why memetics per se has failed to produce substantive results\" (2005).[5]"
+          ]
+        },
+        "Shorter items included John Laurent's 1999 note on the link between the words meme and [[Mneme|mneme]].[13]"
+      ]
+    },
+    {
+      "title": "Edmonds's challenges and the decline",
+      "paras": [
+        "In a 2002 letter Edmonds argued that memetics had reached a crunch point and would be ignored unless it showed it could be more than a conceptual framework.[30] He set three tasks: a conclusive case study of a cultural process that is evolutionary in the narrow sense, with a physical replicator and long unbroken lineages; a theory of when a memetic model is more appropriate than a conventional one; and a simulation in which a memetic process emerges.[30] He suggested nursery rhymes and legal phrases as possible case studies, and quoted David Hull's remark at the Cambridge conference: \"Stop talking about Memetics and start doing it.\"[30]",
+        "Edmonds returned to the question in the final issue in 2005. He wrote that the challenges had not been met in the terms he had set, and that the journal in its current form had ceased because of a lack of quality submissions.[5] He distinguished a broad approach, evolutionary models of communication and social phenomena, which continued under other names and in other journals, from a narrow approach based on a close analogy between genes and memes, which he said had failed because it added no explanatory or predictive power.[5] Using citation counts from ISI and Google Scholar for papers mentioning memetics (excluding work on [[Memetic algorithm|memetic algorithms]]), he argued that interest had peaked, and he contrasted the journal's fate with the success of the Journal of Artificial Societies and Social Simulation.[5] He ended: \"I am afraid that memetics, as an identifiable discipline, will not be widely missed.\"[5]",
+        "The final issue, titled as a retrospective on eight years of the journal and of memetics, also contained papers by Marion Blute on memetics and evolutionary social science, David Dirlam on using memetics to grow memetics, and Derek Gatherer on finding a niche for memetics in the 21st century.[6] The journal's home page now states that this incarnation of the journal is closed, that a planned relaunch never happened, and that existing papers will remain freely accessible.[1]"
+      ]
+    },
+    {
+      "title": "Legacy",
+      "paras": [
+        "The archive is one of the main primary sources for the history of academic memetics in its most active decade, and for the [[Criticism of memetics|criticism of memetics]] that came from within the field. Several of its themes, such as meme-gene interaction and formal population models, were taken up in [[Cultural evolution|cultural evolution]] research that did not use the meme label, which is the outcome Edmonds predicted for the broad approach.[5][26]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetics",
+    "Criticism of memetics",
+    "Principia Cybernetica Project",
+    "Darwinizing Culture",
+    "Bruce Edmonds",
+    "History of memetics"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Journal of Memetics: Evolutionary Models of Information Transmission (home page)",
+      "site": "Centre for Policy Modelling",
+      "url": "http://cfpm.org/jom-emit/"
+    },
+    {
+      "kind": "web",
+      "title": "Information about JoM-EMIT",
+      "site": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "url": "http://cfpm.org/jom-emit/about.html"
+    },
+    {
+      "kind": "paper",
+      "author": "The Editors",
+      "year": 1997,
+      "title": "Editorial",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "1",
+      "pages": "1-2",
+      "url": "http://cfpm.org/jom-emit/1997/vol1/editorial.html"
+    },
+    {
+      "kind": "web",
+      "title": "Index of all issues",
+      "site": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "url": "http://cfpm.org/jom-emit/issues.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Edmonds, Bruce",
+      "year": 2005,
+      "title": "The revealed poverty of the gene-meme analogy: why memetics per se has failed to produce substantive results",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "9",
+      "url": "http://cfpm.org/jom-emit/2005/vol9/edmonds_b.html"
+    },
+    {
+      "kind": "web",
+      "title": "JoM-EMIT, 2005, Volume 9: Retrospectives and Prospectives on 8 years of JoM-EMIT and Memetics",
+      "site": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "url": "http://cfpm.org/jom-emit/2005/vol9/index.html"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis; Joslyn, Cliff; Turchin, Valentin",
+      "title": "History of the Principia Cybernetica Project",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/HISTORY.html",
+      "date": "1998-06-19"
+    },
+    {
+      "kind": "web",
+      "title": "F. Heylighen: Biographical Sketch",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/HEYBIO.html",
+      "date": "2003-02-19"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis",
+      "title": "Memetics",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/MEMES.html",
+      "date": "2001-11-23"
+    },
+    {
+      "kind": "web",
+      "title": "JoM-Emit, 1997, Volume 1",
+      "site": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "url": "http://cfpm.org/jom-emit/1997/vol1/index.html"
+    },
+    {
+      "kind": "web",
+      "title": "JoM-Emit, 2000/1, Volume 4",
+      "site": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "url": "http://cfpm.org/jom-emit/2000/vol4/index.html"
+    },
+    {
+      "kind": "web",
+      "title": "JoM-Emit, 1998, Volume 2",
+      "site": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "url": "http://cfpm.org/jom-emit/1998/vol2/index.html"
+    },
+    {
+      "kind": "web",
+      "title": "JoM-Emit, 1999, Volume 3",
+      "site": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "url": "http://cfpm.org/jom-emit/1999/vol3/index.html"
+    },
+    {
+      "kind": "web",
+      "title": "Symposium on Memetics: Evolutionary Models of Information Transmission, 15th International Congress on Cybernetics, Namur, August 24-28, 1998",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/MEMETSY.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Aunger, Robert",
+      "year": 1999,
+      "title": "A Report on the Conference \"Do Memes Account for Culture?\" Held at King's College, Cambridge",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "3",
+      "pages": "123-131",
+      "url": "http://cfpm.org/jom-emit/1999/vol3/cambridge_conference.html"
+    },
+    {
+      "kind": "web",
+      "title": "Index of all full papers",
+      "site": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "url": "http://cfpm.org/jom-emit/all.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Calvin, William H.",
+      "year": 1997,
+      "title": "The Six Essentials? Minimal Requirements for the Darwinian Bootstrapping of Quality",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "1",
+      "pages": "3-13",
+      "url": "http://cfpm.org/jom-emit/1997/vol1/calvin_wh.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Gabora, Liane",
+      "year": 1997,
+      "title": "The Origin and Evolution of Culture and Creativity",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "1",
+      "pages": "29-57",
+      "url": "http://cfpm.org/jom-emit/1997/vol1/gabora_l.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Best, Michael L.",
+      "year": 1997,
+      "title": "Models for Interacting Populations of Memes: Competition and Niche Behavior",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "1",
+      "pages": "80-96",
+      "url": "http://cfpm.org/jom-emit/1997/vol1/best_ml.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Wilkins, John S.",
+      "year": 1998,
+      "title": "What's in a Meme? Reflections from the perspective of the history and philosophy of evolutionary biology",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "2",
+      "pages": "2-33",
+      "url": "http://cfpm.org/jom-emit/1998/vol2/wilkins_js.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Lynch, Aaron",
+      "year": 1998,
+      "title": "Units, Events and Dynamics in Memetic Evolution",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "2",
+      "pages": "34-65",
+      "url": "http://cfpm.org/jom-emit/1998/vol2/lynch_a.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Edmonds, Bruce",
+      "year": 1998,
+      "title": "On Modelling in Memetics",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "2",
+      "pages": "118-134",
+      "url": "http://cfpm.org/jom-emit/1998/vol2/edmonds_b.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Gatherer, Derek",
+      "year": 1998,
+      "title": "Why the 'Thought Contagion' Metaphor is Retarding the Progress of Memetics",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "2",
+      "pages": "135-158",
+      "url": "http://cfpm.org/jom-emit/1998/vol2/gatherer_d.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Blackmore, Susan",
+      "year": 1998,
+      "title": "Imitation and the Definition of a Meme",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "2",
+      "pages": "159-170",
+      "url": "http://cfpm.org/jom-emit/1998/vol2/blackmore_s.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Reader, Simon M.; Laland, Kevin N.",
+      "year": 1999,
+      "title": "Do Animals Have Memes?",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "3",
+      "pages": "100-108",
+      "url": "http://cfpm.org/jom-emit/1999/vol3/reader_sm&laland_kn.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Kendal, Jeremy R.; Laland, Kevin N.",
+      "year": 2000,
+      "title": "Mathematical Models for Memetics",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "4",
+      "url": "http://cfpm.org/jom-emit/2000/vol4/kendal_jr&laland_kn.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Marsden, Paul",
+      "year": 2000,
+      "title": "Forefathers of Memetics: Gabriel Tarde and the Laws of Imitation",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "4",
+      "url": "http://cfpm.org/jom-emit/2000/vol4/marsden_p.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Marsden, Paul",
+      "year": 2001,
+      "title": "Is Suicide Contagious? A Case Study in Applied Memetics",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "5",
+      "url": "http://cfpm.org/jom-emit/2001/vol5/marsden_p.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Lord, Andrew; Price, If",
+      "year": 2001,
+      "title": "Reconstruction of organisational phylogeny from memetic similarity analysis: Proof of feasibility",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "5",
+      "url": "http://cfpm.org/jom-emit/2001/vol5/lord_a&price_i.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Edmonds, Bruce",
+      "year": 2002,
+      "title": "Three Challenges for the Survival of Memetics",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "6",
+      "url": "http://cfpm.org/jom-emit/2002/vol6/edmonds_b_letter.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Lissack, Michael R.",
+      "year": 2004,
+      "title": "The Redefinition of Memes: Ascribing Meaning to an Empty Cliché",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "8",
+      "url": "http://cfpm.org/jom-emit/2004/vol8/lissack_mr.html"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "title": "John Locke",
+  "type": "person",
+  "short": "English philosopher (1632-1704) whose Essay Concerning Human Understanding made abstraction the source of general ideas and words.",
+  "aliases": [
+    "Locke"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "29 August 1632, Wrington, Somerset, England",
+    "Died": "28 October 1704, High Laver, Essex, England",
+    "Nationality": "English",
+    "Fields": "Philosophy, medicine, political theory",
+    "Known for": "Empiricism; [[Abstract ideas|abstract general ideas]]; the association of ideas; the social contract and natural rights",
+    "Notable works": "An Essay Concerning Human Understanding (1689); Two Treatises of Government (1689); A Letter Concerning Toleration (1689)"
+  },
+  "lead": [
+    "**John Locke** (1632 to 1704) was an English philosopher, Oxford academic and medical researcher, whose An Essay Concerning Human Understanding (1689) is one of the founding works of modern empiricism.[1][2]",
+    "His place in [[Memetics|memetics]] comes chiefly through his doctrine of [[Abstract ideas|abstract ideas]]: the mind forms general ideas by stripping particular ones of everything that ties them to one time, place or individual, and words become general by standing for those ideas.[3][4] [[George Berkeley]] and [[David Hume]] rejected that account, and the quarrel became a standard episode in the history of [[Abstraction (philosophy)|abstraction]] and the [[Problem of universals|problem of universals]], which bear on how minds sort the world into kinds.[5][6][7] The Essay also describes how doctrines are instilled in children and how chance links between ideas, set by custom, come to hold whole groups of people.[8]"
+  ],
+  "sections": [
+    {
+      "title": "Life",
+      "paras": [
+        "Locke was born in Wrington in Somerset to Puritan parents and went from Westminster School to Christ Church, Oxford, where he later taught.[2][1] He trained in medicine and experimental science under the influence of Robert Boyle, and was an early member of the Royal Society.[2] His association with Anthony Ashley Cooper, later the first Earl of Shaftesbury, drew him into government work and then into opposition politics, and he spent the mid-1680s in exile in Holland, where he finished the Essay.[2] He returned after the revolution of 1688, and in 1689 published the Essay, the Two Treatises of Government and A Letter Concerning Toleration.[2] He died at High Laver in Essex in 1704.[1]"
+      ]
+    },
+    {
+      "title": "Abstract ideas",
+      "paras": [
+        "Locke reasoned that if every particular idea needed its own name, names would be endless. The mind avoids this by considering ideas apart from the circumstances of real existence, such as time and place, which makes them general representatives of everything of the same kind.[3] A child's first ideas of its nurse and mother are particular, like pictures; later it notices that many people resemble them and forms the idea of man by leaving out what is peculiar to each, while keeping what they share.[3] Generality and universality, he concluded, belong to words and ideas, the creatures of the understanding, and not to things, which are all particular; and he took the power of abstraction to be what separates human beings from animals.[3][4]",
+        "He admitted that such ideas are hard to form. The general idea of a triangle, he wrote, must be \"neither oblique nor rectangle, neither equilateral, equicrural, nor scalinon; but all and none of these at once\".[3] Berkeley quoted that passage as a confession that no such idea could exist, and Hume endorsed Berkeley's view that all general ideas are particular ones attached to a word that gives them wider use.[5][6] Interpreters still disagree over whether Locke thought of ideas as images, which would make Berkeley's criticism fair, or as something else.[2] [[Bertrand Russell]] later argued that both sides had missed the case for universals.[9]",
+        "The adjective 'abstract' had first marked a difference between kinds of word, such as 'whiteness' against 'white'; Locke's use of it for ideas prepared the later sense in which philosophers speak of abstract objects.[7]"
+      ]
+    },
+    {
+      "title": "Ideas from experience and by custom",
+      "paras": [
+        "Against the doctrine of innate ideas, Locke asked his reader to \"suppose the mind to be, as we say, white paper, void of all characters, without any ideas\", and answered that everything in it comes from experience, by sensation or by reflection on the mind's own workings.[8] Principles that people take to be innate, he argued, are usually doctrines instilled in children before they can judge them: notions that began as \"the superstition of a nurse, or the authority of an old woman\" can, with time and the consent of neighbours, rise to the dignity of principles in religion or morality.[8] William Uzgalis sums up the aim of his work as getting each person to use reason in the search for truth rather than simply accept the opinion of authorities.[2]",
+        "A chapter added to the fourth edition, 'Of the Association of Ideas', named a second source of error. Besides the natural connections between ideas that reason should trace, there are links wholly owing to chance or custom, by which unrelated ideas become so joined that they always keep company.[8] Locke held that such pairings, set by education, custom and \"the constant din of their party\", explain how sincere people in rival sects of philosophy and religion can hold fast to falsehood.[8]"
+      ]
+    },
+    {
+      "title": "Selected works",
+      "paras": [
+        {
+          "list": [
+            "An Essay Concerning Human Understanding (1689; fourth edition with new chapters including 'Of the Association of Ideas').[3][8]",
+            "Two Treatises of Government (1689).[2]",
+            "A Letter Concerning Toleration (1689).[2]"
+          ]
+        }
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstract ideas",
+    "Abstraction (philosophy)",
+    "Nominalism",
+    "Problem of universals",
+    "George Berkeley"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "John Locke (Q9353)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q9353"
+    },
+    {
+      "kind": "web",
+      "author": "Uzgalis, William",
+      "title": "John Locke",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/locke/",
+      "date": "2001-09-02"
+    },
+    {
+      "kind": "archive",
+      "author": "Locke, John",
+      "year": 1689,
+      "title": "An Essay Concerning Human Understanding (II.xi.9-10, III.iii.6-11, IV.vii.9), Project Gutenberg volumes 1 and 2",
+      "site": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10615"
+    },
+    {
+      "kind": "archive",
+      "author": "Locke, John",
+      "year": 1689,
+      "title": "An Essay Concerning Human Understanding, Book III, chapter iii: Of General Terms",
+      "site": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10616"
+    },
+    {
+      "kind": "archive",
+      "author": "Berkeley, George",
+      "year": 1710,
+      "title": "A Treatise Concerning the Principles of Human Knowledge, Introduction, sections 6-24",
+      "site": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/4723"
+    },
+    {
+      "kind": "archive",
+      "author": "Hume, David",
+      "year": 1739,
+      "title": "A Treatise of Human Nature, Book I, Part I, Section VII: Of Abstract Ideas",
+      "site": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/4705"
+    },
+    {
+      "kind": "web",
+      "author": "Falguera, José L.; Martínez-Vidal, Concha; Rosen, Gideon",
+      "title": "Abstract Objects",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/abstract-objects/",
+      "date": "2001-07-19"
+    },
+    {
+      "kind": "archive",
+      "author": "Locke, John",
+      "year": 1689,
+      "title": "An Essay Concerning Human Understanding (I.iii.22, II.i.2, II.xxxiii.5-6 and 18, and the epistle to the reader), Project Gutenberg volume 1",
+      "site": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10615"
+    },
+    {
+      "kind": "book",
+      "author": "Russell, Bertrand",
+      "year": 1912,
+      "title": "The Problems of Philosophy",
+      "publisher": "Williams and Norgate",
+      "place": "London",
+      "pages": "chapter 9",
+      "url": "https://www.gutenberg.org/ebooks/5827"
+    }
+  ]
+}

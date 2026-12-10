@@ -1,0 +1,136 @@
+{
+  "title": "Bertrand Russell",
+  "type": "person",
+  "short": "British philosopher and logician (1872-1970) whose 1912 argument for universals answered Berkeley and Hume, and who took up Semon's 'mnemic' vocabulary in 1921.",
+  "aliases": [
+    "Bertrand Arthur William Russell",
+    "Russell",
+    "Earl Russell"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "18 May 1872, Trellech, Monmouthshire, Wales",
+    "Died": "2 February 1970, Penrhyndeudraeth, Wales",
+    "Nationality": "British",
+    "Fields": "Logic, philosophy of mathematics, metaphysics, epistemology",
+    "Known for": "Russell's paradox; theory of types; logicism; the resemblance argument for universals; 'mnemic phenomena'",
+    "Notable works": "Principia Mathematica (1910 to 1913, with A. N. Whitehead); The Problems of Philosophy (1912); The Analysis of Mind (1921)"
+  },
+  "lead": [
+    "**Bertrand Russell** (1872 to 1970) was a British philosopher, logician and social critic, one of the founders of analytic philosophy and the 1950 winner of the Nobel Prize in Literature.[1][2]",
+    "He enters the story of [[Memetics|memetics]] at two points. His argument of 1912 that resemblance must itself be a universal is the classic modern reply to [[George Berkeley]] and [[David Hume]] on [[Abstract ideas|abstract ideas]], and so a fixed point in the debates over [[Abstraction (philosophy)|abstraction]] and the [[Problem of universals|problem of universals]] that bear on how minds sort things into kinds.[3][4] In The Analysis of Mind (1921) he adopted [[Richard Semon]]'s vocabulary of the [[Mneme|mneme]], one of the ideas usually listed among the forerunners of the meme.[5][6]"
+  ],
+  "sections": [
+    {
+      "title": "Life and work",
+      "paras": [
+        "Russell was born in Monmouthshire, entered Trinity College, Cambridge, in 1890, and took a first in mathematics in 1893.[2] In 1901, while working on The Principles of Mathematics (1903), he discovered the paradox that bears his name, concerning the set of all sets that are not members of themselves; it showed that the system in which [[Gottlob Frege]] had tried to found arithmetic on logic was inconsistent.[2][7] His theory of types and the three volumes of Principia Mathematica (1910, 1912 and 1913), written with A. N. Whitehead, were his attempt to rebuild mathematics on logic without the contradiction.[2]",
+        "He was also a prolific writer for the general public and a campaigner. He was dismissed from Trinity and later imprisoned for his writings against the First World War, received the Order of Merit in 1949, and in the 1950s issued the Russell-Einstein Manifesto and became the founding president of the Campaign for Nuclear Disarmament.[2] The young [[Norbert Wiener]], later the founder of cybernetics, studied under him at Cambridge after taking his Harvard doctorate.[8]"
+      ]
+    },
+    {
+      "title": "Universals and abstract ideas",
+      "paras": [
+        "Chapter 9 of The Problems of Philosophy (1912) takes up the empiricist view, defended by Berkeley and Hume, that there are no abstract ideas and that general thinking works by attending to a particular instance. Russell granted that this describes much of what we actually do: in geometry we reason about one drawn triangle while taking care to use only what it shares with other triangles.[3] But someone who explains whiteness as resemblance to a chosen white thing needs the same resemblance to hold between many pairs of things, so resemblance becomes a universal itself, and once one universal is admitted there is no point in avoiding the others.[3] He wrote that Berkeley and Hume \"only thought of qualities, and altogether ignored relations as universals\".[3]",
+        "The argument is the standard modern restatement of the 'one over many' case for universals, and Russell is often cited as the leading example of transcendent realism, the view that universals exist whether or not anything instantiates them.[4] It is set out further in [[Nominalism]], [[Abstraction (philosophy)]] and [[Problem of universals]]."
+      ]
+    },
+    {
+      "title": "Mnemic phenomena",
+      "paras": [
+        "The Analysis of Mind is a set of lectures that engage closely with behaviourist psychology and argue that the stuff of experience is neither mind nor matter but something more primitive than either.[5] In them Russell followed Semon in giving the name mnemic phenomena to responses of an organism that can be brought under causal laws only by counting past events in its history among their causes.[5] He called Semon the best writer on the subject known to him, summarised Semon's engram and his two mnemic principles, and suggested that this dependence on the past, more than anything else, distinguishes the sciences of living things from physics.[5]",
+        "One of his examples bears directly on cultural transmission. Tell an Englishman that he has a smut on his nose and he will wipe it, but a Frenchman who knows no English will not, so the effect of words on a hearer is itself a mnemic phenomenon that depends on what that hearer has learned before.[5] Semon's word resembles meme closely enough that some writers have looked for a route from it to [[Richard Dawkins]], though none has been shown.[6]"
+      ]
+    },
+    {
+      "title": "Selected works",
+      "paras": [
+        {
+          "list": [
+            "The Principles of Mathematics (1903).[2]",
+            "With A. N. Whitehead, Principia Mathematica, 3 volumes (1910, 1912, 1913).[2]",
+            "The Problems of Philosophy (Williams and Norgate, 1912).[3]",
+            "The Analysis of Mind (George Allen and Unwin, 1921).[5]"
+          ]
+        }
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstract ideas",
+    "Problem of universals",
+    "Nominalism",
+    "Mneme",
+    "Richard Semon"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Bertrand Russell (Q33760)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q33760"
+    },
+    {
+      "kind": "web",
+      "author": "Irvine, Andrew David",
+      "title": "Bertrand Russell",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/russell/",
+      "date": "1995-12-07"
+    },
+    {
+      "kind": "book",
+      "author": "Russell, Bertrand",
+      "year": 1912,
+      "title": "The Problems of Philosophy",
+      "publisher": "Williams and Norgate",
+      "place": "London",
+      "pages": "chapter 9",
+      "url": "https://www.gutenberg.org/ebooks/5827"
+    },
+    {
+      "kind": "web",
+      "author": "Orilia, Francesco; Paolini Paoletti, Michele",
+      "title": "Properties",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/properties/",
+      "date": "1999-09-23"
+    },
+    {
+      "kind": "book",
+      "author": "Russell, Bertrand",
+      "year": 1921,
+      "title": "The Analysis of Mind",
+      "publisher": "George Allen and Unwin",
+      "place": "London",
+      "url": "https://www.gutenberg.org/ebooks/2529"
+    },
+    {
+      "kind": "paper",
+      "author": "Laurent, John",
+      "year": 1999,
+      "title": "A Note on the Origin of 'Memes'/'Mnemes'",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "3",
+      "pages": "20-21",
+      "url": "http://cfpm.org/jom-emit/1999/vol3/laurent_j.html"
+    },
+    {
+      "kind": "web",
+      "author": "Zalta, Edward N.",
+      "title": "Frege's Theorem and Foundations for Arithmetic",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/frege-theorem/",
+      "date": "1998-06-10"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Norbert Wiener",
+      "url": "https://en.wikipedia.org/wiki/Norbert_Wiener"
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+ "title": "Memetic chimerism",
+ "type": "concept",
+ "short": "People taking on pieces of each other's speech, habits and ideas, named by analogy with biological microchimerism.",
+ "aliases": [
+  "Memetic microchimerism",
+  "Cultural microchimerism",
+  "Microchimerised"
+ ],
+ "categories": [
+  "GRITCULT's concepts",
+  "Memetics"
+ ],
+ "infobox": {
+  "Introduced by": "[[GRITCULT]]",
+  "First use": "19 February 2020",
+  "Field": "[[Memetics]]",
+  "Based on": "Microchimerism",
+  "Related": "[[Social contagion]], [[Imitation (memetics)|Imitation]], [[NPC (memetics)]]"
+ },
+ "lead": [
+  "**Memetic chimerism**, or **memetic microchimerism**, is the way people who spend time together take on fragments of each other's speech, habits and ideas.[1][2] The name borrows from microchimerism, the presence in one person's body of a small number of cells that came from another person, most often passed between mother and child in pregnancy.[3][4] The term was introduced by [[GRITCULT]] in 2020.[1][5]"
+ ],
+ "sections": [
+  {
+   "title": "Biological background",
+   "paras": [
+    "In 1996 [[Diana Bianchi]] and colleagues reported that cells from male fetuses could still be found in mothers' blood as long as 27 years after birth.[3] A 2012 study found male DNA, most likely from sons carried in pregnancy, in the brains of women who had died.[4] Such findings were read as fitting gene-based reproductive strategies within a wider evolutionary biology.[6]",
+    "The idea of microchimerism has itself been treated as a meme: by 2018 it was described as having spread into the wider memetic ecosystem until it sustained itself, an example of [[Memetic injection|memetic injection]].[7]"
+   ]
+  },
+  {
+   "title": "Mechanism and examples",
+   "paras": [
+    "The basic case is mutual. After a conversation each speaker has begun to talk a little like the other, so that each carries a fragment of the other's speech.[1] The same mechanism is offered as the reason people come to mirror those who dominate them, and is linked to Stockholm syndrome.[2]",
+    "People described as victims of other people's memes have, on this account, been microchimerised by them, which ties the term to the [[NPC (memetics)|NPC]], a person run by memes they did not choose.[8][9] At the scale of a whole culture, chimerism through the internet is said to have shortened the cycles in which cultural forms return; compare [[Memetic time dilation|memetic time dilation]].[5] The metaphor has also been stretched to food, with each meal leaving something of itself in the eater.[10]"
+   ]
+  },
+  {
+   "title": "Relation to established ideas",
+   "paras": [
+    "What the term describes is close to effects studied in social psychology. [[Tanya Chartrand]] and [[John Bargh]] named the unconscious mimicry of a partner's posture, mannerisms and expressions the \"chameleon effect\" in 1999, and found that being mimicked made people like their partner more.[11] The wider spread of behaviour and ideas between people is studied as [[Social contagion|social contagion]] and, in memetics, as [[Imitation (memetics)|imitation]].",
+    "Memetic chimerism adds, through its biological source, the suggestion that what is borrowed stays in the host, as fetal cells do, rather than being a passing copy. GRITCULT put it in one line: \"Your friends also microchimera you.\"[2][3]",
+    "No earlier use of \"memetic chimerism\" or \"memetic microchimerism\" was found in a web search for this article; results for both phrases concerned only biological chimerism."
+   ]
+  }
+ ],
+ "see_also": [
+  "Mirror meme",
+  "Memetic transference",
+  "Social contagion",
+  "NPC (memetics)",
+  "Memetic injection"
+ ],
+ "sources": [
+  {
+   "kind": "post",
+   "id": "1230108669158838278",
+   "q": "she was talking a lil like me n I was talking a lil like her. Mutual memetic microchimerism"
+  },
+  {
+   "kind": "post",
+   "id": "1273631111755825157",
+   "q": "Yes. Because of memetic chimerism. ... They start to mirror you ... Trauma leads to Stockholm syndrome. ... Your friends also microchimera you."
+  },
+  {
+   "kind": "paper",
+   "author": "Bianchi, D. W.; Zickwolf, G. K.; Weil, G. J.; Sylvester, S.; DeMaria, M. A.",
+   "year": 1996,
+   "title": "Male fetal progenitor cells persist in maternal blood for as long as 27 years postpartum",
+   "journal": "Proceedings of the National Academy of Sciences",
+   "volume": "93",
+   "issue": "2",
+   "pages": "705-708",
+   "doi": "10.1073/pnas.93.2.705"
+  },
+  {
+   "kind": "paper",
+   "author": "Chan, William F. N.; Gurnot, Cécile; Montine, Thomas J.; Sonnen, Joshua A.; Guthrie, Katherine A.; Nelson, J. Lee",
+   "year": 2012,
+   "title": "Male Microchimerism in the Human Female Brain",
+   "journal": "PLoS ONE",
+   "volume": "7",
+   "issue": "9",
+   "pages": "e45592",
+   "doi": "10.1371/journal.pone.0045592"
+  },
+  {
+   "kind": "post",
+   "id": "1600139481264271360",
+   "q": "Cultural micro chimerism via internet over osmosis has shortened the time loop cycles"
+  },
+  {
+   "kind": "post",
+   "id": "987717712595079168",
+   "q": "this research of microchimerism also fits in with female gene based strategies. and thus since it shows gene links it fits in with a larger evolutionary biology aspect"
+  },
+  {
+   "kind": "post",
+   "id": "1034178736969666562",
+   "q": "Wow memetic injections of microchimerism have reverberated out into wider memetic eco system. Is now a self sufficient meme."
+  },
+  {
+   "kind": "post",
+   "id": "1301871167045808128",
+   "q": "These guys who are victims to other people’s memes have been microchimerised by them."
+  },
+  {
+   "kind": "post",
+   "id": "1035603839209091073",
+   "q": "npc = victims to memes"
+  },
+  {
+   "kind": "post",
+   "id": "1857446430991863952",
+   "q": "Developing a spiritual theory of cuisine. You absorb microchimerism spirits of every meal eaten"
+  },
+  {
+   "kind": "paper",
+   "author": "Chartrand, Tanya L.; Bargh, John A.",
+   "year": 1999,
+   "title": "The chameleon effect: The perception-behavior link and social interaction",
+   "journal": "Journal of Personality and Social Psychology",
+   "volume": "76",
+   "issue": "6",
+   "pages": "893-910",
+   "doi": "10.1037/0022-3514.76.6.893"
+  }
+ ]
+}

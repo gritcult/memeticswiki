@@ -1,0 +1,63 @@
+{
+  "title": "Charles Masterman",
+  "type": "person",
+  "short": "British Liberal politician and writer (1873 to 1927) who ran the War Propaganda Bureau at Wellington House from 1914.",
+  "aliases": [
+    "Masterman",
+    "C. F. G. Masterman"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "24 October 1873",
+    "Died": "17 November 1927",
+    "Nationality": "British",
+    "Occupation": "Politician, journalist, writer",
+    "Known for": "Directing British propaganda at Wellington House (1914)"
+  },
+  "lead": [
+    "**Charles Masterman** (1873 to 1927) was a British politician, journalist and writer who sat as a Liberal member of parliament and served as a minister.[1] In the history of [[Propaganda]] he is the official who organised Britain's first dedicated propaganda body in the First World War."
+  ],
+  "sections": [
+    {
+      "title": "War Propaganda Bureau",
+      "paras": [
+        "In 1914 the British cabinet, alarmed by German propaganda abroad, much of it aimed at the United States, decided on 5 September to counter it. It accepted the need for an organisation to influence foreign opinion although there was no peacetime precedent for one.[2] The task went to Masterman, who ran the War Propaganda Bureau from Wellington House in Westminster.[2]",
+        "At a meeting on 2 September 1914 he set out the bureau's aims to leading British writers, among them [[H. G. Wells]], [[Thomas Hardy]], [[Arthur Conan Doyle]] and [[John Buchan]].[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Propaganda",
+    "H. G. Wells"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Charles Masterman (Q2898523)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2898523"
+    },
+    {
+      "kind": "paper",
+      "author": "Sanders, M. L.",
+      "year": 1975,
+      "title": "Wellington House and British Propaganda during the First World War",
+      "journal": "The Historical Journal",
+      "volume": "18",
+      "issue": "1",
+      "pages": "119 to 146",
+      "doi": "10.1017/S0018246X00008700"
+    },
+    {
+      "kind": "archive",
+      "author": "",
+      "title": "Who's Who: Charles Masterman",
+      "site": "FirstWorldWar.com (archived by Library and Archives Canada)",
+      "url": "https://bac-lac.wayback.archive-it.org/web/20171107155659/http://firstworldwar.com/bio/masterman.htm",
+      "date": "2017-11-07"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+ "title": "Xeno-memetics",
+ "type": "concept",
+ "short": "An 'alien memetics' that reads a people's language through their culture and, in the end, their evolution.",
+ "aliases": [
+  "Xenomemetics",
+  "Alien memetics",
+  "Xenomemes"
+ ],
+ "categories": [
+  "GRITCULT's concepts",
+  "Memetics",
+  "Cultural evolution"
+ ],
+ "infobox": {
+  "Introduced by": "[[GRITCULT]]",
+  "First use": "23 November 2018",
+  "Field": "[[Memetics]]",
+  "Related": "[[Memetics II]], [[Gene-culture coevolution]], [[Abstraction theory of mind]]"
+ },
+ "lead": [
+  "**Xeno-memetics**, or alien memetics, is the study of a people's language through their culture and, in the end, their evolution, on the premise that [[Meme|memes]] and genes are closely linked.[1][2] The term was introduced by [[GRITCULT]] in 2018.[1][2]",
+  "The term was used briefly and never set out at length. It belongs to the vocabulary that preceded [[Memetics II]], a memetics of the post-internet age.[13]"
+ ],
+ "sections": [
+  {
+   "title": "Definition",
+   "paras": [
+    "The method works outwards from language to biology:",
+    {
+     "quote": "To understand a language. Understand the people. / To understand a people understand their culture. / To do that understand their evolution.",
+     "cite": 1,
+     "by": "GRITCULT"
+    },
+    "The approach is described as post-postmodernism, in that it breaks postmodernism down and reworks it. It avoids the word structures for the way memes control societies, because a structural account does not explain how biology overcomes them.[2] Language, on this view, is not the cornerstone of civilisation but a placeholder: a means of communication rather than communication itself.[4] The term arose in a discussion of the film *Arrival*, whose main character is a linguist who learns an alien language.[3][4]"
+   ]
+  },
+  {
+   "title": "Related uses",
+   "paras": [
+    "A related question asks whether xenomemes, and temes, would fare as well as ordinary memes if treated as units of abstraction rather than of imitation.[5] Temes are [[Susan Blackmore]]'s name for a newer kind of replicator that is copied and spread by technology, which she presented in a 2008 TED talk; the MADRU wiki kept a page summarising them.[6][7]",
+    "Xeno-memetics was later offered as a line of enquiry on memetics and biology, alongside Laboria Cuboniks's manifesto *Xenofeminism: A Politics for Alienation*, with the prediction of a further alienation from biology.[8][9][10] The wider fashion for the prefix was afterwards judged another failed movement, like the cyber movements, though the judgement was left open.[11]"
+   ]
+  },
+  {
+   "title": "Relation to memetics",
+   "paras": [
+    "The claim behind the term, that genetic and cultural evolution are bound together, is the starting point of [[Gene-culture coevolution|gene-culture coevolution]] and [[Dual inheritance theory|dual inheritance theory]], which model genes and culture as two linked systems of inheritance.[12] The gloss alien memetics, arising from a film about deciphering an alien language, suggests an outsider's method: reading a people's language and culture as products of their evolution rather than as self-contained structures.[1][2][4]"
+   ]
+  }
+ ],
+ "see_also": [
+  "Memetics II",
+  "Abstraction theory of mind",
+  "Gene-culture coevolution",
+  "Dual inheritance theory",
+  "Susan Blackmore"
+ ],
+ "sources": [
+  {
+   "kind": "post",
+   "id": "1065924787141320704",
+   "q": "It reaffirms the notion of : Xeno-memetics. Follows on my theory that memes and genes are more linked than you can imagine."
+  },
+  {
+   "kind": "post",
+   "id": "1065952134338883584",
+   "q": "xeno-memetics aka alien memetics is : post - post modernism in so far that it breaks down pomo and rehashes."
+  },
+  {
+   "kind": "post",
+   "id": "1065910513618624514",
+   "q": "Gonna rewatch arrival while I eat my post gym food."
+  },
+  {
+   "kind": "post",
+   "id": "1065952519136915456",
+   "q": "the main character is a linguist...language is a place holder, it is nothing more than a means of communication it is not communication itself."
+  },
+  {
+   "kind": "post",
+   "id": "1057388332450279424",
+   "q": "aim : separation of ideas and their anthropomorphic nodes will xenomemes and teme/tremes be as...not as a unit of imitation but abstraction"
+  },
+  {
+   "kind": "web",
+   "author": "Blackmore, Susan",
+   "title": "Memes and \"temes\"",
+   "site": "TED",
+   "url": "https://www.ted.com/talks/susan_blackmore_memes_and_temes",
+   "date": "2008-02"
+  },
+  {
+   "kind": "madru",
+   "page": "Temes"
+  },
+  {
+   "kind": "post",
+   "id": "1067424910455099392",
+   "q": "here is another thread that spurred a thought and a line of enquiry : see : xeno-memetics"
+  },
+  {
+   "kind": "post",
+   "id": "1067532269122973697",
+   "q": "\"xenofeminism\"...my prediction : further alienation from biology"
+  },
+  {
+   "kind": "web",
+   "author": "Laboria Cuboniks",
+   "title": "Xenofeminism: A Politics for Alienation",
+   "site": "Laboria Cuboniks",
+   "url": "https://laboriacuboniks.net/manifesto/xenofeminism-a-politics-for-alienation/"
+  },
+  {
+   "kind": "post",
+   "id": "1090913825921122304",
+   "q": "Alien xeno movement is just another failed movement like the cyber movements."
+  },
+  {
+   "kind": "book",
+   "author": "Boyd, Robert; Richerson, Peter J.",
+   "year": 1985,
+   "title": "Culture and the Evolutionary Process",
+   "publisher": "University of Chicago Press",
+   "place": "Chicago"
+  },
+  {
+   "kind": "post",
+   "id": "1073181954697256960",
+   "q": "Ill refer to it as : memetics II. Post internet memetics."
+  }
+ ]
+}

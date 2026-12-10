@@ -1,0 +1,59 @@
+{
+  "title": "Geoffrey Hodgson",
+  "type": "person",
+  "short": "British economist (born 1946) who defends generalised Darwinism for the study of institutions and economies.",
+  "aliases": [
+    "Geoffrey Hodgson",
+    "Geoffrey M. Hodgson"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "Criticism"
+  ],
+  "infobox": {
+    "Born": "28 July 1946, Watford",
+    "Nationality": "British",
+    "Fields": "Institutional economics; evolutionary economics",
+    "Notable works": "Economics and Institutions (1988); Darwin's Conjecture (2010, with Thorbjoern Knudsen)"
+  },
+  "lead": [
+    "**Geoffrey Martin Hodgson** (born 1946) is a British economist and emeritus professor in management at Loughborough University London, editor of the *Journal of Institutional Economics*.[1] His work in institutional and evolutionary economics also covers theoretical biology, and he is cited in discussions of [[Universal Darwinism]] for defending a generalised Darwinism for economic and social entities.[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Generalised Darwinism",
+      "paras": [
+        "In 2008 [[Howard Aldrich]], Hodgson, David Hull and others argued that critics of Darwinism applied to social and economic entities confuse generalisation with analogy and wrongly assume that it implies biological reductionism.[2]"
+      ]
+    },
+    {
+      "title": "Books",
+      "paras": [
+        "His books include *Economics and Institutions* (1988), *How Economics Forgot History* (2001), *The Evolution of Institutional Economics* (2004), *Darwin's Conjecture* (2010, with Thorbjoern Knudsen), *From Pleasure Machines to Moral Communities* (2013) and *Conceptualizing Capitalism* (2015).[1] He co-founded The Other Canon in 2000 and the World Interdisciplinary Network for Institutional Research in 2013.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Universal Darwinism",
+    "David Hull (philosopher)"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Geoffrey Hodgson",
+      "url": "https://en.wikipedia.org/wiki/Geoffrey_Hodgson"
+    },
+    {
+      "kind": "paper",
+      "author": "Aldrich, Howard E.; Hodgson, Geoffrey M.; Hull, David L.; Knudsen, Thorbjørn; Mokyr, Joel; Vanberg, Viktor J.",
+      "year": 2008,
+      "title": "In defence of generalized Darwinism",
+      "journal": "Journal of Evolutionary Economics",
+      "volume": "18",
+      "issue": "5",
+      "pages": "577-596",
+      "doi": "10.1007/s00191-008-0110-z"
+    }
+  ]
+}

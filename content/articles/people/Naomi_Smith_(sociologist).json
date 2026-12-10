@@ -1,0 +1,54 @@
+{
+  "title": "Naomi Smith (sociologist)",
+  "type": "person",
+  "short": "Sociologist at Federation University Australia who co-wrote a 2021 study of 'memetic moments' on Twitter.",
+  "aliases": [
+    "Naomi Smith"
+  ],
+  "categories": [
+    "People",
+    "Internet memes",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Fields": "Sociology; digital culture",
+    "Known for": "Memetic Moments: The Speed of Twitter Memes (2021)"
+  },
+  "lead": [
+    "**Naomi Smith** is a lecturer in sociology at Federation University Australia who studies internet culture.[1] With Simon Copland of the Australian National University she wrote \"Memetic Moments: The Speed of Twitter Memes\" (2021), a study of short-lived memes that spread quickly and reach saturation.[2][1]"
+  ],
+  "sections": [
+    {
+      "title": "Memetic moments",
+      "paras": [
+        "The paper, published in the Journal of Digital Social Research in 2021, analysed two cases from 2018 and 2019 using Henri Lefebvre's rhythmanalysis, linking the temporal patterns of memes to his concepts of repetition, presence and dialogue.[2] It is cited in discussion of [[Memetic time dilation]].[2]",
+        "In a companion article the authors described the best known case, the \"30 to 50 feral hogs\" meme that followed the August 2019 mass shootings in the United States. They collected 54,086 tweets from the week after it appeared and found that its volume peaked for only about 12 hours. Their sample of fast memes contained very little abuse, and early popularity came mostly from users with small followings, which led them to suggest that speed leaves less room for negative engagement.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetic time dilation",
+    "Internet meme"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Smith, Naomi; Copland, Simon",
+      "title": "30-50 feral hogs? Why Twitter memes are more positive (and much faster) than you might think",
+      "site": "The Conversation",
+      "url": "https://theconversation.com/30-50-feral-hogs-why-twitter-memes-are-more-positive-and-much-faster-than-you-might-think-173582",
+      "date": "2021-12-15"
+    },
+    {
+      "kind": "paper",
+      "author": "Smith, Naomi; Copland, Simon",
+      "year": 2021,
+      "title": "Memetic Moments: The Speed of Twitter Memes",
+      "journal": "Journal of Digital Social Research",
+      "volume": "4",
+      "issue": "1",
+      "pages": "23-48",
+      "doi": "10.33621/jdsr.v4i1.95"
+    }
+  ]
+}

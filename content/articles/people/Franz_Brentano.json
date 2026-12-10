@@ -1,0 +1,52 @@
+{
+  "title": "Franz Brentano",
+  "type": "person",
+  "short": "German philosopher and psychologist (1838 to 1917) who revived the concept of intentionality and taught Husserl and Meinong.",
+  "aliases": [
+    "Franz Brentano"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "16 January 1838",
+    "Died": "17 March 1917",
+    "Nationality": "German",
+    "Fields": "Philosophy, psychology",
+    "Known for": "Intentionality",
+    "Notable works": "Psychology from an Empirical Standpoint (1874)"
+  },
+  "lead": [
+    "**Franz Brentano** (1838 to 1917) was a German philosopher and psychologist who taught at Würzburg from 1866 to 1873 and at Vienna from 1873 to 1895.[1] He is credited with reintroducing the scholastic concept of intentionality into modern philosophy, treating it as the mark that distinguishes mental from physical phenomena.[1] The history of the [[Abstract object]] discussion names him, with his pupils [[Alexius Meinong]] and [[Edmund Husserl]], among those who made claims about abstract entities similar to those of [[Bernard Bolzano]] in 1837.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Work and pupils",
+      "paras": [
+        "His best-known book is *Psychology from an Empirical Standpoint* (1874).[1] His students included Husserl, Meinong and [[Sigmund Freud]].[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstract object",
+    "Alexius Meinong",
+    "Edmund Husserl"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Franz Brentano",
+      "url": "https://en.wikipedia.org/wiki/Franz_Brentano"
+    },
+    {
+      "kind": "web",
+      "author": "Falguera, José L.; Martínez-Vidal, Concha; Rosen, Gideon",
+      "title": "Abstract Objects",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/abstract-objects/",
+      "date": "2001-07-19"
+    }
+  ]
+}

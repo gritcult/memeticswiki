@@ -1,0 +1,48 @@
+{
+  "title": "Leo Strauss",
+  "type": "person",
+  "short": "German-American political philosopher (1899 to 1973) who used the phrase reductio ad Hitlerum in Natural Right and History (1953).",
+  "aliases": [
+    "Strauss"
+  ],
+  "categories": [
+    "People",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "1899, Kirchhain, Prussia",
+    "Died": "1973",
+    "Nationality": "German-American",
+    "Fields": "Political philosophy",
+    "Notable works": "Natural Right and History (1953); Persecution and the Art of Writing (1952); The City and Man (1964)"
+  },
+  "lead": [
+    "**Leo Strauss** (1899 to 1973) was a German-American political philosopher and historian of philosophy, known for his work on classical and medieval thought and his critique of modernity.[1] In the history of [[Godwin's law]] he is credited with the Latin-style phrase reductio ad Hitlerum, which he used in Natural Right and History (1953) for the fallacy of rejecting a view because Hitler happened to hold it.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Life and works",
+      "paras": [
+        "Strauss was born in Kirchhain, Prussia, took his doctorate at the University of Hamburg in 1921 and emigrated to the United States in 1937.[1] He taught at the New School and then at the University of Chicago from 1949 to 1969, and ended his career at St. John's College in Annapolis.[1] His major works include On Tyranny (1948), Persecution and the Art of Writing (1952), Natural Right and History (1953) and The City and Man (1964).[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Godwin's law"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Leo Strauss",
+      "url": "https://en.wikipedia.org/wiki/Leo_Strauss"
+    },
+    {
+      "kind": "book",
+      "author": "Strauss, Leo",
+      "year": 1953,
+      "title": "Natural Right and History",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago"
+    }
+  ]
+}

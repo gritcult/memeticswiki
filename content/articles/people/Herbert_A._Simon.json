@@ -1,0 +1,71 @@
+{
+  "title": "Herbert A. Simon",
+  "type": "person",
+  "short": "American polymath (1916 to 2001) whose work on bounded rationality, chess expertise and information scarcity underlies chunking and the attention economy.",
+  "aliases": [
+    "Herbert Simon"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Artificial intelligence"
+  ],
+  "infobox": {
+    "Born": "15 June 1916",
+    "Died": "9 February 2001",
+    "Nationality": "American",
+    "Fields": "Economics, political science, cognitive psychology, computer science",
+    "Known for": "Bounded rationality; chunking research with William Chase; early statement of the attention economy"
+  },
+  "lead": [
+    "**Herbert A. Simon** (1916 to 2001) was an American political scientist, economist, psychologist and computer scientist.[1] Two of his ideas matter to the study of abstraction and information culture: the research on chess expertise with [[William G. Chase|William Chase]] that gave [[Chunking (psychology)|chunking]] its modern form, and his 1971 argument that a wealth of information creates a scarcity of attention, an early statement of the [[Attention economy]].[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Chess and chunking",
+      "paras": [
+        "The Dutch psychologist [[Adriaan de Groot]] had found in the 1940s that chess masters could reproduce a game position almost perfectly after a few seconds' viewing. In \"Perception in chess\" (1973), William Chase and Simon repeated and extended the experiment. Masters recalled positions from real games far better than beginners, but the advantage vanished when the pieces were placed at random, which showed that masters did not simply have better memories.[2]"
+      ]
+    },
+    {
+      "title": "Attention",
+      "paras": [
+        "The attention economy is the idea that when information is plentiful, attention becomes the scarce resource. Simon made the point in a 1971 chapter on designing organisations for an information-rich world.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Chunking (psychology)",
+    "Attention economy"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Herbert A. Simon (Q181529)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q181529"
+    },
+    {
+      "kind": "paper",
+      "author": "Chase, William G.; Simon, Herbert A.",
+      "year": 1973,
+      "title": "Perception in chess",
+      "journal": "Cognitive Psychology",
+      "volume": "4",
+      "issue": "1",
+      "pages": "55-81",
+      "doi": "10.1016/0010-0285(73)90004-2"
+    },
+    {
+      "kind": "chapter",
+      "author": "Simon, Herbert A.",
+      "year": 1971,
+      "title": "Designing Organizations for an Information-Rich World",
+      "book": "Computers, Communications, and the Public Interest",
+      "editor": "Greenberger, Martin",
+      "publisher": "Johns Hopkins Press",
+      "place": "Baltimore",
+      "pages": "37-72"
+    }
+  ]
+}

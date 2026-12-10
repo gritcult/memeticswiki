@@ -1,0 +1,67 @@
+{
+  "title": "Jacques Lacan",
+  "type": "person",
+  "short": "French psychoanalyst and psychiatrist (1901 to 1981), whose training of the psychoanalyst Félix Guattari places him behind A Thousand Plateaus.",
+  "aliases": [
+    "Lacan"
+  ],
+  "categories": [
+    "People",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "13 April 1901, Paris",
+    "Died": "9 September 1981, Paris",
+    "Nationality": "French",
+    "Fields": "Psychoanalysis; psychiatry",
+    "Known for": "The mirror stage; the Symbolic, the Imaginary and the Real",
+    "Notable works": "Écrits (1966)"
+  },
+  "lead": [
+    "**Jacques Lacan** (1901 to 1981) was a French psychoanalyst and psychiatrist.[1] Memetics-related writing meets him through *[[A Thousand Plateaus]]*, whose co-author [[Félix Guattari]] was a psychoanalyst who had trained with Lacan.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Ideas and works",
+      "paras": [
+        "Lacan's doctoral thesis, on paranoid psychosis, dates from 1932, and his collected papers, *Écrits*, were first published in 1966.[1] From 1952 to 1980 he gave seminars annually in Paris, later transcribed as *The Seminar of Jacques Lacan*, among them *The Four Fundamental Concepts of Psychoanalysis* (1964).[1]",
+        "He presented the mirror stage, in which an infant forms a sense of \"I\" through its image, in 1936 and revised it in 1949.[1] He also described three orders that structure psychic life, the Symbolic, the Imaginary and the Real.[1]"
+      ]
+    },
+    {
+      "title": "Link to Deleuze and Guattari",
+      "paras": [
+        "Guattari, who was born in 1930, had trained with Lacan and from the mid-1950s worked at La Borde, an experimental psychiatric clinic. With the philosopher [[Gilles Deleuze]] he wrote *A Thousand Plateaus*.[2][3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "A Thousand Plateaus"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Jacques Lacan",
+      "url": "https://en.wikipedia.org/wiki/Jacques_Lacan"
+    },
+    {
+      "kind": "web",
+      "author": "Smith, Daniel; Protevi, John",
+      "title": "Gilles Deleuze",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/deleuze/",
+      "date": "2022-06-03"
+    },
+    {
+      "kind": "book",
+      "author": "Deleuze, Gilles; Guattari, Félix",
+      "year": 1987,
+      "title": "A Thousand Plateaus: Capitalism and Schizophrenia",
+      "translator": "Brian Massumi",
+      "publisher": "University of Minnesota Press",
+      "place": "Minneapolis",
+      "isbn": "978-0-8166-1402-8",
+      "url": "https://www.upress.umn.edu/book-division/books/a-thousand-plateaus"
+    }
+  ]
+}

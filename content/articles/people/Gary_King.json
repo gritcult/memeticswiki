@@ -1,0 +1,57 @@
+{
+  "title": "Gary King",
+  "type": "person",
+  "short": "American political scientist at Harvard who co-authored the 2017 study of fabricated pro-government social media comments in China.",
+  "aliases": [
+    "Gary King"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "8 December 1958",
+    "Nationality": "American",
+    "Fields": "Political methodology",
+    "Notable works": "Designing Social Inquiry (1994); \"How the Chinese Government Fabricates Social Media Posts for Strategic Distraction, Not Engaged Argument\" (2017)"
+  },
+  "lead": [
+    "**Gary King** (born 1958) is an American political scientist and quantitative methodologist, Albert J. Weatherhead III University Professor and director of the Institute for Quantitative Social Science at Harvard University.[1] He is cited in work on [[Astroturfing]] as lead author, with [[Jennifer Pan]] and [[Margaret E. Roberts]], of a 2017 study of state-organised commenting in China.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Chinese state commentary",
+      "paras": [
+        "Using leaked documents, King, Pan and Roberts estimated that the Chinese government fabricates about 448 million social media comments a year, posted as if they were the opinions of ordinary users. Contrary to the common assumption that these \"50 Cent Party\" posts argue with critics, the authors found that they mostly avoided controversy and cheered for China and the Communist Party.[2] The paper appeared in the *American Political Science Review* in 2017.[2]"
+      ]
+    },
+    {
+      "title": "Other work",
+      "paras": [
+        "King took his BA at SUNY New Paltz and his PhD at the University of Wisconsin-Madison in 1984.[1] His books include *Unifying Political Methodology* (1989), *Designing Social Inquiry* (1994, with Robert Keohane and Sidney Verba) and *A Solution to the Ecological Inference Problem* (1997).[1] He co-founded Crimson Hexagon, Learning Catalytics, Perusall and OpenScholar.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Astroturfing",
+    "Computational propaganda"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Gary King (political scientist)",
+      "url": "https://en.wikipedia.org/wiki/Gary_King_(political_scientist)"
+    },
+    {
+      "kind": "paper",
+      "author": "King, Gary; Pan, Jennifer; Roberts, Margaret E.",
+      "year": 2017,
+      "title": "How the Chinese Government Fabricates Social Media Posts for Strategic Distraction, Not Engaged Argument",
+      "journal": "American Political Science Review",
+      "volume": "111",
+      "issue": "3",
+      "pages": "484 to 501",
+      "doi": "10.1017/S0003055417000144"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "title": "Alice Marwick",
+  "short": "Communication scholar who, with Rebecca Lewis, described far-right 'attention hacking' in the 2017 Data & Society report on media manipulation.",
+  "aliases": [],
+  "infobox": {
+    "Fields": "Communication, media studies",
+    "Known for": "Media Manipulation and Disinformation Online (2017, with Rebecca Lewis)"
+  },
+  "lead": [
+    "**Alice Marwick** is a communication and media scholar.[1] In the study of meme warfare she is known as co-author, with Rebecca Lewis, of the Data & Society report \"Media Manipulation and Disinformation Online\" (2017), an early systematic account of how far-right online subcultures used memes and trolling to influence news coverage.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Attention hacking",
+      "paras": [
+        "Marwick and Lewis documented a wider pattern in which far-right online subcultures used memes, trolling and bots to steer the attention of mainstream news media, which they called \"attention hacking\".[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Great Meme War",
+    "Propaganda"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Alice Marwick (Q98944744)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q98944744"
+    },
+    {
+      "kind": "web",
+      "author": "Marwick, Alice; Lewis, Rebecca",
+      "year": 2017,
+      "title": "Media Manipulation and Disinformation Online",
+      "site": "Data & Society Research Institute",
+      "url": "https://datasociety.net/library/media-manipulation-and-disinfo-online/",
+      "date": "2017-05-15",
+      "pages": "1, 22, 36 to 37, 52, 59"
+    }
+  ],
+  "type": "person",
+  "categories": [
+    "People",
+    "Meme warfare and propaganda",
+    "Internet culture"
+  ]
+}

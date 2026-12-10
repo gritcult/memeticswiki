@@ -1,0 +1,57 @@
+{
+  "title": "Niklas Luhmann",
+  "type": "person",
+  "short": "German sociologist (1927 to 1998) who adapted autopoiesis into a theory of society as a system of communications.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Systems theory",
+    "Cybernetics"
+  ],
+  "infobox": {
+    "Born": "8 December 1927",
+    "Died": "1998",
+    "Nationality": "German",
+    "Fields": "Sociology; social systems theory",
+    "Known for": "Social systems theory; autopoietic theory of law"
+  },
+  "lead": [
+    "**Niklas Luhmann** (1927 to 1998) was a German sociologist and systems theorist, one of the most influential German sociologists of the twentieth century.[1][2] He matters here for carrying [[Autopoiesis|autopoiesis]], the idea of a self-reproducing system, from biology and [[Second-order cybernetics|second-order cybernetics]] into a general theory of society as a self-reproducing system of communications.[3][4]"
+  ],
+  "sections": [
+    {
+      "title": "Social systems theory",
+      "paras": [
+        "Luhmann developed a functionalist systems theory meant to describe all social phenomena in one consistent language.[2] In it, social systems are networks of communication with autonomy from the individuals involved, and there are three kinds: interaction, organisation and society.[2][4]",
+        "He described modern society as a global society that is differentiated into autonomously working areas such as politics, law, economics, science, religion and art, none of which can be coordinated from a centre.[2] His autopoietic theory of law became one of the most influential contributions to the sociology of law.[4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Autopoiesis",
+    "Second-order cybernetics"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Niklas Luhmann (Q57238)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q57238"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Niklas Luhmann",
+      "url": "https://en.wikipedia.org/wiki/Niklas_Luhmann"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Second-order cybernetics",
+      "url": "https://en.wikipedia.org/wiki/Second-order_cybernetics"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Cybernetics",
+      "url": "https://en.wikipedia.org/wiki/Cybernetics"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Rafael E. Núñez",
+  "type": "person",
+  "short": "Cognitive scientist at the University of California, San Diego, and co-author with George Lakoff of Where Mathematics Comes From (2000).",
+  "aliases": [
+    "Rafael Núñez",
+    "Rafael Nunez"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Fields": "Cognitive science; embodied cognition",
+    "Notable works": "Where Mathematics Comes From (2000, with George Lakoff)"
+  },
+  "lead": [
+    "**Rafael E. Núñez** is a professor of cognitive science at the University of California, San Diego, and a proponent of embodied cognition.[1]",
+    "With [[George Lakoff]] he wrote Where Mathematics Comes From (2000), which argued that even mathematical ideas are built from embodied metaphors, such as arithmetic understood as collecting objects or moving along a path.[1][2]",
+    "With Eve Sweetser he also published a 2006 study of how Aymara language and gesture express time.[1]"
+  ],
+  "sections": [],
+  "see_also": [
+    "George Lakoff"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Rafael E. Núñez",
+      "url": "https://en.wikipedia.org/wiki/Rafael_E._N%C3%BA%C3%B1ez"
+    },
+    {
+      "kind": "book",
+      "author": "Lakoff, George; Núñez, Rafael E.",
+      "year": 2000,
+      "title": "Where Mathematics Comes From: How the Embodied Mind Brings Mathematics into Being",
+      "publisher": "Basic Books",
+      "place": "New York"
+    }
+  ]
+}

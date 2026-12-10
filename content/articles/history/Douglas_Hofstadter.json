@@ -1,0 +1,183 @@
+{
+  "title": "Douglas Hofstadter",
+  "type": "person",
+  "short": "American cognitive scientist (born 1945), author of Gödel, Escher, Bach, whose 1983 column on viral sentences carried memes to a wide audience.",
+  "aliases": [
+    "Douglas R. Hofstadter",
+    "Douglas Richard Hofstadter",
+    "Hofstadter"
+  ],
+  "categories": [
+    "People",
+    "History of memetics",
+    "Cognitive science",
+    "Artificial intelligence"
+  ],
+  "infobox": {
+    "Born": "1945, New York City",
+    "Nationality": "American",
+    "Fields": "Cognitive science, artificial intelligence, physics, translation",
+    "Known for": "[[Strange loop|Strange loops]], analogy as the core of cognition, viral sentences",
+    "Notable works": "[[Gödel, Escher, Bach]] (1979), [[Metamagical Themas]] (1985), [[I Am a Strange Loop]] (2007), [[Surfaces and Essences]] (2013)"
+  },
+  "lead": [
+    "**Douglas Richard Hofstadter** (born 1945) is an American cognitive scientist and writer, a professor at Indiana University, and the author of [[Gödel, Escher, Bach]], which won the Pulitzer Prize for general non-fiction in 1980.[1][2] His work centres on self-reference, consciousness and analogy, which he regards as the core of thinking.[2][3]",
+    "Hofstadter's place in the [[History of memetics|history of memetics]] rests on his [[Metamagical Themas]] column in Scientific American for January 1983, which explained [[Richard Dawkins]]'s [[Meme|meme]] to a large readership through the idea of [[Viral sentence|viral sentences]], and on the 1985 book of the same name, in which he reported the suggestion that the study of memes be called [[Memetics|memetics]].[4][5]"
+  ],
+  "sections": [
+    {
+      "title": "Life and career",
+      "paras": [
+        "Hofstadter was born in New York City in 1945, the son of the physicist [[Robert Hofstadter]].[1][6] He took a degree in mathematics at Stanford University in 1965 and a doctorate in physics at the University of Oregon in 1975.[2] His thesis work included a study of electrons in magnetic fields whose energy spectrum forms a recursive, fractal pattern, published in 1976 and later known as Hofstadter's butterfly.[7][1]",
+        "Gödel, Escher, Bach: an Eternal Golden Braid (Basic Books, 1979) braided [[Kurt Gödel]]'s incompleteness theorem, [[M. C. Escher]]'s drawings and [[Johann Sebastian Bach|J. S. Bach]]'s canons into an argument that minds and selves arise from self-referential patterns, which Hofstadter called [[Strange loop|strange loops]]. It won the Pulitzer Prize in 1980.[2][8] In 1981 he and [[Daniel Dennett]] edited The Mind's I, an anthology on the self and the soul, and from 1981 to 1983 he wrote the Metamagical Themas column for Scientific American, succeeding [[Martin Gardner]]'s Mathematical Games.[9][10]",
+        "At Indiana University Hofstadter is Distinguished Professor of Cognitive Science, a title he received in 2007, and directs the Center for Research on Concepts and Cognition.[2][3] With his students in the Fluid Analogies Research Group he built computer models of high-level perception and analogy-making, such as Copycat, developed with [[Melanie Mitchell]], and described them in Fluid Concepts and Creative Analogies (1995).[2][11] His later books include Le Ton beau de Marot (1997), on translation; a verse translation of Pushkin's Eugene Onegin (1999); [[I Am a Strange Loop]] (2007); and [[Surfaces and Essences]] (2013), written with the psychologist [[Emmanuel Sander]], which argues that analogy is the core of all concepts.[2][12]"
+      ]
+    },
+    {
+      "title": "Viral sentences and the meme",
+      "paras": [
+        "Hofstadter's earlier columns on self-referential sentences brought in letters from readers, and the January 1983 column, subtitled \"Virus-like sentences and self-replicating structures\", was built around two of them.[5][4] Stephen Walton and Donald R. Going had each compared self-copying sentences to viruses that take over a host's machinery to make copies of themselves; Walton called them viral sentences.[5] Hofstadter connected these to the neuroscientist [[Roger Sperry]]'s view of ideas as causal forces in the brain and to [[Jacques Monod]]'s picture of an abstract kingdom of ideas, which Hofstadter proposed to call the ideosphere, and then summarised the meme chapter of [[The Selfish Gene]] at length.[5]",
+        "The column also offered simple models of how ideas recruit their carriers. In Going's example, a belief system ends with a sentence that obliges every believer to convince others that the whole system is true; Going named that sentence the hook and the rest of the system the bait, and Hofstadter adopted the terms.[5][13][15] He also suggested the word scheme for what Dawkins had called a co-adapted meme complex, an idea later named the [[Memeplex|memeplex]].[5]"
+      ]
+    },
+    {
+      "title": "The naming of memetics",
+      "paras": [
+        "When the column was reprinted as a chapter of Metamagical Themas: Questing for the Essence of Mind and Pattern (Basic Books, 1985), Hofstadter added a post scriptum reporting that many readers had caught the meme meme. He passed on Arel Lucas's suggestion that the discipline that studies memes be called memetics, by analogy with genetics, and said he hoped the name would stick.[5][14] He also noticed the unpublished work of [[Aaron Lynch]], then working at Fermilab, who later set out his theory of self-propagating beliefs in [[Thought Contagion]] (1996).[5]",
+        "The column and the book were, alongside Dennett's writing, an important route by which Dawkins's idea reached philosophers, computer scientists and general readers in the 1980s, and they supplied memetics with its name and with images such as the viral sentence, the hook and the ideosphere that later writers used.[5][14] Hofstadter himself did not go on to develop memetics; his own research turned to analogy and concepts.[2][12]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Metamagical Themas",
+    "Viral sentence",
+    "Strange loop",
+    "Gödel, Escher, Bach",
+    "Daniel Dennett",
+    "History of memetics"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Douglas Hofstadter",
+      "url": "https://en.wikipedia.org/wiki/Douglas_Hofstadter"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Douglas R. Hofstadter",
+      "site": "Indiana University Honors and Awards",
+      "url": "https://honorsandawards.iu.edu/awards/honoree/1678.html"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Hofstadter, Douglas",
+      "site": "Indiana University Cognitive Science Program",
+      "url": "https://cogs.indiana.edu/directory/affilate/hofstadter-douglas.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Hofstadter, Douglas R.",
+      "year": 1983,
+      "title": "Metamagical Themas: Virus-like sentences and self-replicating structures",
+      "journal": "Scientific American",
+      "volume": "248",
+      "issue": "1",
+      "pages": "14 to 22",
+      "doi": "10.1038/scientificamerican0183-14"
+    },
+    {
+      "kind": "chapter",
+      "author": "Hofstadter, Douglas R.",
+      "year": 1985,
+      "title": "On Viral Sentences and Self-Replicating Structures",
+      "book": "Metamagical Themas: Questing for the Essence of Mind and Pattern",
+      "publisher": "Basic Books",
+      "place": "New York",
+      "isbn": "0-465-04540-5"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Douglas R. Hofstadter",
+      "site": "Lex (Den Store Danske)",
+      "url": "https://lex.dk/Douglas_R._Hofstadter"
+    },
+    {
+      "kind": "paper",
+      "author": "Hofstadter, Douglas R.",
+      "year": 1976,
+      "title": "Energy levels and wave functions of Bloch electrons in rational and irrational magnetic fields",
+      "journal": "Physical Review B",
+      "volume": "14",
+      "issue": "6",
+      "pages": "2239 to 2249",
+      "doi": "10.1103/PhysRevB.14.2239"
+    },
+    {
+      "kind": "book",
+      "author": "Hofstadter, Douglas R.",
+      "year": 1979,
+      "title": "Gödel, Escher, Bach: an Eternal Golden Braid",
+      "publisher": "Basic Books",
+      "place": "New York"
+    },
+    {
+      "kind": "book",
+      "author": "Hofstadter, Douglas R.; Dennett, Daniel C. (eds)",
+      "year": 1981,
+      "title": "The Mind's I: Fantasies and Reflections on Self and Soul",
+      "publisher": "Basic Books",
+      "place": "New York"
+    },
+    {
+      "kind": "paper",
+      "author": "Hofstadter, Douglas R.",
+      "year": 1981,
+      "title": "Metamagical Themas",
+      "journal": "Scientific American",
+      "volume": "244",
+      "issue": "1",
+      "pages": "22 to 32",
+      "doi": "10.1038/scientificamerican0181-22",
+      "note": "First column in the series, January 1981"
+    },
+    {
+      "kind": "paper",
+      "author": "Mitchell, Melanie; Hofstadter, Douglas R.",
+      "year": 1990,
+      "title": "The emergence of understanding in a computer model of concepts and analogy-making",
+      "journal": "Physica D: Nonlinear Phenomena",
+      "volume": "42",
+      "issue": "1 to 3",
+      "pages": "322 to 334",
+      "doi": "10.1016/0167-2789(90)90086-5"
+    },
+    {
+      "kind": "book",
+      "author": "Hofstadter, Douglas; Sander, Emmanuel",
+      "year": 2013,
+      "title": "Surfaces and Essences: Analogy as the Fuel and Fire of Thinking",
+      "publisher": "Basic Books",
+      "place": "New York",
+      "isbn": "978-0-465-01847-5"
+    },
+    {
+      "kind": "madru",
+      "page": "Hook"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Memetics",
+      "url": "https://en.wikipedia.org/wiki/Memetics"
+    },
+    {
+      "kind": "web",
+      "author": "Tyler, Tim",
+      "title": "Posts labelled hofstadter",
+      "site": "On Memetics",
+      "url": "https://on-memetics.blogspot.com/search/label/hofstadter"
+    }
+  ]
+}

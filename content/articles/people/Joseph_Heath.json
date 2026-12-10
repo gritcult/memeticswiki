@@ -1,0 +1,105 @@
+{
+  "title": "Joseph Heath",
+  "type": "person",
+  "short": "Canadian philosopher at the University of Toronto, co-author of The Rebel Sell (2004), a critique of culture jamming and the counterculture.",
+  "aliases": [
+    "Heath"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Criticism"
+  ],
+  "infobox": {
+    "Born": "1967, Saskatoon, Saskatchewan, Canada",
+    "Nationality": "Canadian",
+    "Fields": "Political philosophy, business ethics, critical theory, rational choice theory",
+    "Institutions": "University of Toronto; Université de Montréal",
+    "Education": "McGill University (BA 1990); Northwestern University (MA 1994, PhD 1995)",
+    "Known for": "The Rebel Sell (with Andrew Potter); the market failures approach to business ethics",
+    "Notable works": "The Rebel Sell: Why the Culture Can't Be Jammed (2004, with Andrew Potter); Enlightenment 2.0 (2014); The Machinery of Government (2020)"
+  },
+  "lead": [
+    "**Joseph Heath** (born 1967) is a Canadian philosopher, professor of philosophy at the University of Toronto, whose work ranges over political philosophy, business ethics, critical theory and rational choice theory.[1][2] With Andrew Potter he wrote The Rebel Sell: Why the Culture Can't Be Jammed (2004), published in the United States as Nation of Rebels, which argued that countercultural rebellion feeds the consumerism it claims to oppose.[3][4][5]",
+    "The book named [[Adbusters]] magazine and the practice of [[Culture jamming|culture jamming]] among its main targets, and it is a standing counter-argument to the idea that consumer culture can be subverted by turning its own images and slogans against it.[3][4]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Heath was born in Saskatoon, Saskatchewan, and took a BA in philosophy at McGill University in 1990, where he studied under Charles Taylor and James Tully.[2] At Northwestern University he took an MA in 1994 and a PhD in 1995, with a thesis advised by Thomas McCarthy, and also studied with Jürgen Habermas.[2] He taught at the University of Toronto from 1996 to 2001 and at the Université de Montréal from 2001 to 2003 as Canada Research Chair in Ethics and Political Economy, then returned to Toronto, where he was for a time director of the Centre for Ethics.[2]",
+        "His university web page describes his work as related to critical social theory in the tradition of the Frankfurt School.[2] He was elected a Fellow of the Royal Society of Canada in 2013. Enlightenment 2.0 won the Shaughnessy Cohen Prize for Political Writing in 2014, and The Machinery of Government won the Donner Prize for the best book on public policy in 2020.[2]"
+      ]
+    },
+    {
+      "title": "The Rebel Sell",
+      "paras": [
+        "The Rebel Sell takes as its target what the authors call countercultural rebellion, the broad family of Western movements of the previous fifty years that set out to challenge capitalism by rejecting mainstream culture.[4] Heath and Potter argued that these movements share capitalism's individualist values more than they realise, and that their hope of disrupting \"the system\" as a whole distracts from practical reform and breeds contempt for gradual change.[4] Among their examples were Adbusters, the writer Naomi Klein, and films such as American Beauty and Fight Club.[4]",
+        "Because everyone already takes part in the market, they argued, the familiar charges of selling out and co-optation make little sense: rebellion does not oppose the market economy but supplies it with innovation, fashion and coolness.[5] They traced consumerism less to conformity than to competition between consumers.[5][3] Among their practical proposals was a change to the tax code to limit corporate advertising.[4]",
+        "Publishers Weekly praised the book's humour and the strength of its case.[5] Geoff Hamilton found it persuasive in exposing the counterculture's habit of treating all deviance as dissent, while faulting the authors for dismissing the discontent behind the movements and for attacking their most extreme members as if they were typical.[4]"
+      ]
+    },
+    {
+      "title": "Relation to memetics and culture jamming",
+      "paras": [
+        "Culture jamming, as practised by [[Kalle Lasn]] and Adbusters, aimed to subvert advertising by parodying its images and spreading counter-messages; Lasn and Adbusters later presented their campaign against mainstream economics as a battle of ideas in the book Meme Wars (2012).[3][6] The Rebel Sell argues that such efforts cannot work as intended, because the market turns the symbols of rebellion into new sources of fashion and coolness and sells them back, so that a counter-message becomes one more product of the competition it was meant to escape.[3][5]"
+      ]
+    },
+    {
+      "title": "Business ethics",
+      "paras": [
+        "In business ethics Heath developed the market failures approach, which treats the market as a staged competition designed to promote efficiency. Firms may compete hard within its rules, but where the rules fail to secure efficient outcomes they should respect the point of the competition and not exploit market imperfections, for example by creating negative externalities or taking advantage of customers' lack of information.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Culture jamming",
+    "Adbusters",
+    "Kalle Lasn",
+    "Thorstein Veblen"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Joseph Heath (Q1265575)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1265575"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Joseph Heath",
+      "url": "https://en.wikipedia.org/wiki/Joseph_Heath"
+    },
+    {
+      "kind": "book",
+      "author": "Heath, Joseph; Potter, Andrew",
+      "year": 2004,
+      "title": "The Rebel Sell: Why the Culture Can't Be Jammed",
+      "publisher": "HarperCollins",
+      "place": "Toronto",
+      "isbn": "0-00-200790-8"
+    },
+    {
+      "kind": "web",
+      "author": "Hamilton, Geoff",
+      "title": "Review of The Rebel Sell: Why the Culture Can't Be Jammed",
+      "site": "Canadian Book Review Annual Online",
+      "url": "https://cbra.library.utoronto.ca/items/show/14757"
+    },
+    {
+      "kind": "web",
+      "author": "Publishers Weekly",
+      "title": "Nation of Rebels: Why Counter Culture Became Consumer Culture",
+      "site": "Publishers Weekly",
+      "url": "https://www.publishersweekly.com/9780060745868"
+    },
+    {
+      "kind": "web",
+      "author": "McDermott, Tom",
+      "title": "Book Review: Meme Wars: The Creative Destruction of Neoclassical Economics",
+      "site": "LSE Review of Books",
+      "url": "https://blogs.lse.ac.uk/lsereviewofbooks/2013/01/28/book-review-meme-wars-the-creative-destruction-of-neoclassical-economics",
+      "date": "2013-01-28"
+    }
+  ]
+}

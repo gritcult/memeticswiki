@@ -1,0 +1,64 @@
+{
+  "title": "Chip Heath",
+  "type": "person",
+  "short": "American writer and management scholar (born 1963), lead author of the 2001 study of emotional selection in urban legends.",
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Memetics"
+  ],
+  "infobox": {
+    "Born": "19 July 1963",
+    "Nationality": "American",
+    "Fields": "Organizational behaviour",
+    "Known for": "\"Emotional selection in memes: The case of urban legends\" (2001)"
+  },
+  "lead": [
+    "**Chip Heath** (born 1963) is an American academic and writer, a professor of organizational behaviour at the Stanford Graduate School of Business.[4] He was lead author, with [[Chris Bell (researcher)|Chris Bell]] and Emily Sternberg, of a 2001 paper on why some urban legends spread further than others.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Contribution to memetics",
+      "paras": [
+        "Heath, Bell and Sternberg asked how far urban legends succeed through informational selection, such as truth or a moral lesson, and how far through emotional selection.[2] Their paper, published in the Journal of Personality and Social Psychology, reported that people preferred to pass on versions of a legend that evoked more disgust, and that legends with more disgusting elements were more widely circulated online.[2][3]",
+        "The study is cited in [[Meme]] and [[Memetic selection]] as an empirical test of content biases in cultural transmission: it shows that the emotional pull of a story, apart from its truth, can decide which version survives.[2] Heath was at Stanford University when the paper appeared, and his co-authors were at Duke University.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetic selection",
+    "Meme",
+    "Urban legend"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Chip Heath (Q16252439)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q16252439"
+    },
+    {
+      "kind": "paper",
+      "author": "Heath, Chip; Bell, Chris; Sternberg, Emily",
+      "year": 2001,
+      "title": "Emotional selection in memes: The case of urban legends",
+      "journal": "Journal of Personality and Social Psychology",
+      "volume": "81",
+      "issue": "6",
+      "pages": "1028-1041",
+      "doi": "10.1037/0022-3514.81.6.1028"
+    },
+    {
+      "kind": "web",
+      "author": "Heath, Chip; Bell, Chris; Sternberg, Emily",
+      "title": "Emotional selection in memes: The case of urban legends (author copy)",
+      "site": "bec.ucla.edu",
+      "url": "https://bec.ucla.edu/wp-content/uploads/sites/108/archive/papers/Heath_Emotional_Selection.pdf"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Chip Heath",
+      "url": "https://en.wikipedia.org/wiki/Chip_Heath"
+    }
+  ]
+}

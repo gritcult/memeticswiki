@@ -1,0 +1,69 @@
+{
+  "title": "Kurt Gödel",
+  "type": "person",
+  "short": "Austrian-American logician (1906 to 1978) whose incompleteness theorems inspired Hofstadter's strange loop, and who held that mathematical objects are known by intuition.",
+  "aliases": [
+    "Kurt Godel",
+    "Gödel"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "28 April 1906",
+    "Died": "14 January 1978",
+    "Nationality": "Austrian-American",
+    "Fields": "Logic, mathematics, philosophy of mathematics",
+    "Known for": "Incompleteness theorems"
+  },
+  "lead": [
+    "**Kurt Gödel** (1906 to 1978) was an Austrian-American logician, mathematician and philosopher of mathematics.[1] Two threads connect him to the study of abstraction: his self-referential formula, a central example in Douglas Hofstadter's [[Gödel, Escher, Bach]], and his view that knowledge of [[Abstract object|abstract objects]] comes through a special kind of intuition.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "In Gödel, Escher, Bach",
+      "paras": [
+        "Hofstadter's 1979 book weaves together the mathematics of Gödel, the prints of [[M. C. Escher]] and the music of [[Johann Sebastian Bach|J. S. Bach]] to explore self-reference and the emergence of minds. Gödel's self-referential formula is among the examples of what Hofstadter named a [[Strange loop]].[3][4]"
+      ]
+    },
+    {
+      "title": "Abstract objects",
+      "paras": [
+        "In the epistemology of mathematics, Gödel appealed to a special kind of perception or intuition by which mathematical objects are known, a position contrasted with the naturalistic accounts of [[Penelope Maddy]] and the plenitude arguments of Bernard Linsky, [[Edward N. Zalta|Edward Zalta]] and Mark Balaguer.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Gödel, Escher, Bach",
+    "Strange loop",
+    "Abstract object"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Kurt Gödel (Q41390)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q41390"
+    },
+    {
+      "kind": "web",
+      "author": "Falguera, José L.; Martínez-Vidal, Concha; Rosen, Gideon",
+      "title": "Abstract Objects",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/abstract-objects/",
+      "date": "2001-07-19"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Gödel, Escher, Bach",
+      "url": "https://en.wikipedia.org/wiki/G%C3%B6del,_Escher,_Bach"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Strange loop",
+      "url": "https://en.wikipedia.org/wiki/Strange_loop"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Paul Lazarsfeld",
+  "type": "person",
+  "short": "Austrian-American sociologist (1901 to 1976) whose two-step flow model with Elihu Katz resembles Tarde's account of influence.",
+  "aliases": [
+    "Paul Felix Lazarsfeld",
+    "Katz and Lazarsfeld"
+  ],
+  "categories": [
+    "People",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "13 February 1901",
+    "Died": "30 August 1976",
+    "Nationality": "Austrian-American",
+    "Fields": "Sociology; mathematics",
+    "Known for": "Two-step flow model of influence; Bureau of Applied Social Research"
+  },
+  "lead": [
+    "**Paul Felix Lazarsfeld** (1901 to 1976) was an Austrian-American sociologist and mathematician, founder of Columbia University's Bureau of Applied Social Research and a founding figure of 20th-century empirical sociology.[1] One colleague said that he determined what American sociology would be.[1]",
+    "Memetics meets him through [[Gabriel Tarde]]. Tarde described a flow of influence through conversation and opinion leaders that resembles the later two-step flow model of [[Elihu Katz]] and Lazarsfeld, so diffusion of innovations research and public opinion research both have Tarde as a precursor.[2]"
+  ],
+  "sections": [],
+  "see_also": [
+    "Gabriel Tarde"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Paul Lazarsfeld",
+      "url": "https://en.wikipedia.org/wiki/Paul_Lazarsfeld"
+    },
+    {
+      "kind": "web",
+      "author": "Clark, Terry N.",
+      "title": "Tarde, Gabriel",
+      "site": "International Encyclopedia of the Social Sciences, via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/tarde-gabriel"
+    }
+  ]
+}

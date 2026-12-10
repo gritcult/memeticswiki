@@ -1,0 +1,63 @@
+{
+  "title": "Piet Mondrian",
+  "type": "person",
+  "short": "Dutch painter (1872 to 1944) named among the pioneers of pure abstract painting.",
+  "aliases": [
+    "Mondrian"
+  ],
+  "categories": [
+    "People",
+    "Abstraction",
+    "Occult and esoteric"
+  ],
+  "infobox": {
+    "Born": "7 March 1872",
+    "Died": "1 February 1944",
+    "Nationality": "Dutch",
+    "Fields": "Painting",
+    "Known for": "Pure abstraction; De Stijl",
+    "Notable works": "Broadway Boogie Woogie; Victory Boogie Woogie"
+  },
+  "lead": [
+    "**Piet Mondrian** (1872 to 1944) was a Dutch painter, born in Amersfoort, who died in New York City.[1] He matters to the history of [[Abstraction]] as one of the pioneers of pure abstract painting, and he is linked to the Theosophical background of the [[Thoughtform]] tradition.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Place in abstraction",
+      "paras": [
+        "The Tate distinguishes work simplified from a real object, figure or landscape from 'pure' abstraction with no source in the visible world, and names [[Kazimir Malevich]] and Mondrian among the pioneers of pure abstract painting between about 1910 and 1920.[2] He belonged to the De Stijl movement.[1]"
+      ]
+    },
+    {
+      "title": "Theosophy",
+      "paras": [
+        "Scholars have linked the coloured, non-figurative forms of *Thought-Forms* (1901) by [[Annie Besant]] and [[Charles Webster Leadbeater|C. W. Leadbeater]] to the turn towards abstraction by [[Wassily Kandinsky]], František Kupka and painters drawn to Theosophy, such as Mondrian.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstraction",
+    "Thoughtform",
+    "Annie Besant"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Piet Mondrian (Q151803)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q151803"
+    },
+    {
+      "kind": "web",
+      "author": "Tate",
+      "title": "Abstract art",
+      "site": "Tate",
+      "url": "https://www.tate.org.uk/art/art-terms/a/abstract-art"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Thought-Forms",
+      "url": "https://en.wikipedia.org/wiki/Thought-Forms"
+    }
+  ]
+}

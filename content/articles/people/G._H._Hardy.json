@@ -1,0 +1,48 @@
+{
+  "title": "G. H. Hardy",
+  "type": "person",
+  "short": "English mathematician (1877 to 1947), a number theorist and analyst, and a teacher of Norbert Wiener at Cambridge.",
+  "aliases": [
+    "G. H. Hardy",
+    "Godfrey Harold Hardy"
+  ],
+  "categories": [
+    "People",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "7 February 1877, Cranleigh",
+    "Died": "1 December 1947, Cambridge",
+    "Nationality": "English",
+    "Fields": "Number theory, mathematical analysis",
+    "Notable works": "A Mathematician's Apology (1940)"
+  },
+  "lead": [
+    "**Godfrey Harold Hardy** (1877 to 1947) was an English mathematician known for number theory and mathematical analysis, and in biology for the Hardy-Weinberg principle of population genetics.[1] He enters the history of cybernetics as one of the Cambridge teachers, with [[Bertrand Russell]], of [[Norbert Wiener]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Hardy studied at Winchester College and Trinity College, Cambridge, and lectured there. In 1919 he took the Savilian Chair of Geometry at Oxford, and in 1931 he returned to Cambridge as Sadleirian Professor, a post he held until 1942.[1] From 1911 he collaborated with J. E. Littlewood on analysis and analytic number theory, and from 1914 he mentored the Indian mathematician Srinivasa Ramanujan.[1]",
+        "His 1940 essay *A Mathematician's Apology* is often considered one of the best accounts, written for general readers, of the mind of a working mathematician.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Norbert Wiener",
+    "Bertrand Russell"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "G. H. Hardy",
+      "url": "https://en.wikipedia.org/wiki/G._H._Hardy"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Norbert Wiener",
+      "url": "https://en.wikipedia.org/wiki/Norbert_Wiener"
+    }
+  ]
+}

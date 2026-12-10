@@ -1,0 +1,213 @@
+{
+  "title": "Evolutionary epistemology",
+  "type": "field",
+  "short": "The study of knowledge from an evolutionary point of view, both as a product of natural selection and as itself a process of variation and selection.",
+  "aliases": [
+    "EE",
+    "EEM",
+    "EET",
+    "Evolutionary theory of knowledge"
+  ],
+  "categories": [
+    "Cultural evolution",
+    "Philosophy"
+  ],
+  "madru": "Evolutionary Epistemology",
+  "infobox": {
+    "Coined by": "[[Donald T. Campbell]]",
+    "First use": "1974",
+    "Field": "Philosophy of science, epistemology, psychology",
+    "Related": "[[Universal Darwinism]], [[Memetics]], [[Cultural evolution]]"
+  },
+  "lead": [
+    "**Evolutionary epistemology** is the attempt to answer questions about knowledge from an evolutionary point of view. It has two main strands. One studies how natural selection shaped the senses and cognitive mechanisms that animals and humans use to know the world. The other treats the growth of knowledge itself, from trial-and-error learning to the history of scientific theories, as a process of variation and selection.[1]",
+    "The term was coined by the psychologist [[Donald T. Campbell]] in a 1974 essay on the philosophy of [[Karl Popper]], whose account of science as conjecture and refutation is the best-known version of the second strand.[1][2] Evolutionary epistemology is one of the main ancestors of [[Memetics|memetics]]: the idea that ideas compete and are selected, and that Darwin's mechanism applies beyond genes, was already worked out there before [[Richard Dawkins]] named the [[Meme|meme]].[3][4]"
+  ],
+  "sections": [
+    {
+      "title": "Two programmes",
+      "paras": [
+        "In 1986 the philosopher Michael Bradie distinguished two research programmes under the name. The evolution of epistemological mechanisms (EEM) concerns the evolution of brains, sense organs and cognitive capacities, and is part of evolutionary biology. The evolutionary epistemology of theories (EET) applies models of variation and selection to the development of ideas, scientific theories and norms.[5][1] The two are logically independent: our cognitive organs may be products of natural selection without the growth of science being a selection process, and the reverse.[1]"
+      ]
+    },
+    {
+      "title": "History",
+      "paras": [
+        "The analogy between the growth of knowledge and Darwinian evolution was drawn soon after the Origin of Species, by thinkers such as [[Herbert Spencer]] and [[William James]], and the American pragmatists took a broadly naturalistic view of knowledge.[1][6] In 1941 the ethologist [[Konrad Lorenz]] reinterpreted Kant's a priori categories as adaptations: forms of perception and thought that are prior to individual experience but were shaped by the experience of the species.[7]",
+        "Karl Popper made the selection model central to the philosophy of science. In his account, knowledge grows by bold conjectures that are tested and eliminated when they fail, and in Objective Knowledge (1972) he presented this as continuous with the trial-and-error learning of all organisms, so that the same pattern runs from the amoeba to Einstein.[8][1]",
+        "Campbell gave the programme its name and its most general form. In a 1960 paper he argued that every gain in knowledge, from the random search of simple organisms to creative thought, rests on blind variation and selective retention: variations are produced without foresight of which will succeed, and the successful ones are kept.[9] His 1974 essay surveyed the whole hierarchy of such processes, in which selectors learned at one level, such as vision or thought, stand in for trial and error in the world.[2][6] Later contributors included [[Stephen Toulmin]], who argued that concepts of rationality themselves evolve, and [[David Hull (philosopher)|David Hull]], who gave a detailed selectionist account of science in Science as a Process (1988).[1][10]"
+      ]
+    },
+    {
+      "title": "Key ideas",
+      "paras": [
+        {
+          "list": [
+            "Blind variation and selective retention: Campbell's general schema for any process that produces fit or knowledge, in which variation is blind in the sense of not being guided by knowledge of the outcome.[9]",
+            "Vicarious selectors: once some knowledge is retained, it can screen new variants internally before they are tested in the environment, as thinking stands in for physical trial and error.[6][2]",
+            "Nested hierarchy: selection processes are stacked, with each level selecting the variants produced below it, from genes to perception, learning, culture and science.[2][6]",
+            "Conjecture and refutation: Popper's model of science as the elimination of false theories, read as a form of selection.[8][1]"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Criticism",
+      "paras": [
+        "The second programme has drawn the most criticism. Critics argue that causal and historical accounts of how beliefs arise cannot settle whether they are justified, so that evolutionary epistemology may describe knowledge without contributing to the normative theory of knowledge.[1] Biological evolution is not progressive in any simple sense, which sits awkwardly with the traditional picture of science converging on truth.[1] The philosopher [[Paul Thagard]] argued in 1980 that the analogy breaks down because variation in science is not blind: scientists design hypotheses with their problems in view, and theories are judged by criteria quite unlike reproductive success.[14]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Memetics can be read as the evolutionary epistemology of theories extended from science to all of culture. Campbell had already described socio-cultural evolution as variation and selective retention in 1965, eleven years before The Selfish Gene.[11][3] The cybernetician [[Francis Heylighen]], who wrote the memetics pages of the [[Principia Cybernetica Project]],[15] also wrote that project's entry on evolutionary epistemology in Campbell's terms of blind variation, vicarious selectors and nested hierarchies, and co-wrote a paper with Campbell on selection at the social level.[6][12]",
+        "The Stanford Encyclopedia of Philosophy notes that memetics shares the central difficulty of the selectionist programme, the lack of clear identity conditions for its units, and describes it as on hold until that is resolved.[1] The preserved MADRU wiki treated the subject under the heading of EET, the evolutionary epistemology of theories.[13]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Donald T. Campbell",
+    "Universal Darwinism",
+    "Memetics",
+    "Cultural evolution",
+    "Replicator"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Bradie, Michael; Harms, William",
+      "title": "Evolutionary Epistemology",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/epistemology-evolutionary/",
+      "date": "2020-01-21"
+    },
+    {
+      "kind": "chapter",
+      "author": "Campbell, Donald T.",
+      "year": 1974,
+      "title": "Evolutionary epistemology",
+      "book": "The Philosophy of Karl Popper",
+      "editor": "Schilpp, Paul Arthur",
+      "publisher": "Open Court",
+      "place": "La Salle, IL"
+    },
+    {
+      "kind": "chapter",
+      "author": "Boyd, Robert; Richerson, Peter J.",
+      "year": 2000,
+      "title": "Memes: universal acid or a better mousetrap?",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "editor": "Aunger, Robert",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "doi": "10.1093/acprof:oso/9780192632449.003.0007"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford"
+    },
+    {
+      "kind": "paper",
+      "author": "Bradie, Michael",
+      "year": 1986,
+      "title": "Assessing evolutionary epistemology",
+      "journal": "Biology and Philosophy",
+      "volume": "1",
+      "issue": "4",
+      "pages": "401-459",
+      "doi": "10.1007/BF00140962"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis",
+      "title": "Evolutionary Epistemology",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/EVOLEPIST.html",
+      "date": "1995-07-14"
+    },
+    {
+      "kind": "paper",
+      "author": "Lorenz, Konrad",
+      "year": 1941,
+      "title": "Kants Lehre vom Apriorischen im Lichte gegenwärtiger Biologie",
+      "journal": "Blätter für Deutsche Philosophie",
+      "volume": "15",
+      "pages": "94-125"
+    },
+    {
+      "kind": "book",
+      "author": "Popper, Karl R.",
+      "year": 1972,
+      "title": "Objective Knowledge: An Evolutionary Approach",
+      "publisher": "Clarendon Press",
+      "place": "Oxford"
+    },
+    {
+      "kind": "paper",
+      "author": "Campbell, Donald T.",
+      "year": 1960,
+      "title": "Blind variation and selective retentions in creative thought as in other knowledge processes",
+      "journal": "Psychological Review",
+      "volume": "67",
+      "issue": "6",
+      "pages": "380-400",
+      "doi": "10.1037/h0040373"
+    },
+    {
+      "kind": "book",
+      "author": "Hull, David L.",
+      "year": 1988,
+      "title": "Science as a Process: An Evolutionary Account of the Social and Conceptual Development of Science",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago"
+    },
+    {
+      "kind": "chapter",
+      "author": "Campbell, Donald T.",
+      "year": 1965,
+      "title": "Variation and selective retention in socio-cultural evolution",
+      "book": "Social Change in Developing Areas: A Reinterpretation of Evolutionary Theory",
+      "editor": "Barringer, Herbert R.; Blanksten, George I.; Mack, Raymond W.",
+      "publisher": "Schenkman",
+      "place": "Cambridge, MA"
+    },
+    {
+      "kind": "paper",
+      "author": "Heylighen, Francis; Campbell, Donald T.",
+      "year": 1995,
+      "title": "Selection of organization at the social level: obstacles and facilitators of metasystem transitions",
+      "journal": "World Futures",
+      "volume": "45",
+      "issue": "1-4",
+      "pages": "181-212",
+      "doi": "10.1080/02604027.1995.9972560"
+    },
+    {
+      "kind": "madru",
+      "page": "Evolutionary Epistemology"
+    },
+    {
+      "kind": "paper",
+      "author": "Thagard, Paul",
+      "year": 1980,
+      "title": "Against evolutionary epistemology",
+      "journal": "PSA: Proceedings of the Biennial Meeting of the Philosophy of Science Association",
+      "volume": "1980",
+      "issue": "1",
+      "pages": "186-196",
+      "doi": "10.1086/psaprocbienmeetp.1980.1.192564"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis",
+      "title": "Memetics",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/MEMES.html",
+      "date": "2001-11-23"
+    }
+  ]
+}

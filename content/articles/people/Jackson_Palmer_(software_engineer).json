@@ -1,0 +1,66 @@
+{
+  "title": "Jackson Palmer (software engineer)",
+  "type": "person",
+  "short": "Australian technologist who co-created Dogecoin, the first memecoin, with Billy Markus in 2013 and later left cryptocurrency as a critic.",
+  "aliases": [
+    "Jackson Palmer"
+  ],
+  "categories": [
+    "People",
+    "Memes and markets"
+  ],
+  "infobox": {
+    "Nationality": "Australian",
+    "Known for": "Co-creating [[Dogecoin]] (2013)"
+  },
+  "lead": [
+    "**Jackson Palmer** is an Australian technologist who, with Billy Markus, created [[Dogecoin]], a cryptocurrency launched on 6 December 2013 as a joke based on the [[Doge (meme)|doge]] meme and usually counted as the first [[Memecoin|memecoin]].[1][2] He left the cryptocurrency community in 2015 and later became one of its best-known critics.[1][3]"
+  ],
+  "sections": [
+    {
+      "title": "Dogecoin",
+      "paras": [
+        "In 2013 Palmer was working in the marketing department of Adobe in Sydney, while Markus was a software engineer at IBM in Portland, Oregon.[1] The two set out to mock the wild speculation around Bitcoin and other cryptocurrencies that promised to take over the world; they felt that cryptocurrency was being taken far too seriously.[1][2] Palmer is credited with making the idea real: he bought the domain dogecoin.com and put up a splash page with the coin's logo, the Shiba Inu of the doge meme, surrounded by scattered Comic Sans text.[1] Markus saw the site, contacted him, and wrote the software, basing its protocol on the existing coins Luckycoin and Litecoin.[1]",
+        "The coin spread quickly on Reddit, where it was used for tipping, and within the first month its website had more than a million visitors.[2][1] Palmer built the website and was for a time the public face of the project.[2] In February 2014 he announced that the intended cap on the supply of coins would not be written into the code, so as to keep a steady rate of inflation.[1] The community's early fundraising included 26.5 million DOGE to send the Jamaican bobsleigh team to the 2014 Winter Olympics in Sochi.[2] Both founders stepped back from development in 2014, when a core development team took over.[2]"
+      ]
+    },
+    {
+      "title": "Criticism of cryptocurrency",
+      "paras": [
+        "When Dogecoin's total value reached $2 billion in 2018, Palmer wrote an essay for Vice's Motherboard arguing that something had gone wrong, and that scammers had taken over the community in late 2014 and defrauded its members.[3] In a widely reported Twitter thread in July 2021 he said he would not return to cryptocurrency, calling it an inherently right-wing, hyper-capitalistic technology built to increase its proponents' wealth through tax avoidance, reduced regulatory oversight and artificially enforced scarcity.[3][1] Markus said that Palmer's position was broadly valid.[1]"
+      ]
+    },
+    {
+      "title": "Place in memetics",
+      "paras": [
+        "Dogecoin is considered the first meme coin and, more narrowly, the first dog coin.[1][2] Despite its satirical origin some came to treat it as a legitimate investment, and it reached a peak market capitalisation of over US$85 billion on 5 May 2021, a standard example of the link between [[Internet meme|internet memes]] and markets.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Dogecoin",
+    "Doge (meme)",
+    "Memecoin"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Dogecoin",
+      "url": "https://en.wikipedia.org/wiki/Dogecoin"
+    },
+    {
+      "kind": "web",
+      "title": "History of Dogecoin",
+      "site": "Dogecoin (Dogepedia)",
+      "url": "https://dogecoin.com/dogepedia/articles/history-of-dogecoin/"
+    },
+    {
+      "kind": "web",
+      "author": "Gault, Matthew; Pearson, Jordan",
+      "title": "Dogecoin Co-Creator Says Crypto Is ‘Right-Wing, Hyper Capitalist’",
+      "site": "Vice",
+      "url": "https://www.vice.com/en/article/dogecoin-co-creator-says-crypto-is-right-wing-hyper-capitalist/",
+      "date": "2021-07-15"
+    }
+  ]
+}

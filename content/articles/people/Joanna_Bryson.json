@@ -1,0 +1,62 @@
+{
+  "title": "Joanna Bryson",
+  "type": "person",
+  "short": "American-born British computer scientist and AI ethicist who wrote \"Embodiment versus memetics\" (2008).",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Artificial intelligence",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "1965",
+    "Nationality": "American-born, British citizen since 2007",
+    "Fields": "Artificial intelligence, ethics of technology",
+    "Known for": "\"Embodiment versus memetics\" (2008); work on AI ethics"
+  },
+  "lead": [
+    "**Joanna Bryson** (born 1965) is an American-born, British computer scientist and Professor of Ethics and Technology at the Hertie School in Berlin.[1][2] In the debate over [[Embodied cognition]] she is cited for \"Embodiment versus memetics\" (2008).[3]"
+  ],
+  "sections": [
+    {
+      "title": "Embodiment versus memetics",
+      "paras": [
+        "The paper linked memetic transmission to research on semantic space, the statistical patterns of word use, and asked how far such mechanisms could account for language independently of embodiment. It argued that language evolved through uniquely human capacities that make memetic evolution possible.[3]"
+      ]
+    },
+    {
+      "title": "Career",
+      "paras": [
+        "Bryson took her doctorate at MIT in 2001 under Lynn Andrea Stein, taught at the University of Bath from 2002, where she founded the Intelligent Systems research group, and has been at the Hertie School since 2020.[1] With Aylin Caliskan and Arvind Narayanan she co-authored a 2017 paper in Science on algorithmic bias.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Embodied cognition",
+    "Artificial intelligence"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Joanna Bryson",
+      "url": "https://en.wikipedia.org/wiki/Joanna_Bryson"
+    },
+    {
+      "kind": "web",
+      "title": "Joanna Bryson (Q47493123)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q47493123"
+    },
+    {
+      "kind": "paper",
+      "author": "Bryson, Joanna J.",
+      "year": 2008,
+      "title": "Embodiment versus memetics",
+      "journal": "Mind and Society",
+      "volume": "7",
+      "issue": "1",
+      "pages": "77-94",
+      "doi": "10.1007/s11299-007-0044-4"
+    }
+  ]
+}

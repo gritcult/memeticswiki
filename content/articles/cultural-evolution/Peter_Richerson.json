@@ -1,0 +1,141 @@
+{
+  "title": "Peter Richerson",
+  "type": "person",
+  "short": "American ecologist who, with Robert Boyd, founded dual inheritance theory and argued that culture transformed human evolution.",
+  "aliases": [
+    "Peter J. Richerson",
+    "Pete Richerson"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "11 October 1943",
+    "Nationality": "American",
+    "Fields": "Ecology, limnology, cultural evolution",
+    "Known for": "Dual inheritance theory, cultural group selection, the climate hypothesis for the origins of agriculture",
+    "Notable works": "Culture and the Evolutionary Process (1985); Not by Genes Alone (2005)"
+  },
+  "lead": [
+    "**Peter J. Richerson** (born 1943) is an American ecologist who has spent his whole career at the University of California, Davis, where he is a distinguished professor emeritus of environmental science and policy.[1][2] Trained as a zoologist and active for years as a lake ecologist, he is best known for his partnership with [[Robert Boyd]], with whom he developed [[Dual inheritance theory|dual inheritance theory]] and wrote [[Culture and the Evolutionary Process]] (1985) and [[Not by Genes Alone]] (2005).[1][3]",
+    "Richerson's work treats culture as a second system of inheritance that evolves by its own Darwinian processes and that has, over the last few hundred thousand years, reshaped the human genome and human social instincts. Like Boyd, he regards the gene-like [[Meme|meme]] of [[Memetics|memetics]] as an unnecessary assumption, since cultural evolution can be modelled without discrete replicators.[3][4]"
+  ],
+  "sections": [
+    {
+      "title": "Life and career",
+      "paras": [
+        "Richerson was born on 11 October 1943. He took a BS at the University of California, Davis, in 1965 and a PhD there in 1969, then spent his whole career at Davis: as a postdoctoral researcher, from 1971 as a member of the faculty, and from 2006 as a distinguished professor of environmental science and policy. He directed the Davis Institute of Ecology from 1983 to 1990.[1] He was a Guggenheim fellow in 1984 and shared the J. I. Staley Prize with Boyd in 1989.[1]",
+        "His early research was in limnology, the study of lakes, and he co-edited volumes on water development and human ecology in the 1970s.[1][2] He later described cultural evolution as his main passion, studied through models, experiments and fieldwork.[2]"
+      ]
+    },
+    {
+      "title": "Cultural evolution",
+      "paras": [
+        "With Boyd, who did his doctorate at Davis, Richerson published a dual inheritance model of human evolution in 1978 and the full theory in 1985.[5][6] The pair argued that social learning lets people adapt to changing environments far faster than genetic evolution allows, and that biases in what people choose to copy act as forces of cultural evolution in their own right.[6]",
+        "Several of Richerson's best-known arguments link culture to ecology. In a 2001 paper with Boyd and the archaeologist Robert Bettinger he proposed that farming was practically impossible in the dry, highly variable climate of the last ice age and became close to inevitable once the stable, warmer Holocene began, which would explain why agriculture arose independently in several regions within a few thousand years.[7] With Boyd he also proposed the tribal social instincts hypothesis, in which competition among culturally distinct groups favoured cooperative norms, and genes then adapted to life under those norms.[3][8]",
+        "Richerson has been a leading defender of [[Cultural group selection|cultural group selection]]. A 2016 target article in Behavioral and Brain Sciences, with Ryan Baldini, [[Adrian Bell (anthropologist)|Adrian Bell]] and others, set out the evidence that competition between groups with different cultural norms has shaped human cooperation, and drew a long series of critical commentaries.[8] He co-edited, with Morten Christiansen, Cultural Evolution: Society, Technology, Language, and Religion (2013), the report of a Strüngmann Forum on the field.[2][9]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Richerson and Boyd took up memetics directly in their contribution to [[Darwinizing Culture]] (2000). They agreed with memeticists that cultural change is a Darwinian process of variation and selective retention, but rejected the claim that it needs a particulate replicator like the gene. In their view culture is better modelled as continuous variation in what people have learned, and the real questions concern the biases and population structures that shape its spread.[4] They have kept the term cultural evolution rather than memetics ever since.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Robert Boyd",
+    "Dual inheritance theory",
+    "Not by Genes Alone",
+    "Cultural group selection",
+    "Gene-culture coevolution"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Richerson, Peter J. 1943-",
+      "site": "Encyclopedia.com (Contemporary Authors)",
+      "url": "https://www.encyclopedia.com/arts/educational-magazines/richerson-peter-j-1943"
+    },
+    {
+      "kind": "web",
+      "author": "Richerson, Peter J.",
+      "title": "Peter J. (Pete) Richerson",
+      "site": "Department of Environmental Science and Policy, UC Davis",
+      "url": "http://www.des.ucdavis.edu/faculty/Richerson/Richerson.htm"
+    },
+    {
+      "kind": "book",
+      "author": "Richerson, Peter J.; Boyd, Robert",
+      "year": 2005,
+      "title": "Not by Genes Alone: How Culture Transformed Human Evolution",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago",
+      "isbn": "0-226-71284-2"
+    },
+    {
+      "kind": "chapter",
+      "author": "Boyd, Robert; Richerson, Peter J.",
+      "year": 2000,
+      "title": "Memes: universal acid or a better mousetrap?",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "editor": "Aunger, Robert",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "doi": "10.1093/acprof:oso/9780192632449.003.0007",
+      "pages": "142-162"
+    },
+    {
+      "kind": "paper",
+      "author": "Richerson, Peter J.; Boyd, Robert",
+      "year": 1978,
+      "title": "A dual inheritance model of the human evolutionary process I: basic postulates and a simple model",
+      "journal": "Journal of Social and Biological Structures",
+      "volume": "1",
+      "issue": "2",
+      "pages": "127-154",
+      "doi": "10.1016/S0140-1750(78)80002-5"
+    },
+    {
+      "kind": "book",
+      "author": "Boyd, Robert; Richerson, Peter J.",
+      "year": 1985,
+      "title": "Culture and the Evolutionary Process",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago",
+      "isbn": "0-226-06931-1"
+    },
+    {
+      "kind": "paper",
+      "author": "Richerson, Peter J.; Boyd, Robert; Bettinger, Robert L.",
+      "year": 2001,
+      "title": "Was agriculture impossible during the Pleistocene but mandatory during the Holocene? A climate change hypothesis",
+      "journal": "American Antiquity",
+      "volume": "66",
+      "issue": "3",
+      "pages": "387-411",
+      "doi": "10.2307/2694241"
+    },
+    {
+      "kind": "paper",
+      "author": "Richerson, Peter; Baldini, Ryan; Bell, Adrian V.; Demps, Kathryn; Frost, Karl; Hillis, Vicken; et al.",
+      "year": 2016,
+      "title": "Cultural group selection plays an essential role in explaining human cooperation: a sketch of the evidence",
+      "journal": "Behavioral and Brain Sciences",
+      "volume": "39",
+      "pages": "e30",
+      "doi": "10.1017/S0140525X1400106X"
+    },
+    {
+      "kind": "book",
+      "author": "Richerson, Peter J.; Christiansen, Morten H. (eds.)",
+      "year": 2013,
+      "title": "Cultural Evolution: Society, Technology, Language, and Religion",
+      "publisher": "MIT Press",
+      "place": "Cambridge, MA",
+      "doi": "10.7551/mitpress/9780262019750.001.0001"
+    }
+  ]
+}

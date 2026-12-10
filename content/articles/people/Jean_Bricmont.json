@@ -1,0 +1,56 @@
+{
+  "title": "Jean Bricmont",
+  "type": "person",
+  "short": "Belgian physicist and philosopher of science, co-author with Alan Sokal of Fashionable Nonsense (1997).",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Criticism",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "12 April 1952",
+    "Nationality": "Belgian",
+    "Fields": "Theoretical physics, philosophy of science",
+    "Known for": "Fashionable Nonsense, with Alan Sokal"
+  },
+  "lead": [
+    "**Jean Bricmont** (born 1952) is a Belgian theoretical physicist and philosopher of science, born in Uccle, who has worked at the Catholic University of Louvain.[1][2] With Alan Sokal he wrote a 1997 critique of the scientific borrowings of French theorists, which is cited in debates over [[A Thousand Plateaus]] and the use of scientific vocabulary in philosophy.[1][3]"
+  ],
+  "sections": [
+    {
+      "title": "Fashionable Nonsense",
+      "paras": [
+        "Bricmont joined [[Alan Sokal]] in criticising postmodernist views of science in the book Fashionable Nonsense (1997).[1] In it they charged [[Gilles Deleuze]] and [[Félix Guattari]] with misusing scientific vocabulary; Daniel Smith and [[John Protevi]] answered that the chapter in question was mostly a record of the critics' own incomprehension.[3]"
+      ]
+    },
+    {
+      "title": "Career",
+      "paras": [
+        "Bricmont has held posts at UCLouvain, Rutgers University and Princeton University, and his work spans physics and the philosophy of science.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "A Thousand Plateaus",
+    "John Protevi"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Jean Bricmont",
+      "url": "https://en.wikipedia.org/wiki/Jean_Bricmont"
+    },
+    {
+      "kind": "web",
+      "title": "Jean Bricmont (Q1685398)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1685398"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "A Thousand Plateaus",
+      "url": "https://en.wikipedia.org/wiki/A_Thousand_Plateaus"
+    }
+  ]
+}

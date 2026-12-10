@@ -1,0 +1,66 @@
+{
+  "title": "Lada Adamic",
+  "type": "person",
+  "short": "American computer scientist who studies information flow in online networks, including how quoted text mutates and how viral recommendations spread.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Internet culture",
+    "Memes and markets"
+  ],
+  "infobox": {
+    "Nationality": "American",
+    "Fields": "Network science, computer science"
+  },
+  "lead": [
+    "**Lada Adamic** is an American computer scientist.[1] Her work on online networks bears on memetics in two studies: one on how quoted text mutates as it is copied, and one on the limits of viral marketing.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Memes online",
+      "paras": [
+        "With Matthew Simmons and Eytan Adar she examined how quoted text, which should change least as it is copied, nevertheless mutated frequently. The chance of change depended on the authority of the source and the type of site copying it, and the authors concluded that information evolves as it is processed collectively online.[2] This is the kind of data the [[Memetracker]] project collected."
+      ]
+    },
+    {
+      "title": "The dynamics of viral marketing",
+      "paras": [
+        "With Jure Leskovec and [[Bernardo Huberman]] she analysed a network of 4 million people who made 16 million recommendations about half a million products. On average the recommendations were not very effective at prompting purchases and did not spread far, although some communities, products and price categories showed viral marketing working well.[3] See [[Viral marketing]]."
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetracker",
+    "Viral marketing"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Lada Adamic (Q16930944)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q16930944"
+    },
+    {
+      "kind": "paper",
+      "author": "Simmons, Matthew; Adamic, Lada; Adar, Eytan",
+      "year": 2011,
+      "title": "Memes Online: Extracted, Subtracted, Injected, and Recollected",
+      "journal": "Proceedings of the International AAAI Conference on Web and Social Media",
+      "volume": "5",
+      "issue": "1",
+      "pages": "353-360",
+      "doi": "10.1609/icwsm.v5i1.14120"
+    },
+    {
+      "kind": "paper",
+      "author": "Leskovec, Jure; Adamic, Lada A.; Huberman, Bernardo A.",
+      "year": 2007,
+      "title": "The dynamics of viral marketing",
+      "journal": "ACM Transactions on the Web",
+      "volume": "1",
+      "issue": "1",
+      "pages": "5",
+      "doi": "10.1145/1232722.1232727"
+    }
+  ]
+}

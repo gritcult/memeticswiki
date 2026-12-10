@@ -1,0 +1,135 @@
+{
+  "title": "Sigmund Freud",
+  "type": "person",
+  "short": "Austrian neurologist (1856 to 1939), founder of psychoanalysis, whose group psychology and theory of hidden motives fed crowd theory and public relations.",
+  "aliases": [
+    "Freud"
+  ],
+  "categories": [
+    "People",
+    "History of memetics",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "6 May 1856, Freiberg in Mähren (now Příbor, Czech Republic)",
+    "Died": "23 September 1939, Hampstead, London",
+    "Nationality": "Austrian",
+    "Fields": "Neurology, psychoanalysis",
+    "Education": "University of Vienna (MD, 1881)",
+    "Known for": "Founding psychoanalysis; the unconscious; id, ego and super-ego",
+    "Notable works": "The Interpretation of Dreams (1899); Totem and Taboo (1913); Group Psychology and the Analysis of the Ego (1921); Civilization and Its Discontents (1930)"
+  },
+  "lead": [
+    "**Sigmund Freud** (1856 to 1939) was an Austrian neurologist and the founder of psychoanalysis, a clinical method and theory of mind built on the idea that much of mental life is unconscious.[1][2]",
+    "He belongs to the prehistory of memetics in two ways. His Group Psychology and the Analysis of the Ego (1921) took [[Gustave Le Bon]]'s account of how feelings and ideas pass through a crowd by suggestion and contagion and tried to explain it in psychoanalytic terms.[3][5] See [[Crowd psychology]]. And through his nephew [[Edward Bernays]], the psychoanalytic picture of people as moved by motives they hide from themselves passed into public relations and the theory of [[Propaganda|propaganda]].[6][9]"
+  ],
+  "sections": [
+    {
+      "title": "Life",
+      "paras": [
+        "Freud was born on 6 May 1856 in Freiberg in Mähren, Moravia, now Příbor in the Czech Republic, and qualified as a doctor of medicine at the University of Vienna in 1881.[2][1] By 1896 he was calling his method psychoanalysis, and the Wednesday Psychological Society, formed in his circle in 1902, began the wider psychoanalytic movement.[2] His main ideas included the unconscious, repression as a cause of symptoms, transference in the clinical relationship, and the division of the mind into id, ego and super-ego.[2] The Interpretation of Dreams appeared in 1899, The Ego and the Id in 1923 and Civilization and Its Discontents in 1930.[2] He left Vienna with his family in 1938 and died in Hampstead, London, on 23 September 1939.[2][1]"
+      ]
+    },
+    {
+      "title": "Group psychology",
+      "paras": [
+        "Massenpsychologie und Ich-Analyse was published in Vienna in 1921 and appeared in English in James Strachey's translation as Group Psychology and the Analysis of the Ego in 1922.[4][3] After the introduction Freud gave a whole chapter to a commentary on Le Bon's \"deservedly famous work\", [[The Crowd: A Study of the Popular Mind]], though he judged that its two main theses, the lowering of intellect and the heightening of emotion in a crowd, had been stated shortly before by Sighele.[3]",
+        "He accepted Le Bon's comparison of the individual in a crowd to a hypnotised subject, and described how members of a group are infected by one another's emotions and amplify them by mutual induction, while separating contagion from heightened suggestibility.[4][3] His own explanation was libidinal. A group holds together because its members have put one and the same object, usually a leader, in the place of their ego ideal, and so identify with one another.[4] He applied the same account to short-lived crowds and fads and to lasting, organised groups such as religious bodies and armies.[4] Through Le Bon, the book belongs to the line of crowd psychology that described ideas and feelings passing through groups by suggestion and contagion long before the word meme existed.[5][3] See [[History of memetics]] and [[Social contagion]]."
+      ]
+    },
+    {
+      "title": "Totem and Taboo",
+      "paras": [
+        "In Totem and Taboo (1913) Freud offered a speculative account of the origin of culture. Combining [[Charles Darwin]]'s conjecture about early human groups ruled by a dominant male with William Robertson Smith's theory of sacrifice, he traced totemism and religion to a single prehistoric event, the killing of the father by a band of expelled sons, and treated later religion as an extended, collective form of the guilt that followed.[10] Anthropologists rejected the theory: Alfred Kroeber criticised it in 1920, [[Franz Boas]] found the method one-sided and useless, and Marett called it a just-so story.[10]"
+      ]
+    },
+    {
+      "title": "Influence on public relations",
+      "paras": [
+        "Edward Bernays was Freud's nephew twice over: his mother, Anna, was Freud's sister, and his father, Ely, was the brother of Freud's wife, Martha Bernays.[7][8] In 1920 Bernays arranged the American publication of Freud's Introductory Lectures on Psychoanalysis and sent the royalties to Vienna, though Freud turned down further promotional schemes, including a lecture tour and paid newspaper columns.[6]",
+        "Bernays drew on crowd psychology and psychoanalysis to design campaigns that worked through opinion leaders, staged events and apparently independent third parties.[8][9] His book [[Propaganda (book)|Propaganda]] (1928) cited [[Wilfred Trotter]], Le Bon, [[Graham Wallas]] and [[Walter Lippmann]] together with the followers of Freud, who taught that people often act from motives they conceal from themselves, and argued that skilled practitioners could use this knowledge to steer the public.[9][6] For the 1929 \"Torches of Freedom\" campaign promoting cigarettes to women he consulted the psychoanalyst A. A. Brill, a student of Freud's.[6]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Gustave Le Bon",
+    "Crowd psychology",
+    "Edward Bernays",
+    "Propaganda (book)",
+    "History of memetics"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Sigmund Freud (Q9215)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q9215"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Sigmund Freud",
+      "url": "https://en.wikipedia.org/wiki/Sigmund_Freud"
+    },
+    {
+      "kind": "book",
+      "author": "Freud, Sigmund",
+      "year": 1922,
+      "title": "Group Psychology and the Analysis of the Ego",
+      "publisher": "International Psycho-Analytical Press",
+      "place": "London and Vienna",
+      "url": "https://www.gutenberg.org/ebooks/35877",
+      "note": "Translated by James Strachey from Massenpsychologie und Ich-Analyse (1921)"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Group Psychology and the Analysis of the Ego",
+      "url": "https://en.wikipedia.org/wiki/Group_Psychology_and_the_Analysis_of_the_Ego"
+    },
+    {
+      "kind": "book",
+      "author": "Le Bon, Gustave",
+      "year": 1896,
+      "title": "The Crowd: A Study of the Popular Mind",
+      "publisher": "T. Fisher Unwin",
+      "place": "London",
+      "url": "https://www.gutenberg.org/ebooks/445"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Edward Bernays",
+      "url": "https://en.wikipedia.org/wiki/Edward_Bernays"
+    },
+    {
+      "kind": "web",
+      "author": "Tye, Larry",
+      "title": "Bernays, Edward L.",
+      "site": "The Scribner Encyclopedia of American Lives, via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/bernays-edward-l"
+    },
+    {
+      "kind": "chapter",
+      "author": "Ewen, Stuart",
+      "year": 1996,
+      "title": "Visiting Edward Bernays",
+      "book": "PR! A Social History of Spin",
+      "publisher": "Basic Books",
+      "place": "New York",
+      "url": "https://web.archive.org/web/2005/http://www.bway.net/~drstu/chapter.html"
+    },
+    {
+      "kind": "book",
+      "author": "Bernays, Edward L.",
+      "year": 1928,
+      "title": "Propaganda",
+      "publisher": "Horace Liveright",
+      "place": "New York",
+      "pages": "9",
+      "url": "https://www.gutenberg.org/ebooks/78634"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Totem and Taboo",
+      "url": "https://en.wikipedia.org/wiki/Totem_and_Taboo"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "title": "Ken Griffin",
+  "type": "person",
+  "short": "American hedge fund manager, founder of Citadel and Citadel Securities, who testified at the 2021 congressional hearing on the GameStop short squeeze.",
+  "aliases": [
+    "Kenneth Griffin",
+    "Kenneth C. Griffin"
+  ],
+  "categories": [
+    "People",
+    "Memes and markets"
+  ],
+  "infobox": {
+    "Born": "1968, Daytona Beach, Florida",
+    "Nationality": "American",
+    "Occupation": "Hedge fund manager",
+    "Known for": "Founding Citadel (1990) and Citadel Securities"
+  },
+  "lead": [
+    "**Kenneth Griffin** (born 1968) is an American hedge fund manager and investor who founded the hedge fund Citadel in 1990 and the market maker Citadel Securities.[1] He is chief executive and co-chief investment officer of Citadel.[1]",
+    "He features in the history of the [[GameStop short squeeze]] of January 2021 as one of the witnesses at the congressional hearing held on 18 February 2021.[2]"
+  ],
+  "sections": [
+    {
+      "title": "The GameStop episode",
+      "paras": [
+        "In January 2021 Citadel agreed to invest $2 billion in Melvin Capital, a fund hit hard by its GameStop short positions. Critics also pointed to Citadel's payment-for-order-flow relationship with the broker Robinhood, which restricted trading in GameStop that month, and argued that Citadel's dual role as market maker and market participant created a conflict of interest.[1]",
+        "On 18 February 2021 Griffin testified before the House Committee on Financial Services alongside Robinhood's Tenev, Melvin Capital's Plotkin, Reddit's Steve Huffman and others.[2] Lawmakers focused on Citadel's ties to Robinhood and on his political donations.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "GameStop short squeeze",
+    "WallStreetBets"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Ken Griffin",
+      "url": "https://en.wikipedia.org/wiki/Ken_Griffin"
+    },
+    {
+      "kind": "web",
+      "author": "Committee on Financial Services, US House of Representatives",
+      "title": "Game Stopped? Who Wins and Loses When Short Sellers, Social Media, and Retail Investors Collide (hearing transcript, Serial No. 117-3)",
+      "site": "GovInfo",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-117hhrg43966/html/CHRG-117hhrg43966.htm",
+      "date": "2021-02-18"
+    }
+  ]
+}

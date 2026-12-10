@@ -1,0 +1,195 @@
+{
+  "title": "Cybernetics",
+  "type": "field",
+  "short": "The study of control and communication in animals, machines and societies, built on feedback and circular causality; founded in the 1940s.",
+  "aliases": [
+    "Cybernetic",
+    "Cyberneticist",
+    "Cybernetician",
+    "First-order cybernetics"
+  ],
+  "categories": [
+    "Cybernetics",
+    "Systems theory",
+    "Computing",
+    "Cognitive science"
+  ],
+  "madru": "Cybernetics",
+  "infobox": {
+    "Named by": "[[Norbert Wiener]] and colleagues, 1947",
+    "Founding text": "Cybernetics: Or Control and Communication in the Animal and the Machine (1948)",
+    "From": "Greek kybernētēs, 'steersman'",
+    "Key ideas": "feedback, circular causality, information, self-regulation",
+    "Related": "[[Second-order cybernetics]], [[Autopoiesis]], systems theory"
+  },
+  "lead": [
+    "**Cybernetics** is the study of how systems of any kind, whether animals, machines, organisations or societies, regulate themselves through the exchange of information, and in particular through feedback, in which the results of an action are fed back to shape the next action.[1][2] The mathematician [[Norbert Wiener]] named the field in 1947 and defined it in the title of his book of 1948 as \"control and communication in the animal and the machine\".[3][1] It grew out of wartime work on guns, radar and computing, and out of a series of interdisciplinary meetings, the Macy conferences, held in New York from 1946 to 1953.[4][2]",
+    "Cybernetics shaped computing, cognitive science, systems theory, ecology and family therapy, and gave the world the prefix 'cyber'.[1][5] It matters for [[Memetics|memetics]] in two ways. Its language of feedback loops describes how ideas and their hosts change each other, and several founders of memetics, notably [[Francis Heylighen]] and the [[Principia Cybernetica Project]], approached culture through cybernetics and evolutionary theory together.[2][6]"
+  ],
+  "sections": [
+    {
+      "title": "Name",
+      "paras": [
+        "The ancient Greek kybernētēs means the steersman of a ship, and Plato used the related adjective for the art of governing people.[1] In 1834 the physicist [[André-Marie Ampère]] used the French cybernétique for the science of government in his classification of knowledge.[1] Wiener wrote that he and the physiologist [[Arturo Rosenblueth]] chose the word in the summer of 1947 because existing terms were biased towards either machines or living things, and they wanted one name for the theory of control and communication in both.[3][1] The steersman was apt: a helmsman watches the ship's heading, compares it with the course he wants and corrects the rudder, a loop of action, sensing and correction."
+      ]
+    },
+    {
+      "title": "Origins",
+      "paras": [
+        "Two papers of 1943 are often taken as the start of the field. In 'Behavior, Purpose and Teleology', Rosenblueth, Wiener and the engineer [[Julian Bigelow]] argued that purposeful behaviour, in animals or machines, can be explained by negative feedback, in which deviation from a goal is fed back to reduce the deviation.[7] In 'A Logical Calculus of the Ideas Immanent in Nervous Activity', the neurophysiologist [[Warren McCulloch]] and the logician [[Walter Pitts]] modelled neurons as simple logical switches, showing how networks of them could compute.[8] Wiener's own wartime research on predicting the paths of aircraft for anti-aircraft fire supplied much of the mathematics.[3][9]",
+        "From 1946 to 1953 the Josiah Macy Jr. Foundation sponsored a series of conferences in New York, chaired by McCulloch, on feedback and circular causal systems in biology and society; they soon took the name Cybernetics.[4] Participants included Wiener, [[John von Neumann]], [[Claude Shannon]], the anthropologists [[Gregory Bateson]] and [[Margaret Mead]], and the physicist [[Heinz von Foerster]], who edited the published transactions with Mead and Hans Lukas Teuber.[4][1] The meetings brought mathematicians, engineers, psychiatrists and social scientists into one conversation and helped lay foundations for what became cognitive science.[4] In Britain a parallel circle, the Ratio Club, met from 1949 to 1958, and W. Ross Ashby's Design for a Brain (1952) and An Introduction to Cybernetics (1956) became standard texts.[1][10]"
+      ]
+    },
+    {
+      "title": "Key ideas",
+      "paras": [
+        {
+          "list": [
+            "Feedback and circular causality: a system's output is measured and returned as input. Negative feedback damps change and keeps a variable near a goal, as a thermostat does; positive feedback amplifies change and can lead to runaway growth or collapse.[1][7]",
+            "Information: following Claude Shannon, information is what reduces uncertainty among possible messages, and control depends on getting the right information to the right place.[4][3]",
+            "Self-regulation and homeostasis: living things and well-designed machines keep themselves stable in a changing environment by constant correction.[2][10]",
+            "Requisite variety: Ashby's law that a regulator can only control a system if it has at least as much variety, or range of possible responses, as the disturbances it must counter.[10][2]",
+            "The black box: a system can be studied by its inputs and outputs without knowing its inner workings.[2]"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Spread and decline",
+      "paras": [
+        "In the 1950s and 1960s cybernetics spread widely. [[Stafford Beer]] applied it to management, most famously in Project Cybersyn, a system for steering the Chilean economy under [[Salvador Allende]]; Bateson applied it to communication in families and to ecology; and in the Soviet Union the field passed from being condemned as bourgeois pseudoscience to official favour from the mid 1950s.[1][5] From the late 1960s Heinz von Foerster and others turned cybernetics on itself to study observing systems, a movement called [[Second-order cybernetics|second-order cybernetics]], which in turn produced theories such as [[Autopoiesis|autopoiesis]].[1][2]",
+        "As a single discipline, cybernetics faded in the English-speaking world from the 1970s. Its parts were absorbed by control engineering, computer science, artificial intelligence, cognitive science and systems theory.[5][2] The historian Ronald Kline has argued that cybernetics nonetheless shaped the way we came to speak of an 'information age'.[5] The word itself lived on in the prefix 'cyber', as in cyberspace.[1]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Cybernetics and [[Memetics|memetics]] share a picture of the world as made of information patterns that act on their surroundings and are changed in turn. A [[Meme|meme]] spreads because it changes the behaviour of its host in ways that lead to more copies; the host's environment then selects which memes survive, a loop of variation, selection and feedback.[6][11] In the 1990s Heylighen, [[Valentin Turchin]] and [[Cliff Joslyn]]'s [[Principia Cybernetica Project]] built an 'evolutionary cybernetics' that included memetics, and it published some of the earliest systematic memetics pages on the web.[6][2] Turchin's theory of the [[Metasystem transition|metasystem transition]] described culture itself as a new level of control that emerged in human evolution.[12]",
+        "Bateson, a Macy participant, also asked how ideas survive in an 'ecology of mind', a question close to the later meme's-eye view.[13] The MADRU wiki's cybernetics page took Wiener's definition and the idea of the closed, circular signalling loop as its starting point.[14] [[GRITCULT]] urged the study of cybernetics and systems as a way into online memetics, calling memes the genes of the internet.[15]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Norbert Wiener",
+    "Second-order cybernetics",
+    "Autopoiesis",
+    "Gregory Bateson",
+    "Metasystem transition",
+    "Global brain"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Cybernetics",
+      "url": "https://en.wikipedia.org/wiki/Cybernetics"
+    },
+    {
+      "kind": "chapter",
+      "author": "Heylighen, Francis; Joslyn, Cliff",
+      "year": 2003,
+      "title": "Cybernetics and Second-Order Cybernetics",
+      "journal": "Encyclopedia of Physical Science and Technology (3rd edition)",
+      "publisher": "Academic Press",
+      "pages": "155-169",
+      "doi": "10.1016/B0-12-227410-5/00161-7"
+    },
+    {
+      "kind": "book",
+      "author": "Wiener, Norbert",
+      "year": 1948,
+      "title": "Cybernetics: Or Control and Communication in the Animal and the Machine",
+      "publisher": "Technology Press and John Wiley; Hermann",
+      "place": "Cambridge, Massachusetts, New York and Paris"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Macy conferences",
+      "url": "https://en.wikipedia.org/wiki/Macy_conferences"
+    },
+    {
+      "kind": "book",
+      "author": "Kline, Ronald R.",
+      "year": 2015,
+      "title": "The Cybernetics Moment: Or Why We Call Our Age the Information Age",
+      "publisher": "Johns Hopkins University Press",
+      "place": "Baltimore"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis",
+      "title": "Memetics",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/MEMES.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Rosenblueth, Arturo; Wiener, Norbert; Bigelow, Julian",
+      "year": 1943,
+      "title": "Behavior, Purpose and Teleology",
+      "journal": "Philosophy of Science",
+      "volume": "10",
+      "issue": "1",
+      "pages": "18-24",
+      "doi": "10.1086/286788"
+    },
+    {
+      "kind": "paper",
+      "author": "McCulloch, Warren S.; Pitts, Walter",
+      "year": 1943,
+      "title": "A logical calculus of the ideas immanent in nervous activity",
+      "journal": "Bulletin of Mathematical Biophysics",
+      "volume": "5",
+      "issue": "4",
+      "pages": "115-133",
+      "doi": "10.1007/BF02478259"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Norbert Wiener",
+      "url": "https://en.wikipedia.org/wiki/Norbert_Wiener"
+    },
+    {
+      "kind": "book",
+      "author": "Ashby, W. Ross",
+      "year": 1956,
+      "title": "An Introduction to Cybernetics",
+      "publisher": "Chapman and Hall",
+      "place": "London"
+    },
+    {
+      "kind": "book",
+      "author": "Blackmore, Susan",
+      "year": 1999,
+      "title": "The Meme Machine",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "isbn": "978-0-19-286212-0"
+    },
+    {
+      "kind": "book",
+      "author": "Turchin, Valentin F.",
+      "year": 1977,
+      "title": "The Phenomenon of Science: A Cybernetic Approach to Human Evolution",
+      "publisher": "Columbia University Press",
+      "place": "New York",
+      "url": "http://pespmc1.vub.ac.be/POSBOOK.html"
+    },
+    {
+      "kind": "book",
+      "author": "Bateson, Gregory",
+      "year": 1972,
+      "title": "Steps to an Ecology of Mind",
+      "publisher": "Chandler",
+      "place": "San Francisco"
+    },
+    {
+      "kind": "madru",
+      "page": "Cybernetics"
+    },
+    {
+      "kind": "post",
+      "id": "1365501966936395777",
+      "q": "THE MEMES ARE THE GENES OF THE INTERNET"
+    }
+  ]
+}

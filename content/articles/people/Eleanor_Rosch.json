@@ -1,0 +1,176 @@
+{
+  "title": "Eleanor Rosch",
+  "type": "person",
+  "short": "American cognitive psychologist (born 1938) whose prototype theory and basic-level categories changed how psychology explains concepts and abstraction.",
+  "aliases": [
+    "Eleanor Rosch Heider",
+    "Eleanor H. Rosch",
+    "Eleanor Heider",
+    "Rosch"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "9 July 1938, New York City",
+    "Nationality": "American",
+    "Fields": "Cognitive psychology",
+    "Institutions": "University of California, Berkeley (from 1971)",
+    "Education": "Reed College; Harvard University (PhD)",
+    "Known for": "Prototype theory; basic-level categories; [[Embodied cognition|the enactive approach]] (with Varela and Thompson)",
+    "Notable works": "\"Natural Categories\" (1973); \"Family Resemblances\" (1975, with Carolyn Mervis); \"Basic Objects in Natural Categories\" (1976); The Embodied Mind (1991)"
+  },
+  "lead": [
+    "**Eleanor Rosch** (born 1938), who published her early work as Eleanor Rosch Heider, is an American psychologist and professor of psychology at the University of California, Berkeley, best known for the prototype theory of categories.[1][2] Her experiments in the 1970s showed that people do not sort things by strict definitions: categories have a graded internal structure, with some members, such as a robin among birds, judged better examples than others, such as a penguin, and recognised faster.[3][4]",
+    "Her work bears on [[Abstraction|abstraction]] because it describes how minds compress the world into concepts. She and her colleagues found that one level of abstraction, the basic level of categories such as chair or dog, is privileged in perception and language because it is the most informative.[5][6] With [[Francisco Varela]] and [[Evan Thompson]] she wrote The Embodied Mind (1991), which helped launch [[Embodied cognition|embodied cognition]], and her work on categories shaped the cognitive linguistics of [[George Lakoff]].[7][8]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Rosch was born in New York City and wrote an undergraduate thesis on Wittgenstein at Reed College.[2][1] After several years as a social worker in Portland, she returned to study at Harvard's Department of Social Relations, where she wrote her doctoral thesis on category formation under Roger Brown.[2] After short posts at Brown University and Connecticut College, she joined the psychology department at Berkeley in 1971.[2] She is a Fellow of the Cognitive Science Society, and her later work has turned to the psychology of religion, including the bearing of Buddhist meditation on psychology.[2]"
+      ]
+    },
+    {
+      "title": "Prototype theory",
+      "paras": [
+        "Rosch's early fieldwork, carried out with Karl Heider, was among the Dani of New Guinea, whose language has only two colour terms, dividing all colours into roughly dark and light. She showed that the Dani could still sort objects by colours for which they had no words, and argued that some basic categories carry a psychological weight that cuts across cultural differences and shapes how things are mentally represented.[2][9]",
+        "In a series of papers from 1973 she developed the general claim. In \"Natural Categories\" (1973) she defined a prototype as the salient stimulus around which a category forms, and later as its most central member.[10][6] In a 1975 study she asked 200 American students to rate how good an example each of a list of items was of a category such as furniture; chairs and sofas came first and telephones near the bottom, and such typicality ratings track other measures, such as how quickly people confirm that something belongs to a category.[3][6][4] With Carolyn Mervis she gave experimental form to Wittgenstein's idea that the things called by one word share a family resemblance, a network of overlapping features, rather than a common definition.[11][4][6]",
+        "Prototype theory was a sharp break with the classical view that a concept is defined by necessary and sufficient conditions, which cannot account for these typicality effects.[4][6] Its critics, among them Daniel Osherson and Edward Smith and later Jerry Fodor and Ernest Lepore, argued that prototypes do not combine as concepts must: the prototype of a pet fish, a guppy in a bowl, has little in common with the prototype of a pet or of a fish.[4][6]"
+      ]
+    },
+    {
+      "title": "Basic-level categories",
+      "paras": [
+        "In \"Basic Objects in Natural Categories\" (1976) Rosch, Mervis, Wayne Gray, David Johnson and Penny Boyes-Braem studied categories arranged in levels of abstraction, from superordinate (furniture, animal) through basic (chair, dog) to subordinate (kitchen chair).[5][6] They defined the basic level as the one with the highest cue validity and category validity: its members share many parts and a recognisable shape, so that a chair is easy to picture while furniture in general is not.[6] Going down to the subordinate level adds few significant features, and going up leaves members with few features in common.[6][5]",
+        "On this account the basic level divides the world into its most informative categories: more general concepts throw away the shared features that make things recognisable, while more specific ones add little.[6] In language, basic-level terms are typically single words, such as robin or gull, while subordinate ones are phrases, such as herring gull.[6]"
+      ]
+    },
+    {
+      "title": "Influence",
+      "paras": [
+        "In the 1970s George Lakoff joined the group at Berkeley that founded cognitive linguistics, influenced by Charles Fillmore's frame semantics and by Rosch's work on categories.[8] With Varela and Thompson she proposed an \"enactive\" approach, in which cognition is the bringing forth of a world through the activity of a living organism, and their book helped make embodiment a current term in cognitive science.[7] Prototype theory remains one of the main accounts of concepts in psychology and philosophy, and a standard topic in the study of [[Concept formation|concept formation]].[4][3]"
+      ]
+    },
+    {
+      "title": "Selected works",
+      "paras": [
+        {
+          "list": [
+            "Heider, E. R. (1972). \"Universals in color naming and memory\". Journal of Experimental Psychology 93 (1): 10 to 20.[9]",
+            "Rosch, E. H. (1973). \"Natural categories\". Cognitive Psychology 4 (3): 328 to 350.[10]",
+            "Rosch, E. (1975). \"Cognitive representations of semantic categories\". Journal of Experimental Psychology: General 104 (3): 192 to 233.[3]",
+            "Rosch, E. and Mervis, C. B. (1975). \"Family resemblances: Studies in the internal structure of categories\". Cognitive Psychology 7 (4): 573 to 605.[11]",
+            "Rosch, E., Mervis, C. B., Gray, W. D., Johnson, D. M. and Boyes-Braem, P. (1976). \"Basic objects in natural categories\". Cognitive Psychology 8 (3): 382 to 439.[5]",
+            "Varela, F. J., Thompson, E. and Rosch, E. (1991). The Embodied Mind: Cognitive Science and Human Experience. MIT Press.[7]"
+          ]
+        }
+      ]
+    }
+  ],
+  "see_also": [
+    "Concept formation",
+    "Abstraction",
+    "Embodied cognition",
+    "George Lakoff",
+    "Francisco Varela"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Eleanor Rosch (Q132475)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q132475"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Eleanor Rosch",
+      "url": "https://en.wikipedia.org/wiki/Eleanor_Rosch"
+    },
+    {
+      "kind": "paper",
+      "author": "Rosch, Eleanor",
+      "year": 1975,
+      "title": "Cognitive representations of semantic categories",
+      "journal": "Journal of Experimental Psychology: General",
+      "volume": "104",
+      "issue": "3",
+      "pages": "192-233",
+      "doi": "10.1037/0096-3445.104.3.192"
+    },
+    {
+      "kind": "web",
+      "title": "Concepts",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/concepts/",
+      "date": "2005-11-07"
+    },
+    {
+      "kind": "paper",
+      "author": "Rosch, Eleanor; Mervis, Carolyn B.; Gray, Wayne D.; Johnson, David M.; Boyes-Braem, Penny",
+      "year": 1976,
+      "title": "Basic objects in natural categories",
+      "journal": "Cognitive Psychology",
+      "volume": "8",
+      "issue": "3",
+      "pages": "382-439",
+      "doi": "10.1016/0010-0285(76)90013-X"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Prototype theory",
+      "url": "https://en.wikipedia.org/wiki/Prototype_theory"
+    },
+    {
+      "kind": "book",
+      "author": "Varela, Francisco J.; Thompson, Evan; Rosch, Eleanor",
+      "year": 1991,
+      "title": "The Embodied Mind: Cognitive Science and Human Experience",
+      "publisher": "MIT Press",
+      "place": "Cambridge, Massachusetts"
+    },
+    {
+      "kind": "web",
+      "author": "Simonsen, Hanne Gram; Eiesland, Eli Anne",
+      "title": "George Lakoff",
+      "site": "Store norske leksikon",
+      "url": "https://snl.no/George_Lakoff",
+      "date": "2025-07-07"
+    },
+    {
+      "kind": "paper",
+      "author": "Heider, Eleanor R.",
+      "year": 1972,
+      "title": "Universals in color naming and memory",
+      "journal": "Journal of Experimental Psychology",
+      "volume": "93",
+      "issue": "1",
+      "pages": "10-20",
+      "doi": "10.1037/h0032606"
+    },
+    {
+      "kind": "paper",
+      "author": "Rosch, Eleanor H.",
+      "year": 1973,
+      "title": "Natural categories",
+      "journal": "Cognitive Psychology",
+      "volume": "4",
+      "issue": "3",
+      "pages": "328-350",
+      "doi": "10.1016/0010-0285(73)90017-0"
+    },
+    {
+      "kind": "paper",
+      "author": "Rosch, Eleanor; Mervis, Carolyn B.",
+      "year": 1975,
+      "title": "Family resemblances: Studies in the internal structure of categories",
+      "journal": "Cognitive Psychology",
+      "volume": "7",
+      "issue": "4",
+      "pages": "573-605",
+      "doi": "10.1016/0010-0285(75)90024-9"
+    }
+  ]
+}

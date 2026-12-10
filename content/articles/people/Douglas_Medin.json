@@ -1,0 +1,51 @@
+{
+  "title": "Douglas Medin",
+  "type": "person",
+  "short": "American psychologist who with Marguerite Schaffer proposed in 1978 the context theory of classification learning.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "13 June 1944",
+    "Nationality": "American",
+    "Fields": "Cognitive psychology; categorisation",
+    "Known for": "Exemplar theory of classification (with Marguerite Schaffer)"
+  },
+  "lead": [
+    "**Douglas Medin** (born 1944) is an American psychologist.[1] In the study of [[Concept formation]] he is listed among the key figures.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Context theory",
+      "paras": [
+        "Medin and Marguerite Schaffer proposed in 1978 that people classify a new item by its similarity to remembered examples, with no summary representation at all.[2] Their paper, \"Context theory of classification learning\", appeared in *Psychological Review*.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Concept formation",
+    "Eleanor Rosch"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Douglas Medin (Q22073619)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q22073619"
+    },
+    {
+      "kind": "paper",
+      "author": "Medin, Douglas L.; Schaffer, Marguerite M.",
+      "year": 1978,
+      "title": "Context theory of classification learning",
+      "journal": "Psychological Review",
+      "volume": "85",
+      "issue": "3",
+      "pages": "207-238",
+      "doi": "10.1037/0033-295X.85.3.207"
+    }
+  ]
+}

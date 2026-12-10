@@ -1,0 +1,207 @@
+{
+  "title": "Virality",
+  "type": "concept",
+  "short": "The tendency of content, products or ideas to spread rapidly from person to person, by analogy with an infectious disease; content that does so 'goes viral'.",
+  "aliases": [
+    "Viral",
+    "Going viral",
+    "Go viral",
+    "Viral content",
+    "Viral phenomenon",
+    "Structural virality"
+  ],
+  "categories": [
+    "Internet culture",
+    "Internet memes",
+    "Memetics"
+  ],
+  "madru": "Viral meme",
+  "infobox": {
+    "Field": "Memetics, media studies, network science, marketing",
+    "Metaphor": "Spread of an infectious disease",
+    "Early uses": "Viral sentences (1983), media virus (1994), viral marketing (1996)",
+    "Related": "[[Social contagion]], [[Information cascade]], [[Attention economy]], [[Viral marketing]], [[Mind virus]], [[Memetracker]]"
+  },
+  "lead": [
+    "**Virality** is the tendency of an item such as a video, image, joke, news story or product to spread rapidly and widely as people pass it on to one another, and by extension the quality of having spread in that way. Content that does so is said to \"go viral\". The term rests on an analogy with infectious disease: viral products and ideas are pictured as growing through person-to-person transmission, each new carrier passing the item on to others.[7]",
+    "The metaphor came into wide use through [[Memetics|memetics]] and media theory in the 1980s and 1990s and was taken up by marketers in the late 1990s.[2][3][4][5] Since then, large datasets from social media have allowed researchers to measure what actually happens when something goes viral. They have found that very popular content often spreads less through long chains of sharing than through a few large broadcasts, that emotional and novel content travels further, and that which items succeed is hard to predict in advance.[7][8][9][10]"
+  ],
+  "sections": [
+    {
+      "title": "Origins of the metaphor",
+      "paras": [
+        "The comparison between ideas and viruses is as old as the [[Meme|meme]] itself. In [[The Selfish Gene]] (1976) [[Richard Dawkins]] quoted his colleague N. K. Humphrey's remark that planting a meme in someone's mind parasitises their brain in the way that a virus parasitises the genetic mechanism of a host cell.[11] In his January 1983 column in Scientific American, [[Douglas Hofstadter]] discussed what a reader had named \"viral sentences\", texts that get their readers to copy them, and in the same column described Dawkins's idea of the meme (see [[Viral sentence]]).[2] Dawkins developed the parasite image at length in his 1993 essay \"Viruses of the Mind\" (see [[Mind virus]]).[3]",
+        "In media theory, [[Douglas Rushkoff]]'s book Media Virus! (1994) described media events such as television shows and news stories as carriers of hidden ideological content that spreads through conversation and imitation, and examined activists and artists who used such vehicles on purpose. Rushkoff's own site credits the book with coining the concept of \"viral media\".[4] In December 1996 [[Jeffrey Rayport]], writing in Fast Company, urged marketers to think of a virus as \"the ultimate marketing program\" and to embrace what he called \"viral marketing\" (see [[Viral marketing]]).[5]"
+      ]
+    },
+    {
+      "title": "In memetics",
+      "paras": [
+        "For memetics, virality is the visible success of a meme that copies itself well. The preserved MADRU wiki defined a viral meme as one that has reached enough fitness and adaptation to its environment to become self-sustaining and spread to other hosts at an exponential rate, which requires each [[Host (memetics)|host]] to infect, on average, more than one other person.[1] The idea corresponds to one of the qualities Dawkins named as making a replicator successful, fecundity, the speed at which copies are made (see [[Fidelity, fecundity and longevity]]).[11]",
+        "The communication scholar [[Limor Shifman]] has argued that virality and memes should be kept apart. In her account a viral \"mostly comprises a single cultural unit that propagates in many copies\", such as a single video forwarded unchanged, while an [[Internet meme|internet meme]] \"is always a collection of texts\", a family of variants made by many users. Many memes begin as virals and become memes when people start altering them.[6]"
+      ]
+    },
+    {
+      "title": "Measuring virality",
+      "paras": [
+        "The disease metaphor implies that viral content grows over many generations, each sharer passing it to a few others. In 2016 Sharad Goel, Ashton Anderson, Jake Hofman and Duncan Watts tested this using a billion diffusion events on Twitter, including news stories, videos, images and petitions. They proposed a measure of \"structural virality\" that runs from content made popular by a single large broadcast to content spread through many generations of sharing.[7] They found great structural diversity, with popular items spreading by broadcast, by viral chains and by every mix of the two, but structural virality was usually low regardless of size, suggesting that popularity was largely driven by the size of the largest single broadcast.[7] A simple contagion model on a network reproduced some of these findings but not the observed diversity.[7]"
+      ]
+    },
+    {
+      "title": "What makes content spread",
+      "paras": [
+        "[[Jonah Berger]] and Katherine Milkman studied how widely New York Times articles published over a three-month period were shared. Positive content was more viral than negative content, but arousal mattered more than valence: articles that evoked high-arousal emotions such as awe, anger or anxiety were shared more, while those that evoked low-arousal emotions such as sadness were shared less. Surprising, interesting and practically useful content was also shared more, and experiments supported a causal role for emotional arousal.[8]",
+        "Soroush Vosoughi, [[Deb Roy]] and Sinan Aral examined about 126,000 true and false news stories spread on Twitter between 2006 and 2017. Falsehood spread significantly farther, faster, deeper and more broadly than the truth in every category, most of all for political news. False stories were more novel, which suggests that people are more likely to share novel information, and automated accounts spread true and false news at the same rate, so the difference came from human sharing.[9]"
+      ]
+    },
+    {
+      "title": "Predictability",
+      "paras": [
+        "Whether a given item will go viral is hard to predict. In an online music market experiment by [[Matthew J. Salganik|Matthew Salganik]], Peter Sheridan Dodds and Duncan Watts, letting participants see what others had downloaded made success both more unequal and less predictable (see [[Information cascade]]).[10] A model by Lilian Weng and colleagues showed that competition for limited attention on a social network is enough to make a few memes go viral while most do not, without assuming that the winners are intrinsically better (see [[Attention economy]]).[12]",
+        "Prediction becomes easier once spreading has begun. Studying photo reshares on Facebook, Justin Cheng and colleagues found that whether a cascade would keep growing could be predicted well from its early reshares, that the speed and structure of early sharing were the key predictors, and that early breadth was a better sign of a large cascade than early depth.[13]"
+      ]
+    },
+    {
+      "title": "Significance",
+      "paras": [
+        "Virality is the everyday word for the phenomenon memetics set out to explain, and the online record has turned it into something that can be measured. The research complicates the original metaphor in two ways. Much of what is called viral reaches its audience through broadcasts by a few large accounts rather than by chains of individual sharing, and success depends heavily on chance, timing and the competition for attention as well as on the content itself.[7][10][12] Shifman's distinction also suggests that virality alone does not make a meme: what turns a viral item into a lasting internet meme is variation by its audience.[6]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Viral marketing",
+    "Social contagion",
+    "Information cascade",
+    "Attention economy",
+    "Memetracker",
+    "Mind virus",
+    "Viral sentence",
+    "Internet meme"
+  ],
+  "sources": [
+    {
+      "kind": "madru",
+      "page": "Viral meme"
+    },
+    {
+      "kind": "paper",
+      "author": "Hofstadter, Douglas R.",
+      "year": 1983,
+      "title": "Metamagical Themas: Virus-like sentences and self-replicating structures",
+      "journal": "Scientific American",
+      "volume": "248",
+      "issue": "1",
+      "pages": "14-22",
+      "doi": "10.1038/scientificamerican0183-14"
+    },
+    {
+      "kind": "chapter",
+      "author": "Dawkins, Richard",
+      "year": 1993,
+      "title": "Viruses of the Mind",
+      "book": "Dennett and His Critics: Demystifying Mind",
+      "editor": "Bo Dahlbom",
+      "publisher": "Blackwell",
+      "place": "Cambridge, Mass."
+    },
+    {
+      "kind": "book",
+      "author": "Rushkoff, Douglas",
+      "year": 1994,
+      "title": "Media Virus! Hidden Agendas in Popular Culture",
+      "publisher": "Ballantine Books",
+      "place": "New York",
+      "isbn": "978-0-345-38276-4",
+      "url": "https://rushkoff.com/books/media-virus"
+    },
+    {
+      "kind": "web",
+      "author": "Rayport, Jeffrey",
+      "title": "The Virus of Marketing",
+      "site": "Fast Company",
+      "url": "https://www.fastcompany.com/27701/virus-marketing",
+      "date": "1996-12-31"
+    },
+    {
+      "kind": "web",
+      "author": "Jenkins, Henry",
+      "title": "A Meme Is a Terrible Thing to Waste: An Interview with Limor Shifman (Part Two)",
+      "site": "Confessions of an Aca-Fan",
+      "url": "https://www.henryjenkins.org/blog/2014/02/a-meme-is-a-terrible-thing-to-waste-an-interview-with-limor-shifman-part-two.html",
+      "date": "2014-02-19"
+    },
+    {
+      "kind": "paper",
+      "author": "Goel, Sharad; Anderson, Ashton; Hofman, Jake; Watts, Duncan J.",
+      "year": 2016,
+      "title": "The Structural Virality of Online Diffusion",
+      "journal": "Management Science",
+      "volume": "62",
+      "issue": "1",
+      "pages": "180-196",
+      "doi": "10.1287/mnsc.2015.2158"
+    },
+    {
+      "kind": "paper",
+      "author": "Berger, Jonah; Milkman, Katherine L.",
+      "year": 2012,
+      "title": "What Makes Online Content Viral?",
+      "journal": "Journal of Marketing Research",
+      "volume": "49",
+      "issue": "2",
+      "pages": "192-205",
+      "doi": "10.1509/jmr.10.0353"
+    },
+    {
+      "kind": "paper",
+      "author": "Vosoughi, Soroush; Roy, Deb; Aral, Sinan",
+      "year": 2018,
+      "title": "The spread of true and false news online",
+      "journal": "Science",
+      "volume": "359",
+      "issue": "6380",
+      "pages": "1146-1151",
+      "doi": "10.1126/science.aap9559"
+    },
+    {
+      "kind": "paper",
+      "author": "Salganik, Matthew J.; Dodds, Peter Sheridan; Watts, Duncan J.",
+      "year": 2006,
+      "title": "Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market",
+      "journal": "Science",
+      "volume": "311",
+      "issue": "5762",
+      "pages": "854-856",
+      "doi": "10.1126/science.1121066"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "chapter": "11, Memes: the new replicators"
+    },
+    {
+      "kind": "paper",
+      "author": "Weng, Lilian; Flammini, Alessandro; Vespignani, Alessandro; Menczer, Filippo",
+      "year": 2012,
+      "title": "Competition among memes in a world with limited attention",
+      "journal": "Scientific Reports",
+      "volume": "2",
+      "pages": "335",
+      "doi": "10.1038/srep00335"
+    },
+    {
+      "kind": "paper",
+      "author": "Cheng, Justin; Adamic, Lada; Dow, P. Alex; Kleinberg, Jon; Leskovec, Jure",
+      "year": 2014,
+      "title": "Can cascades be predicted?",
+      "journal": "Proceedings of the 23rd International Conference on World Wide Web",
+      "pages": "925-936",
+      "doi": "10.1145/2566486.2567997",
+      "url": "https://arxiv.org/abs/1403.4608"
+    }
+  ]
+}

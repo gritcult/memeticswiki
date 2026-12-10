@@ -1,0 +1,48 @@
+{
+  "title": "Epidemiology of representations",
+  "type": "theory",
+  "short": "Dan Sperber's programme for explaining culture as the distribution of mental and public representations across a population, rooted in cognitive psychology.",
+  "aliases": ["Cultural epidemiology", "Epidemiological approach to culture"],
+  "categories": ["Cultural evolution", "Cognitive science", "Criticism"],
+  "infobox": {
+    "Coined by": "[[Dan Sperber]]",
+    "First use": "1985 (Malinowski Memorial Lecture, 1984)",
+    "Field": "Anthropology, cognitive science, cultural evolution",
+    "Related": "[[Cultural attraction theory]], [[Memetics]], [[Social contagion]]"
+  },
+  "lead": [
+    "The **epidemiology of representations** is an approach to explaining culture proposed by the French anthropologist [[Dan Sperber]] in his 1984 Malinowski Memorial Lecture, published in the journal Man in 1985. It treats cultural facts as distributions of representations, such as beliefs, concepts, stories and norms, across a human population, and asks why some representations spread widely and last while others do not, much as epidemiology asks why some diseases spread.[1][2]",
+    "The approach shares the epidemic metaphor with [[Memetics|memetics]] but draws an opposite lesson from it. For Sperber, ideas are almost never copied: each transmission is a transformation, faithful reproduction is the exception, and the stability of culture must be explained by the psychology of the people who hold the ideas. This led directly to [[Cultural attraction theory|cultural attraction theory]] and to Sperber's well-known objection to the [[Meme|meme]].[1][3][4]"
+  ],
+  "sections": [
+    {"title": "The proposal", "paras": [
+      "Sperber started from a population view of culture. A human group, he wrote, hosts a much larger population of representations, some held by one person for a few seconds and others shared by everyone for generations. Culture, on this view, is the set of widely and durably distributed representations, and there is no sharp line between cultural and individual ones: representations are simply more or less cultural.[1] To explain culture is therefore to explain why some representations are more \"catching\" than others.[1]",
+      "Representations come in two concrete forms. Mental representations exist inside brains; public representations, such as utterances, texts and images, exist in the environment between brains. Cultural transmission is a chain in which mental representations are expressed as public ones, which are then interpreted to produce new mental representations in other people.[1][2]",
+      "The analogy with epidemiology works at two levels. On the surface, some representations behave like endemic diseases, passing slowly across generations as traditions, while others behave like epidemics, sweeping through a population and vanishing, as fashions do.[1] More deeply, Sperber argued, epidemiology does not study an autonomous level of reality; it depends on pathology, the study of how diseases affect individual bodies. In the same way, an epidemiology of representations must be rooted in cognitive psychology, the study of how minds take in, store and transform information.[1]"
+    ]},
+    {"title": "Transformation, not replication", "paras": [
+      "Sperber's key departure from biological models was his claim about fidelity. Infectious diseases spread by the replication of viruses or bacteria, with occasional mutation. Representations, he argued, tend to be transformed every time they are transmitted: a listener does not reproduce the speaker's thought but builds a thought of their own, more or less close to it. An epidemiology of representations is therefore first a study of transformations, in which faithful reproduction is a limiting case.[1]",
+      "On this basis he criticised the mathematical models of [[Luigi Luca Cavalli-Sforza]] and [[Marcus Feldman]], which borrowed from disease epidemiology, for underrating the differences between catching a disease and acquiring an idea, and he applied the same criticism to the models of [[Richard Dawkins]] and of [[Charles Lumsden]] and [[E. O. Wilson]].[1] The question then becomes why some representations stay relatively stable despite constant transformation.[1]"
+    ]},
+    {"title": "Dispositions and susceptibilities", "paras": [
+      "Sperber's answer drew on a distinction between dispositions and susceptibilities. Dispositions are capacities that natural selection favoured; susceptibilities are side effects of those dispositions, which may only show themselves in new environments. His example was the evolved taste for sweet food, which was useful where sugar was scarce and became a weakness once sugar was manufactured.[1] Cultural representations, he suggested, often spread because they engage such susceptibilities, and he applied the idea to folk concepts, religious belief, oral narrative and institutions.[1]",
+      "The essays collected in Explaining Culture: A Naturalistic Approach (1996) extended the programme, and in later work with Nicolas Claidière the stable forms towards which transformed representations converge were named cultural attractors.[2][5]"
+    ]},
+    {"title": "Relation to memetics", "paras": [
+      "Memetics and the epidemiology of representations both describe culture as something that spreads through populations, and both borrow the vocabulary of contagion. Writers on memes spoke of [[Mind virus|mind viruses]] and [[Thought Contagion|thought contagion]], and Sperber himself asked why some ideas are more contagious than others.[1][6]",
+      "The difference lies in the assumed mechanism. Memetics, following Dawkins, takes ideas to be replicators that are copied and selected. Sperber held that most cultural items are produced again and again with a causal link between the productions, but are not copied from one another.[3] In his 2000 chapter in [[Darwinizing Culture]] he set out three conditions for one item to be a replication of another: it must be caused by the original, be similar to it in relevant respects, and obtain the information that makes it similar from the original.[3] Chain letters meet these conditions and so count as true memes, but most of culture, he argued, does not, since learners fill in what they receive from their own knowledge and evolved expectations. He concluded that \"the grand project of memetics\" was \"misguided\".[3]",
+      "Many researchers in [[Cultural evolution|cultural evolution]] now accept the core of this point, though they disagree about how much it matters. [[Dual inheritance theory|Dual inheritance]] theorists reply that their models never assumed faithful replicators, and that population-level biases can keep culture stable even when individual copying is poor.[7][8]"
+    ]}
+  ],
+  "see_also": ["Dan Sperber", "Cultural attraction theory", "Criticism of memetics", "Cultural transmission", "Mind virus"],
+  "sources": [
+    {"kind": "paper", "author": "Sperber, Dan", "year": 1985, "title": "Anthropology and psychology: towards an epidemiology of representations", "journal": "Man (New Series)", "volume": "20", "issue": "1", "pages": "73-89", "doi": "10.2307/2802222", "url": "http://www.dan.sperber.fr/wp-content/uploads/1985_anthropology-and-psychology.pdf"},
+    {"kind": "book", "author": "Sperber, Dan", "year": 1996, "title": "Explaining Culture: A Naturalistic Approach", "publisher": "Blackwell", "place": "Oxford", "isbn": "0-631-20045-2"},
+    {"kind": "chapter", "author": "Sperber, Dan", "year": 2000, "title": "An objection to the memetic approach to culture", "book": "Darwinizing Culture: The Status of Memetics as a Science", "editor": "Aunger, Robert", "publisher": "Oxford University Press", "place": "Oxford", "pages": "163-173", "doi": "10.1093/acprof:oso/9780192632449.003.0008", "url": "http://www.dan.sperber.fr/wp-content/uploads/2000_an-objection-to-the-memetic-approach-to-culture.pdf"},
+    {"kind": "web", "author": "Sperber, Dan", "title": "Dan Sperber: biography and books", "site": "dan.sperber.fr", "url": "https://www.dan.sperber.fr/?page_id=2"},
+    {"kind": "paper", "author": "Claidière, Nicolas; Sperber, Dan", "year": 2007, "title": "The role of attraction in cultural evolution", "journal": "Journal of Cognition and Culture", "volume": "7", "issue": "1-2", "pages": "89-111", "doi": "10.1163/156853707X171829"},
+    {"kind": "book", "author": "Lynch, Aaron", "year": 1996, "title": "Thought Contagion: How Belief Spreads Through Society", "publisher": "Basic Books", "place": "New York"},
+    {"kind": "paper", "author": "Henrich, Joseph; Boyd, Robert; Richerson, Peter J.", "year": 2008, "title": "Five misunderstandings about cultural evolution", "journal": "Human Nature", "volume": "19", "issue": "2", "pages": "119-137", "doi": "10.1007/s12110-008-9037-1"},
+    {"kind": "paper", "author": "Acerbi, Alberto; Mesoudi, Alex", "year": 2015, "title": "If we are all cultural Darwinians what's the fuss about? Clarifying recent disagreements in the field of cultural evolution", "journal": "Biology and Philosophy", "volume": "30", "issue": "4", "pages": "481-503", "doi": "10.1007/s10539-015-9490-2"}
+  ]
+}

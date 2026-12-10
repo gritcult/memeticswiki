@@ -1,0 +1,56 @@
+{
+  "title": "Benoit Mandelbrot",
+  "type": "person",
+  "short": "Polish-born French and American mathematician (1924 to 2010), best known for fractal geometry, whose name is linked with the modern form of the Lindy heuristic.",
+  "aliases": [
+    "Benoît Mandelbrot",
+    "Mandelbrot"
+  ],
+  "categories": [
+    "People",
+    "Memes and markets"
+  ],
+  "infobox": {
+    "Born": "20 November 1924",
+    "Died": "14 October 2010",
+    "Nationality": "Polish-born; French and American",
+    "Fields": "Mathematics, economics",
+    "Known for": "Fractal geometry; a study of cotton-price markets"
+  },
+  "lead": [
+    "**Benoit Mandelbrot** (1924 to 2010) was a Polish-born French and American mathematician whose career also took in economics and computer graphics, much of it at IBM.[1][3] Memetics meets him through the [[Lindy paradox|Lindy heuristic]], the rule of thumb that the longer a non-perishable thing such as an idea has lasted, the longer it can be expected to last."
+  ],
+  "sections": [
+    {
+      "title": "Link to the Lindy heuristic",
+      "paras": [
+        "The name Lindy dates from the 1960s, but the heuristic took its modern form later, through Mandelbrot and [[Nassim Nicholas Taleb]].[2] Taleb discusses the principle in his book Antifragile (2012).[2]",
+        "The same reasoning leaves the heuristic itself open to a puzzle: a concept whose modern form is recent has, by its own test, a short expected life, an observation recorded in discussions of the paradox.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Lindy paradox"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Benoit Mandelbrot (Q101740)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q101740"
+    },
+    {
+      "kind": "book",
+      "author": "Taleb, Nassim Nicholas",
+      "year": 2012,
+      "title": "Antifragile: Things That Gain from Disorder",
+      "publisher": "Random House",
+      "place": "New York"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Benoit Mandelbrot",
+      "url": "https://en.wikipedia.org/wiki/Benoit_Mandelbrot"
+    }
+  ]
+}

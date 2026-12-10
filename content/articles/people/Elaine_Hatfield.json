@@ -1,0 +1,51 @@
+{
+  "title": "Elaine Hatfield",
+  "type": "person",
+  "short": "American social psychologist known for research on emotional contagion with John Cacioppo and Richard Rapson.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "22 October 1937",
+    "Nationality": "American",
+    "Fields": "Social psychology",
+    "Known for": "Emotional contagion (with Cacioppo and Rapson)"
+  },
+  "lead": [
+    "**Elaine Hatfield** (born 1937) is an American social psychologist.[1] In discussions of [[Crowd psychology]] she is cited for work on emotional contagion, the tendency to mimic and synchronise with other people's expressions and so to converge emotionally.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Emotional contagion",
+      "paras": [
+        "Hatfield, [[John T. Cacioppo|John Cacioppo]] and [[Richard Rapson]] gave a short statement of the idea in \"Emotional Contagion\", published in *Current Directions in Psychological Science* in 1993.[2] Psychologists have kept this narrower notion of emotional contagion.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Crowd psychology",
+    "Social contagion"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Elaine Hatfield (Q1324810)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1324810"
+    },
+    {
+      "kind": "paper",
+      "author": "Hatfield, Elaine; Cacioppo, John T.; Rapson, Richard L.",
+      "year": 1993,
+      "title": "Emotional Contagion",
+      "journal": "Current Directions in Psychological Science",
+      "volume": "2",
+      "issue": "3",
+      "pages": "96-100",
+      "doi": "10.1111/1467-8721.ep10770953"
+    }
+  ]
+}

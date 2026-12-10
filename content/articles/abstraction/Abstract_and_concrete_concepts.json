@@ -1,0 +1,182 @@
+{
+  "title": "Abstract and concrete concepts",
+  "type": "concept",
+  "short": "The psychological distinction between concepts of perceivable things, such as dog, and concepts without a single physical referent, such as freedom.",
+  "aliases": [
+    "Abstract concepts",
+    "Concrete concepts",
+    "Concreteness effect",
+    "Abstract words",
+    "Concreteness"
+  ],
+  "categories": [
+    "Abstraction",
+    "Cognitive science",
+    "Linguistics"
+  ],
+  "infobox": {
+    "Field": "Cognitive psychology, psycholinguistics, [[Embodied cognition|embodied cognition]]",
+    "Key ideas": "Concreteness effect, dual coding, context availability, words as social tools",
+    "Related": "[[Abstract object]], [[Conceptual metaphor]], [[Ladder of abstraction]], [[Concept formation]]"
+  },
+  "lead": [
+    "In psychology and linguistics, **concrete concepts** are concepts of things that can be perceived and acted on, such as \"apple\" or \"hammer\", while **abstract concepts** lack a single perceivable referent and are understood through situations, inner states, language and social practice, as with \"freedom\", \"theory\" or \"debt\".[1][2] Concreteness is usually treated as a matter of degree, measured by asking people to rate how far a word's meaning can be experienced directly through the senses.[3]",
+    "The distinction matters for the study of [[Abstraction|abstraction]] because abstract concepts are the hardest test for theories of how concepts are represented. Classical symbolic theories treat all concepts alike, while [[Embodied cognition|embodied]] theories must explain how thought grounded in the body reaches ideas such as justice or number.[1] It is distinct from the philosophical contrast between abstract and concrete objects, discussed under [[Abstract object]], which concerns what exists rather than how people think."
+  ],
+  "sections": [
+    {
+      "title": "The concreteness effect",
+      "paras": [
+        "A long series of experiments has found that concrete words are generally remembered better, recognised faster and learned earlier than abstract words; this is called the concreteness effect.[1][2] Two classic explanations were offered. In [[Allan Paivio]]'s dual coding theory, concrete words are stored both in a verbal code and in a non-verbal imagery code, giving two routes to recall, while abstract words rely mainly on the verbal code.[2][4] In the context availability theory of Paula Schwanenflugel and colleagues, abstract words are harder because it is harder to call to mind a context in which they make sense; when context is supplied, the difference shrinks.[5]",
+        "Brain imaging has found partly different patterns of activation for the two kinds of word. In one widely cited study, Jeffrey Binder and colleagues found that abstract words drew more on left inferior frontal areas linked with verbal working memory and were processed almost entirely in the left hemisphere, while concrete words engaged additional association areas in both hemispheres, a result consistent with the idea that abstract concepts depend more on language.[6]",
+        "The effect is not universal. Stavroula-Thaleia Kousta, [[Gabriella Vigliocco]] and colleagues found that when imageability and context availability were controlled, abstract words were processed faster than concrete ones, and argued that abstract words carry more emotional content, which helps ground them.[7]"
+      ]
+    },
+    {
+      "title": "Measuring concreteness",
+      "paras": [
+        "Concreteness is measured with norms: large sets of ratings in which participants judge each word on a scale from abstract to concrete. In 2014 Marc Brysbaert, Amy Beth Warriner and Victor Kuperman published ratings for about forty thousand generally known English word lemmas and expressions, collected online, which have become a standard resource for research on language and memory.[3] The ratings treat concreteness as a continuum rather than a division into two classes.[3]"
+      ]
+    },
+    {
+      "title": "How abstract concepts are grounded",
+      "paras": [
+        "Embodied and grounded theories have proposed several sources for abstract meaning, often combined in what are called multiple representation views.[1]",
+        {
+          "list": [
+            "Metaphor. [[Conceptual metaphor]] theory holds that abstract domains borrow structure from concrete ones, as when time is understood in terms of space or affection in terms of warmth.[8]",
+            "Situations and inner states. [[Lawrence Barsalou]] and Katja Wiemer-Hastings argued that abstract concepts are grounded in simulations of whole situations, including events, social relations and introspective states, rather than single objects.[9]",
+            "Emotion. Kousta and colleagues proposed that emotional experience grounds many abstract words.[7]",
+            "Language and other people. [[Anna Borghi]] and Ferdinand Binkofski's \"words as social tools\" view holds that abstract concepts are learned and used more through language and social interaction than concrete ones, because they lack an object to point to; other people and their words help bind together the varied situations to which an abstract word applies.[10][1]"
+          ]
+        },
+        "A 2017 review by Borghi and colleagues in Psychological Bulletin judged the most promising approach to be multiple representation views, which combine embodied grounding with linguistic and social experience, and left open whether any single framework can explain all the varieties of abstract concepts.[1]"
+      ]
+    },
+    {
+      "title": "Abstract concepts and memetics",
+      "paras": [
+        "If abstract concepts depend more on language and other people than concrete ones do, they are also more dependent on cultural transmission. A child can learn \"dog\" by meeting dogs, but learns \"justice\" or \"inflation\" mainly from how others use the words.[10] This makes abstract concepts a natural subject for [[Memetics|memetics]]: they are passed on as patterns of use, vary between communities, and can drift in meaning as they spread. [[S. I. Hayakawa]]'s [[Ladder of abstraction|ladder of abstraction]] made a related point in 1941, warning that talk at the highest levels of abstraction loses contact with any case that can be checked.[11]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Concept formation",
+    "Embodied cognition",
+    "Conceptual metaphor",
+    "Abstract object",
+    "Ladder of abstraction",
+    "Abstraction"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Borghi, Anna M.; Binkofski, Ferdinand; Castelfranchi, Cristiano; Cimatti, Felice; Scorolli, Claudia; Tummolini, Luca",
+      "year": 2017,
+      "title": "The challenge of abstract concepts",
+      "journal": "Psychological Bulletin",
+      "volume": "143",
+      "issue": "3",
+      "pages": "263-292",
+      "doi": "10.1037/bul0000089"
+    },
+    {
+      "kind": "book",
+      "author": "Paivio, Allan",
+      "year": 1971,
+      "title": "Imagery and Verbal Processes",
+      "publisher": "Holt, Rinehart and Winston",
+      "place": "New York"
+    },
+    {
+      "kind": "paper",
+      "author": "Brysbaert, Marc; Warriner, Amy Beth; Kuperman, Victor",
+      "year": 2014,
+      "title": "Concreteness ratings for 40 thousand generally known English word lemmas",
+      "journal": "Behavior Research Methods",
+      "volume": "46",
+      "issue": "3",
+      "pages": "904-911",
+      "doi": "10.3758/s13428-013-0403-5"
+    },
+    {
+      "kind": "book",
+      "author": "Paivio, Allan",
+      "year": 1986,
+      "title": "Mental Representations: A Dual Coding Approach",
+      "publisher": "Oxford University Press",
+      "place": "New York"
+    },
+    {
+      "kind": "paper",
+      "author": "Schwanenflugel, Paula J.; Harnishfeger, Katherine K.; Stowe, Randall W.",
+      "year": 1988,
+      "title": "Context availability and lexical decisions for abstract and concrete words",
+      "journal": "Journal of Memory and Language",
+      "volume": "27",
+      "issue": "5",
+      "pages": "499-520",
+      "doi": "10.1016/0749-596X(88)90022-8"
+    },
+    {
+      "kind": "paper",
+      "author": "Binder, Jeffrey R.; Westbury, Chris F.; McKiernan, Kristen A.; Possing, Edward T.; Medler, David A.",
+      "year": 2005,
+      "title": "Distinct brain systems for processing concrete and abstract concepts",
+      "journal": "Journal of Cognitive Neuroscience",
+      "volume": "17",
+      "issue": "6",
+      "pages": "905-917",
+      "doi": "10.1162/0898929054021102"
+    },
+    {
+      "kind": "paper",
+      "author": "Kousta, Stavroula-Thaleia; Vigliocco, Gabriella; Vinson, David P.; Andrews, Mark; Del Campo, Elena",
+      "year": 2011,
+      "title": "The representation of abstract words: Why emotion matters",
+      "journal": "Journal of Experimental Psychology: General",
+      "volume": "140",
+      "issue": "1",
+      "pages": "14-34",
+      "doi": "10.1037/a0021446"
+    },
+    {
+      "kind": "book",
+      "author": "Lakoff, George; Johnson, Mark",
+      "year": 1999,
+      "title": "Philosophy in the Flesh: The Embodied Mind and Its Challenge to Western Thought",
+      "publisher": "Basic Books",
+      "place": "New York",
+      "isbn": "0-465-05673-3"
+    },
+    {
+      "kind": "chapter",
+      "author": "Barsalou, Lawrence W.; Wiemer-Hastings, Katja",
+      "year": 2005,
+      "title": "Situating abstract concepts",
+      "book": "Grounding Cognition: The Role of Perception and Action in Memory, Language, and Thinking",
+      "editor": "Diane Pecher and Rolf A. Zwaan",
+      "publisher": "Cambridge University Press",
+      "place": "Cambridge"
+    },
+    {
+      "kind": "book",
+      "author": "Borghi, Anna M.; Binkofski, Ferdinand",
+      "year": 2014,
+      "title": "Words as Social Tools: An Embodied View on Abstract Concepts",
+      "publisher": "Springer",
+      "place": "New York",
+      "doi": "10.1007/978-1-4614-9539-0"
+    },
+    {
+      "kind": "book",
+      "author": "Hayakawa, S. I.",
+      "year": 1941,
+      "title": "Language in Action: A Guide to Accurate Thinking, Reading and Writing",
+      "publisher": "Harcourt, Brace and Company",
+      "place": "New York",
+      "pages": "99-101",
+      "url": "https://archive.org/details/languageinaction00inhaya"
+    }
+  ]
+}

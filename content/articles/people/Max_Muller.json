@@ -1,0 +1,71 @@
+{
+  "title": "Max Müller",
+  "type": "person",
+  "short": "German-born British philologist (1823 to 1900) whose ideas about the struggle among words Darwin cited.",
+  "aliases": [
+    "Friedrich Max Müller"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "Linguistics"
+  ],
+  "infobox": {
+    "Born": "6 December 1823",
+    "Died": "28 October 1900",
+    "Nationality": "German-born British",
+    "Fields": "Comparative philology; Indology; religious studies",
+    "Notable works": "Sacred Books of the East (editor)"
+  },
+  "lead": [
+    "**Friedrich Max Müller** (1823 to 1900) was a German-born British comparative philologist and orientalist, a founder of Indology and of the academic study of religion.[1][2] In the history of [[Cultural evolution|cultural evolution]] he is cited because [[Charles Darwin]] followed him in describing a struggle for life among the words and grammatical forms of a language.[3][4]"
+  ],
+  "sections": [
+    {
+      "title": "Life and work",
+      "paras": [
+        "Müller became a professor at Oxford, first of modern languages and then of comparative philology, a chair created for him that he held for the rest of his life.[2] He directed the 50-volume Sacred Books of the East, a set of English translations that continued after his death, and edited the Rigveda with its commentary.[2] He preferred theistic evolution to the Darwinian kind.[2]"
+      ]
+    },
+    {
+      "title": "Language and cultural evolution",
+      "paras": [
+        "In The Descent of Man (1871) Darwin wrote that, following Müller, one could speak of a struggle for life among words and forms, in which favoured ones survive.[3] Writers on cultural evolution treat such comparisons between languages and species as an early form of the idea that cultural items vary and are selected.[4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cultural evolution",
+    "Language"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Max Müller (Q60074)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q60074"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Max Müller",
+      "url": "https://en.wikipedia.org/wiki/Max_M%C3%BCller"
+    },
+    {
+      "kind": "book",
+      "author": "Darwin, Charles",
+      "year": 1871,
+      "title": "The Descent of Man, and Selection in Relation to Sex",
+      "publisher": "John Murray",
+      "place": "London",
+      "pages": "vol. 1, 59-61"
+    },
+    {
+      "kind": "web",
+      "author": "Lewens, Tim; Buskell, Andrew",
+      "title": "Cultural Evolution",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/evolution-cultural/",
+      "date": "2023-05-22"
+    }
+  ]
+}

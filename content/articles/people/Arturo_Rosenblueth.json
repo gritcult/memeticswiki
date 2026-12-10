@@ -1,0 +1,67 @@
+{
+  "title": "Arturo Rosenblueth",
+  "type": "person",
+  "short": "Mexican physiologist (1900 to 1970) who, with Norbert Wiener, named and co-founded cybernetics.",
+  "categories": [
+    "People",
+    "Cybernetics",
+    "Systems theory"
+  ],
+  "infobox": {
+    "Born": "2 October 1900",
+    "Died": "20 September 1970",
+    "Nationality": "Mexican",
+    "Fields": "Physiology, philosophy of science",
+    "Known for": "Co-founding cybernetics; \"Behavior, Purpose and Teleology\" (1943)"
+  },
+  "lead": [
+    "**Arturo Rosenblueth** (1900 to 1970) was a Mexican physiologist and physician who worked with [[Norbert Wiener]] on the foundations of [[Cybernetics]].[1]"
+  ],
+  "sections": [
+    {
+      "title": "Role in cybernetics",
+      "paras": [
+        "In the 1943 paper \"Behavior, Purpose and Teleology\", written with Wiener and [[Julian Bigelow]], Rosenblueth helped explain purposeful behaviour through negative feedback.[2] The paper appeared in the journal Philosophy of Science in 1943, and it is an early statement of the view that goal-directed behaviour in animals and machines can be described in the same terms.[2] Wiener wrote that he and Rosenblueth chose the word cybernetics in the summer of 1947, because existing terms leaned towards either machines or living things and they wanted one name for the theory of control and communication in both.[3]",
+        "Wiener's ideas passed through the Macy conferences to later systems thinkers, among them the evolutionary cybernetics of the [[Principia Cybernetica Project]], which treated [[Meme|memes]] as cybernetic replicators.[4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cybernetics",
+    "Norbert Wiener"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Arturo Rosenblueth (Q121729)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q121729"
+    },
+    {
+      "kind": "paper",
+      "author": "Rosenblueth, Arturo; Wiener, Norbert; Bigelow, Julian",
+      "year": 1943,
+      "title": "Behavior, Purpose and Teleology",
+      "journal": "Philosophy of Science",
+      "volume": "10",
+      "issue": "1",
+      "pages": "18-24",
+      "doi": "10.1086/286788"
+    },
+    {
+      "kind": "book",
+      "author": "Wiener, Norbert",
+      "year": 1948,
+      "title": "Cybernetics: Or Control and Communication in the Animal and the Machine",
+      "publisher": "Technology Press and John Wiley; Hermann",
+      "place": "Cambridge, Massachusetts, New York and Paris"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis",
+      "title": "Memetics",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/MEMES.html"
+    }
+  ]
+}

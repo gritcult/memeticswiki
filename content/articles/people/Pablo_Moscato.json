@@ -1,0 +1,80 @@
+{
+  "title": "Pablo Moscato",
+  "type": "person",
+  "short": "Computer scientist who introduced the term memetic algorithm in a 1989 Caltech technical report.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Computing",
+    "Artificial intelligence"
+  ],
+  "infobox": {
+    "Fields": "Computer science; data science; bioinformatics",
+    "Known for": "[[Memetic algorithm]]s",
+    "Notable works": "On Evolution, Search, Optimization, Genetic Algorithms and Martial Arts: Towards Memetic Algorithms (1989)"
+  },
+  "lead": [
+    "**Pablo Moscato** is a computer scientist and professor at the University of Newcastle in Australia.[2][5] He introduced the term [[Memetic algorithm|memetic algorithm]] in a 1989 technical report for the California Institute of Technology.[1][3]",
+    "The term borrows the word [[Meme|meme]] from [[Richard Dawkins]]: the population-level search stands for Darwinian evolution, and the problem-specific improvement routines stand for memes.[1][3]"
+  ],
+  "sections": [
+    {
+      "title": "Later work",
+      "paras": [
+        "Moscato co-edited the Handbook of Memetic Algorithms (2012) with Ferrante Neri and Carlos Cotta.[4][7] At Newcastle he was founding director of the Newcastle Bioinformatics Initiative from 2002 to 2006 and later led the university's Priority Research Centre for Bioinformatics, Biomarker Discovery and Information-based Medicine.[4][5][6]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetic algorithm"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Moscato, Pablo",
+      "year": 1989,
+      "title": "On Evolution, Search, Optimization, Genetic Algorithms and Martial Arts: Towards Memetic Algorithms",
+      "journal": "Caltech Concurrent Computation Program, Report 826, California Institute of Technology, Pasadena"
+    },
+    {
+      "kind": "web",
+      "title": "Professor Pablo Moscato",
+      "site": "University of Newcastle",
+      "url": "https://www.newcastle.edu.au/profile/pablo-moscato"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Memetic algorithm",
+      "url": "https://en.wikipedia.org/wiki/Memetic_algorithm"
+    },
+    {
+      "kind": "web",
+      "title": "memetic algorithms and memetic computing",
+      "site": "University of Newcastle",
+      "url": "https://www.newcastle.edu.au/research/stories/defence-capability/capability-summaries/advanced-sensors-and-intelligence/memetic-algorithms-and-memetic-computing"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Dr Pablo Moscato",
+      "site": "Complexica",
+      "url": "https://www.complexica.com/dr-pablo-moscato"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Pablo Moscato (researcher profile)",
+      "site": "Biblioteca Virtual da FAPESP",
+      "url": "https://bv.fapesp.br/pt/pesquisador/37984/URL"
+    },
+    {
+      "kind": "book",
+      "author": "Neri, Ferrante; Cotta, Carlos; Moscato, Pablo (eds)",
+      "year": 2012,
+      "title": "Handbook of Memetic Algorithms",
+      "publisher": "Springer",
+      "place": "Berlin and Heidelberg",
+      "doi": "10.1007/978-3-642-23247-3"
+    }
+  ]
+}

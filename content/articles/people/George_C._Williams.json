@@ -1,0 +1,43 @@
+{
+  "title": "George C. Williams",
+  "type": "person",
+  "short": "American evolutionary biologist (1926 to 2010) whose critique of group selection helped found the gene-centred view of evolution.",
+  "aliases": [
+    "George C. Williams",
+    "George Christopher Williams"
+  ],
+  "categories": [
+    "People",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "12 May 1926, Charlotte, North Carolina",
+    "Died": "8 September 2010",
+    "Nationality": "American",
+    "Fields": "Evolutionary biology",
+    "Notable works": "Adaptation and Natural Selection (1966); Sex and Evolution (1975)"
+  },
+  "lead": [
+    "**George Christopher Williams** (1926 to 2010) was an American evolutionary biologist, professor of biology at Stony Brook, known for a critique of group selection.[1] His work helped lead to the gene-centred view of evolution of the 1960s, which Richard Dawkins built on in [[The Selfish Gene]] (1976).[1]"
+  ],
+  "sections": [
+    {
+      "title": "Work",
+      "paras": [
+        "Williams took his PhD at UCLA in 1955.[1] His first book, *Adaptation and Natural Selection* (1966), argued that adaptation is a special and onerous concept that should be used only where it is really necessary.[1] A 1957 paper on pleiotropy introduced the idea of antagonistic pleiotropy, still the prevailing evolutionary explanation of ageing, and *Sex and Evolution* (1975) examined why sexual reproduction persists despite its twofold cost.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "The Selfish Gene",
+    "Meme",
+    "Richard Dawkins"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "George C. Williams (biologist)",
+      "url": "https://en.wikipedia.org/wiki/George_C._Williams_(biologist)"
+    }
+  ]
+}

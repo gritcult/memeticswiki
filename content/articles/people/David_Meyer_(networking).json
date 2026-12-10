@@ -1,0 +1,43 @@
+{
+  "title": "David Meyer (networking)",
+  "type": "person",
+  "short": "Co-author of RFC 3439 (2002), including its section titled \"Layering Considered Harmful\".",
+  "aliases": [
+    "David Meyer",
+    "David Meyer (network engineer)"
+  ],
+  "categories": [
+    "People",
+    "Computing"
+  ],
+  "infobox": {
+    "Fields": "Computer networking",
+    "Known for": "Co-author of RFC 3439 (2002)",
+    "Notable works": "RFC 3439: Some Internet Architectural Guidelines and Philosophy (2002, with Randy Bush)"
+  },
+  "lead": [
+    "**David Meyer** is a co-author, with Randy Bush, of the informational RFC 3439, \"Some Internet Architectural Guidelines and Philosophy\" (2002).[1] He is not the British actor of the same name. Memetics cites him in the discussion of [[Abstraction layer|abstraction layers]]."
+  ],
+  "sections": [
+    {
+      "title": "Layering Considered Harmful",
+      "paras": [
+        "RFC 3439 includes a section titled \"Layering Considered Harmful\". It argues that because each layer must finish its work before passing data on, layers have to be optimised separately, and that multiplexing and segmentation can hide information that lower layers need.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstraction layer",
+    "David D. Clark"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Bush, R.; Meyer, D.",
+      "title": "RFC 3439: Some Internet Architectural Guidelines and Philosophy",
+      "site": "RFC Editor",
+      "url": "https://www.rfc-editor.org/rfc/rfc3439",
+      "date": "2002-12"
+    }
+  ]
+}

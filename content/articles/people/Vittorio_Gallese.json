@@ -1,0 +1,63 @@
+{
+  "title": "Vittorio Gallese",
+  "type": "person",
+  "short": "Italian neuroscientist (born 1959) at the University of Parma and one of the discoverers of mirror neurons.",
+  "aliases": [
+    "Gallese"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "1959",
+    "Nationality": "Italian",
+    "Fields": "Neurophysiology; psychobiology",
+    "Known for": "Mirror neurons; embodied simulation",
+    "Notable works": "\"Action recognition in the premotor cortex\" (1996); The Empathic Screen (2020, with Michele Guerra)"
+  },
+  "lead": [
+    "**Vittorio Gallese** (born 1959) is an Italian physiologist and professor of psychobiology at the University of Parma, and one of the discoverers of mirror neurons.[1][2] He took part in Mimesis and Science (2011), a volume edited by Scott Garrels that brought [[Mimetic theory]] together with empirical research on imitation.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Mirror neurons and embodied simulation",
+      "paras": [
+        "Gallese studied medicine at Parma and co-discovered mirror neurons with Leonardo Fogassi and Giacomo Rizzolatti, with Luciano Fadiga also among the authors of the 1996 paper \"Action recognition in the premotor cortex\".[1] He developed from this a theory of social cognition called embodied simulation, which holds that understanding other people rests on simulating what they do through the mirror mechanism, and not on conceptual reasoning.[1]",
+        "Mimesis and Science brought mimetic theorists and scientists together, among them the developmental psychologist Andrew Meltzoff, known for work on imitation in newborn infants, and Gallese.[2][3] His later book, The Empathic Screen (2020), written with Michele Guerra, applies neuroscience to cinema.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Mimetic theory",
+    "Rene Girard"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Vittorio Gallese",
+      "url": "https://en.wikipedia.org/wiki/Vittorio_Gallese"
+    },
+    {
+      "kind": "book",
+      "author": "Garrels, Scott R. (ed.)",
+      "year": 2011,
+      "title": "Mimesis and Science: Empirical Research on Imitation and the Mimetic Theory of Culture and Religion",
+      "publisher": "Michigan State University Press",
+      "place": "East Lansing",
+      "doi": "10.14321/j.ctt7zt5kb"
+    },
+    {
+      "kind": "paper",
+      "author": "Meltzoff, Andrew N.; Moore, M. Keith",
+      "year": 1977,
+      "title": "Imitation of facial and manual gestures by human neonates",
+      "journal": "Science",
+      "volume": "198",
+      "issue": "4312",
+      "pages": "75-78",
+      "doi": "10.1126/science.198.4312.75"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "title": "David Ellerman",
+  "type": "person",
+  "short": "American philosopher and author who argued in 1988 that category theory is a theory of universals.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "14 March 1943",
+    "Nationality": "American",
+    "Fields": "Philosophy; mathematics; economics",
+    "Known for": "Reading category theory as a theory of universals"
+  },
+  "lead": [
+    "**David Ellerman** (born 1943) is an American philosopher and author.[1] In the philosophy of mathematics he is cited for arguing, in 1988, that [[Category theory|category theory]] amounts to a theory of universals, which links the subject to the [[Problem of universals|problem of universals]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "Category theory and universals",
+      "paras": [
+        "Ellerman's 1988 claim, reported in the Stanford Encyclopedia of Philosophy's entry on category theory, treats the structures that category theory studies as the sort of general item that philosophers have long called universals.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Category theory",
+    "Problem of universals"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "David Ellerman (Q3017835)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3017835"
+    },
+    {
+      "kind": "web",
+      "author": "Marquis, Jean-Pierre",
+      "title": "Category Theory",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/category-theory/",
+      "date": "2019-08-29"
+    }
+  ]
+}

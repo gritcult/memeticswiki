@@ -1,0 +1,76 @@
+{
+  "title": "Stephen Reicher",
+  "type": "person",
+  "short": "British social psychologist at the University of St Andrews whose social identity model explains crowd action as governed by shared norms.",
+  "aliases": [
+    "Steve Reicher",
+    "Reicher"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Nationality": "British",
+    "Fields": "Social psychology",
+    "Known for": "Social identity model of crowd behaviour"
+  },
+  "lead": [
+    "**Stephen Reicher** is a British social psychologist, Bishop Wardlaw Professor of Social Psychology at the University of St Andrews.[1] His social identity research on crowds is cited against older accounts in [[The Crowd: A Study of the Popular Mind]], finding that crowd action follows the shared norms and identity of the group.[2][3][4]"
+  ],
+  "sections": [
+    {
+      "title": "Social identity model of crowds",
+      "paras": [
+        "Reicher's model holds that crowds act together because members share a social identity that defines appropriate conduct, which challenged views of crowds as irrational or deindividuating.[1] His 1984 study of the St Pauls riot used it to explain the limits of crowd action.[4] Later work applied the model to how collective conflict starts and develops.[1]"
+      ]
+    },
+    {
+      "title": "Career",
+      "paras": [
+        "Reicher moved to St Andrews in 1997 after posts at Dundee and Exeter.[1] He also studies leadership, and took part in the behavioural science subcommittee of SAGE and convened the behavioural science group of Independent SAGE during the COVID-19 pandemic.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "The Crowd: A Study of the Popular Mind",
+    "Crowd psychology"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Stephen Reicher",
+      "url": "https://en.wikipedia.org/wiki/Stephen_Reicher"
+    },
+    {
+      "kind": "chapter",
+      "author": "Allport, Floyd Henry",
+      "year": 1924,
+      "title": "Response to Social Stimulation in the Crowd",
+      "book": "Social Psychology",
+      "publisher": "Houghton Mifflin",
+      "place": "Boston",
+      "pages": "292 to 319",
+      "url": "https://brocku.ca/MeadProject/Allport/1924/1924_12.html"
+    },
+    {
+      "kind": "book",
+      "author": "McPhail, Clark",
+      "year": 1991,
+      "title": "The Myth of the Madding Crowd",
+      "publisher": "Aldine de Gruyter",
+      "place": "New York"
+    },
+    {
+      "kind": "paper",
+      "author": "Reicher, Stephen D.",
+      "year": 1984,
+      "title": "The St. Pauls' riot: An explanation of the limits of crowd action in terms of a social identity model",
+      "journal": "European Journal of Social Psychology",
+      "volume": "14",
+      "issue": "1",
+      "pages": "1 to 21",
+      "doi": "10.1002/ejsp.2420140102"
+    }
+  ]
+}

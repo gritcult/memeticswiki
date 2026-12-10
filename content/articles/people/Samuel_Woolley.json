@@ -1,0 +1,69 @@
+{
+  "title": "Samuel Woolley",
+  "type": "person",
+  "short": "American communications researcher who, with Philip N. Howard, defined computational propaganda.",
+  "aliases": [
+    "Samuel C. Woolley",
+    "Woolley"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Nationality": "American",
+    "Fields": "Communication, computational propaganda",
+    "Known for": "Defining [[Computational propaganda]] (with Philip N. Howard)"
+  },
+  "lead": [
+    "**Samuel Woolley** is an American communications researcher with a doctorate from the University of Washington (2018).[1] He is cited in the study of [[Propaganda]] for defining [[Computational propaganda]] with [[Philip N. Howard]] in 2016 and for helping found the Oxford research project that studied it.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Computational propaganda",
+      "paras": [
+        "Woolley and Howard defined computational propaganda as the use of algorithms, automation and human curation to distribute misleading information on purpose over social media networks.[2] They introduced the term in a 2016 article in the International Journal of Communication and later edited *Computational Propaganda: Political Parties, Politicians, and Political Manipulation on Social Media* (Oxford University Press, 2018).[3][4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Computational propaganda",
+    "Propaganda",
+    "Philip N. Howard"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Samuel Woolley (Q112058654)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q112058654"
+    },
+    {
+      "kind": "web",
+      "author": "Woolley, Samuel C.; Howard, Philip N.",
+      "title": "Computational Propaganda Worldwide: Executive Summary (Working Paper 2017.11)",
+      "site": "Computational Propaganda Research Project, Oxford Internet Institute",
+      "url": "https://demtech.oii.ox.ac.uk/research/posts/computational-propaganda-worldwide-executive-summary/",
+      "date": "2017-07-11"
+    },
+    {
+      "kind": "paper",
+      "author": "Woolley, Samuel C.; Howard, Philip N.",
+      "year": 2016,
+      "title": "Political Communication, Computational Propaganda, and Autonomous Agents: Introduction",
+      "journal": "International Journal of Communication",
+      "volume": "10",
+      "url": "https://ijoc.org/index.php/ijoc/article/view/6298"
+    },
+    {
+      "kind": "book",
+      "author": "Woolley, Samuel C.; Howard, Philip N. (eds.)",
+      "year": 2019,
+      "title": "Computational Propaganda: Political Parties, Politicians, and Political Manipulation on Social Media",
+      "publisher": "Oxford University Press",
+      "place": "New York",
+      "isbn": "978-0-19-093141-4"
+    }
+  ]
+}

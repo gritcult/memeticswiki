@@ -1,0 +1,72 @@
+{
+  "title": "Martin C. Libicki",
+  "type": "person",
+  "short": "American defence and cyber-policy scholar whose 1995 study sorted 'information warfare' into seven forms.",
+  "aliases": [
+    "Libicki"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "1952",
+    "Nationality": "American",
+    "Fields": "Information warfare; cyber security; economics",
+    "Known for": "What Is Information Warfare? (1995)"
+  },
+  "lead": [
+    "**Martin C. Libicki** (born 1952) is an American scholar of national security and cyberspace, a professor at the Frederick S. Pardee RAND Graduate School, and the author of a 1995 study that tried to say what [[Information warfare]] actually covers.[1][2]",
+    "He appears in the history of [[Meme warfare|meme warfare]] as an early analyst who showed that the label bundled together very different activities."
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Libicki took a mathematics degree at the Massachusetts Institute of Technology, then a master's in city and regional planning and a doctorate in economics at the University of California, Berkeley.[1][2] He worked for the National Defense University for twelve years, served on the staff of the US Navy for three, and spent time at the US General Accounting Office before joining the RAND Corporation in 1998.[1] He has since held a visiting professorship in cyber security studies at the US Naval Academy.[1]"
+      ]
+    },
+    {
+      "title": "What Is Information Warfare?",
+      "paras": [
+        "In 1995, while at the National Defense University, Libicki published \"What Is Information Warfare?\" He sorted the field into seven forms: command-and-control warfare, intelligence-based warfare, electronic warfare, psychological warfare, hacker warfare, economic information warfare and cyberwarfare, the last of which he called \"a grab bag of futuristic scenarios\".[3][4]",
+        "He argued that the activities grouped under the label were so varied that few general statements held for all of them. He also warned that information dominance differs from naval dominance: because information is rarely zero-sum, one side's skill at it does not prevent a rival from acquiring the same skill.[4]",
+        "His later books include Conquest in Cyberspace: National Security and Information Warfare (Cambridge University Press, 2007) and Cyberdeterrence and Cyberwar (2009).[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Information warfare",
+    "Meme warfare"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Martin C. Libicki",
+      "url": "https://en.wikipedia.org/wiki/Martin_C._Libicki"
+    },
+    {
+      "kind": "web",
+      "title": "Martin C. Libicki (Q18705930)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q18705930"
+    },
+    {
+      "kind": "book",
+      "author": "Libicki, Martin C.",
+      "year": 1995,
+      "title": "What Is Information Warfare?",
+      "publisher": "National Defense University, Institute for National Strategic Studies",
+      "place": "Washington, DC",
+      "url": "https://apps.dtic.mil/sti/pdfs/ADA367662.pdf"
+    },
+    {
+      "kind": "paper",
+      "author": "Libicki, Martin C.",
+      "year": 1995,
+      "title": "What Is Information Warfare?",
+      "journal": "Strategic Forum, no. 28 (Institute for National Strategic Studies, National Defense University)",
+      "url": "https://universityofleeds.github.io/philtaylorpapers/pmt/exhibits/1660/Libicki_What_Is.pdf"
+    }
+  ]
+}

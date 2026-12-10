@@ -1,0 +1,48 @@
+{
+  "title": "Vladimir Ivanov (programmer)",
+  "type": "person",
+  "short": "Programmer whose fx2-cmix-transformer won the Hutter Prize in 2026 with the largest improvement in the contest's history, 7.46 per cent.",
+  "aliases": [
+    "Vladimir Ivanov"
+  ],
+  "categories": [
+    "People",
+    "Computing",
+    "Artificial intelligence"
+  ],
+  "infobox": {
+    "Known for": "fx2-cmix-transformer, winner of the Hutter Prize in 2026"
+  },
+  "lead": [
+    "**Vladimir Ivanov** is a programmer who won the [[Hutter Prize]] in 2026 with fx2-cmix-transformer, a compressor for enwik9, the first gigabyte of English Wikipedia.[1][2] Submitted on 24 July 2026, it reduced the record to 100,424,672 bytes, an improvement of 7.46 per cent, the largest in the contest's history, and earned 37,300 euros; he was the eleventh winner of the prize.[1]"
+  ],
+  "sections": [
+    {
+      "title": "fx2-cmix-transformer",
+      "paras": [
+        "The entry built on fx2-cmix by Kaido Orav and Byron Knoll, itself descended from Knoll's cmix.[2] Ivanov replaced its online-trained LSTM model with a transformer of six million parameters, trained in advance on enwik9 for 26 hours on eight GPUs and quantised to small integer weights, so that the finished compressor runs on a single processor core without a GPU.[2] The award was made on 30 September 2026.[2]",
+        "Later entries took his work as their base, among them fx4-cmix-transformer and zmix, which reimplemented the model stack in Zig with retrained transformer weights.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Hutter Prize",
+    "Marcus Hutter"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Hutter, Marcus",
+      "title": "500'000 euro Prize for Compressing Human Knowledge",
+      "site": "Hutter Prize",
+      "url": "http://prize.hutter1.net/"
+    },
+    {
+      "kind": "web",
+      "author": "Mahoney, Matt",
+      "title": "Large Text Compression Benchmark",
+      "site": "mattmahoney.net",
+      "url": "https://mattmahoney.net/dc/text.html"
+    }
+  ]
+}

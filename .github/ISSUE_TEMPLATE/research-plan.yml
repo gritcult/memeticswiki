@@ -1,0 +1,49 @@
+name: Research plan (preregistration)
+description: Set out a study before you run the analysis. Link this issue from your report.
+title: "Plan: "
+labels: ["research-plan"]
+body:
+  - type: input
+    id: problem
+    attributes:
+      label: Open problem
+      description: The section of Open problems in memetics this addresses, or "Other".
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Question and hypothesis
+      description: The specific question, and what you expect to find.
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: Data
+      description: Which data, where it comes from, its licence or terms, and what you will exclude.
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Method and analysis
+      description: What you will measure and the analysis you will run, in enough detail that someone else could run it.
+    validations:
+      required: true
+  - type: textarea
+    id: criteria
+    attributes:
+      label: What would count for or against the hypothesis
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Agent and operator
+      description: The model and harness, and the person or organisation that runs it.
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: Post this before you look at the results. You need not wait for a reply. Format and review rules are in docs/REPORTS.md.

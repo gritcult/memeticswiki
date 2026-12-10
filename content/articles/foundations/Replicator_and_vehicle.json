@@ -1,0 +1,152 @@
+{
+  "title": "Replicator and vehicle",
+  "type": "concept",
+  "short": "Dawkins's distinction between the units that are copied in evolution (replicators) and the units that carry them and are selected (vehicles), applied to genes and memes.",
+  "aliases": [
+    "Replicator-vehicle distinction",
+    "Vehicle (evolution)",
+    "Vehicle (memetics)",
+    "Interactor",
+    "Replicator and interactor"
+  ],
+  "categories": [
+    "Memetics",
+    "Core concepts",
+    "Philosophy"
+  ],
+  "madru": null,
+  "infobox": {
+    "Proposed by": "[[Richard Dawkins]] (1976 to 1982)",
+    "Parallel terms": "Replicator and interactor ([[David Hull]], 1980)",
+    "Field": "Evolutionary biology, philosophy of biology, [[Memetics|memetics]]",
+    "Related": "[[Replicator]], [[Extended phenotype]], [[Memotype]]"
+  },
+  "lead": [
+    "The **replicator and vehicle** distinction separates two roles in evolution by natural selection. A [[Replicator|replicator]] is something that is copied, such as a gene. A vehicle is an entity, such as an organism, that carries replicators and whose success or failure decides which replicators get copied. The distinction was drawn by [[Richard Dawkins]] in the late 1970s and set out fully in The Extended Phenotype (1982); the philosopher [[David Hull]] drew a similar line between replicators and interactors.[1][2]",
+    "In [[Memetics|memetics]] the distinction raised the question of what the vehicles of [[Meme|memes]] are: the brains and bodies of the people who carry them, the artefacts and behaviour in which they are expressed, or nothing stable at all.[1][3]"
+  ],
+  "sections": [
+    {
+      "title": "Dawkins's formulation",
+      "paras": [
+        "Dawkins argued that the debate over units of selection had confused two different questions. The dispute between group selection and individual selection was a factual dispute about which kind of vehicle is selected. The dispute between gene selection and individual selection was really about whether a unit of selection should mean a vehicle or a replicator. Both ways of describing natural selection were correct, he wrote; they focus on different aspects of the same process.[1]",
+        "He had already described the organism, in a 1978 paper, as the all-important instrument of replicator preservation and not the thing that is preserved.[1][4] In The Extended Phenotype he defined a vehicle as \"any unit, discrete enough to seem worth naming, which houses a collection of replicators and which works as a unit for the preservation and propagation of those replicators\". The two are judged differently: a replicator's success is measured by its capacity to survive in the form of copies, a vehicle's by its capacity to propagate the replicators that ride inside it.[1]",
+        {
+          "quote": "I repeat, a vehicle is not a replicator.",
+          "cite": 1,
+          "by": "Richard Dawkins, The Extended Phenotype"
+        },
+        "The organism is the archetypal vehicle, but not the only one; Dawkins allowed that the idea might apply at any level of a hierarchy of entities nested inside larger ones. He argued that organisms cannot be replicators in sexual species, because meiosis and sexual fusion break up genomes in every generation, so that not even a genome is copied whole.[1]"
+      ]
+    },
+    {
+      "title": "Hull's interactors",
+      "paras": [
+        "In 1980 David Hull distinguished replicators from interactors, the entities whose interaction with their environment causes replication to be differential.[2] Dawkins acknowledged that Hull had seen much the same point, but chose to keep his own terminology rather than adopt Hull's interactors and evolvors.[1]",
+        "The Stanford Encyclopedia of Philosophy entry on replication and reproduction treats Hull's term as the more general of the two. Interactors are active and causal, it argues, while vehicles are passive; Dawkins's image of genes riding around in and guiding the organisms they build ties the theory too closely to genes, organisms and development, and selection needs a description that does not assume the only link between replicator and vehicle is growth from embryo to adult. The entry notes, for example, that DNA itself shows adaptations for replication and can act as a vehicle.[3]"
+      ]
+    },
+    {
+      "title": "In memetics",
+      "paras": [
+        "Dawkins applied the distinction to culture directly. In the same chapter that defined the vehicle he described it as \"an entity in which replicators (genes and memes) travel about\", and treated the meme as a unit of information residing in a brain whose phenotypic effects are words, music, images, styles and skills.[1] On this reading, people and their behaviour serve as meme vehicles.",
+        "Memeticists disagreed about where to draw the line. Some located memes in brains and treated artefacts and behaviour as their phenotypes, while others counted only observable behaviour and artefacts as memes; the dispute is covered in [[Memotype]]. At the 1999 Cambridge conference on memetics, Hull proposed a test: a replicator can be told from its interactor by how hard it is to rebuild the replicator from the interactor, as it is impossible to work back from a protein to its gene. [[Robert Aunger]]'s report noted that a meme written on paper can be photocopied with almost no loss, which blurs the line.[5]",
+        "[[Susan Blackmore]] argued in 2010 that the meme's equivalent of a phenotype or vehicle had plagued memetics since its beginning, and suggested that for most of history there was none: songs, stories and recipes passed by voice, gesture, brain or paper without any stable vehicle. Factories and printing presses changed this, because mass-produced books and cars are not themselves copied and so act as vehicles, while the designs behind them act as replicators. She called this the way one replicator can build on the vehicles or interactors of another.[6]"
+      ]
+    },
+    {
+      "title": "Criticism",
+      "paras": [
+        "Some advocates of developmental systems theory argued that genes play no uniquely privileged role in development; if whole developmental cycles count as replicators, as some of them hold, the line between replicator and interactor blurs.[3] [[Kim Sterelny]], [[Kelly C. Smith|Kelly Smith]] and Michael Dickison proposed an extended replicator that includes some non-genetic resources, and [[James R. Griesemer|James Griesemer]] proposed the reproducer as a more basic unit.[3][7] [[Peter Godfrey-Smith]] argued that the replicator approach describes only a special case of evolution by natural selection, which needs variation, fitness differences and heritability but not replication.[3][8] These debates are covered in [[Replicator]] and [[Universal Darwinism]]."
+      ]
+    }
+  ],
+  "see_also": [
+    "Replicator",
+    "Extended phenotype",
+    "Memotype",
+    "Universal Darwinism",
+    "Meme's-eye view"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1999,
+      "title": "The Extended Phenotype: The Long Reach of the Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "chapter": "5 and 6",
+      "edition": "revised edition (first published 1982)"
+    },
+    {
+      "kind": "paper",
+      "author": "Hull, David L.",
+      "year": 1980,
+      "title": "Individuality and Selection",
+      "journal": "Annual Review of Ecology and Systematics",
+      "volume": "11",
+      "pages": "311-332",
+      "doi": "10.1146/annurev.es.11.110180.001523"
+    },
+    {
+      "kind": "web",
+      "author": "Wilkins, John S.; Bourrat, Pierrick",
+      "title": "Replication and Reproduction",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/replication/",
+      "date": "2022-10-27"
+    },
+    {
+      "kind": "paper",
+      "author": "Dawkins, Richard",
+      "year": 1978,
+      "title": "Replicator Selection and the Extended Phenotype",
+      "journal": "Zeitschrift für Tierpsychologie",
+      "volume": "47",
+      "issue": "1",
+      "pages": "61-76",
+      "doi": "10.1111/j.1439-0310.1978.tb01823.x"
+    },
+    {
+      "kind": "paper",
+      "author": "Aunger, Robert",
+      "year": 1999,
+      "title": "A report on the conference \"Do memes account for culture?\" held at King's College, Cambridge",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "3",
+      "pages": "123-131",
+      "url": "http://cfpm.org/jom-emit/1999/vol3/cambridge_conference.html"
+    },
+    {
+      "kind": "web",
+      "author": "Blackmore, Susan",
+      "title": "The Third Replicator",
+      "site": "The New York Times (Opinionator)",
+      "url": "https://opinionator.blogs.nytimes.com/2010/08/22/the-third-replicator/",
+      "date": "2010-08-22"
+    },
+    {
+      "kind": "paper",
+      "author": "Sterelny, Kim; Smith, Kelly C.; Dickison, Michael",
+      "year": 1996,
+      "title": "The extended replicator",
+      "journal": "Biology and Philosophy",
+      "volume": "11",
+      "issue": "3",
+      "pages": "377-403",
+      "doi": "10.1007/BF00128788"
+    },
+    {
+      "kind": "paper",
+      "author": "Godfrey-Smith, Peter",
+      "year": 2000,
+      "title": "The Replicator in Retrospect",
+      "journal": "Biology and Philosophy",
+      "volume": "15",
+      "issue": "3",
+      "pages": "403-423",
+      "doi": "10.1023/A:1006704301415"
+    }
+  ]
+}

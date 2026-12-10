@@ -1,0 +1,60 @@
+{
+  "title": "Allan Paivio",
+  "short": "Canadian psychologist (1925 to 2016), author of dual coding theory, which explains why concrete words are remembered better than abstract ones.",
+  "aliases": [
+    "Allan Paivio's"
+  ],
+  "infobox": {
+    "Born": "29 March 1925",
+    "Died": "19 June 2016",
+    "Nationality": "Canadian",
+    "Fields": "Psychology",
+    "Known for": "Dual coding theory",
+    "Notable works": "Imagery and Verbal Processes (1971); Mental Representations: A Dual Coding Approach (1986)"
+  },
+  "lead": [
+    "**Allan Paivio** (1925 to 2016) was a Canadian psychologist who developed dual coding theory.[1] The theory is a main explanation of why concrete words are easier to remember than abstract ones, and so is a central reference in work on [[Abstract and concrete concepts]].[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Dual coding theory",
+      "paras": [
+        "In Paivio's theory, concrete words are stored both in a verbal code and in a non-verbal imagery code, giving two routes to recall, while abstract words rely mainly on the verbal code.[2][3] The idea was set out in Imagery and Verbal Processes (1971) and developed in Mental Representations: A Dual Coding Approach (1986).[2][3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstract and concrete concepts",
+    "Anna Borghi"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Allan Paivio (Q3012388)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3012388"
+    },
+    {
+      "kind": "book",
+      "author": "Paivio, Allan",
+      "year": 1971,
+      "title": "Imagery and Verbal Processes",
+      "publisher": "Holt, Rinehart and Winston",
+      "place": "New York"
+    },
+    {
+      "kind": "book",
+      "author": "Paivio, Allan",
+      "year": 1986,
+      "title": "Mental Representations: A Dual Coding Approach",
+      "publisher": "Oxford University Press",
+      "place": "New York"
+    }
+  ],
+  "type": "person",
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Abstraction"
+  ]
+}

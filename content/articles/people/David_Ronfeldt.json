@@ -1,0 +1,47 @@
+{
+  "title": "David Ronfeldt",
+  "type": "person",
+  "short": "RAND researcher who with John Arquilla published \"Cyberwar Is Coming!\" (1993), separating cyberwar from netwar.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "1941",
+    "Fields": "Political science; defence research at RAND",
+    "Known for": "Cyberwar and netwar (with John Arquilla)",
+    "Notable works": "\"Cyberwar Is Coming!\" (1993)"
+  },
+  "lead": [
+    "**David Ronfeldt** (born 1941) is a writer and researcher employed by the RAND Corporation.[1] With John Arquilla he published \"Cyberwar Is Coming!\" in *Comparative Strategy* in 1993 on [[Information warfare]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "Cyberwar and netwar",
+      "paras": [
+        "Arquilla and Ronfeldt separated cyberwar, conflict at the military level in which the side that knows more and can manage the fog of battle gains the edge, from netwar, lower-intensity conflict at the level of whole societies waged by actors such as terrorist groups and criminal cartels.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Information warfare"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "David Ronfeldt (Q11855858)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11855858"
+    },
+    {
+      "kind": "paper",
+      "author": "Arquilla, John; Ronfeldt, David",
+      "year": 1993,
+      "title": "Cyberwar Is Coming!",
+      "journal": "Comparative Strategy",
+      "volume": "12",
+      "issue": "2"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "title": "Memetic hazard",
+  "type": "term",
+  "short": "A meme that harms the people who catch it or the society it spreads through; a term used in memetics, in risk research and in science fiction.",
+  "aliases": [
+    "Memetic hazards",
+    "Cognitohazard",
+    "Toxic meme",
+    "Dangerous meme"
+  ],
+  "categories": [
+    "Memetics",
+    "Core concepts",
+    "Internet culture"
+  ],
+  "madru": "Memetic hazard",
+  "infobox": {
+    "Related to": "[[Information hazard]] (Nick Bostrom, 2011)",
+    "Earlier terms": "Auto-toxic and exo-toxic memes (Glenn Grant, 1990)",
+    "In fiction": "David Langford's \"BLIT\" (1988); the SCP Foundation",
+    "See also": "[[Mind virus]], [[Memetic immunity]]"
+  },
+  "lead": [
+    "A **memetic hazard** is a [[Meme|meme]] that causes harm to the people who acquire it or to the society through which it spreads. The idea is as old as [[Memetics|memetics]]: Glenn Grant's [[Memetic Lexicon]] (1990) already classified memes as auto-toxic, dangerous to their own hosts, or exo-toxic, dangerous to others.[1] Fiction took the idea further, imagining images and ideas that harm whoever perceives them.[2][3]",
+    "The memetics writer Tim Tyler described memetic hazards in 2013 as the worst kind of bad meme, whether single memes or clusters of them, and as harm that travels through culture, and treated them as a kind of [[Information hazard|information hazard]], the broader category defined by [[Nick Bostrom]] in 2011.[4][5]"
+  ],
+  "sections": [
+    {
+      "title": "Definitions",
+      "paras": [
+        "Tyler quoted a definition with three attributes: a memetic hazard spreads from person to person, directly or through some recording; it causes some form of distress, from mental stress in one person to dysfunction in a society; and it causes preoccupation, staying present enough in a host's mind to hold much of their attention or to shape their decisions. He played down the third attribute, and suggested measuring memetic hazards by severity, from those that waste a little time to those that take over and ruin people's lives. \"Propaganda represents a memetic hazard on a national scale,\" he wrote.[4]",
+        "He also argued that memetic hazards are not harmful to everyone: some people have strong memetic immune systems, and some may benefit from spreading a hazard.[4] See [[Memetic immunity]]."
+      ]
+    },
+    {
+      "title": "Earlier vocabulary",
+      "paras": [
+        "Grant's lexicon described highly auto-toxic memes as usually self-limiting, because they promote the destruction of their hosts, with examples including martyrdom memes. Highly exo-toxic memes, by contrast, promote the destruction of people other than their hosts, particularly carriers of rival memes.[1] It also described meme-allergies, extreme reactions to particular stimuli, which exo-toxic meme-complexes typically confer on their hosts, and listed censorship, vandalism, verbal abuse and violence as common reactions.[1]",
+        "[[Richard Dawkins]] had made a related point in 1982: a meme that leads its carriers to kill themselves is at a grave disadvantage but not necessarily a fatal one, as when a well-publicised martyrdom inspires others to die for a cause.[6] Bostrom later cited the Werther effect, the copycat suicides that followed Goethe's 1774 novel The Sorrows of Young Werther and that studies have linked to media reporting of high-profile suicides, as an example of the harm done by exposure to bad role models.[5]"
+      ]
+    },
+    {
+      "title": "Relation to information hazards",
+      "paras": [
+        "Bostrom defined an information hazard as a risk arising from the spread, or potential spread, of true information that may cause harm or enable someone to cause harm. He distinguished several modes by which information does harm, among them data hazards, idea hazards, attention hazards, template hazards and evocation hazards, in which the way something is presented activates harmful mental states.[5]",
+        "Tyler noted that Bostrom focused on harm from accurate knowledge, whereas most memetic hazards are not accurate knowledge. He proposed using memetic hazard for the specific case of harmful culturally transmitted information, and information hazard as the more general term that also covers what individuals learn for themselves.[4]"
+      ]
+    },
+    {
+      "title": "In fiction",
+      "paras": [
+        "David Langford's short story \"BLIT\", published in Interzone 25 (September/October 1988), is built around the basilisk, an image whose shapes the brain cannot process safely, so that anyone who looks at it dies, much as a computer crashes on data it cannot handle.[2][8]",
+        "Sam \"qntm\" Hughes's novel There Is No Antimemetics Division (2021) turned the idea inside out. It belongs to the SCP Foundation, a body of fiction written jointly by users of a wiki that opened in 2008, a year after the first SCP story appeared on 4chan. Its subject is antimemes, things that hide themselves by making people forget them or by corrupting the records that would reveal them.[3]"
+      ]
+    },
+    {
+      "title": "In the MADRU wiki",
+      "paras": [
+        "The preserved MADRU wiki called memetic hazards \"applied information hazards\" and defined the cognitohazard as an object that is dangerous to sense or perceive, through any of the senses. It reproduced the three attributes quoted by Tyler, his description of memetic hazards as extreme bad memes and his line on propaganda, citing his post, and linked the idea to its own pages on toxic memes and on auto-toxic and exo-toxic memes.[7]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Information hazard",
+    "Mind virus",
+    "Memetic immunity",
+    "Propaganda",
+    "Memetic warfare"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Grant, Glenn",
+      "title": "Memetic Lexicon",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/MEMLEX.html",
+      "date": "1990"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "BLIT (short story)",
+      "url": "https://en.wikipedia.org/wiki/BLIT_(short_story)"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "SCP Foundation",
+      "url": "https://en.wikipedia.org/wiki/SCP_Foundation"
+    },
+    {
+      "kind": "web",
+      "author": "Tyler, Tim",
+      "title": "Memetic hazard",
+      "site": "On Memetics",
+      "url": "https://on-memetics.blogspot.com/2013/10/memetic-hazard.html",
+      "date": "2013-10-27"
+    },
+    {
+      "kind": "paper",
+      "author": "Bostrom, Nick",
+      "year": 2011,
+      "title": "Information Hazards: A Typology of Potential Harms from Knowledge",
+      "journal": "Review of Contemporary Philosophy",
+      "volume": "10",
+      "pages": "44-79",
+      "url": "https://nickbostrom.com/information-hazards.pdf"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1999,
+      "title": "The Extended Phenotype: The Long Reach of the Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "edition": "revised edition (first published 1982)",
+      "chapter": "6, Organisms, groups and memes: replicators or vehicles?"
+    },
+    {
+      "kind": "madru",
+      "page": "Memetic hazard"
+    },
+    {
+      "kind": "web",
+      "author": "Langford, David",
+      "title": "Langford Bibliography",
+      "site": "Ansible",
+      "url": "https://ansible.uk/bibshort.html"
+    }
+  ]
+}

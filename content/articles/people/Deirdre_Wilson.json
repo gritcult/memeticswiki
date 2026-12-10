@@ -1,0 +1,56 @@
+{
+  "title": "Deirdre Wilson",
+  "type": "person",
+  "short": "British linguist and cognitive scientist, co-author with Dan Sperber of relevance theory (1986).",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Linguistics",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "1941",
+    "Nationality": "British",
+    "Fields": "Linguistics; pragmatics; cognitive science",
+    "Known for": "Relevance theory (with Dan Sperber)",
+    "Notable works": "Relevance: Communication and Cognition (1986, with Dan Sperber)"
+  },
+  "lead": [
+    "**Deirdre Wilson** (born 1941) is a British linguist and cognitive scientist.[1] With [[Dan Sperber]] she developed [[Relevance theory]], an account of how hearers infer what speakers mean, published as *Relevance: Communication and Cognition* in 1986.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Collaboration with Sperber",
+      "paras": [
+        "Sperber and Wilson also co-wrote *Relevance and meaning* (2012).[2] Sperber separately developed the epidemiology of representations, a naturalistic approach to culture that later became known as cultural attraction theory.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Dan Sperber",
+    "Relevance theory"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Deirdre Wilson (Q15994836)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q15994836"
+    },
+    {
+      "kind": "web",
+      "author": "Sperber, Dan",
+      "title": "Dan Sperber: biography and books",
+      "site": "dan.sperber.fr",
+      "url": "https://www.dan.sperber.fr/?page_id=2"
+    },
+    {
+      "kind": "book",
+      "author": "Sperber, Dan; Wilson, Deirdre",
+      "year": 1986,
+      "title": "Relevance: Communication and Cognition",
+      "publisher": "Blackwell",
+      "place": "Oxford"
+    }
+  ]
+}

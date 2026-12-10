@@ -1,0 +1,51 @@
+{
+  "title": "Alberto Piazza",
+  "short": "Italian human geneticist (1941 to 2024), co-author with Cavalli-Sforza and Menozzi of The History and Geography of Human Genes (1994).",
+  "aliases": [],
+  "infobox": {
+    "Born": "1941",
+    "Died": "18 May 2024",
+    "Nationality": "Italian",
+    "Fields": "Human genetics",
+    "Known for": "The History and Geography of Human Genes (1994)"
+  },
+  "lead": [
+    "**Alberto Piazza** (1941 to 2024) was an Italian human geneticist.[1] He worked with [[Luigi Luca Cavalli-Sforza]], whose research on the genetics of human populations is closely tied to the study of cultural evolution.[2]"
+  ],
+  "sections": [
+    {
+      "title": "The History and Geography of Human Genes",
+      "paras": [
+        "Piazza was a co-author, with Cavalli-Sforza and Paolo Menozzi, of The History and Geography of Human Genes (1994), a large atlas that mapped the frequencies of classical genetic markers across the world.[2] The book is reviewed as a study of the patterns by which human populations spread across the continents, the kind of population history that cultural evolution researchers set beside the spread of languages and technologies.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Luigi Luca Cavalli-Sforza",
+    "Cultural evolution"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Alberto Piazza (Q15431209)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q15431209"
+    },
+    {
+      "kind": "paper",
+      "author": "O'Rourke, Dennis H.",
+      "year": 1995,
+      "title": "Patterns of peopling: The History and Geography of Human Genes, by L. Luca Cavalli-Sforza, Paolo Menozzi and Alberto Piazza (review)",
+      "journal": "Science",
+      "volume": "267",
+      "issue": "5203",
+      "pages": "1530-1532",
+      "doi": "10.1126/science.267.5203.1530.b"
+    }
+  ],
+  "type": "person",
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ]
+}

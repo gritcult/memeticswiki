@@ -1,0 +1,53 @@
+{
+  "title": "Kristian Kersting",
+  "type": "person",
+  "short": "German computer scientist at TU Darmstadt, co-author of a study that modelled internet memes as fads.",
+  "aliases": [
+    "Kersting"
+  ],
+  "categories": [
+    "People",
+    "Computing",
+    "Artificial intelligence",
+    "Internet memes"
+  ],
+  "infobox": {
+    "Born": "28 November 1973, Cuxhaven",
+    "Nationality": "German",
+    "Fields": "Artificial intelligence; machine learning",
+    "Known for": "Statistical relational AI; probabilistic programming"
+  },
+  "lead": [
+    "**Kristian Kersting** (born 1973) is a German computer scientist, professor of artificial intelligence and machine learning at the Technische Universität Darmstadt, where he heads the AI and Machine Learning Lab and co-directs hessian.AI.[1] He is known for research on statistical relational artificial intelligence, probabilistic programming and deep probabilistic learning.[1]",
+    "His place in the study of the [[Internet meme]] comes from a 2013 paper with Christian Bauckhage and Fabian Hadiji that fitted models of fads to Google Trends data for more than 200 memes and concluded that internet memes are nothing but fads.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Kersting studied computer science at the University of Freiburg and took his PhD there in 2006.[1] He was a visiting postdoctoral researcher at KU Leuven and a postdoctoral associate at MIT with Leslie Pack Kaelbling, led a research group at the Fraunhofer Institute for Intelligent Analysis and Information Systems from 2008 to 2012, and then became a junior professor at the University of Bonn.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Internet meme"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Kristian Kersting",
+      "url": "https://en.wikipedia.org/wiki/Kristian_Kersting"
+    },
+    {
+      "kind": "paper",
+      "author": "Bauckhage, Christian; Kersting, Kristian; Hadiji, Fabian",
+      "year": 2013,
+      "title": "Mathematical Models of Fads Explain the Temporal Dynamics of Internet Memes",
+      "journal": "Proceedings of the International AAAI Conference on Web and Social Media",
+      "volume": "7",
+      "issue": "1",
+      "pages": "22-30",
+      "doi": "10.1609/icwsm.v7i1.14392"
+    }
+  ]
+}

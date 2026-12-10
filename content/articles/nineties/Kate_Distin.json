@@ -1,0 +1,90 @@
+{
+  "title": "Kate Distin",
+  "type": "person",
+  "short": "Writer on memes and cultural evolution, author of The Selfish Meme (2005) and Cultural Evolution (2010), both from Cambridge University Press.",
+  "aliases": [
+    "Distin"
+  ],
+  "categories": [
+    "People",
+    "Memetics",
+    "History of memetics",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Education": "University of Cambridge; University of Sheffield",
+    "Fields": "Philosophy of culture, memetics, cultural evolution",
+    "Known for": "[[The Selfish Meme]]; the idea of cultural DNA",
+    "Notable works": "The Selfish Meme: A Critical Reassessment (2005); Gifted Children: A Guide for Parents and Professionals (editor, 2006); Cultural Evolution (2010)"
+  },
+  "lead": [
+    "**Kate Distin** is a writer on memes and cultural evolution, educated at the University of Cambridge and the University of Sheffield.[1] Her first book, [[The Selfish Meme]]: A Critical Reassessment, published by Cambridge University Press at the end of 2004, defended [[Memetics|memetics]] by proposing a concept of cultural DNA, and her second, Cultural Evolution (2010), set out a broader theory of how human culture develops.[2][1]",
+    "Her work drew both praise and sharp criticism: the philosopher Matteo Mameli used his review of The Selfish Meme to argue that memetics as a whole had failed to become a serious science.[3]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Cambridge University Press describes Distin as educated at Cambridge and Sheffield, and as the editor of Gifted Children: A Guide for Parents and Professionals, published by Jessica Kingsley in 2006, which the press calls award-winning.[1][4] Her books on culture have both been published by Cambridge University Press.[2][1]"
+      ]
+    },
+    {
+      "title": "The Selfish Meme",
+      "paras": [
+        "[[The Selfish Meme]] takes [[Richard Dawkins]]'s proposal that [[Meme|memes]] are cultural replicators and tries to complete it with a fully developed account of cultural DNA.[2] In Mameli's reading, Distin identifies that cultural DNA with mental content: memes are individuated by what the representations that carry them are about, as genes are by their DNA sequences.[3] The book also argues that memetic evolution is compatible with human consciousness and creativity, against the view that people are mere meme machines and that the conscious self is an illusion.[2] Distin presented the same theory for a general audience in \"Fame! Money! Power!\", an article in the Royal Institute of Philosophy's magazine Think (2006), which asks whether we are all meme machines.[5]",
+        "The publisher quoted praise from Philosophy Today, which called the book \"a model of clarity\",[2] and the psychologist [[Keith Stanovich]] wrote that it restored the usefulness of the term meme.[1] Mameli, by contrast, called it \"yet another bad book on memetics\", faulting its lack of empirical content and its brief treatment of how culture is actually transmitted.[3]"
+      ]
+    },
+    {
+      "title": "Cultural Evolution",
+      "paras": [
+        "In Cultural Evolution (Cambridge University Press, 2010), Distin proposed that humans share information through natural languages, spoken or signed, and through artefactual languages such as writing and musical notation, and that these languages are the mechanism of cultural evolution because they allow variations in cultural information to be received and passed on.[1] She argued that metarepresentation, the human capacity to think about how we think, speeds up cultural evolution by freeing information from the limits of any single language, and applied the theory to economics, linguistics and developmental biology.[1] The book was endorsed by [[Robert Aunger]], the organiser of the 1999 Cambridge conference on memetics, and by Stanovich.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "The Selfish Meme",
+    "Cultural evolution",
+    "Memetics",
+    "Criticism of memetics"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Cultural Evolution (Kate Distin)",
+      "site": "Cambridge Core (Cambridge University Press)",
+      "url": "https://www.cambridge.org/core/books/cultural-evolution/B8C2D968A76877154A94337701A19CE6"
+    },
+    {
+      "kind": "web",
+      "title": "The Selfish Meme: A Critical Reassessment",
+      "site": "Cambridge Core (Cambridge University Press)",
+      "url": "https://www.cambridge.org/core/books/selfish-meme/EFBB7D00CEE723A05E52F48D690DCEF6"
+    },
+    {
+      "kind": "web",
+      "author": "Mameli, Matteo",
+      "title": "Review of The Selfish Meme: A Critical Reassessment by Kate Distin",
+      "site": "Notre Dame Philosophical Reviews",
+      "url": "https://ndpr.nd.edu/reviews/the-selfish-meme-a-critical-reassessment/",
+      "date": "2005-09-16"
+    },
+    {
+      "kind": "web",
+      "title": "Gifted children (Kate Distin, 2006)",
+      "site": "Open Library",
+      "url": "https://openlibrary.org/works/OL17859086W"
+    },
+    {
+      "kind": "paper",
+      "author": "Distin, Kate",
+      "year": 2006,
+      "title": "Fame! Money! Power!",
+      "journal": "Think",
+      "volume": "5",
+      "issue": "13",
+      "pages": "89-93",
+      "doi": "10.1017/S1477175600001585"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "title": "Filippo Menczer",
+  "type": "person",
+  "short": "American computer scientist (born 1965) who studies how memes and misinformation compete and spread on social media.",
+  "categories": [
+    "People",
+    "Internet culture",
+    "Computing"
+  ],
+  "infobox": {
+    "Born": "16 May 1965",
+    "Nationality": "American",
+    "Fields": "Computer science, social media analysis",
+    "Known for": "Models of meme competition; research on social bots"
+  },
+  "lead": [
+    "**Filippo Menczer** (born 1965) is an American computer scientist and university teacher.[1] He has co-written a model of competition among memes for limited attention (2012), a review of social bots (2016), and a study of a ChatGPT-driven botnet on Twitter (2023).[2][3][4]"
+  ],
+  "sections": [
+    {
+      "title": "Competition among memes",
+      "paras": [
+        "In 2012 Lilian Weng, Alessandro Flammini, [[Alessandro Vespignani]] and Menczer published a model in which agents share messages on a social network but can attend to only part of what they receive.[2] A few memes went viral while most did not, a pattern consistent with data from Twitter, and the authors concluded that the unequal popularity of memes could be explained by competition for limited attention and by network structure, without different intrinsic values among ideas.[2] See [[Attention economy]].",
+        "A later paper co-written by Flammini and Menczer on limited attention and the online virality of low-quality information was retracted in 2019.[5]"
+      ]
+    },
+    {
+      "title": "Social bots",
+      "paras": [
+        "In a 2016 review in Communications of the ACM, [[Emilio Ferrara]], Onur Varol, Clayton Davis, Menczer and Flammini defined a social bot as an algorithm that automatically produces content and interacts with humans on social media, trying to emulate and possibly alter their behaviour.[3] In 2023 Kai-Cheng Yang and Menczer described a network of 1,140 Twitter accounts that used ChatGPT-generated content to promote suspicious websites.[4] See [[Social bot]]."
+      ]
+    }
+  ],
+  "see_also": [
+    "Attention economy",
+    "Social bot",
+    "Virality"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Filippo Menczer (Q16221586)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q16221586"
+    },
+    {
+      "kind": "paper",
+      "author": "Weng, Lilian; Flammini, Alessandro; Vespignani, Alessandro; Menczer, Filippo",
+      "year": 2012,
+      "title": "Competition among memes in a world with limited attention",
+      "journal": "Scientific Reports",
+      "volume": "2",
+      "pages": "335",
+      "doi": "10.1038/srep00335"
+    },
+    {
+      "kind": "paper",
+      "author": "Ferrara, Emilio; Varol, Onur; Davis, Clayton; Menczer, Filippo; Flammini, Alessandro",
+      "year": 2016,
+      "title": "The Rise of Social Bots",
+      "journal": "Communications of the ACM",
+      "volume": "59",
+      "issue": "7",
+      "pages": "96 to 104",
+      "doi": "10.1145/2818717",
+      "url": "https://arxiv.org/abs/1407.5225"
+    },
+    {
+      "kind": "paper",
+      "author": "Yang, Kai-Cheng; Menczer, Filippo",
+      "year": 2023,
+      "title": "Anatomy of an AI-powered malicious social botnet",
+      "journal": "arXiv preprint 2307.16336 (published in Journal of Quantitative Description: Digital Media, 2024)",
+      "url": "https://arxiv.org/abs/2307.16336"
+    },
+    {
+      "kind": "paper",
+      "author": "Qiu, Xiaoyan; Oliveira, Diego F. M.; Sahami Shirazi, Alireza; Flammini, Alessandro; Menczer, Filippo",
+      "year": 2019,
+      "title": "Retraction Note: Limited individual attention and online virality of low-quality information",
+      "journal": "Nature Human Behaviour",
+      "volume": "3",
+      "issue": "1",
+      "pages": "102",
+      "doi": "10.1038/s41562-018-0507-0"
+    }
+  ]
+}

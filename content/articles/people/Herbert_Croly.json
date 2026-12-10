@@ -1,0 +1,53 @@
+{
+  "title": "Herbert Croly",
+  "type": "person",
+  "short": "American political writer (1869 to 1930), author of The Promise of American Life (1909) and a founding editor of The New Republic.",
+  "aliases": [
+    "Croly"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "23 January 1869, New York City",
+    "Died": "17 May 1930, Santa Barbara, California",
+    "Nationality": "American",
+    "Occupation": "Political writer; editor",
+    "Known for": "The Promise of American Life (1909); co-founding The New Republic"
+  },
+  "lead": [
+    "**Herbert Croly** (1869 to 1930) was an American political writer, editor and philosopher, the author of *The Promise of American Life* (1909) and a co-founder of *The New Republic*, whose first issue appeared on 7 November 1914.[1] His connection to the study of public opinion is through [[Walter Lippmann]], who joined him in 1914 as a founding editor of the magazine.[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Ideas",
+      "paras": [
+        "In *The Promise of American Life* Croly proposed using Hamiltonian means to achieve Jeffersonian ends, pairing a strong national government with broad democracy.[1] He favoured a powerful central government to promote citizens' welfare, stronger labour unions and the regulation or nationalisation of large corporations.[1] In *Progressive Democracy* (1914) he argued that welfare laws were not enough and called for democracy in the workplace.[1]"
+      ]
+    },
+    {
+      "title": "The New Republic",
+      "paras": [
+        "Croly founded *The New Republic* with Lippmann and [[Walter Weyl]] in 1914.[1][2] Lippmann left the magazine in 1921 on bad terms with Croly.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Walter Lippmann"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Herbert Croly",
+      "url": "https://en.wikipedia.org/wiki/Herbert_Croly"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Lippmann, Walter",
+      "site": "Encyclopedia.com (The Scribner Encyclopedia of American Lives; International Encyclopedia of the Social Sciences; Encyclopedia of World Biography; Encyclopaedia Judaica)",
+      "url": "https://www.encyclopedia.com/people/literature-and-arts/journalism-and-publishing-biographies/walter-lippmann"
+    }
+  ]
+}

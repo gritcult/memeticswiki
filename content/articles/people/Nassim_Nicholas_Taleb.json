@@ -1,0 +1,62 @@
+{
+  "title": "Nassim Nicholas Taleb",
+  "type": "person",
+  "short": "Lebanese-American risk analyst and author who made the Lindy effect widely known in Antifragile (2012).",
+  "aliases": [
+    "Nassim Taleb",
+    "Taleb"
+  ],
+  "categories": [
+    "People",
+    "Memes and markets",
+    "Systems theory"
+  ],
+  "infobox": {
+    "Born": "12 September 1960",
+    "Nationality": "Lebanese-American",
+    "Fields": "Risk; probability; mathematical finance",
+    "Known for": "The Black Swan; Antifragile",
+    "Notable works": "Incerto"
+  },
+  "lead": [
+    "**Nassim Nicholas Taleb** (born 1960) is a Lebanese-American essayist, mathematical statistician, former option trader and risk analyst whose work concerns randomness, probability, complexity and uncertainty.[1][2] Writers on ideas and cultural survival cite him for popularising the [[Lindy paradox|Lindy effect]]: for things that do not perish, each extra year of survival implies a longer remaining life.[3]"
+  ],
+  "sections": [
+    {
+      "title": "The Lindy effect",
+      "paras": [
+        "Taleb made the Lindy paradox widely known in Antifragile: Things That Gain from Disorder (Random House, 2012), applying it to technologies, books and ideas.[3] The Sunday Times described his earlier book The Black Swan (2007) as one of the 12 most influential books since the Second World War.[2]"
+      ]
+    },
+    {
+      "title": "Career and ideas",
+      "paras": [
+        "Taleb wrote Incerto, a five-volume work on uncertainty published between 2001 and 2018 that includes The Black Swan and Antifragile.[2] He has been a Distinguished Professor of Risk Engineering at the New York University Tandon School of Engineering since 2008 and advises Universa Investments.[2] He proposes antifragility, the ability of a system to benefit from certain kinds of random events, errors and volatility.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Lindy paradox"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Nassim Nicholas Taleb (Q333521)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q333521"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Nassim Nicholas Taleb",
+      "url": "https://en.wikipedia.org/wiki/Nassim_Nicholas_Taleb"
+    },
+    {
+      "kind": "book",
+      "author": "Taleb, Nassim Nicholas",
+      "year": 2012,
+      "title": "Antifragile: Things That Gain from Disorder",
+      "publisher": "Random House",
+      "place": "New York"
+    }
+  ]
+}

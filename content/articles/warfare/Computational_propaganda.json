@@ -1,0 +1,150 @@
+{
+  "title": "Computational propaganda",
+  "type": "concept",
+  "short": "The use of algorithms, automation and human curation to spread misleading political information over social media, and the research field that studies it.",
+  "aliases": [
+    "Computational Propaganda Project",
+    "Computational Propaganda Research Project",
+    "COMPROP"
+  ],
+  "categories": [
+    "Meme warfare and propaganda",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Defined by": "[[Samuel Woolley]] and [[Philip N. Howard]] (2016)",
+    "Field": "Political communication, internet studies",
+    "Related": "[[Social bot]], [[Disinformation]], [[Astroturfing]], [[Propaganda]]"
+  },
+  "lead": [
+    "**Computational propaganda** is the use of algorithms, automation and human curation to distribute misleading information on purpose over social media networks. The definition comes from the researchers Samuel C. Woolley and Philip N. Howard, whose Computational Propaganda Research Project at the [[Oxford Internet Institute]] studied it from the mid-2010s.[1][2]",
+    "The term covers the tools of modern online influence: [[Social bot|bots]] and partly automated \"cyborg\" accounts, paid human trolls, fake pages, targeted advertising and the gaming of trending algorithms. The Oxford project's annual inventories found organised social media manipulation by governments or political parties in 28 countries in 2017, rising to 81 in its 2020 report.[4][5]"
+  ],
+  "sections": [
+    {
+      "title": "Origins and definition",
+      "paras": [
+        "Woolley and Howard set out the idea in a 2016 special section of the *International Journal of Communication* on automation, algorithms and politics. They argued that political actors were using proprietary algorithms and semi-automated social actors, which they called political bots, to shape public opinion, and that such tools could behave in ways even their makers did not foresee.[1]",
+        "The research was organised as the Computational Propaganda Research Project at the Oxford Internet Institute, supported by a European Research Council grant for 2015 to 2020 with Howard as principal investigator; Woolley was its director of research.[2] In their 2017 summary of the project's country studies they defined computational propaganda as the use of algorithms, automation and human curation to purposefully distribute misleading information over social media networks, and stressed that bots work by imitating real people, for example by giving one person or a small group the appearance of large-scale consensus.[2]"
+      ]
+    },
+    {
+      "title": "Country case studies",
+      "paras": [
+        "In 2017 the project published working papers on nine countries: Brazil, Canada, China, Germany, Poland, Taiwan, Russia, Ukraine and the United States. Twelve researchers interviewed 65 experts and analysed tens of millions of posts on seven platforms between 2015 and 2017.[2] The summary reported that in authoritarian states social media were a main means of social control, while in democracies they were used for broad opinion manipulation or targeted experiments on parts of the public.[2] Among its specific findings, it estimated that some 45 per cent of Twitter activity in Russia came from highly automated accounts, described Ukraine as perhaps the most advanced case, and found that social bots played only a marginal role in German elections.[2] An earlier project study of the 2016 Brexit referendum found that less than 1 per cent of sampled accounts produced almost a third of the Twitter messages.[2]",
+        "The case studies were expanded into a book edited by Woolley and Howard, *Computational Propaganda: Political Parties, Politicians, and Political Manipulation on Social Media*, published by Oxford University Press in its Oxford Studies in Digital Politics series.[3]"
+      ]
+    },
+    {
+      "title": "Global inventories",
+      "paras": [
+        "From 2017 the project, with Samantha Bradshaw as lead author, published annual inventories of \"cyber troops\", the government or party teams that manipulate opinion on social media. The 2019 report, *The Global Disinformation Order*, found evidence of organised campaigns in 70 countries, up from 48 in 2018 and 28 in 2017. In 26 countries it found computational propaganda used as a tool of information control to suppress human rights, discredit opponents and drown out dissent.[4]",
+        "The same report recorded that Facebook and Twitter had attributed foreign influence operations to seven countries (China, India, Iran, Pakistan, Russia, Saudi Arabia and Venezuela), that Facebook remained the main platform for manipulation, with formally organised campaigns found there in 56 countries, and that human-run fake accounts, found in 60 countries, were more common than bots, found in 50.[4] The 2020 inventory, *Industrialized Disinformation*, found cyber troop activity in 81 countries and counted 48 cases in the previous year of private firms running computational propaganda for political clients, with almost US$60 million spent on such firms since 2009.[5]"
+      ]
+    },
+    {
+      "title": "Relation to other concepts",
+      "paras": [
+        "Computational propaganda overlaps with [[Astroturfing|astroturfing]], which fakes grassroots support, with [[Disinformation|disinformation]], which concerns the falsity and intent of the content, and with the state operations of bodies such as Russia's [[Internet Research Agency]], whose activity the Oxford team analysed for the United States Senate in 2018.[6] It differs from older [[Propaganda|propaganda]] mainly in its means: the scale and speed that automation and data allow, and the exploitation of platform algorithms that decide what users see.[1][2]"
+      ]
+    },
+    {
+      "title": "Criticism",
+      "paras": [
+        "Some of the field's measurements have been questioned. Studies of bots often relied on automated classifiers such as Botometer, and researchers including Adrian Rauchfleisch and Jonas Kaiser, and Florian Gallwitz and Michael Kreil, have argued that such tools produce many false positives, so that estimates of bot activity may be overstated.[7][8] The inventories count countries where evidence of organised manipulation exists, which says more about how widespread the practice is than about how well it works.[4] Studies of effects have often found them small: research on exposure to Internet Research Agency accounts on Twitter in 2016, for instance, found it concentrated among a small group of users and found no meaningful relationship with changes in attitudes or voting.[9]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "In memetic terms, computational propaganda is an attempt to manufacture the signals that normally indicate that an idea is spreading: likes, shares, trending topics and apparent consensus. Bots and paid accounts copy and amplify chosen messages so that real users, and platform algorithms, treat them as popular, a mechanical form of the [[Memetic engineering|memetic engineering]] that [[Memetic warfare|memetic warfare]] describes.[1][2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Social bot",
+    "Astroturfing",
+    "Disinformation",
+    "Internet Research Agency",
+    "Memetic warfare",
+    "NATO Strategic Communications Centre of Excellence"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Woolley, Samuel C.; Howard, Philip N.",
+      "year": 2016,
+      "title": "Political Communication, Computational Propaganda, and Autonomous Agents: Introduction",
+      "journal": "International Journal of Communication",
+      "volume": "10",
+      "url": "https://ijoc.org/index.php/ijoc/article/view/6298"
+    },
+    {
+      "kind": "web",
+      "author": "Woolley, Samuel C.; Howard, Philip N.",
+      "title": "Computational Propaganda Worldwide: Executive Summary (Working Paper 2017.11)",
+      "site": "Computational Propaganda Research Project, Oxford Internet Institute",
+      "url": "https://demtech.oii.ox.ac.uk/research/posts/computational-propaganda-worldwide-executive-summary/",
+      "date": "2017-07-11"
+    },
+    {
+      "kind": "book",
+      "author": "Woolley, Samuel C.; Howard, Philip N. (eds.)",
+      "year": 2019,
+      "title": "Computational Propaganda: Political Parties, Politicians, and Political Manipulation on Social Media",
+      "publisher": "Oxford University Press",
+      "place": "New York",
+      "isbn": "978-0-19-093141-4"
+    },
+    {
+      "kind": "web",
+      "author": "Bradshaw, Samantha; Howard, Philip N.",
+      "title": "The Global Disinformation Order: 2019 Global Inventory of Organised Social Media Manipulation",
+      "site": "Computational Propaganda Research Project, Oxford Internet Institute",
+      "url": "https://demtech.oii.ox.ac.uk/wp-content/uploads/sites/12/2020/10/CyberTroop-Report19_V2NOV.pdf",
+      "date": "2019"
+    },
+    {
+      "kind": "web",
+      "author": "Bradshaw, Samantha; Bailey, Hannah; Howard, Philip N.",
+      "title": "Industrialized Disinformation: 2020 Global Inventory of Organized Social Media Manipulation",
+      "site": "Programme on Democracy and Technology, Oxford Internet Institute",
+      "url": "https://demtech.oii.ox.ac.uk/research/posts/industrialized-disinformation/",
+      "date": "2021-01-13"
+    },
+    {
+      "kind": "web",
+      "author": "Howard, Philip N.; Ganesh, Bharath; Liotsiou, Dimitra; Kelly, John; François, Camille",
+      "title": "The IRA, Social Media and Political Polarization in the United States, 2012-2018",
+      "site": "Computational Propaganda Research Project, University of Oxford, for the US Senate Select Committee on Intelligence",
+      "url": "https://www.intelligence.senate.gov/sites/default/files/documents/The-IRA-Social-Media-and-Political-Polarization.pdf",
+      "date": "2018-12-17"
+    },
+    {
+      "kind": "paper",
+      "author": "Rauchfleisch, Adrian; Kaiser, Jonas",
+      "year": 2020,
+      "title": "The False positive problem of automatic bot detection in social science research",
+      "journal": "PLOS ONE",
+      "doi": "10.1371/journal.pone.0241045"
+    },
+    {
+      "kind": "paper",
+      "author": "Gallwitz, Florian; Kreil, Michael",
+      "year": 2022,
+      "title": "Investigating the Validity of Botometer-Based Social Bot Studies",
+      "journal": "Disinformation in Open Online Media (Lecture Notes in Computer Science)",
+      "publisher": "Springer",
+      "doi": "10.1007/978-3-031-18253-2_5"
+    },
+    {
+      "kind": "paper",
+      "author": "Eady, Gregory; Paskhalis, Tom; Zilinsky, Jan; Bonneau, Richard; Nagler, Jonathan; Tucker, Joshua A.",
+      "year": 2023,
+      "title": "Exposure to the Russian Internet Research Agency foreign influence campaign on Twitter in the 2016 US election and its relationship to attitudes and voting behavior",
+      "journal": "Nature Communications",
+      "volume": "14",
+      "doi": "10.1038/s41467-022-35576-9"
+    }
+  ]
+}

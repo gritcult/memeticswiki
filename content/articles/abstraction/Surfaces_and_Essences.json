@@ -1,0 +1,113 @@
+{
+  "title": "Surfaces and Essences",
+  "type": "work",
+  "short": "Douglas Hofstadter and Emmanuel Sander's 2013 book arguing that analogy-making is the core of all thought and the engine of concept formation.",
+  "aliases": [
+    "Surfaces and Essences: Analogy as the Fuel and Fire of Thinking",
+    "L'Analogie, cœur de la pensée"
+  ],
+  "categories": [
+    "Abstraction",
+    "Books",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Author": "[[Douglas Hofstadter]] and [[Emmanuel Sander]]",
+    "Published": "2013 (French edition February 2013; English edition spring 2013)",
+    "Publisher": "Basic Books (English); Odile Jacob (French)",
+    "ISBN": "978-0-465-01847-5"
+  },
+  "lead": [
+    "**Surfaces and Essences: Analogy as the Fuel and Fire of Thinking** is a book by the cognitive scientist [[Douglas Hofstadter]] and the French psychologist [[Emmanuel Sander]], published in 2013 in English by Basic Books and in French by Odile Jacob as L'Analogie, cœur de la pensée.[1][2] Its thesis is that analogy is the core of cognition: every act of categorisation, from recognising a chair to understanding a scientific law, is an analogy between something new and concepts already held, and concepts themselves grow by chains of analogies.[1][3]",
+    "The book is a long, example-driven argument against the view that analogy is a rare or specialised form of reasoning. It extends Hofstadter's earlier research on analogy-making and gives a book-length account of how [[Abstraction|abstraction]] arises from the perception of sameness across different surfaces.[3][4]"
+  ],
+  "sections": [
+    {
+      "title": "Argument",
+      "paras": [
+        "Hofstadter and Sander argue that the meanings of ordinary words keep expanding as people extend them to new cases that strike them as similar. Everyday concepts such as \"chair\" or \"teapot\" are open-ended, unlike technical concepts such as \"prime number\", and they grow at their edges through analogy.[3] The authors treat a concept as an abstract pattern in the brain and use a typographical convention to separate words from the concepts they name.[3]",
+        "The first part of the book traces how analogy extends concepts in everyday life and in children's learning; the middle part follows analogy in scientific discovery, with extended studies of how [[Henri Poincaré]] and [[Albert Einstein]] reached new ideas through chains of analogies; the last part returns to the distinction between words and concepts.[3] The title expresses the main claim: thinking moves from the surface features of a situation to what is taken to be its essence, and good analogies are those that capture the essence.[1]"
+      ]
+    },
+    {
+      "title": "Background",
+      "paras": [
+        "The book builds on decades of Hofstadter's work. His Fluid Analogies Research Group at Indiana University built computer models of analogy-making, such as Copycat, described in Fluid Concepts and Creative Analogies (1995).[4] In an essay of 2001 he had already argued that analogy is the core of cognition rather than one reasoning tool among many.[5]"
+      ]
+    },
+    {
+      "title": "Reception",
+      "paras": [
+        "Reviewing the English edition in Times Higher Education, [[Martin Cohen]] called it profound and original but too long and repetitive, closer to an earnest seminar than a tight argument, and said it left philosophical questions open: its idea of concepts as patterns comes close to Plato's Forms.[3] He judged it \"an original and insightful account but one that answers fewer questions than its authors imagine\".[3]"
+      ]
+    },
+    {
+      "title": "Relevance",
+      "paras": [
+        "For the study of abstraction the book offers a mechanism: an abstraction is what remains when many analogous cases are treated as the same, so the ladder from particulars to general terms is climbed by analogy.[1][3] It sits alongside [[Conceptual metaphor|conceptual metaphor]] theory, which describes one kind of cross-domain analogy, and [[Concept formation|research on concept formation]]. For [[Memetics|memetics]], its account of concepts that spread by being extended to new cases describes a form of variation in ideas: each new use of a word copies the concept with a small change. Hofstadter had earlier coined the word \"memetics\" in his columns of the 1980s, discussed under [[Metamagical Themas]].[6]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Douglas Hofstadter",
+    "Conceptual metaphor",
+    "Concept formation",
+    "Abstraction",
+    "Gödel, Escher, Bach",
+    "Strange loop"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Hofstadter, Douglas; Sander, Emmanuel",
+      "year": 2013,
+      "title": "Surfaces and Essences: Analogy as the Fuel and Fire of Thinking",
+      "publisher": "Basic Books",
+      "place": "New York",
+      "isbn": "978-0-465-01847-5",
+      "url": "https://www.hachettebookgroup.com/titles/douglas-r-hofstadter/surfaces-and-essences/9780465018475/?lens=basic-books"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "« A moi aussi, cela m'est arrivé... »",
+      "site": "Slate.fr",
+      "url": "https://www.slate.fr/life/69271/moi-aussi-cela-m-est-arrive",
+      "date": "2013"
+    },
+    {
+      "kind": "web",
+      "author": "Cohen, Martin",
+      "title": "Surfaces and Essences: Analogy As the Fuel and Fire of Thinking, by Douglas R. Hofstadter and Emmanuel Sander",
+      "site": "Times Higher Education",
+      "url": "https://www.timeshighereducation.com/node/114457",
+      "date": "2013-07-18"
+    },
+    {
+      "kind": "book",
+      "author": "Hofstadter, Douglas; Fluid Analogies Research Group",
+      "year": 1995,
+      "title": "Fluid Concepts and Creative Analogies: Computer Models of the Fundamental Mechanisms of Thought",
+      "publisher": "Basic Books",
+      "place": "New York"
+    },
+    {
+      "kind": "chapter",
+      "author": "Hofstadter, Douglas R.",
+      "year": 2001,
+      "title": "Epilogue: Analogy as the core of cognition",
+      "book": "The Analogical Mind: Perspectives from Cognitive Science",
+      "editor": "Dedre Gentner, Keith J. Holyoak and Boicho N. Kokinov",
+      "publisher": "MIT Press",
+      "place": "Cambridge, Massachusetts"
+    },
+    {
+      "kind": "book",
+      "author": "Hofstadter, Douglas R.",
+      "year": 1985,
+      "title": "Metamagical Themas: Questing for the Essence of Mind and Pattern",
+      "publisher": "Basic Books",
+      "place": "New York"
+    }
+  ]
+}

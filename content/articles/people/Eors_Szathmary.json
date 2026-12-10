@@ -1,0 +1,57 @@
+{
+  "title": "Eörs Szathmáry",
+  "type": "person",
+  "short": "Hungarian theoretical evolutionary biologist (born 1959), co-author with John Maynard Smith of The Major Transitions in Evolution.",
+  "aliases": [
+    "Eörs Szathmáry",
+    "Eors Szathmary"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "1959",
+    "Nationality": "Hungarian",
+    "Fields": "Theoretical evolutionary biology",
+    "Notable works": "The Major Transitions in Evolution (1995); The Origins of Life (1999)"
+  },
+  "lead": [
+    "**Eörs Szathmáry** (born 1959) is a Hungarian theoretical evolutionary biologist who works on common principles behind the major steps of evolution, including the origin of life, the emergence of cells, the origin of animal societies and the appearance of human language.[1] With John Maynard Smith he wrote *The Major Transitions in Evolution* (1995), an account of transitions such as the origin of chromosomes, of eukaryotic cells and of language.[1][2] It overlaps with [[Valentin Turchin]]'s idea of a [[Metasystem transition]] but is grounded in population biology.[3]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Szathmáry worked at the Collegium Budapest Institute for Advanced Study and the Department of Plant Taxonomy and Ecology at Eötvös Loránd University.[1] He co-authored a second book with [[John Maynard Smith|Maynard Smith]], *The Origins of Life* (Oxford University Press, 1999); both books have been translated into several languages.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Metasystem transition",
+    "Valentin Turchin"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Eörs Szathmáry",
+      "url": "https://en.wikipedia.org/wiki/Eörs_Szathmáry"
+    },
+    {
+      "kind": "paper",
+      "author": "Szathmáry, Eörs; Maynard Smith, John",
+      "year": 1995,
+      "title": "The major evolutionary transitions",
+      "journal": "Nature",
+      "volume": "374",
+      "issue": "6519",
+      "pages": "227-232",
+      "doi": "10.1038/374227a0"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Metasystem transition",
+      "url": "https://en.wikipedia.org/wiki/Metasystem_transition"
+    }
+  ]
+}

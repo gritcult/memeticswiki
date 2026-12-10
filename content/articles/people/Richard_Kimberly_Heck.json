@@ -1,0 +1,72 @@
+{
+  "title": "Richard Kimberly Heck",
+  "type": "person",
+  "short": "Philosopher at Brown University and scholar of Frege on arithmetic, who showed in 1993 that Frege's proofs did not depend essentially on Basic Law V.",
+  "aliases": [
+    "Richard G. Heck Jr.",
+    "Richard Heck",
+    "Richard G. Heck"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Fields": "Philosophy of mathematics; Frege",
+    "Notable works": "Frege's Theorem (2011)"
+  },
+  "lead": [
+    "**Richard Kimberly Heck**, who published as Richard G. Heck Jr. before 2018, is a philosopher who has taught at Brown University since 2005, where they are professor of philosophy and of linguistics and formerly held the Romeo Elton Professorship of Natural Theology.[2][3][4][5] Heck is best known for work on Frege's philosophy of logic and mathematics, and their essays on Frege's treatment of arithmetic are collected in Frege's Theorem (2011).[2][3]",
+    "In the history of [[Abstraction (philosophy)|abstraction principles]], Charles Parsons noted the result in 1965, [[Crispin Wright]] carried out most of the derivation in 1983, and Heck showed in 1993 that Frege's own proofs did not depend essentially on Basic Law V.[1][6]"
+  ],
+  "sections": [],
+  "see_also": [
+    "Abstraction (philosophy)",
+    "Crispin Wright"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Zalta, Edward N.",
+      "title": "Frege's Theorem and Foundations for Arithmetic",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/frege-theorem/",
+      "date": "1998-06-10"
+    },
+    {
+      "kind": "web",
+      "title": "Richard G. Heck Jr. (faculty profile)",
+      "site": "Brown University",
+      "url": "https://vivo.brown.edu/display/rheck"
+    },
+    {
+      "kind": "web",
+      "title": "Richard Kimberly Heck",
+      "site": "Department of Philosophy, Brown University",
+      "url": "https://philosophy.brown.edu/people/richard-kimberly-heck"
+    },
+    {
+      "kind": "web",
+      "title": "Richard Kimberly Heck (Q60058785)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q60058785"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Romeo Elton",
+      "url": "https://en.wikipedia.org/wiki/Romeo_Elton"
+    },
+    {
+      "kind": "paper",
+      "author": "Heck, Richard G.",
+      "year": 1993,
+      "title": "The development of arithmetic in Frege's Grundgesetze der Arithmetik",
+      "journal": "Journal of Symbolic Logic",
+      "volume": "58",
+      "issue": "2",
+      "pages": "579-601",
+      "doi": "10.2307/2275220"
+    }
+  ]
+}

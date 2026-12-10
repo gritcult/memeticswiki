@@ -1,0 +1,52 @@
+{
+  "title": "Ryan Cohen",
+  "type": "person",
+  "short": "Canadian entrepreneur and activist investor, founder of Chewy, who took a stake in GameStop in 2020 and joined its board in January 2021.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Memes and markets",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Born": "1986",
+    "Nationality": "Canadian",
+    "Fields": "Business; activist investing",
+    "Known for": "Founding Chewy; chairman and later CEO of GameStop"
+  },
+  "lead": [
+    "**Ryan Cohen** (born 1986) is a Canadian businessman and activist investor, who founded the online pet retailer Chewy.[1] He features in the account of the [[GameStop short squeeze]] as the activist investor who disclosed a stake in GameStop in 2020 and was announced as joining its board on 11 January 2021.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Business career",
+      "paras": [
+        "Born in Montreal, Cohen founded Chewy in 2011, first as MrChewy, and PetSmart bought it in 2017 for $3.35 billion.[1]"
+      ]
+    },
+    {
+      "title": "GameStop",
+      "paras": [
+        "Cohen disclosed a stake of nearly 10 per cent in GameStop in 2020, later raised to 12.9 per cent, which made him the company's largest individual investor.[1] He joined the board in January 2021, became chairman on 9 June 2021, and took over as chief executive on 28 September 2023 while remaining chairman.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "GameStop short squeeze"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Ryan Cohen",
+      "url": "https://en.wikipedia.org/wiki/Ryan_Cohen"
+    },
+    {
+      "kind": "web",
+      "author": "Staff of the US Securities and Exchange Commission",
+      "title": "Staff Report on Equity and Options Market Structure Conditions in Early 2021",
+      "site": "US Securities and Exchange Commission",
+      "url": "https://www.sec.gov/files/staff-report-equity-options-market-struction-conditions-early-2021.pdf",
+      "date": "2021-10-14"
+    }
+  ]
+}

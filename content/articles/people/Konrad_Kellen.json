@@ -1,0 +1,52 @@
+{
+  "title": "Konrad Kellen",
+  "type": "person",
+  "short": "German-born American political scientist and intelligence analyst (1913 to 2007), translator of Jacques Ellul's Propaganda.",
+  "aliases": [
+    "Konrad Moritz Adolf Katzenellenbogen"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "14 December 1913, Berlin",
+    "Died": "8 April 2007",
+    "Nationality": "German-born American",
+    "Occupation": "Political scientist; intelligence analyst; author",
+    "Known for": "Translating Ellul's Propaganda (1965)"
+  },
+  "lead": [
+    "**Konrad Kellen** (born Konrad Moritz Adolf Katzenellenbogen, 1913 to 2007) was a German-born American political scientist, intelligence analyst and author.[1] With Jean Lerner he translated [[Jacques Ellul]]'s Propaganda: The Formation of Men's Attitudes, published by Knopf in 1965, and wrote its introduction.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Kellen came from a prominent Jewish family in Berlin, studied law in Munich and fled Germany in March 1933 at the age of 19. He reached New York in 1935 and later became an American citizen.[1] As an analyst he studied postwar German soldiers, defectors from behind the Iron Curtain, captured Viet Cong and terrorists.[1]",
+        "At the RAND Corporation he was among the first intelligence analysts to conclude that enemy morale in the Vietnam War was high and that the war was not winnable, contrary to prevailing administration assessments, and he co-authored an open letter urging the withdrawal of American troops.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Jacques Ellul",
+    "Propaganda"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Konrad Kellen",
+      "url": "https://en.wikipedia.org/wiki/Konrad_Kellen"
+    },
+    {
+      "kind": "book",
+      "author": "Ellul, Jacques",
+      "year": 1965,
+      "title": "Propaganda: The Formation of Men's Attitudes",
+      "publisher": "Alfred A. Knopf",
+      "place": "New York",
+      "pages": "xxii, 320",
+      "url": "https://archive.org/details/propagandaformat0000ellu"
+    }
+  ]
+}

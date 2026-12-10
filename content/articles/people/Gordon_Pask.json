@@ -1,0 +1,68 @@
+{
+  "title": "Gordon Pask",
+  "type": "person",
+  "short": "British cybernetician and psychologist (1928 to 1996), originator of conversation theory and a figure in second-order cybernetics.",
+  "aliases": [
+    "Pask"
+  ],
+  "categories": [
+    "People",
+    "Cybernetics",
+    "Systems theory"
+  ],
+  "infobox": {
+    "Born": "28 June 1928, Derby",
+    "Died": "29 March 1996, London",
+    "Nationality": "British",
+    "Fields": "Cybernetics; educational psychology; systems art",
+    "Known for": "Conversation theory; Musicolour; SAKI",
+    "Notable works": "An Approach to Cybernetics (1961); Conversation Theory (1976)"
+  },
+  "lead": [
+    "**Gordon Pask** (1928 to 1996) was a British cybernetician and psychologist whose work ran from teaching machines and adaptive art to a theory of learning as conversation.[1] He is counted among the developers of [[Second-order cybernetics]], and his conversation theory treats learning and understanding as exchanges between participants rather than transmissions of data.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Pask co-founded the company System Research Ltd in 1953 and later held posts at Brunel University, where he led work in cybernetics from 1968, and at the University of Illinois's Biological Computer Laboratory, with further associations at the Open University, Concordia University, the Architectural Association and the University of Amsterdam.[1] He received the Wiener Gold Medal in 1984.[1]",
+        "His early projects included chemical computing with electrochemical devices in the 1950s, the light installation Musicolour (1953), the keyboard trainer SAKI (1958) and the Colloquy of Mobiles shown at the Cybernetic Serendipity exhibition in London in 1968.[1] He also collaborated with Cedric Price and Joan Littlewood on the Fun Palace project.[1]"
+      ]
+    },
+    {
+      "title": "Conversation theory",
+      "paras": [
+        "Conversation theory is a cybernetic account of how participants reach shared understanding. Pask later refined it as interaction of actors theory, and an educational system called Thoughtsticker grew out of it.[1]",
+        "In second-order cybernetics he summed up the shift of emphasis as four moves: from information to coupling, from order reproduced out of order to order generated out of noise, from sending data to holding conversations, and from observing a system from outside to taking part in it.[2]"
+      ]
+    },
+    {
+      "title": "Selected works",
+      "paras": [
+        {
+          "list": [
+            "An Approach to Cybernetics (1961)",
+            "The Cybernetics of Human Learning and Performance (1975)",
+            "Conversation, Cognition and Learning (1975)",
+            "Conversation Theory: Applications in Education and Epistemology (1976)"
+          ]
+        }
+      ]
+    }
+  ],
+  "see_also": [
+    "Second-order cybernetics"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Gordon Pask",
+      "url": "https://en.wikipedia.org/wiki/Gordon_Pask"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Second-order cybernetics",
+      "url": "https://en.wikipedia.org/wiki/Second-order_cybernetics"
+    }
+  ]
+}

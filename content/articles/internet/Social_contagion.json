@@ -1,0 +1,197 @@
+{
+  "title": "Social contagion",
+  "type": "concept",
+  "short": "The spread of behaviour, emotion or belief from person to person through social contact or media, studied with methods borrowed from epidemiology.",
+  "aliases": [
+    "Behavioural contagion",
+    "Emotional contagion",
+    "Complex contagion",
+    "Contagion (social)",
+    "Social influence"
+  ],
+  "categories": [
+    "Internet culture",
+    "Memetics",
+    "Cultural evolution"
+  ],
+  "madru": "Contagion",
+  "infobox": {
+    "Field": "Sociology, social psychology, network science",
+    "Early writers": "[[James Mark Baldwin]], [[Gabriel Tarde]], [[Gustave Le Bon]]",
+    "Related": "[[Information cascade]], [[Virality]], [[Thought Contagion]], [[Mind virus]], [[Crowd psychology]]"
+  },
+  "lead": [
+    "**Social contagion** is the spread of a behaviour, emotion or belief from one person to another, in which one person's action prompts another to do the same. Researchers describe it in terms borrowed from the epidemiology of infectious disease, speaking of exposure, transmission and outbreaks, and study it in crowds, social networks and audiences reached by mass media.[1]",
+    "The idea is closely related to memetics. In 1998 the psychologist [[Paul Marsden (psychologist)|Paul Marsden]] argued that social contagion research had built up \"a body of evidence without theory\" while memetics had theory but little evidence, and that the two were \"two sides of the same social epidemiological coin\".[1] Online platforms have since made contagion measurable at very large scale, while also exposing how hard it is to separate genuine influence from people's tendency to befriend those like themselves.[3][4][5]"
+  ],
+  "sections": [
+    {
+      "title": "History",
+      "paras": [
+        "Contagion became a way of describing social, rather than biological, phenomena in the late nineteenth century, in the work of [[James Mark Baldwin]], [[Gabriel Tarde]] and [[Gustave Le Bon]], whose writing on [[Crowd psychology|crowd psychology]] described moods sweeping through crowds.[1] Marsden notes that empirical research on the phenomenon did not begin until the 1950s.[1]",
+        "Marsden groups the main findings into three kinds. Hysterical contagion is the spread of physical symptoms with no organic cause, as in a 1962 outbreak of illness in an American textile factory attributed to an insect. Behavioural contagion covers behaviours such as suicide, smoking, aggression, consumer fads and financial panics. Emotional contagion is the spread of moods such as anxiety or enjoyment, often through unconscious mimicry of faces, voices and postures.[1]"
+      ]
+    },
+    {
+      "title": "Media and the Werther effect",
+      "paras": [
+        "An influential line of research concerns imitation through the mass media. In 1974 the sociologist [[David P. Phillips|David Phillips]] named the \"Werther effect\", after the wave of imitative suicides said to have followed Goethe's novel The Sorrows of Young Werther, and reported that suicides rose after newspaper suicide stories, in proportion to the coverage.[2][6] In later studies he reported similar rises in car crash deaths and teenage suicides after publicised suicide stories.[2] Marsden presented Phillips's method of comparing periods with and without media coverage as a model for testing memetic hypotheses, while noting weaknesses such as reliance on aggregate official statistics.[2]"
+      ]
+    },
+    {
+      "title": "Networks and the confounding problem",
+      "paras": [
+        "In 2007 [[Nicholas Christakis]] and [[James H. Fowler|James Fowler]] analysed a network of 12,067 people followed from 1971 to 2003 in the Framingham Heart Study. They reported that a person's chance of becoming obese rose by 57 per cent if a friend became obese, by 40 per cent if a sibling did and by 37 per cent if a spouse did, and concluded that obesity appears to spread through social ties.[3] Their work prompted wide interest and also strong methodological criticism.[4]",
+        "The central difficulty is that people who are connected tend to be similar for other reasons. [[Cosma Shalizi]] and [[Andrew C. Thomas|Andrew Thomas]] showed in 2011 that, in observational network data, contagion is generically confounded with homophily (the tendency to form ties with similar people) and with the effects of individual traits, so that separating them requires strong assumptions.[4] Applying a matched-sample method to the adoption of a mobile service among 27.4 million instant messaging users, Sinan Aral, Lev Muchnik and [[Arun Sundararajan]] found that earlier methods overestimated peer influence by 300 to 700 per cent and that homophily accounted for more than half of the apparent contagion.[5]"
+      ]
+    },
+    {
+      "title": "Simple and complex contagion",
+      "paras": [
+        "Sociologists distinguish simple contagions, such as information or disease, which can pass from a single contact, from complex contagions, which people adopt only after exposure from several sources. The idea builds on Mark Granovetter's threshold models of collective behaviour, in which each person joins in once enough others have.[8][9] [[Damon Centola]] and [[Michael Macy]] argued that the long-range \"weak ties\" that speed the spread of information are less useful for complex contagions.[9] In a 2010 experiment Centola tested this by building artificial online networks for a health forum and found that sign-ups spread further and faster in clustered networks, where people received repeated signals from several neighbours, than in random ones.[10]"
+      ]
+    },
+    {
+      "title": "Emotional contagion online",
+      "paras": [
+        "In 2014 researchers at Facebook and Cornell University published an experiment involving 689,003 Facebook users whose News Feeds were altered to show less positive or less negative content. Users shown fewer positive posts went on to write fewer positive and more negative posts, and the reverse held when negative content was reduced; the authors presented this as evidence of emotional contagion without face-to-face contact.[7] The study provoked controversy, and the journal's editor published an expression of concern noting that the research may not have been fully consistent with the principles of informed consent and the opportunity to opt out.[11]"
+      ]
+    },
+    {
+      "title": "In memetics",
+      "paras": [
+        "Memeticists have often described ideas as contagious, a theme developed in Aaron Lynch's [[Thought Contagion]] and Richard Brodie's [[Virus of the Mind]].[1] Marsden proposed a \"memetic stance\" in which behaviour spreads because of the fitness of the instructions being copied rather than the intentions of their carriers, which turns contagion from a metaphor into an evolutionary process with questions about transmission, incubation and immunity.[1] The preserved MADRU wiki defined contagion simply as the spreading of a meme from one host to another.[12] The concept underlies the study of [[Virality|virality]] online and overlaps with economic models of [[Information cascade|information cascades]], which explain similar patterns through rational inference rather than imitation.[1][3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Information cascade",
+    "Virality",
+    "Mind virus",
+    "Thought Contagion",
+    "Crowd psychology",
+    "Memetracker"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Marsden, Paul",
+      "year": 1998,
+      "title": "Memetics and Social Contagion: Two Sides of the Same Coin?",
+      "journal": "Journal of Memetics - Evolutionary Models of Information Transmission",
+      "volume": "2",
+      "url": "http://cfpm.org/jom-emit/1998/vol2/marsden_p.html"
+    },
+    {
+      "kind": "web",
+      "author": "Marsden, Paul",
+      "title": "Operationalising Memetics: Suicide, the Werther Effect, and the work of David P. Phillips",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/Conf/MemePap/Marsden.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Christakis, Nicholas A.; Fowler, James H.",
+      "year": 2007,
+      "title": "The Spread of Obesity in a Large Social Network over 32 Years",
+      "journal": "New England Journal of Medicine",
+      "volume": "357",
+      "issue": "4",
+      "pages": "370-379",
+      "doi": "10.1056/NEJMsa066082"
+    },
+    {
+      "kind": "paper",
+      "author": "Shalizi, Cosma Rohilla; Thomas, Andrew C.",
+      "year": 2011,
+      "title": "Homophily and Contagion Are Generically Confounded in Observational Social Network Studies",
+      "journal": "Sociological Methods & Research",
+      "volume": "40",
+      "issue": "2",
+      "pages": "211-239",
+      "doi": "10.1177/0049124111404820"
+    },
+    {
+      "kind": "paper",
+      "author": "Aral, Sinan; Muchnik, Lev; Sundararajan, Arun",
+      "year": 2009,
+      "title": "Distinguishing influence-based contagion from homophily-driven diffusion in dynamic networks",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "106",
+      "issue": "51",
+      "pages": "21544-21549",
+      "doi": "10.1073/pnas.0908800106"
+    },
+    {
+      "kind": "paper",
+      "author": "Phillips, David P.",
+      "year": 1974,
+      "title": "The Influence of Suggestion on Suicide: Substantive and Theoretical Implications of the Werther Effect",
+      "journal": "American Sociological Review",
+      "volume": "39",
+      "issue": "3",
+      "pages": "340-354",
+      "doi": "10.2307/2094294"
+    },
+    {
+      "kind": "paper",
+      "author": "Kramer, Adam D. I.; Guillory, Jamie E.; Hancock, Jeffrey T.",
+      "year": 2014,
+      "title": "Experimental evidence of massive-scale emotional contagion through social networks",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "111",
+      "issue": "24",
+      "pages": "8788-8790",
+      "doi": "10.1073/pnas.1320040111"
+    },
+    {
+      "kind": "paper",
+      "author": "Granovetter, Mark",
+      "year": 1978,
+      "title": "Threshold Models of Collective Behavior",
+      "journal": "American Journal of Sociology",
+      "volume": "83",
+      "issue": "6",
+      "pages": "1420-1443",
+      "doi": "10.1086/226707"
+    },
+    {
+      "kind": "paper",
+      "author": "Centola, Damon; Macy, Michael",
+      "year": 2007,
+      "title": "Complex Contagions and the Weakness of Long Ties",
+      "journal": "American Journal of Sociology",
+      "volume": "113",
+      "issue": "3",
+      "pages": "702-734",
+      "doi": "10.1086/521848"
+    },
+    {
+      "kind": "paper",
+      "author": "Centola, Damon",
+      "year": 2010,
+      "title": "The Spread of Behavior in an Online Social Network Experiment",
+      "journal": "Science",
+      "volume": "329",
+      "issue": "5996",
+      "pages": "1194-1197",
+      "doi": "10.1126/science.1185231"
+    },
+    {
+      "kind": "paper",
+      "author": "Verma, Inder M.",
+      "year": 2014,
+      "title": "Editorial Expression of Concern: Experimental evidence of massive-scale emotional contagion through social networks",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "111",
+      "issue": "29",
+      "pages": "10779",
+      "doi": "10.1073/pnas.1412469111",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4115552/"
+    },
+    {
+      "kind": "madru",
+      "page": "Contagion"
+    }
+  ]
+}

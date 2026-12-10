@@ -1,0 +1,60 @@
+{
+  "title": "Andrei Tverdokhlebov",
+  "short": "Soviet physicist and human rights campaigner (1940 to 2011), who helped Valentin Turchin found a Moscow branch of Amnesty International.",
+  "aliases": [
+    "Andrey Tverdokhlebov"
+  ],
+  "infobox": {
+    "Born": "30 September 1940",
+    "Died": "3 December 2011",
+    "Nationality": "Soviet",
+    "Fields": "Physics, human rights activism"
+  },
+  "lead": [
+    "**Andrei Tverdokhlebov** (also spelled Andrey; 1940 to 2011) was a Soviet physicist and human rights defender.[1] He appears in the history of cybernetics as a colleague of [[Valentin Turchin]] in the Soviet dissident movement.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Moscow Amnesty group",
+      "paras": [
+        "Together with Tverdokhlebov, Turchin set up a Moscow branch of Amnesty International by 1973, and by then Turchin was a close ally of [[Andrei Sakharov]].[2][3] Turchin lost his post in 1974, was harassed by the KGB, and in 1977, facing likely imprisonment, left the Soviet Union with his family for the United States.[3]",
+        "Tverdokhlebov and Turchin founded the first Amnesty International group in the Soviet Union in 1973, with Tverdokhlebov as its secretary.[4] He emigrated to the United States in 1980 and died in Pennsylvania in 2011.[4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Valentin Turchin",
+    "Andrei Sakharov"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Andrey Tverdokhlebov (Q4453170)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4453170"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Valentin Turchin",
+      "url": "https://en.wikipedia.org/wiki/Valentin_Turchin"
+    },
+    {
+      "kind": "web",
+      "author": "Joslyn, Cliff",
+      "title": "Biographical Notes on Valentin Turchin",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/TURCBIO.html",
+      "date": "1990-01-27"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Andrei Tverdokhlebov",
+      "url": "https://en.wikipedia.org/wiki/Andrei_Tverdokhlebov"
+    }
+  ],
+  "type": "person",
+  "categories": [
+    "People",
+    "Cybernetics"
+  ]
+}

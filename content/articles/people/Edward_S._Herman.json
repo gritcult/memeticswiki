@@ -1,0 +1,66 @@
+{
+  "title": "Edward S. Herman",
+  "type": "person",
+  "short": "American economist and media critic (1925 to 2017), co-author with Noam Chomsky of Manufacturing Consent.",
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "7 April 1925",
+    "Died": "11 November 2017",
+    "Nationality": "American",
+    "Fields": "Economics, media studies",
+    "Known for": "The propaganda model of the news media",
+    "Notable works": "Manufacturing Consent (1988, with Noam Chomsky)"
+  },
+  "lead": [
+    "**Edward S. Herman** (1925 to 2017) was an American economist, writer and media scholar whose employers included the University of Pennsylvania.[1] With Noam Chomsky he wrote Manufacturing Consent (1988), which set out a \"propaganda model\" of the American news media.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "The propaganda model",
+      "paras": [
+        "In Manufacturing Consent, Herman and Chomsky argued that news passes through five filters: the size, concentrated ownership and profit orientation of the main media firms; dependence on advertising; reliance on official and business sources; \"flak\", or organised attacks on media that step out of line; and anticommunism as a control mechanism.[2][3]",
+        "On this account, propaganda in a democracy needs no central ministry, because the filters shape what counts as news while journalists sincerely believe they are being objective.[3]",
+        "The title echoes a phrase of [[Walter Lippmann]], whose analysis of how opinion is formed was used both by practitioners such as [[Edward Bernays]] and by critics such as Herman and Chomsky.[4] The model is a critical counterpart to the practitioners' view of [[Propaganda]]."
+      ]
+    }
+  ],
+  "see_also": [
+    "Propaganda",
+    "Walter Lippmann",
+    "Edward Bernays"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Edward S. Herman (Q866780)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q866780"
+    },
+    {
+      "kind": "book",
+      "author": "Herman, Edward S.; Chomsky, Noam",
+      "year": 1988,
+      "title": "Manufacturing Consent: The Political Economy of the Mass Media",
+      "publisher": "Pantheon Books",
+      "place": "New York"
+    },
+    {
+      "kind": "web",
+      "author": "Herman, Edward S.; Chomsky, Noam",
+      "title": "A Propaganda Model (excerpt from Manufacturing Consent)",
+      "site": "chomsky.info",
+      "url": "https://chomsky.info/consent01/"
+    },
+    {
+      "kind": "book",
+      "author": "Herman, Edward S.; Chomsky, Noam",
+      "year": 1988,
+      "title": "Manufacturing Consent: The Political Economy of the Mass Media",
+      "publisher": "Pantheon Books",
+      "place": "New York"
+    }
+  ]
+}

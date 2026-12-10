@@ -1,0 +1,83 @@
+{
+  "title": "Warren McCulloch",
+  "type": "person",
+  "short": "American neurophysiologist and cybernetician (1898 to 1969), co-author with Walter Pitts of the 1943 paper that modelled neurons as logical switches.",
+  "aliases": [
+    "Warren Sturgis McCulloch",
+    "Warren S. McCulloch",
+    "McCulloch"
+  ],
+  "categories": [
+    "People",
+    "Cybernetics",
+    "Cognitive science",
+    "Artificial intelligence"
+  ],
+  "infobox": {
+    "Born": "16 November 1898",
+    "Died": "24 September 1969",
+    "Nationality": "American",
+    "Fields": "Neurophysiology; psychiatry; cybernetics",
+    "Known for": "The McCulloch-Pitts neuron; chairing the Macy conferences on cybernetics",
+    "Notable works": "\"A logical calculus of the ideas immanent in nervous activity\" (1943); Embodiments of Mind (1965)"
+  },
+  "lead": [
+    "**Warren Sturgis McCulloch** (1898 to 1969) was an American neurophysiologist and psychiatrist who became a founding figure of [[Cybernetics|cybernetics]].[1] With the logician [[Walter Pitts]] he wrote \"A logical calculus of the ideas immanent in nervous activity\" (1943), which modelled neurons as simple logical switches and showed how networks of them could compute.[2][1]",
+    "He chaired the Macy conferences on cybernetics from 1943, and was the first elected president of the American Society for Cybernetics.[1]"
+  ],
+  "sections": [
+    {
+      "title": "Life",
+      "paras": [
+        "McCulloch was born in Orange, New Jersey, and studied philosophy and psychology at Yale, psychology at Columbia and medicine at Columbia's College of Physicians and Surgeons, where he took his M.D. in 1927.[1] He worked at Yale's Laboratory for Neurophysiology from 1934 to 1941, then at the University of Illinois at Chicago from 1941 to 1951, where he directed the Illinois Neuropsychiatric Institute.[1] From 1952 he worked at the Research Laboratory of Electronics at the Massachusetts Institute of Technology, near [[Norbert Wiener]].[1] He died in Cambridge, Massachusetts.[1]"
+      ]
+    },
+    {
+      "title": "The McCulloch-Pitts neuron",
+      "paras": [
+        "McCulloch had worked mainly on mathematical logic from 1919, and in 1929 he noticed that his idea of the \"psychon\", an all-or-nothing event, might correspond to the firing of a neuron.[1] The 1943 paper with Pitts, published in the Bulletin of Mathematical Biophysics, treated neurons as threshold logic units and showed that networks with loops could encode logical propositions.[1][2] It is widely regarded as foundational for neural network theory, automata theory and the theory of computation.[1]"
+      ]
+    },
+    {
+      "title": "Cybernetics and later work",
+      "paras": [
+        "The Macy conferences, which McCulloch chaired from 1943, brought together researchers from many disciplines and helped establish cybernetics as a field.[1] He received the Wiener Gold Medal in 1968.[1] In 1959 he, Jerome Lettvin, H. R. Maturana and Pitts published \"What the Frog's Eye Tells the Frog's Brain\", which showed that the frog's eye passes already-organised information to the brain.[1] He also proposed the term \"heterarchy\" for systems of motives that are not ranked in a single order.[1]"
+      ]
+    },
+    {
+      "title": "Selected works",
+      "paras": [
+        {
+          "list": [
+            "\"A logical calculus of the ideas immanent in nervous activity\" (with Walter Pitts), Bulletin of Mathematical Biophysics 5(4), 1943.[2]",
+            "\"What the Frog's Eye Tells the Frog's Brain\" (with Lettvin, Maturana and Pitts), 1959.[1]",
+            "Embodiments of Mind, MIT Press, 1965.[1]"
+          ]
+        }
+      ]
+    }
+  ],
+  "see_also": [
+    "Cybernetics",
+    "Walter Pitts",
+    "Norbert Wiener"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Warren Sturgis McCulloch",
+      "url": "https://en.wikipedia.org/wiki/Warren_Sturgis_McCulloch"
+    },
+    {
+      "kind": "paper",
+      "author": "McCulloch, Warren S.; Pitts, Walter",
+      "year": 1943,
+      "title": "A logical calculus of the ideas immanent in nervous activity",
+      "journal": "Bulletin of Mathematical Biophysics",
+      "volume": "5",
+      "issue": "4",
+      "pages": "115-133",
+      "doi": "10.1007/BF02478259"
+    }
+  ]
+}

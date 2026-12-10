@@ -1,0 +1,71 @@
+{
+  "title": "David Hirshleifer",
+  "type": "person",
+  "short": "American economist, co-author of the 1992 information cascade model of fads and fashion.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Memes and markets",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "1958",
+    "Nationality": "American",
+    "Fields": "Financial economics; behavioural finance",
+    "Known for": "Information cascade model (1992, with Bikhchandani and Welch)"
+  },
+  "lead": [
+    "**David Hirshleifer** (born 1958) is an American economist.[1] With Sushil Bikhchandani and [[Ivo Welch]] he introduced the [[Information cascade|information cascade]] model in 1992, an account of why people copy others' choices that memetics treats as a mechanism of cultural transmission.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Information cascades",
+      "paras": [
+        "In \"A Theory of Fads, Fashion, Custom, and Cultural Change as Informational Cascades\", published in the *Journal of Political Economy* in 1992, Bikhchandani, Hirshleifer and Welch showed how individuals who observe earlier choices can rationally ignore their own private information and follow the crowd, so that a whole population settles on one behaviour.[2] [[Abhijit Banerjee]] developed the same idea at the same time as \"herd behaviour\".[3] The authors reviewed the field again with Omer Tamuz in 2021.[4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Information cascade",
+    "Abhijit Banerjee"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "David Hirshleifer (Q15126426)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q15126426"
+    },
+    {
+      "kind": "paper",
+      "author": "Bikhchandani, Sushil; Hirshleifer, David; Welch, Ivo",
+      "year": 1992,
+      "title": "A Theory of Fads, Fashion, Custom, and Cultural Change as Informational Cascades",
+      "journal": "Journal of Political Economy",
+      "volume": "100",
+      "issue": "5",
+      "pages": "992-1026",
+      "doi": "10.1086/261849"
+    },
+    {
+      "kind": "paper",
+      "author": "Banerjee, Abhijit V.",
+      "year": 1992,
+      "title": "A Simple Model of Herd Behavior",
+      "journal": "The Quarterly Journal of Economics",
+      "volume": "107",
+      "issue": "3",
+      "pages": "797-817",
+      "doi": "10.2307/2118364"
+    },
+    {
+      "kind": "paper",
+      "author": "Bikhchandani, Sushil; Hirshleifer, David; Tamuz, Omer; Welch, Ivo",
+      "year": 2021,
+      "title": "Information Cascades and Social Learning",
+      "journal": "NBER Working Paper 28887",
+      "doi": "10.3386/w28887",
+      "url": "https://arxiv.org/abs/2105.11044"
+    }
+  ]
+}

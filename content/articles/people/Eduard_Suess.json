@@ -1,0 +1,53 @@
+{
+  "title": "Eduard Suess",
+  "type": "person",
+  "short": "Austrian geologist (1831 to 1914) who coined the term biosphere, later popularised by Vladimir Vernadsky.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Systems theory"
+  ],
+  "infobox": {
+    "Born": "20 August 1831",
+    "Died": "26 April 1914",
+    "Nationality": "Austrian",
+    "Fields": "Geology",
+    "Known for": "Coining the term biosphere"
+  },
+  "lead": [
+    "**Eduard Suess** (1831 to 1914) was an Austrian geologist.[1] He is remembered in the history of systems thinking as the coiner of the term 'biosphere', which [[Vladimir Vernadsky]] popularised.[2]"
+  ],
+  "sections": [
+    {
+      "title": "The biosphere",
+      "paras": [
+        "In *The Biosphere* (1926) Vernadsky argued that living matter is a geological force that shapes the chemistry of the Earth's surface, and he popularised the term 'biosphere', coined by Suess.[2][3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Vladimir Vernadsky"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Eduard Suess (Q156941)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q156941"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Vladimir Vernadsky",
+      "url": "https://en.wikipedia.org/wiki/Vladimir_Vernadsky"
+    },
+    {
+      "kind": "book",
+      "author": "Vernadsky, Vladimir I.",
+      "year": 1998,
+      "title": "The Biosphere (complete annotated edition, translated by David B. Langmuir)",
+      "publisher": "Copernicus / Springer",
+      "place": "New York",
+      "doi": "10.1007/978-1-4612-1750-3"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "title": "Francis Heylighen",
+  "type": "person",
+  "short": "Belgian cybernetician (born 1960) at the Free University of Brussels; editor of Principia Cybernetica, co-founder of the Journal of Memetics, global brain theorist.",
+  "aliases": [
+    "Heylighen",
+    "F. Heylighen"
+  ],
+  "categories": [
+    "People",
+    "Cybernetics",
+    "Systems theory",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "1960, Vilvoorde, Belgium",
+    "Nationality": "Belgian",
+    "Fields": "Cybernetics, systems theory, cognitive science, memetics",
+    "Institution": "Vrije Universiteit Brussel (Free University of Brussels)",
+    "Known for": "[[Principia Cybernetica Project]], [[Global brain]], memetic selection criteria, co-founding the [[Journal of Memetics]]",
+    "Notable works": "Representation and Change (1990); \"What makes a meme successful?\" (1998)"
+  },
+  "lead": [
+    "**Francis Heylighen** (born 1960) is a Belgian cybernetician and systems theorist, a research professor at the Free University of Brussels (Vrije Universiteit Brussel, VUB), where he directs the Evolution, Complexity and Cognition research group and the Global Brain Institute.[1][2] He has been an editor of the [[Principia Cybernetica Project]] since 1990 and built its website, one of the earliest large interactive sites on the web.[2]",
+    "In memetics he co-founded the [[Journal of Memetics]] in 1996, chaired the 1998 Symposium on Memetics in Namur, and wrote widely read pages and papers defining the meme as an information pattern held in memory and analysing what makes one meme spread better than another.[2][3][4][5] He is also known as a leading theorist of the [[Global brain|global brain]], the idea that the internet and its users are forming a planetary intelligence.[1]"
+  ],
+  "sections": [
+    {
+      "title": "Life and career",
+      "paras": [
+        "Heylighen was born in Vilvoorde, near Brussels. He took a university degree in mathematical physics in 1982 and a PhD in 1987, both at the VUB, and has worked at the university since 1982.[2] His early research was on the foundations of physics, quantum mechanics and relativity; his doctoral work was published in 1990 as Representation and Change, which applied ideas from cognitive science to physical theories considered as representations of change.[2][6]",
+        "His research then turned to the self-organisation and evolution of complex systems, studied from a cybernetic point of view, including the evolution of knowledge and of concepts.[2] With Jan Bernheim he worked on measuring social progress through indicators of happiness, and with his doctoral student [[Johan Bollen]] he built a self-organising hypertext that learns associations from the way it is used, which he presented as a simple model of a future global brain.[2] In 1996 he founded the Global Brain Group, an online forum for researchers on the subject.[2] His 2003 biographical note describes him as co-director of the Center Leo Apostel for transdisciplinary research and a Fellow of the World Academy of Art and Science.[2]",
+        "He teaches an introductory course on complexity and evolution at the VUB. He describes the basis of his later work as an \"action ontology\" in which processes and interactions, not particles or things, are the building blocks of reality, and has written on collective intelligence, stigmergy and distributed cognition.[1]"
+      ]
+    },
+    {
+      "title": "Principia Cybernetica",
+      "paras": [
+        "Heylighen responded to the founding documents of the Principia Cybernetica Project when [[Cliff Joslyn]] circulated them in 1989, and joined [[Valentin Turchin]] and Joslyn as the third member of its editorial board in the spring of 1990.[7] He administered and largely wrote Principia Cybernetica Web, which went online in July 1993 and was, according to the project, the first web server in Belgium.[2][7] In 2018 he described the project as essentially dormant since Turchin's death.[1]"
+      ]
+    },
+    {
+      "title": "Memetics",
+      "paras": [
+        "Heylighen's first memetics paper, \"Selfish Memes and the Evolution of Cooperation\", appeared in 1992 in the Journal of Ideas, an early memetics periodical.[3] On Principia Cybernetica Web he wrote a set of pages on memetics, created in August 1993, which define a meme as an information pattern held in an individual's memory that can be copied into another person's memory, and memetics as the science of how such patterns replicate, spread and evolve.[3] The pages stress that memes differ from genes in passing horizontally between any two people, in copying much faster and in copying much less faithfully.[3]",
+        "His best-known contribution is a model of the meme's life cycle in four stages: assimilation by a new host, retention in memory, expression in speech, behaviour or some other perceptible form, and transmission of that expression to others.[4][8] Selection can remove a meme at each stage. In the paper \"What makes a meme successful? Selection criteria for cultural evolution\", presented at the 15th International Congress on Cybernetics in Namur in 1998, he grouped the criteria that decide a meme's fitness into four kinds: objective (such as distinctiveness and invariance of what the meme is about), subjective (novelty, simplicity, coherence, utility), intersubjective (authority, conformity, formality, expressivity, publicity) and meme-centred (self-justification, self-reinforcement, intolerance of rivals and proselytism).[4][9] The meme-centred criteria, he argued, favour \"selfish\" memes that spread regardless of whether they help their hosts.[9]",
+        "He co-founded the [[Journal of Memetics]] in 1996 and served on its editorial board, and with Mario Vaneechoutte he chaired the journal's Symposium on Memetics in Namur in August 1998.[2][5][10] When Derek Gatherer argued in the journal that memetics should restrict itself to observable behaviour, Heylighen replied in 1999 that every established science relies on unobservable theoretical constructs, and that behaviourism had long been abandoned in psychology.[11] With Klaas Chielens he later wrote the entry \"Evolution of Culture, Memetics\" for Springer's Encyclopedia of Complexity and Systems Science (2009).[12]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Principia Cybernetica Project",
+    "Journal of Memetics",
+    "Global brain",
+    "Metasystem transition",
+    "Memetic selection"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis",
+      "title": "Francis Heylighen: home page",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/HEYL.html",
+      "date": "2018-06-07"
+    },
+    {
+      "kind": "web",
+      "title": "F. Heylighen: Biographical Sketch",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/HEYBIO.html",
+      "date": "2003-02-19"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis",
+      "title": "Memetics",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/MEMES.html",
+      "date": "2001-11-23"
+    },
+    {
+      "kind": "paper",
+      "author": "Heylighen, Francis",
+      "year": 1998,
+      "title": "What makes a meme successful? Selection criteria for cultural evolution",
+      "journal": "Proceedings of the 15th International Congress on Cybernetics (Association Internationale de Cybernétique, Namur)",
+      "url": "https://pespmc1.vub.ac.be/Papers/MemeticsNamur.html"
+    },
+    {
+      "kind": "web",
+      "title": "Symposium on Memetics: Evolutionary Models of Information Transmission, 15th International Congress on Cybernetics, Namur, August 24-28, 1998",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/MEMETSY.html"
+    },
+    {
+      "kind": "web",
+      "title": "About \"Representation and Change\"",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/THESIS.html"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis; Joslyn, Cliff; Turchin, Valentin",
+      "title": "History of the Principia Cybernetica Project",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/HISTORY.html",
+      "date": "1998-06-19"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis",
+      "title": "Meme replication: the memetic life-cycle",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/MEMEREP.html"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis",
+      "title": "Memetic Selection Criteria",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/MEMSELC.html"
+    },
+    {
+      "kind": "web",
+      "title": "Information about JoM-EMIT",
+      "site": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "url": "http://cfpm.org/jom-emit/about.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Heylighen, Francis",
+      "year": 1999,
+      "title": "The necessity of theoretical constructs: a rebuttal of the behaviourist approach to memetics",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "3",
+      "pages": "33-37",
+      "url": "http://cfpm.org/jom-emit/1999/vol3/heylighen_f.html"
+    },
+    {
+      "kind": "chapter",
+      "author": "Heylighen, Francis; Chielens, Klaas",
+      "year": 2009,
+      "title": "Evolution of Culture, Memetics",
+      "book": "Encyclopedia of Complexity and Systems Science",
+      "publisher": "Springer",
+      "place": "New York",
+      "pages": "3205-3220",
+      "doi": "10.1007/978-0-387-30440-3_189"
+    }
+  ]
+}

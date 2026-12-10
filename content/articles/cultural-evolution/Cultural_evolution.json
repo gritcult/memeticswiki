@@ -1,0 +1,740 @@
+{
+  "title": "Cultural evolution",
+  "type": "field",
+  "short": "The study of how culture changes over time as a Darwinian process of variation, transmission and selection, and the field built around that idea.",
+  "aliases": [
+    "Cultural evolutionary theory",
+    "Sociocultural evolution",
+    "Evolution of culture",
+    "Cultural Darwinism"
+  ],
+  "categories": [
+    "Cultural evolution",
+    "Core concepts"
+  ],
+  "madru": "Cultural evolution",
+  "infobox": {
+    "Field": "Anthropology, biology, psychology, archaeology, linguistics, economics",
+    "Founding works": "[[Cultural Transmission and Evolution]] (1981); [[Culture and the Evolutionary Process]] (1985)",
+    "Key figures": "[[Luigi Luca Cavalli-Sforza]], [[Marcus Feldman]], [[Robert Boyd]], [[Peter Richerson]], [[Joseph Henrich]], [[Dan Sperber]], [[Alex Mesoudi]]",
+    "Society": "[[Cultural Evolution Society]] (founded 2016)",
+    "Related": "[[Memetics]], [[Dual inheritance theory]], [[Gene-culture coevolution]], [[Universal Darwinism]]"
+  },
+  "lead": [
+    "**Cultural evolution** is the change of culture over time, and the name of the scientific field that studies that change as an evolutionary process. Its starting point is that culture, the beliefs, skills, norms, technologies and languages that people learn from one another, is a second system of inheritance alongside genes. Variants of culture are passed on, altered and favoured or neglected, and the field uses tools borrowed from evolutionary biology, such as population models, phylogenetic trees and experiments, to explain the patterns that result.[1][2][3]",
+    "The idea is old. Darwin compared the evolution of languages to the evolution of species, and Victorian anthropologists wrote of the evolution of societies, though in a sense of progress through stages that the modern field rejects.[4][5] The present discipline grew from mathematical models of the 1970s and 1980s by [[Luigi Luca Cavalli-Sforza]] and [[Marcus Feldman]] and by [[Robert Boyd]] and [[Peter Richerson]], and it acquired a scholarly society, the [[Cultural Evolution Society]], in 2016.[5]",
+    "Cultural evolution and [[Memetics|memetics]] share their core claim: that Darwinian processes act on culture as well as on genes. The preserved MADRU wiki called cultural evolution a more academically respectable synonym of memetic evolution.[6] But most researchers in the field do not use the word [[Meme|meme]]. They argue that culture need not come in discrete, faithfully copied units, and that a science of culture can be built without assuming replicators, as Darwin built his theory without knowing about genes.[7][8][1]"
+  ],
+  "sections": [
+    {
+      "title": "Definition and scope",
+      "paras": [
+        "Researchers in the field usually define culture as information that affects behaviour and is acquired from other members of one's species through teaching, imitation and other forms of [[Social learning|social learning]].[2] On this definition culture is not confined to humans, and the field studies the traditions of chimpanzees and birds alongside human languages, religions and technologies.[1][3][9][10]",
+        "The field asks two kinds of question. The first concerns how culture changes: which processes make some variants spread and others disappear, and how large-scale patterns such as language families, traditions and institutions arise from individual learning. The second concerns why humans became so dependent on culture, and how cultural and genetic evolution have shaped each other.[3][2][11] [[Alex Mesoudi]] and colleagues have argued that the field should be organised like evolutionary biology, with population models of cultural microevolution, phylogenetic studies of cultural macroevolution, and laboratory and field experiments, a programme Mesoudi set out for general readers in 2011.[12][13]"
+      ]
+    },
+    {
+      "title": "History",
+      "paras": [
+        "The idea that culture evolves has a long and uneven history, from Victorian theories of progress through a long eclipse in the social sciences to the modern Darwinian field.[5][1]"
+      ]
+    },
+    {
+      "title": "Darwin and the Victorians",
+      "paras": [
+        "In The Descent of Man (1871) [[Charles Darwin]] drew on the philologists of his day to argue that languages, like species, develop gradually, and he described the two processes as curiously parallel. Following the linguist [[Max Müller]], he wrote of a struggle for life among the words and grammatical forms of a language, in which favoured words survive.[4][1] The archaeologist [[Augustus Pitt Rivers]] arranged artefacts into evolutionary sequences in the 1870s, and the economist [[Thorstein Veblen]] later called for an evolutionary economics.[5]",
+        "Other Victorian writers meant something different by the evolution of culture. [[Herbert Spencer]] saw evolution as progress through fixed stages, and the anthropologists [[Edward Burnett Tylor|Edward Tylor]], in Primitive Culture (1871), and [[Lewis H. Morgan|Lewis Henry Morgan]], in Ancient Society (1877), ranked human societies on a ladder from savagery through barbarism to civilisation, with Western societies at the top.[5][14][15] Tylor also gave anthropology its classic definition of culture, as \"that complex whole which includes knowledge, belief, art, morals, law, custom\" and the other habits a person acquires as a member of society.[14]"
+      ],
+      "level": 3
+    },
+    {
+      "title": "Rejection and isolated revivals",
+      "paras": [
+        "In the early twentieth century the anthropologist [[Franz Boas]] attacked the stage theories as racist and empirically unsupported. Boas showed that customs and technologies often spread between societies by diffusion and that societies do not pass through a fixed sequence of stages. Evolutionary theories of culture fell out of favour in the social sciences for much of the century.[5] The critique left a lasting suspicion: Joseph Fracchia and the biologist [[Richard Lewontin]] argued in 1999 that social-scientific theories of cultural evolution had been pre-Darwinian stage models with an arbitrary idea of progress, and that the newer Darwinian versions rested on simplistic analogies.[16]",
+        "Selectionist ideas survived in scattered places. The French sociologist [[Gabriel Tarde]] made imitation the basic social process in [[The Laws of Imitation]] (1890), a book later claimed as a forerunner of memetics.[17] The psychologist [[Donald T. Campbell]] argued from 1960 that all gains in knowledge rest on blind variation and selective retention, and in 1965 he applied the same model to social and cultural change, founding what he later called [[Evolutionary epistemology|evolutionary epistemology]].[18][19][20]"
+      ],
+      "level": 3
+    },
+    {
+      "title": "The modern field",
+      "paras": [
+        "The modern field began with population genetics. From 1973 the geneticists Cavalli-Sforza and Feldman built mathematical models of cultural inheritance, which they set out in [[Cultural Transmission and Evolution]] (1981); their models distinguished vertical transmission from parents, oblique transmission from other members of the older generation, and horizontal transmission among peers.[21][22][5] Boyd and Richerson, in [[Culture and the Evolutionary Process]] (1985), added a theory of the biases with which people choose what and whom to copy, and asked why natural selection would have favoured a capacity for culture at all. Their approach became known as [[Dual inheritance theory|dual inheritance theory]].[23][2]",
+        "[[Richard Dawkins]] proposed the [[Meme|meme]] as a cultural replicator in the last chapter of [[The Selfish Gene]] (1976), while this work was beginning.[24] The Cultural Evolution Society's own history of the field groups his proposal with Campbell's as ideas that had only modest influence on academic research.[5] Other proposals of the period included [[Charles J. Lumsden|Charles Lumsden]] and [[E. O. Wilson]]'s theory of [[Gene-culture coevolution|gene-culture coevolution]] (1981), whose cultural units they called culturgens, and [[William H. Durham|William Durham]]'s Coevolution (1991).[25][26]",
+        "In the 1990s and 2000s researchers began to apply phylogenetic methods from biology to languages, artefacts and folk tales, and [[Dan Sperber]]'s work on the reconstructive nature of transmission led to the school of [[Cultural attraction theory|cultural attraction]].[5] Mesoudi, [[Andrew Whiten]] and [[Kevin Lala|Kevin Laland]] argued in 2004 and 2006 that culture shows all the key Darwinian properties and that a unified science of cultural evolution could integrate the social sciences.[7][12] The Cultural Evolution Society was founded in 2016 and held its first conference in Jena, Germany, in 2017.[5][27]"
+      ],
+      "level": 3
+    },
+    {
+      "title": "Main ideas and models",
+      "paras": [
+        "Cultural evolution theory describes the processes that change the frequency of cultural variants in a population, by analogy with the forces of population genetics but with differences that reflect how people learn.[23][3]",
+        {
+          "list": [
+            "Transmission routes. Culture can pass vertically from parents, obliquely from other adults, or horizontally among peers, and can be broadcast from one person to many. These routes change how fast and how far variants spread.[22][3] See [[Cultural transmission]].",
+            "Guided variation. People modify what they learn through their own trial and error and pass on the modified version, so cultural change is not blind in the way genetic mutation is.[23][3]",
+            "Content biases. Some variants are easier to learn, remember or use, and spread for that reason.[23]",
+            "Frequency-dependent biases. Learners may favour the commonest variant, as in [[Conformist transmission|conformist transmission]], or the rarest.[23][28]",
+            "Model-based biases. Learners choose whom to copy, for instance the successful or the prestigious, as in [[Prestige bias|prestige bias]], and so pick up their other traits as well.[23][29]",
+            "Social learning strategies. More generally, natural selection should favour rules about when to copy and from whom, such as copying when uncertain.[30][31]",
+            "Drift. In small populations, or where choices are neutral, variants change in frequency by chance. Alexander Bentley and colleagues showed that the popularity of first names, pottery styles and patents fits a simple model of random copying.[32]",
+            "Selection on cultural variants. Variants that affect their carriers' survival, reproduction or chances of being copied change in frequency as a result.[23]"
+          ]
+        },
+        "Several larger theories build on these processes. [[Gene-culture coevolution]] studies how culture changes the selection acting on genes, as dairying favoured the ability to digest milk in adulthood.[33] [[Cumulative culture]] is the build-up of improvements over generations, which many researchers regard as the feature that most sets humans apart.[34] [[Cultural group selection]] proposes that competition between groups with different norms spread the institutions behind large-scale cooperation.[35] Cultural attraction theory holds that the stability of culture comes less from faithful copying than from shared psychological and ecological pulls towards particular forms.[36]"
+      ]
+    },
+    {
+      "title": "Empirical research",
+      "paras": [
+        "Transmission chain experiments pass material along chains of participants, as in the game of telephone, to see how it changes. The method goes back to [[Frederic Bartlett]]'s 1932 studies of how a folk tale was altered as it was retold.[37][38] Later studies found that information about social relationships survives transmission better than equivalent non-social information, and that artificial languages passed between learners become easier to learn and more structured, evolving to maximise their own transmissibility without anyone designing them.[39][40]",
+        "Experiments on [[Cumulative culture|cumulative culture]] ask whether and how designs improve over generations of learners. Christine Caldwell and Ailsa Millen found that paper aeroplanes and towers built by successive participants improved over generations, and Maxime Derex and colleagues found that a physical system was improved over generations even though the learners did not come to understand how it worked.[41][42]",
+        "Phylogenetic methods reconstruct the history of cultural traits from their present distribution. [[Ruth Mace]] and Clare Holden argued that basic vocabulary fits a tree model of evolution well and that language trees can be used to test hypotheses about cultural history and adaptation.[43] [[Russell Gray]] and Quentin Atkinson used such methods to date the origin of the Indo-European languages to between 7,800 and 9,800 years ago, in line with the theory that they spread with farming from Anatolia, and Jamshid Tehrani applied them to versions of Little Red Riding Hood and related folk tales.[44][45]",
+        "Field studies test the theory in real communities. [[Joseph Henrich]] and James Broesch found that villagers in Fiji preferred to learn about fishing, growing yams and using medicinal plants from people they saw as successful or knowledgeable, and cross-cultural experiments in fifteen small-scale societies found that behaviour in economic games of fairness and cooperation varies widely between them.[46][47] Studies of animals have found conformity to group traditions in captive chimpanzees and in wild great tits.[9][10]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Memetics and cultural evolution are two branches of the same idea, and their histories are intertwined. Both treat culture as a population of variants subject to Darwinian processes, both borrow concepts and methods from biology, and both reject the view that culture is simply a product of genes.[1][24][2] Dawkins's meme reached a wide audience through the books of [[Daniel Dennett]] and [[Susan Blackmore]], but it had only modest influence on academic research.[48][49][5]"
+      ]
+    },
+    {
+      "title": "Where they agree",
+      "paras": [
+        {
+          "list": [
+            "Culture evolves: variants arise, are transmitted, and change in frequency for reasons that can be studied.[7][24]",
+            "Cultural evolution can work against genetic interests: a variant can spread because it is good at being learned or copied, whether or not it helps its carriers survive or reproduce.[24][23]",
+            "Population thinking: to understand culture one must track the distribution of variants across many people, not only the minds of individuals.[1][2]",
+            "Culture and genes interact, as in Blackmore's [[Meme-gene coevolution|meme-gene coevolution]] and the gene-culture coevolution of the dual inheritance theorists.[49][33]"
+          ]
+        }
+      ],
+      "level": 3
+    },
+    {
+      "title": "Where they part",
+      "paras": [
+        "The main disagreement is over units and copying. Memetics, following the gene analogy, treated culture as made of discrete replicators copied with high fidelity. Boyd and Richerson argued in 2000 that culture need not come in gene-like particles, that learning may blend several influences, and that cultural evolution can proceed without high-fidelity replicators.[50] Henrich and Boyd showed with formal models that even very inaccurate copying by individuals can produce stable traditions and cumulative adaptation at the level of the population.[51] Sperber argued that culture is mostly reconstructed rather than copied, with each learner inferring a version from incomplete evidence, so that replication in the memetic sense is the exception rather than the rule.[52][36]",
+        "The two also differ in method. Cultural evolution research is built on formal models and quantitative tests, while memetics, despite efforts such as the [[Journal of Memetics]], produced few empirical results; Bruce Edmonds, the journal's publisher, wrote in its final volume in 2005 that memetics as such had failed to produce substantive results.[3][53] And they differ in emphasis: memetics often adopted the [[Meme's-eye view|meme's-eye view]], asking what makes a meme successful, while the dual inheritance theorists study the evolved psychology of learners, asking why people copy as they do.[49][2]"
+      ],
+      "level": 3
+    },
+    {
+      "title": "Why most researchers dropped the word meme",
+      "paras": [
+        "The question of whether memes could ground a science of culture came to a head at a 1999 conference at King's College, Cambridge, titled \"Do memes account for culture?\", and in the volume [[Darwinizing Culture]] (2000) that followed it, edited by [[Robert Aunger]]. Contributors to the volume, including Boyd, Richerson and Sperber, set out the objections that most of the field went on to accept.[54][55][50][52] The reasons usually given are:",
+        {
+          "list": [
+            "No clear unit. Nobody could say how large a meme is, where one ends and another begins, or what physical form it takes. The Stanford Encyclopedia of Philosophy notes that memetics has not become well established in scientific circles, and critics have argued that ideas lack anything like a genome.[1][20]",
+            "Low copying fidelity. Cultural transmission is often inaccurate and reconstructive, which seemed to rule out the gene-like replication that memetics assumed.[52][36]",
+            "Replicators turned out to be unnecessary. Models showed that Darwinian cultural evolution does not require discrete replicators, so the field could keep the Darwinian framework and drop the unit. Henrich, Boyd and Richerson listed the belief that cultural evolution requires replicators as one of five common misunderstandings of their field.[51][8][7]",
+            "Lack of results. Memetics produced vivid analogies but few tested predictions, and its main journal published its last volume in 2005.[53]"
+          ]
+        },
+        "The debate between replication and reconstruction has since been recast as an empirical question about how faithful different kinds of transmission are. Alberto Acerbi and Mesoudi argued in 2015 that the schools differ mainly in emphasis, and treated the balance between preserving and transforming culture as something to measure.[56] The upshot is that much of what memetics set out to explain is now studied under the name of cultural evolution, without the meme.[6][5]"
+      ],
+      "level": 3
+    },
+    {
+      "title": "Criticism",
+      "paras": [
+        "Cultural evolution has critics of its own. Some social scientists, following Fracchia and Lewontin, doubt that the Darwinian analogy adds anything to ordinary history.[16] The psychologist [[Steven Pinker]] argued that cultural group selection in particular is a loose metaphor rather than a genuine application of natural selection.[57] Within the philosophy of biology, [[Tim Lewens]] has examined the conceptual problems of the field in detail, including whether the evidence supports specific learning biases such as conformity.[58][1] Researchers in the field reply that the Darwinian framework has produced testable models and a growing body of experimental and comparative evidence, and the Cultural Evolution Society has set out a list of grand challenges for the field's future.[3][59]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetics",
+    "Dual inheritance theory",
+    "Gene-culture coevolution",
+    "Cultural attraction theory",
+    "Universal Darwinism",
+    "Evolutionary epistemology",
+    "Cultural Evolution Society"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Lewens, Tim; Buskell, Andrew",
+      "title": "Cultural Evolution",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/evolution-cultural/",
+      "date": "2023-05-22"
+    },
+    {
+      "kind": "book",
+      "author": "Richerson, Peter J.; Boyd, Robert",
+      "year": 2005,
+      "title": "Not by Genes Alone: How Culture Transformed Human Evolution",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago",
+      "isbn": "0-226-71284-2"
+    },
+    {
+      "kind": "paper",
+      "author": "Mesoudi, Alex",
+      "year": 2017,
+      "title": "Pursuing Darwin's curious parallel: prospects for a science of cultural evolution",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "114",
+      "issue": "30",
+      "pages": "7853-7860",
+      "doi": "10.1073/pnas.1620741114"
+    },
+    {
+      "kind": "book",
+      "author": "Darwin, Charles",
+      "year": 1871,
+      "title": "The Descent of Man, and Selection in Relation to Sex",
+      "publisher": "John Murray",
+      "place": "London",
+      "pages": "vol. 1, 59-61"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "History of cultural evolution",
+      "site": "Cultural Evolution Society",
+      "url": "https://culturalevolutionsociety.org/about-cultural-evolution/history-of-cultural-evolution/"
+    },
+    {
+      "kind": "madru",
+      "page": "Cultural evolution"
+    },
+    {
+      "kind": "paper",
+      "author": "Mesoudi, Alex; Whiten, Andrew; Laland, Kevin N.",
+      "year": 2004,
+      "title": "Is human cultural evolution Darwinian? Evidence reviewed from the perspective of The Origin of Species",
+      "journal": "Evolution",
+      "volume": "58",
+      "issue": "1",
+      "pages": "1-11",
+      "doi": "10.1554/03-212"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph; Boyd, Robert; Richerson, Peter J.",
+      "year": 2008,
+      "title": "Five misunderstandings about cultural evolution",
+      "journal": "Human Nature",
+      "volume": "19",
+      "issue": "2",
+      "pages": "119-137",
+      "doi": "10.1007/s12110-008-9037-1"
+    },
+    {
+      "kind": "paper",
+      "author": "Whiten, Andrew; Horner, Victoria; de Waal, Frans B. M.",
+      "year": 2005,
+      "title": "Conformity to cultural norms of tool use in chimpanzees",
+      "journal": "Nature",
+      "volume": "437",
+      "issue": "7059",
+      "pages": "737-740",
+      "doi": "10.1038/nature04047"
+    },
+    {
+      "kind": "paper",
+      "author": "Aplin, Lucy M.; Farine, Damien R.; Morand-Ferron, Julie; Cockburn, Andrew; Thornton, Alex; Sheldon, Ben C.",
+      "year": 2015,
+      "title": "Experimentally induced innovations lead to persistent culture via conformity in wild birds",
+      "journal": "Nature",
+      "volume": "518",
+      "issue": "7540",
+      "pages": "538-541",
+      "doi": "10.1038/nature13998"
+    },
+    {
+      "kind": "book",
+      "author": "Henrich, Joseph",
+      "year": 2016,
+      "title": "The Secret of Our Success: How Culture Is Driving Human Evolution, Domesticating Our Species, and Making Us Smarter",
+      "publisher": "Princeton University Press",
+      "place": "Princeton",
+      "isbn": "978-0-691-16685-8"
+    },
+    {
+      "kind": "paper",
+      "author": "Mesoudi, Alex; Whiten, Andrew; Laland, Kevin N.",
+      "year": 2006,
+      "title": "Towards a unified science of cultural evolution",
+      "journal": "Behavioral and Brain Sciences",
+      "volume": "29",
+      "issue": "4",
+      "pages": "329-347",
+      "doi": "10.1017/S0140525X06009083"
+    },
+    {
+      "kind": "book",
+      "author": "Mesoudi, Alex",
+      "year": 2011,
+      "title": "Cultural Evolution: How Darwinian Theory Can Explain Human Culture and Synthesize the Social Sciences",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago",
+      "isbn": "978-0-226-52044-5"
+    },
+    {
+      "kind": "book",
+      "author": "Tylor, Edward B.",
+      "year": 1871,
+      "title": "Primitive Culture: Researches into the Development of Mythology, Philosophy, Religion, Art, and Custom",
+      "publisher": "John Murray",
+      "place": "London"
+    },
+    {
+      "kind": "book",
+      "author": "Morgan, Lewis H.",
+      "year": 1877,
+      "title": "Ancient Society",
+      "publisher": "Henry Holt",
+      "place": "New York"
+    },
+    {
+      "kind": "paper",
+      "author": "Fracchia, Joseph; Lewontin, R. C.",
+      "year": 1999,
+      "title": "Does culture evolve?",
+      "journal": "History and Theory",
+      "volume": "38",
+      "issue": "4",
+      "pages": "52-78",
+      "doi": "10.1111/0018-2656.00104"
+    },
+    {
+      "kind": "paper",
+      "author": "Marsden, Paul",
+      "year": 2000,
+      "title": "Forefathers of Memetics: Gabriel Tarde and the Laws of Imitation",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "4",
+      "url": "http://cfpm.org/jom-emit/2000/vol4/marsden_p.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Campbell, Donald T.",
+      "year": 1960,
+      "title": "Blind variation and selective retentions in creative thought as in other knowledge processes",
+      "journal": "Psychological Review",
+      "volume": "67",
+      "issue": "6",
+      "pages": "380-400",
+      "doi": "10.1037/h0040373"
+    },
+    {
+      "kind": "chapter",
+      "author": "Campbell, Donald T.",
+      "year": 1965,
+      "title": "Variation and selective retention in socio-cultural evolution",
+      "book": "Social Change in Developing Areas: A Reinterpretation of Evolutionary Theory",
+      "editor": "Barringer, Herbert R.; Blanksten, George I.; Mack, Raymond W.",
+      "publisher": "Schenkman",
+      "place": "Cambridge, MA"
+    },
+    {
+      "kind": "web",
+      "author": "Bradie, Michael; Harms, William",
+      "title": "Evolutionary Epistemology",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/epistemology-evolutionary/",
+      "date": "2020-01-21"
+    },
+    {
+      "kind": "paper",
+      "author": "Cavalli-Sforza, L. L.; Feldman, Marcus W.",
+      "year": 1973,
+      "title": "Models for cultural inheritance I. Group mean and within group variation",
+      "journal": "Theoretical Population Biology",
+      "volume": "4",
+      "issue": "1",
+      "pages": "42-55",
+      "doi": "10.1016/0040-5809(73)90005-1"
+    },
+    {
+      "kind": "book",
+      "author": "Cavalli-Sforza, L. L.; Feldman, M. W.",
+      "year": 1981,
+      "title": "Cultural Transmission and Evolution: A Quantitative Approach",
+      "publisher": "Princeton University Press",
+      "place": "Princeton",
+      "isbn": "0-691-08283-9"
+    },
+    {
+      "kind": "book",
+      "author": "Boyd, Robert; Richerson, Peter J.",
+      "year": 1985,
+      "title": "Culture and the Evolutionary Process",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago",
+      "isbn": "0-226-06931-1"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "chapter": "11, Memes: the new replicators"
+    },
+    {
+      "kind": "book",
+      "author": "Lumsden, Charles J.; Wilson, Edward O.",
+      "year": 1981,
+      "title": "Genes, Mind, and Culture: The Coevolutionary Process",
+      "publisher": "Harvard University Press",
+      "place": "Cambridge, MA",
+      "isbn": "0-674-34475-8"
+    },
+    {
+      "kind": "book",
+      "author": "Durham, William H.",
+      "year": 1991,
+      "title": "Coevolution: Genes, Culture, and Human Diversity",
+      "publisher": "Stanford University Press",
+      "place": "Stanford",
+      "isbn": "0-8047-1537-8"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Conference",
+      "site": "Cultural Evolution Society",
+      "url": "https://culturalevolutionsociety.org/conference/"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph; Boyd, Robert",
+      "year": 1998,
+      "title": "The evolution of conformist transmission and the emergence of between-group differences",
+      "journal": "Evolution and Human Behavior",
+      "volume": "19",
+      "issue": "4",
+      "pages": "215-241",
+      "doi": "10.1016/S1090-5138(98)00018-X"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph; Gil-White, Francisco J.",
+      "year": 2001,
+      "title": "The evolution of prestige: freely conferred deference as a mechanism for enhancing the benefits of cultural transmission",
+      "journal": "Evolution and Human Behavior",
+      "volume": "22",
+      "issue": "3",
+      "pages": "165-196",
+      "doi": "10.1016/S1090-5138(00)00071-4"
+    },
+    {
+      "kind": "paper",
+      "author": "Rogers, Alan R.",
+      "year": 1988,
+      "title": "Does biology constrain culture?",
+      "journal": "American Anthropologist",
+      "volume": "90",
+      "issue": "4",
+      "pages": "819-831",
+      "doi": "10.1525/aa.1988.90.4.02a00030"
+    },
+    {
+      "kind": "paper",
+      "author": "Laland, Kevin N.",
+      "year": 2004,
+      "title": "Social learning strategies",
+      "journal": "Learning & Behavior",
+      "volume": "32",
+      "issue": "1",
+      "pages": "4-14",
+      "doi": "10.3758/BF03196002"
+    },
+    {
+      "kind": "paper",
+      "author": "Bentley, R. Alexander; Hahn, Matthew W.; Shennan, Stephen J.",
+      "year": 2004,
+      "title": "Random drift and culture change",
+      "journal": "Proceedings of the Royal Society B",
+      "volume": "271",
+      "issue": "1547",
+      "pages": "1443-1450",
+      "doi": "10.1098/rspb.2004.2746"
+    },
+    {
+      "kind": "paper",
+      "author": "Laland, Kevin N.; Odling-Smee, John; Myles, Sean",
+      "year": 2010,
+      "title": "How culture shaped the human genome: bringing genetics and the human sciences together",
+      "journal": "Nature Reviews Genetics",
+      "volume": "11",
+      "issue": "2",
+      "pages": "137-148",
+      "doi": "10.1038/nrg2734"
+    },
+    {
+      "kind": "paper",
+      "author": "Mesoudi, Alex; Thornton, Alex",
+      "year": 2018,
+      "title": "What is cumulative cultural evolution?",
+      "journal": "Proceedings of the Royal Society B",
+      "volume": "285",
+      "issue": "1880",
+      "pages": "20180712",
+      "doi": "10.1098/rspb.2018.0712"
+    },
+    {
+      "kind": "paper",
+      "author": "Richerson, Peter; Baldini, Ryan; Bell, Adrian V.; Demps, Kathryn; Frost, Karl; Hillis, Vicken; et al.",
+      "year": 2016,
+      "title": "Cultural group selection plays an essential role in explaining human cooperation: a sketch of the evidence",
+      "journal": "Behavioral and Brain Sciences",
+      "volume": "39",
+      "pages": "e30",
+      "doi": "10.1017/S0140525X1400106X"
+    },
+    {
+      "kind": "paper",
+      "author": "Claidière, Nicolas; Scott-Phillips, Thomas C.; Sperber, Dan",
+      "year": 2014,
+      "title": "How Darwinian is cultural evolution?",
+      "journal": "Philosophical Transactions of the Royal Society B",
+      "volume": "369",
+      "issue": "1642",
+      "pages": "20130368",
+      "doi": "10.1098/rstb.2013.0368"
+    },
+    {
+      "kind": "book",
+      "author": "Bartlett, F. C.",
+      "year": 1932,
+      "title": "Remembering: A Study in Experimental and Social Psychology",
+      "publisher": "Cambridge University Press",
+      "place": "Cambridge"
+    },
+    {
+      "kind": "paper",
+      "author": "Mesoudi, Alex; Whiten, Andrew",
+      "year": 2008,
+      "title": "The multiple roles of cultural transmission experiments in understanding human cultural evolution",
+      "journal": "Philosophical Transactions of the Royal Society B",
+      "volume": "363",
+      "issue": "1509",
+      "pages": "3489-3501",
+      "doi": "10.1098/rstb.2008.0129"
+    },
+    {
+      "kind": "paper",
+      "author": "Mesoudi, Alex; Whiten, Andrew; Dunbar, Robin",
+      "year": 2006,
+      "title": "A bias for social information in human cultural transmission",
+      "journal": "British Journal of Psychology",
+      "volume": "97",
+      "issue": "3",
+      "pages": "405-423",
+      "doi": "10.1348/000712605X85871"
+    },
+    {
+      "kind": "paper",
+      "author": "Kirby, Simon; Cornish, Hannah; Smith, Kenny",
+      "year": 2008,
+      "title": "Cumulative cultural evolution in the laboratory: an experimental approach to the origins of structure in human language",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "105",
+      "issue": "31",
+      "pages": "10681-10686",
+      "doi": "10.1073/pnas.0707835105"
+    },
+    {
+      "kind": "paper",
+      "author": "Caldwell, Christine A.; Millen, Ailsa E.",
+      "year": 2008,
+      "title": "Experimental models for testing hypotheses about cumulative cultural evolution",
+      "journal": "Evolution and Human Behavior",
+      "volume": "29",
+      "issue": "3",
+      "pages": "165-171",
+      "doi": "10.1016/j.evolhumbehav.2007.12.001"
+    },
+    {
+      "kind": "paper",
+      "author": "Derex, Maxime; Bonnefon, Jean-François; Boyd, Robert; Mesoudi, Alex",
+      "year": 2019,
+      "title": "Causal understanding is not necessary for the improvement of culturally evolving technology",
+      "journal": "Nature Human Behaviour",
+      "volume": "3",
+      "issue": "5",
+      "pages": "446-452",
+      "doi": "10.1038/s41562-019-0567-9"
+    },
+    {
+      "kind": "paper",
+      "author": "Mace, Ruth; Holden, Clare J.",
+      "year": 2005,
+      "title": "A phylogenetic approach to cultural evolution",
+      "journal": "Trends in Ecology and Evolution",
+      "volume": "20",
+      "issue": "3",
+      "pages": "116-121",
+      "doi": "10.1016/j.tree.2004.12.002"
+    },
+    {
+      "kind": "paper",
+      "author": "Gray, Russell D.; Atkinson, Quentin D.",
+      "year": 2003,
+      "title": "Language-tree divergence times support the Anatolian theory of Indo-European origin",
+      "journal": "Nature",
+      "volume": "426",
+      "issue": "6965",
+      "pages": "435-439",
+      "doi": "10.1038/nature02029"
+    },
+    {
+      "kind": "paper",
+      "author": "Tehrani, Jamshid J.",
+      "year": 2013,
+      "title": "The phylogeny of Little Red Riding Hood",
+      "journal": "PLoS ONE",
+      "volume": "8",
+      "issue": "11",
+      "pages": "e78871",
+      "doi": "10.1371/journal.pone.0078871"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph; Broesch, James",
+      "year": 2011,
+      "title": "On the nature of cultural transmission networks: evidence from Fijian villages for adaptive learning biases",
+      "journal": "Philosophical Transactions of the Royal Society B",
+      "volume": "366",
+      "issue": "1567",
+      "pages": "1139-1148",
+      "doi": "10.1098/rstb.2010.0323"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph; Boyd, Robert; Bowles, Samuel; Camerer, Colin; Fehr, Ernst; Gintis, Herbert; McElreath, Richard",
+      "year": 2001,
+      "title": "In search of Homo economicus: behavioral experiments in 15 small-scale societies",
+      "journal": "American Economic Review",
+      "volume": "91",
+      "issue": "2",
+      "pages": "73-78",
+      "doi": "10.1257/aer.91.2.73"
+    },
+    {
+      "kind": "book",
+      "author": "Dennett, Daniel C.",
+      "year": 1995,
+      "title": "Darwin's Dangerous Idea: Evolution and the Meanings of Life",
+      "publisher": "Simon & Schuster",
+      "place": "New York"
+    },
+    {
+      "kind": "book",
+      "author": "Blackmore, Susan",
+      "year": 1999,
+      "title": "The Meme Machine",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "isbn": "978-0-19-286212-0"
+    },
+    {
+      "kind": "chapter",
+      "author": "Boyd, Robert; Richerson, Peter J.",
+      "year": 2000,
+      "title": "Memes: universal acid or a better mousetrap?",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "editor": "Aunger, Robert",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "doi": "10.1093/acprof:oso/9780192632449.003.0007"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph; Boyd, Robert",
+      "year": 2002,
+      "title": "On modeling cognition and culture: why cultural evolution does not require replication of representations",
+      "journal": "Journal of Cognition and Culture",
+      "volume": "2",
+      "issue": "2",
+      "pages": "87-112",
+      "doi": "10.1163/156853702320281836"
+    },
+    {
+      "kind": "chapter",
+      "author": "Sperber, Dan",
+      "year": 2000,
+      "title": "An objection to the memetic approach to culture",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "editor": "Aunger, Robert",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "pages": "163-173",
+      "doi": "10.1093/acprof:oso/9780192632449.003.0008"
+    },
+    {
+      "kind": "paper",
+      "author": "Edmonds, Bruce",
+      "year": 2005,
+      "title": "The revealed poverty of the gene-meme analogy: why memetics per se has failed to produce substantive results",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "9",
+      "url": "http://cfpm.org/jom-emit/2005/vol9/edmonds_b.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Aunger, Robert",
+      "year": 1999,
+      "title": "A report on the conference \"Do memes account for culture?\" held at King's College, Cambridge",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "3",
+      "pages": "123-131",
+      "url": "http://cfpm.org/jom-emit/1999/vol3/cambridge_conference.html"
+    },
+    {
+      "kind": "book",
+      "author": "Aunger, Robert (ed.)",
+      "year": 2000,
+      "title": "Darwinizing Culture: The Status of Memetics as a Science",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "isbn": "0-19-263244-2"
+    },
+    {
+      "kind": "paper",
+      "author": "Acerbi, Alberto; Mesoudi, Alex",
+      "year": 2015,
+      "title": "If we are all cultural Darwinians what's the fuss about? Clarifying recent disagreements in the field of cultural evolution",
+      "journal": "Biology and Philosophy",
+      "volume": "30",
+      "issue": "4",
+      "pages": "481-503",
+      "doi": "10.1007/s10539-015-9490-2"
+    },
+    {
+      "kind": "web",
+      "author": "Pinker, Steven",
+      "title": "The false allure of group selection",
+      "site": "Edge",
+      "url": "https://www.edge.org/conversation/steven_pinker-the-false-allure-of-group-selection",
+      "date": "2012-06-18"
+    },
+    {
+      "kind": "book",
+      "author": "Lewens, Tim",
+      "year": 2015,
+      "title": "Cultural Evolution: Conceptual Challenges",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "doi": "10.1093/acprof:oso/9780199674183.001.0001"
+    },
+    {
+      "kind": "paper",
+      "author": "Brewer, J.; Gelfand, M.; Jackson, J. C.; MacDonald, I. F.; Peregrine, P. N.; Richerson, P. J.; Turchin, P.; Whitehouse, H.; Wilson, D. S.",
+      "year": 2017,
+      "title": "Grand challenges for the study of cultural evolution",
+      "journal": "Nature Ecology and Evolution",
+      "volume": "1",
+      "issue": "3",
+      "pages": "0070",
+      "doi": "10.1038/s41559-017-0070"
+    }
+  ]
+}

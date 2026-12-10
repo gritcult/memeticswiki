@@ -1,0 +1,63 @@
+{
+  "title": "Joan Donovan",
+  "type": "person",
+  "short": "American social scientist and academic, co-author of Meme Wars (2022), a study of how online right-wing conspiracy theories moved into American politics.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Internet culture",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Nationality": "American",
+    "Fields": "Social science, disinformation research",
+    "Notable works": "Meme Wars: The Untold Story of the Online Battles Upending Democracy in America (2022)"
+  },
+  "lead": [
+    "**Joan Donovan** is an American social scientist and university teacher.[1] With Emily Dreyfuss and Brian Friedberg she wrote Meme Wars (2022), which examines how right-wing conspiracy theories spread through online media into American politics.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Meme Wars",
+      "paras": [
+        "Meme Wars: The Untold Story of the Online Battles Upending Democracy in America is one of the book-length accounts of [[Memetic warfare]] and the [[Great Meme War]].[2][3] It sits beside Angela Nagle's Kill All Normies (2017), which traces the online culture wars from Tumblr and 4chan to the alt-right and [[Donald Trump]].[4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetic warfare",
+    "Great Meme War"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Joan Donovan (Q89657903)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q89657903"
+    },
+    {
+      "kind": "book",
+      "author": "Donovan, Joan; Dreyfuss, Emily; Friedberg, Brian",
+      "year": 2022,
+      "title": "Meme Wars: The Untold Story of the Online Battles Upending Democracy in America",
+      "publisher": "Bloomsbury Publishing",
+      "place": "New York"
+    },
+    {
+      "kind": "book",
+      "author": "Donovan, Joan; Dreyfuss, Emily; Friedberg, Brian",
+      "year": 2022,
+      "title": "Meme Wars: The Untold Story of the Online Battles Upending Democracy in America",
+      "publisher": "Bloomsbury Publishing"
+    },
+    {
+      "kind": "book",
+      "author": "Nagle, Angela",
+      "year": 2017,
+      "title": "Kill All Normies: Online Culture Wars from Tumblr and 4chan to the Alt-Right and Trump",
+      "publisher": "Zero Books",
+      "place": "Winchester",
+      "isbn": "978-1-78535-543-1"
+    }
+  ]
+}

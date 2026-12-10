@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Instructions for contributors and AI agents
+    url: https://memeticswiki.com/agents/
+    about: What to work on, the rules, and how to submit.

@@ -1,0 +1,58 @@
+{
+  "title": "Maxine Waters",
+  "type": "person",
+  "short": "American congresswoman who, as chair of the House Financial Services Committee, opened the 2021 hearing on the GameStop short squeeze.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Memes and markets"
+  ],
+  "infobox": {
+    "Born": "15 August 1938",
+    "Nationality": "American",
+    "Fields": "Politics",
+    "Known for": "Chair of the House Financial Services Committee (2019 to 2023)"
+  },
+  "lead": [
+    "**Maxine Waters** (born 1938) is an American politician, a Democrat who has represented parts of Los Angeles in the US House of Representatives since 1991.[1][2] She appears in the story of the [[GameStop short squeeze]] as chair of the House Financial Services Committee when it held its February 2021 hearing on retail trading, short selling and social media.[3]"
+  ],
+  "sections": [
+    {
+      "title": "Role in the GameStop hearing",
+      "paras": [
+        "Waters chaired the committee from 2019 to 2023.[2] Opening the hearing, she said that many retail investors had appeared motivated by a wish to beat Wall Street at its own game, and that their losses had reinforced a belief that the system was rigged against them.[3] The hearing was titled \"Game Stopped? Who Wins and Loses When Short Sellers, Social Media, and Retail Investors Collide\".[3]"
+      ]
+    },
+    {
+      "title": "Career",
+      "paras": [
+        "Before entering Congress Waters served seven terms in the California State Assembly, first elected in 1976, and she chaired the Congressional Black Caucus from 1997 to 1999.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "GameStop short squeeze",
+    "Memecoin"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Maxine Waters (Q461727)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q461727"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Maxine Waters",
+      "url": "https://en.wikipedia.org/wiki/Maxine_Waters"
+    },
+    {
+      "kind": "web",
+      "author": "Committee on Financial Services, US House of Representatives",
+      "title": "Game Stopped? Who Wins and Loses When Short Sellers, Social Media, and Retail Investors Collide (hearing transcript, Serial No. 117-3)",
+      "site": "GovInfo",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-117hhrg43966/html/CHRG-117hhrg43966.htm",
+      "date": "2021-02-18"
+    }
+  ]
+}

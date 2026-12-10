@@ -1,0 +1,167 @@
+{
+  "title": "Principia Cybernetica Project",
+  "type": "organisation",
+  "short": "Collaborative online project in evolutionary-cybernetic philosophy (from 1989) whose website hosted early memetics pages and helped found the Journal of Memetics.",
+  "aliases": [
+    "Principia Cybernetica",
+    "PCP",
+    "Principia Cybernetica Web"
+  ],
+  "categories": [
+    "Organisations",
+    "Cybernetics",
+    "Systems theory",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Founded": "1989",
+    "Founders": "[[Valentin Turchin]], Cliff Joslyn",
+    "Editors": "Turchin, Joslyn, [[Francis Heylighen]] (from 1990)",
+    "Base": "Free University of Brussels (VUB)",
+    "Website": "pespmc1.vub.ac.be (from 1993)",
+    "Known for": "[[Metasystem transition]] theory, early web hypertext, memetics pages, [[Journal of Memetics]]"
+  },
+  "lead": [
+    "The **Principia Cybernetica Project** (PCP) is an international project, begun in 1989, to build an evolutionary philosophy on the principles of [[Cybernetics|cybernetics]] and to write it collaboratively as a linked network of hypertext pages.[1][2] It was conceived by the Soviet-born cybernetician [[Valentin Turchin]], founded with the systems theorist [[Cliff Joslyn]], and joined in 1990 by the Belgian scientist [[Francis Heylighen]], who ran its website at the Free University of Brussels.[1][3]",
+    "For memetics the project mattered in three ways. Its website, Principia Cybernetica Web, carried from 1993 a set of pages on memes and [[Memetics|memetics]] written by Heylighen, together with Glenn Grant's [[Memetic Lexicon]]; it helped start the [[Journal of Memetics]], which it co-sponsored; and in 1998 it co-organised the first academic Symposium on Memetics in Namur.[1][4][5][6]"
+  ],
+  "sections": [
+    {
+      "title": "History",
+      "paras": [
+        "According to the project's own history, Turchin, a physicist and computer scientist who was forced to leave the Soviet Union for the United States in 1977 because of his political activity, had developed a cybernetic philosophy built around the concept of the [[Metasystem transition|metasystem transition]], and wanted to turn it into a hierarchically organised philosophical system with many authors.[1] In 1987 he met Cliff Joslyn, who proposed using hypertext, electronic mail and electronic publishing to build and maintain such a system. The two founded the project, wrote a first proposal and a deliberately provocative document called \"The Cybernetic Manifesto\", and in the autumn of 1989 Joslyn posted these on the CYBSYS-L mailing list.[1]",
+        "Heylighen, then working on similar ideas in Brussels, responded with detailed comments and joined as the third member of the editorial board in the spring of 1990.[1] The project's first public event was a forum on cybernetics and human values at the 8th Congress of the World Organization of Systems and Cybernetics in New York in July 1990, followed by a first workshop at the Free University of Brussels in July 1991 and the PRNCYB-L mailing list.[1] Grants from the Belgian National Fund for Scientific Research in 1992, 1993 and 1994 paid for further work, and in 1995 the editors published a special issue of the journal World Futures, \"The Quantum of Evolution\", as the first full overview of their framework.[1]",
+        "In 2018 Heylighen described the project as essentially dormant since the death of Turchin, its founder.[7]"
+      ]
+    },
+    {
+      "title": "Philosophy",
+      "paras": [
+        "The project calls its philosophy Metasystem Transition Theory. Its central idea is that evolution, understood as self-organisation through variation and selection, repeatedly produces new levels of control, and that each such step, a metasystem transition, is the basic unit or \"quantum\" of evolution.[2][8] The editors took knowledge to be a model built by a subject and then tested by its environment, and treated actions, not things, as the basic elements of reality.[8] They set out to apply cybernetic principles to the writing of the philosophy itself, so that the network of linked concepts would grow and improve through contributions from many authors.[2][8]"
+      ]
+    },
+    {
+      "title": "Principia Cybernetica Web",
+      "paras": [
+        "In March 1993 the project opened an anonymous FTP server at the Free University of Brussels, and in July 1993 a web server which, according to the project, was the first in Belgium.[1] By 1998 the site was answering some 8,000 requests a day. In 1994 it added a search index, a permanent menu bar and the ability for readers to attach annotations to pages, and received an honourable mention in the Best of the Web awards.[1] Heylighen, who administered and largely built the site, describes it as one of the first large interactive webs in the world.[3]"
+      ]
+    },
+    {
+      "title": "Memetics pages",
+      "paras": [
+        "Heylighen's page \"Memetics\" was created in August 1993 and revised until 2001.[4] It defines a meme as an information pattern held in an individual's memory that can be copied into another individual's memory, and memetics as the theoretical and empirical science of how memes replicate, spread and evolve.[4] Linked pages describe the structure of memes, competition between memes and genes, memes on the internet, and a four-stage \"memetic life-cycle\" of assimilation, retention, expression and transmission, with selection at each stage.[4][9] Another page sorts the criteria that decide which memes survive into objective, subjective, intersubjective and meme-centred groups; the last group, which includes self-reinforcement, intolerance of rivals and proselytism, selects for \"selfish\" memes that spread whether or not they help their hosts.[10]",
+        "The memetics section also hosts Glenn Grant's [[Memetic Lexicon]], dated 1990, a glossary of terms such as host, vaccime and memeoid, to which readers added comments from 1994 onwards.[5][11]"
+      ]
+    },
+    {
+      "title": "Journal of Memetics and the Namur symposium",
+      "paras": [
+        "The project's history names the [[Journal of Memetics]] as one of several spin-off groups it helped to start, alongside the Global Brain Group and a study group on progress.[1] Heylighen describes himself as a co-founder of the journal in 1996, and the journal named the Principia Cybernetica Project as a sponsor next to the Centre for Policy Modelling in Manchester, which hosted it.[3][6]",
+        "In August 1998 the journal and the project organised a Symposium on Memetics within the 15th International Congress on Cybernetics in Namur, Belgium. It was chaired by Heylighen and Mario Vaneechoutte, and accepted papers included work by [[Liane Gabora]], [[Paul Marsden (psychologist)|Paul Marsden]], [[Hans-Cees Speel]] and Heylighen's own \"What makes a meme successful? Selection criteria for cultural evolution\".[12][13]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Francis Heylighen",
+    "Metasystem transition",
+    "Valentin Turchin",
+    "Global brain",
+    "Journal of Memetics",
+    "Memetic Lexicon"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis; Joslyn, Cliff; Turchin, Valentin",
+      "title": "History of the Principia Cybernetica Project",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/HISTORY.html",
+      "date": "1998-06-19"
+    },
+    {
+      "kind": "web",
+      "title": "Introduction to Principia Cybernetica",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/INTRO.html"
+    },
+    {
+      "kind": "web",
+      "title": "F. Heylighen: Biographical Sketch",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/HEYBIO.html",
+      "date": "2003-02-19"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis",
+      "title": "Memetics",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/MEMES.html",
+      "date": "2001-11-23"
+    },
+    {
+      "kind": "web",
+      "author": "Grant, Glenn",
+      "title": "Memetic Lexicon",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/MEMLEX.html",
+      "date": "1990"
+    },
+    {
+      "kind": "web",
+      "title": "Journal of Memetics: Evolutionary Models of Information Transmission (home page)",
+      "site": "Centre for Policy Modelling",
+      "url": "http://cfpm.org/jom-emit/"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis",
+      "title": "Francis Heylighen: home page",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/HEYL.html",
+      "date": "2018-06-07"
+    },
+    {
+      "kind": "web",
+      "title": "Metasystem Transition Theory",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/MSTT.html"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis",
+      "title": "Meme replication: the memetic life-cycle",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/MEMEREP.html"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis",
+      "title": "Memetic Selection Criteria",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/MEMSELC.html"
+    },
+    {
+      "kind": "web",
+      "author": "Pocklington, Richard",
+      "title": "Memetic Lexicon Expansion",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/Annotations/MEMLEX.00.html",
+      "date": "1994-07-29"
+    },
+    {
+      "kind": "web",
+      "title": "Symposium on Memetics: Evolutionary Models of Information Transmission, 15th International Congress on Cybernetics, Namur, August 24-28, 1998",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/MEMETSY.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Heylighen, Francis",
+      "year": 1998,
+      "title": "What makes a meme successful? Selection criteria for cultural evolution",
+      "journal": "Proceedings of the 15th International Congress on Cybernetics (Association Internationale de Cybernétique, Namur)",
+      "url": "https://pespmc1.vub.ac.be/Papers/MemeticsNamur.html"
+    }
+  ]
+}

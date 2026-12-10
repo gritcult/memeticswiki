@@ -1,0 +1,42 @@
+{
+  "title": "William Macready",
+  "type": "person",
+  "short": "Co-author with David Wolpert of the 1997 no free lunch theorems for optimisation, which are cited in discussions of memetic algorithms.",
+  "aliases": [
+    "William G. Macready",
+    "W. G. Macready",
+    "Macready"
+  ],
+  "categories": [
+    "People",
+    "Computing",
+    "Artificial intelligence"
+  ],
+  "infobox": {
+    "Fields": "Optimisation; computer science",
+    "Known for": "No free lunch theorems",
+    "Notable works": "\"No free lunch theorems for optimization\" (1997, with David Wolpert)"
+  },
+  "lead": [
+    "**William Macready** is, with [[David Wolpert]], the author of the no free lunch theorems for optimisation, published in 1997.[1] They show that no search method beats all others when performance is averaged over every possible problem.[1]"
+  ],
+  "sections": [
+    {
+      "title": "The no free lunch theorems",
+      "paras": [
+        "Wolpert and Macready's \"No Free Lunch Theorems for Optimization\" appeared in IEEE Transactions on Evolutionary Computation in 1997.[1] Their first theorem says that, summed over all objective functions, the probability of observing a given sequence of cost values is the same for any two algorithms; an equivalent form says that, if the objective function is drawn uniformly at random, no algorithm does better than blind search.[1] A second theorem gives a more subtle result for objective functions that change over time.[1] The authors describe the implication as that an algorithm which performs well on one class of problems pays for it with worse performance on the others.[1] They returned to the subject with \"Coevolutionary Free Lunches\" in 2005.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetic algorithm",
+    "David Wolpert"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "No free lunch theorem",
+      "url": "https://en.wikipedia.org/wiki/No_free_lunch_theorem"
+    }
+  ]
+}

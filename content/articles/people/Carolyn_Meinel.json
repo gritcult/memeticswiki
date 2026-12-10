@@ -1,0 +1,58 @@
+{
+  "title": "Carolyn Meinel",
+  "type": "person",
+  "short": "American journalist and engineer who co-founded the L5 Society in 1975 with Keith Henson.",
+  "aliases": [
+    "Meinel"
+  ],
+  "categories": [
+    "People",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "1946",
+    "Nationality": "American",
+    "Occupation": "Journalist, engineer",
+    "Known for": "Co-founding the L5 Society (1975)"
+  },
+  "lead": [
+    "**Carolyn Meinel** (born 1946) is an American journalist and engineer, with a master's degree in industrial engineering from the University of Arizona.[1][4] She co-founded the L5 Society with [[Keith Henson]] in 1975; it was a space advocacy group."
+  ],
+  "sections": [
+    {
+      "title": "L5 Society",
+      "paras": [
+        "After Gerard O'Neill's proposals for space colonies in 1974, Henson and Meinel founded the L5 Society in 1975.[2][3] It merged with the National Space Institute in 1987 to form the National Space Society.[2][3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Keith Henson"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Carolyn Meinel (Q5045429)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5045429"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Keith Henson",
+      "url": "https://en.wikipedia.org/wiki/Keith_Henson"
+    },
+    {
+      "kind": "archive",
+      "author": "Sirius, R. U.",
+      "year": 2007,
+      "title": "Keith Henson Talks about Memetics, Evolutionary Psychology & Scientology",
+      "site": "10 Zen Monkeys, Wayback Machine capture of 3 April 2007",
+      "url": "https://web.archive.org/web/20070403004147/http://www.10zenmonkeys.com/2007/02/05/a-reprint-of-an-interview-with-keith-henson-by-ru-sirius-2/"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Carolyn Meinel",
+      "url": "https://en.wikipedia.org/wiki/Carolyn_Meinel"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "title": "Elihu Katz",
+  "type": "person",
+  "short": "American and Israeli sociologist (1926 to 2021), co-author of the two-step flow model of influence with Paul Lazarsfeld.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "History of memetics",
+    "Memes and markets"
+  ],
+  "infobox": {
+    "Born": "21 May 1926",
+    "Died": "31 December 2021",
+    "Nationality": "American and Israeli",
+    "Fields": "Sociology; communication",
+    "Known for": "Two-step flow of communication (with Paul Lazarsfeld)"
+  },
+  "lead": [
+    "**Elihu Katz** (1926 to 2021) was an American and Israeli sociologist.[1] In the history of [[Gabriel Tarde]]'s influence he is named for the two-step flow model, developed with Paul Lazarsfeld, which resembles Tarde's earlier account of influence passing through conversation and opinion leaders.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Two-step flow",
+      "paras": [
+        "Diffusion of innovations research and public opinion research both have Tarde as a precursor: he proposed ways of measuring opinion and described a flow of influence through conversation and opinion leaders that resembles the later two-step flow model of [[Paul Lazarsfeld|Katz and Lazarsfeld]].[2] "
+      ]
+    }
+  ],
+  "see_also": [
+    "Gabriel Tarde",
+    "Viral marketing"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Elihu Katz (Q2919816)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2919816"
+    },
+    {
+      "kind": "web",
+      "author": "Clark, Terry N.",
+      "title": "Tarde, Gabriel",
+      "site": "International Encyclopedia of the Social Sciences, via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/tarde-gabriel"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "title": "Category theory",
+  "type": "field",
+  "short": "The branch of mathematics that studies structures through the maps between them, often called the mathematics of abstraction.",
+  "aliases": [
+    "Categories (mathematics)",
+    "Theory of categories",
+    "General abstract nonsense"
+  ],
+  "categories": [
+    "Abstraction",
+    "Computing",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Founded by": "[[Samuel Eilenberg]] and [[Saunders Mac Lane]]",
+    "First use": "1942 (PNAS note); full theory 1945",
+    "Field": "Mathematics, logic, theoretical computer science",
+    "Key ideas": "Objects, morphisms, functors, natural transformations, universal properties, adjoint functors",
+    "Related": "[[Abstraction (computer science)]], [[Abstract object]], [[Problem of universals]]"
+  },
+  "lead": [
+    "**Category theory** is a general mathematical theory of structures and of systems of structures.[1] A category consists of objects and arrows, or morphisms, between them, which can be composed; the theory then studies maps between categories, called functors, and maps between functors, called natural transformations.[1][2] [[Samuel Eilenberg]] and [[Saunders Mac Lane]] created it in papers of 1942 and 1945, as a way to make precise the idea of a \"natural\" construction in algebraic topology.[2][3]",
+    "Category theory characterises a mathematical object by its relationships with other objects rather than by what it is made of, and defines constructions by universal properties that hold up to isomorphism.[1] Because it deliberately sets aside the internal details of the things it studies, it is often described as the mathematics of [[Abstraction|abstraction]]: it abstracts the common pattern from many branches of mathematics, and then abstracts again from the patterns. Mac Lane recalled that the subject was at first called \"general abstract nonsense\".[4] It has become a working language in algebraic geometry, logic and the semantics of programming languages.[1][5]"
+  ],
+  "sections": [
+    {
+      "title": "Basic ideas",
+      "paras": [
+        "A category has objects and morphisms. Each morphism goes from one object to another; morphisms can be composed when they line up end to end; composition is associative; and every object has an identity morphism.[1] Sets and functions form a category, as do groups and group homomorphisms, and topological spaces and continuous maps. Nothing else is assumed about the objects, which may themselves be complicated structures or bare points.[1]",
+        "A functor maps the objects and morphisms of one category to those of another while preserving composition and identities. The fundamental group of algebraic topology, which assigns a group to each space and a homomorphism to each continuous map, is a functor, and functors of this kind allow problems about one sort of structure to be translated into problems about another.[1][3] A natural transformation is a family of morphisms that converts one functor into another in a way compatible with all the morphisms of the category; making this notion of naturalness precise was Eilenberg and Mac Lane's original aim.[3][2]",
+        "Many constructions are defined by universal properties. The product of two objects, for instance, is defined not by its elements but as the object with two projection morphisms through which every other such pair factors uniquely; in the category of sets this gives the Cartesian product, in groups the direct product, and in other categories other things.[1] Daniel Kan's adjoint functors, published in 1958, subsume limits, colimits and many other such constructions under one notion.[6][1]"
+      ]
+    },
+    {
+      "title": "History",
+      "paras": [
+        "Eilenberg and Mac Lane first presented the ideas in a 1942 note in the Proceedings of the National Academy of Sciences on natural isomorphisms in group theory, and gave the full definitions of category, functor and natural transformation in \"General theory of natural equivalences\", published in the Transactions of the American Mathematical Society in 1945.[2][3] Mac Lane later recalled that the authors feared the paper was too unconventional for the journal, that it was accepted but then largely ignored until 1958, and that the subject was known as \"general abstract nonsense\".[4]",
+        "Categories became a standard tool in algebraic topology and homological algebra in the 1950s. [[Alexander Grothendieck]]'s 1957 paper \"Sur quelques points d'algèbre homologique\", published in the Tôhoku Mathematical Journal, used categories as objects of study in their own right and introduced abelian categories, and his later algebraic geometry was built in categorical language.[7][1] In the 1960s [[William Lawvere|F. William Lawvere]] proposed the category of categories, and later an elementary theory of the category of sets, as foundations for mathematics, an alternative to set theory; with [[Myles Tierney]] he gave an elementary axiomatisation of toposes, categories that behave like universes of sets.[1] [[Joachim Lambek]] described categories as deductive systems, linking them to logic.[1] Mac Lane's textbook Categories for the Working Mathematician (1971) became the standard introduction.[8]"
+      ]
+    },
+    {
+      "title": "In computer science",
+      "paras": [
+        "From the 1980s category theory became established in theoretical computer science, especially in the semantics of programming languages and type theory.[1] Types can be read as objects and programs as morphisms in suitable categories, which connects programming with categorical logic.[1] [[Eugenio Moggi]] showed in 1991 that the categorical notion of a monad gives a uniform way to model computational effects such as state, exceptions and input and output.[5]",
+        "Since the 2010s a movement called applied category theory has used the same tools to study composition in databases, electrical circuits, engineering design problems and other systems. Brendan Fong and David Spivak's An Invitation to Applied Category Theory (2019) presents category theory as a mathematics of compositionality, the study of how complex systems are built from simple parts.[9]"
+      ]
+    },
+    {
+      "title": "Philosophy and abstraction",
+      "paras": [
+        "Category theory bears on several questions in the philosophy of [[Abstraction (philosophy)|abstraction]]. Because objects in a category are characterised only up to isomorphism by their relations to other objects, it has been read as a form of mathematical structuralism, the view that mathematics studies structures rather than particular objects.[1] Philosophers have debated whether it can replace set theory as a foundation for mathematics, with critics such as [[Solomon Feferman]] arguing that it presupposes set-theoretic notions.[1] The philosopher [[David Ellerman]] has also argued, in 1988, that category theory amounts to a theory of universals, bearing on the [[Problem of universals|problem of universals]].[1]",
+        "In software, the same move appears in the design of [[Abstraction layer|abstraction layers]] and interfaces: a component is specified by how it composes with other components, not by its internals. The old MADRU wiki's page on abstract structures recorded the Bourbaki group's definition of modern mathematics as the study of abstract structures, and described an abstract structure as something defined independently of any particular implementation of it.[10]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstraction",
+    "Abstraction (computer science)",
+    "Abstract object",
+    "Problem of universals",
+    "Abstraction layer",
+    "Abstraction (philosophy)"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Marquis, Jean-Pierre",
+      "title": "Category Theory",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/category-theory/",
+      "date": "2019-08-29"
+    },
+    {
+      "kind": "paper",
+      "author": "Eilenberg, Samuel; MacLane, Saunders",
+      "year": 1945,
+      "title": "General theory of natural equivalences",
+      "journal": "Transactions of the American Mathematical Society",
+      "volume": "58",
+      "pages": "231-294",
+      "doi": "10.1090/S0002-9947-1945-0013131-6"
+    },
+    {
+      "kind": "paper",
+      "author": "Eilenberg, Samuel; MacLane, Saunders",
+      "year": 1942,
+      "title": "Natural isomorphisms in group theory",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "28",
+      "issue": "12",
+      "pages": "537-543",
+      "doi": "10.1073/pnas.28.12.537"
+    },
+    {
+      "kind": "paper",
+      "author": "Mac Lane, Saunders",
+      "year": 1997,
+      "title": "The PNAS way back then",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "94",
+      "issue": "12",
+      "pages": "5983-5985",
+      "doi": "10.1073/pnas.94.12.5983"
+    },
+    {
+      "kind": "paper",
+      "author": "Moggi, Eugenio",
+      "year": 1991,
+      "title": "Notions of computation and monads",
+      "journal": "Information and Computation",
+      "volume": "93",
+      "issue": "1",
+      "pages": "55-92",
+      "doi": "10.1016/0890-5401(91)90052-4"
+    },
+    {
+      "kind": "paper",
+      "author": "Kan, Daniel M.",
+      "year": 1958,
+      "title": "Adjoint functors",
+      "journal": "Transactions of the American Mathematical Society",
+      "volume": "87",
+      "issue": "2",
+      "pages": "294-329",
+      "doi": "10.1090/S0002-9947-1958-0131451-0"
+    },
+    {
+      "kind": "paper",
+      "author": "Grothendieck, Alexander",
+      "year": 1957,
+      "title": "Sur quelques points d'algèbre homologique, I",
+      "journal": "Tôhoku Mathematical Journal",
+      "volume": "9",
+      "issue": "2",
+      "pages": "119-221",
+      "doi": "10.2748/tmj/1178244839"
+    },
+    {
+      "kind": "book",
+      "author": "Mac Lane, Saunders",
+      "year": 1971,
+      "title": "Categories for the Working Mathematician",
+      "publisher": "Springer",
+      "place": "New York",
+      "note": "Graduate Texts in Mathematics 5"
+    },
+    {
+      "kind": "book",
+      "author": "Fong, Brendan; Spivak, David I.",
+      "year": 2019,
+      "title": "An Invitation to Applied Category Theory: Seven Sketches in Compositionality",
+      "publisher": "Cambridge University Press",
+      "place": "Cambridge",
+      "doi": "10.1017/9781108668804"
+    },
+    {
+      "kind": "madru",
+      "page": "Abstract Structure"
+    }
+  ]
+}

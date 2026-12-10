@@ -1,0 +1,58 @@
+{
+  "title": "Curtis Yarvin",
+  "type": "person",
+  "short": "American software engineer and political theorist (born 1973), named as a central figure of the neoreactionary movement.",
+  "aliases": [
+    "Yarvin"
+  ],
+  "categories": [
+    "People",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "25 June 1973",
+    "Nationality": "American",
+    "Fields": "Computer science, political theory",
+    "Known for": "Neoreactionary writing"
+  },
+  "lead": [
+    "**Curtis Yarvin** (born 1973) is an American computer scientist, software developer, blogger and political theorist.[1] He is named in accounts of [[Nick Land]] as a central figure of the neoreactionary movement of the 2010s."
+  ],
+  "sections": [
+    {
+      "title": "Place in the neoreactionary movement",
+      "paras": [
+        "In the 2010s Land became a central figure of the neoreactionary movement alongside the software engineer Curtis Yarvin.[2][3][4] Land coined the name Dark Enlightenment in a long online essay of the same title.[2][3][4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Nick Land"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Curtis Yarvin (Q21062238)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q21062238"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Dark Enlightenment",
+      "url": "https://en.wikipedia.org/wiki/Dark_Enlightenment"
+    },
+    {
+      "kind": "web",
+      "author": "Lê, Vincent",
+      "title": "What is Nick Land's philosophy of accelerationism really?",
+      "site": "Aeon",
+      "url": "https://aeon.co/essays/what-is-nick-lands-philosophy-of-accelerationism-really",
+      "date": "2026-06-11"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Nick Land",
+      "url": "https://en.wikipedia.org/wiki/Nick_Land"
+    }
+  ]
+}

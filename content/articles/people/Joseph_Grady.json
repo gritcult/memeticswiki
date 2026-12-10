@@ -1,0 +1,50 @@
+{
+  "title": "Joseph Grady",
+  "type": "person",
+  "short": "Cognitive linguist, originator of the theory of primary metaphor, developed in his 1997 Berkeley dissertation.",
+  "aliases": [
+    "Joseph E. Grady",
+    "J. Harold Grady",
+    "Grady"
+  ],
+  "categories": [
+    "People",
+    "Linguistics",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Fields": "Cognitive linguistics",
+    "Known for": "Primary metaphor theory",
+    "Notable works": "Foundations of Meaning: Primary Metaphors and Primary Scenes (1997)"
+  },
+  "lead": [
+    "**Joseph Grady** (Joseph E. Grady) is a cognitive linguist credited with coining the term primary metaphor.[1] His theory belongs to the study of [[Conceptual metaphor]].[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Primary metaphor",
+      "paras": [
+        "Primary metaphors are ingrained associations between pairs of concepts, one a source that is usually grounded in measurable experience and the other a more abstract target.[1] Grady developed the idea into a theory in which simple mappings, such as AFFECTION IS WARMTH or IMPORTANT IS BIG, arise in childhood from the repeated co-occurrence of a subjective experience with a sensory one, and complex metaphors are assembled from them.[2] Other examples are heaviness standing for difficulty, and knowing standing for seeing.[1]",
+        "The theory appeared in his PhD dissertation at the University of California, Berkeley, *Foundations of Meaning: Primary Metaphors and Primary Scenes* (1997).[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Conceptual metaphor"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Primary metaphor",
+      "url": "https://en.wikipedia.org/wiki/Primary_metaphor"
+    },
+    {
+      "kind": "thesis",
+      "author": "Grady, Joseph E.",
+      "year": 1997,
+      "title": "Foundations of Meaning: Primary Metaphors and Primary Scenes",
+      "publisher": "University of California, Berkeley",
+      "note": "PhD dissertation"
+    }
+  ]
+}

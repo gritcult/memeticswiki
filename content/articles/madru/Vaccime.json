@@ -1,0 +1,153 @@
+{
+  "title": "Vaccime",
+  "type": "concept",
+  "short": "A meme that gives its host resistance to other memes; a 1990 Memetic Lexicon term later taken up in MADRU's memetics.",
+  "aliases": [
+    "Vaccimes",
+    "Immuno-meme",
+    "Anti-vaccime"
+  ],
+  "categories": [
+    "GRITCULT's concepts",
+    "MADRU",
+    "Memetics"
+  ],
+  "madru": "Vaccime",
+  "infobox": {
+    "Also called": "Immuno-meme",
+    "Earliest source": "[[Memetic Lexicon]] (1990)",
+    "Used by": "[[MADRU]], [[GRITCULT]]",
+    "Field": "[[Memetics]]",
+    "Related": "[[Epimemetics]], [[Memetic immunity]], [[Memeplex]]"
+  },
+  "lead": [
+    "A **vaccime** (pronounced \"vak-seem\") is a [[Meme|meme]] that protects the mind holding it against other memes, much as a vaccine protects against a disease. The word comes from Glenn Grant's 1990 [[Memetic Lexicon]], which defined it as \"Any meta-meme which confers resistance or immunity to one or more memes\".[1] It is not a [[GRITCULT]] coinage, though it became part of MADRU's memetics in 2019.[2][3]",
+    "The term passed through later glossaries to the [[MADRU]] Memetics Wiki, which kept a page on it and classed the vaccime as an [[Epimemetics|epimeme]], a meme that selects for other memes.[2][3][7]"
+  ],
+  "sections": [
+    {
+      "title": "In the Memetic Lexicon",
+      "paras": [
+        "Grant's lexicon describes memetics in the language of infection. A vaccime, also called an immuno-meme, lets a person be exposed to a meme without acquiring an active infection, and the common examples it gives are faith, loyalty, scepticism and tolerance.[1] It is one of the co-memes that make up a scheme, or [[Memeplex|meme complex]], next to the bait, the hook and the threat.[1]",
+        "The lexicon adds that every scheme carries a vaccime to protect it against rival memes and lists some of these defences. Conservatism automatically resists all new memes, orthodoxy rejects them, and science tests them for consistency and repeatability and accepts any scheme only conditionally. Radicalism embraces one new scheme and rejects the rest, and nihilism rejects all schemes, new and old. New Age thinking accepts any aesthetically appealing meme, which the lexicon notes gives little protection.[1]"
+      ]
+    },
+    {
+      "title": "Orion's Arm and the MADRU wiki",
+      "paras": [
+        "The Orion's Arm Encyclopedia Galactica, a shared science fiction setting, published an entry on the vaccime in December 2001, credited to M. Alan Kazlev and modified from Grant.[5] It widened the definition to cover a \"meta-meme or memeticity\" and extended the list of defences with entries such as negentropism and luddism, the second rejecting all memes about advanced technology.[5]",
+        "The MADRU Memetics Wiki page \"Vaccime\", last edited on 6 January 2019, reproduces the Orion's Arm version and cites it.[2][6] The wiki's page on epimemes calls the vaccime \"Memetic inoculation and security patches\", and its page on memetic immunity, from December 2019, says full immunity is generally impossible and points to the vaccime for how strong immunities can be built from specific opposing memes.[7][8]"
+      ]
+    },
+    {
+      "title": "In MADRU's memetics",
+      "paras": [
+        "MADRU treated the vaccime as a form of memetic inoculation and a security patch for the mind: an epimeme that selects which other memes a host accepts.[3][7] Its standard example was luddism, taken from the Orion's Arm list, which rejects all memes about advanced technology.[3][5]",
+        "The idea could also run in reverse. An anti-vaccime was proposed to inoculate people against the joke conspiracy theory that Wyoming does not exist, which MADRU was spreading at the time under the tag #WyomingDoesntExist; see [[Wyoming Research Institute]].[4][9] The same metaphor appears without the word in the argument that a bleak outlook, the black pill, can fortify a person's internal memetic immune system, much as the Stoics pictured the worst that could happen; see [[Memetic immunity|memetic immunity]].[10]",
+        "The term also appeared in projects close to MADRU. The 2019 lexicon of the site [[We Are Hosts for Memes]] listed \"immuno-meme ( vaccime )\", and a Kialo debate of the same name gave MADRU and vaccime among its keywords.[11][12]"
+      ]
+    },
+    {
+      "title": "Related research",
+      "paras": [
+        "Social psychology uses the same metaphor in [[Inoculation theory|inoculation theory]]. [[William McGuire]]'s experiments, published in 1961, tested how exposing people to weakened attacks on a belief, together with refutations, protects that belief against later persuasion.[13] Later work applied the idea to misinformation: a 2019 study found that playing a game in which players create fake news conferred psychological resistance against online misinformation.[14] Neither uses the word vaccime."
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetic Lexicon",
+    "Epimemetics",
+    "Memetic immunity",
+    "Memeplex",
+    "Wyoming Research Institute",
+    "We Are Hosts for Memes"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Grant, Glenn",
+      "title": "Memetic Lexicon",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/MEMLEX.html",
+      "date": "1990"
+    },
+    {
+      "kind": "madru",
+      "page": "Vaccime"
+    },
+    {
+      "kind": "post",
+      "id": "1092249353639682050",
+      "q": "Vaccime :: Memetic inoculation and security patches. a epimeme that selects for other memes, E.g. : Luddite-ism: reject all memes pertaining to advanced technology."
+    },
+    {
+      "kind": "post",
+      "id": "1092250700933926913",
+      "q": "anti-vaccime : inoculate against the Wyoming conspiracy meme"
+    },
+    {
+      "kind": "web",
+      "author": "Kazlev, M. Alan",
+      "title": "Vaccime",
+      "site": "Orion's Arm Encyclopedia Galactica",
+      "url": "https://orionsarm.com/eg-article/474b95b89843e",
+      "date": "2001-12-12"
+    },
+    {
+      "kind": "archive",
+      "title": "Vaccime (MADRU Memetics Wiki, archived copy)",
+      "site": "Internet Archive",
+      "url": "https://web.archive.org/web/20240625091839/https://memetics.miraheze.org/wiki/Vaccime"
+    },
+    {
+      "kind": "madru",
+      "page": "Epimeme"
+    },
+    {
+      "kind": "madru",
+      "page": "Memetic immunity"
+    },
+    {
+      "kind": "post",
+      "id": "1097091832792649734",
+      "q": "#WyomingDoesntExist"
+    },
+    {
+      "kind": "post",
+      "id": "1178315159363870720",
+      "q": "consumed in order to better fortify your internal memetic immune systems"
+    },
+    {
+      "kind": "archive",
+      "title": "We are hosts for memes (archived copy, August 2019)",
+      "site": "Internet Archive",
+      "url": "https://web.archive.org/web/20190821074607/https://wearehostsformemes.com/"
+    },
+    {
+      "kind": "archive",
+      "title": "We are hosts for memes (Kialo debate, archived copy)",
+      "site": "Internet Archive",
+      "url": "https://web.archive.org/web/20211021203345/https://www.kialo.com/we-are-hosts-for-memes-28690"
+    },
+    {
+      "kind": "paper",
+      "author": "McGuire, William J.",
+      "year": 1961,
+      "title": "The Effectiveness of Supportive and Refutational Defenses in Immunizing and Restoring Beliefs Against Persuasion",
+      "journal": "Sociometry",
+      "volume": "24",
+      "pages": "184-197",
+      "doi": "10.2307/2786067"
+    },
+    {
+      "kind": "paper",
+      "author": "Roozenbeek, Jon; van der Linden, Sander",
+      "year": 2019,
+      "title": "Fake news game confers psychological resistance against online misinformation",
+      "journal": "Palgrave Communications",
+      "volume": "5",
+      "pages": "65",
+      "doi": "10.1057/s41599-019-0279-9"
+    }
+  ]
+}

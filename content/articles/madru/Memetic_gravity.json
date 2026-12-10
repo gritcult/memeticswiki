@@ -1,0 +1,146 @@
+{
+ "title": "Memetic gravity",
+ "type": "concept",
+ "short": "A metaphor for the pull that dense clusters of memes exert on minds, attention and other memes in a mapped meme pool.",
+ "aliases": [
+  "Memetic gravity well",
+  "Memetic poles"
+ ],
+ "categories": [
+  "GRITCULT's concepts",
+  "MADRU",
+  "Memetics"
+ ],
+ "madru": "Memetic gravity",
+ "infobox": {
+  "Introduced by": "[[GRITCULT]]",
+  "First use": "8 August 2018",
+  "Field": "[[Memetics]]",
+  "Related": "[[Memetic entropy]], [[Memetic velocity]], [[Memetic time dilation]], narrative gravity"
+ },
+ "lead": [
+  "**Memetic gravity** is a metaphor for the pull that heavy, dense clusters of [[Meme|memes]] exert on the minds around them. It pictures the [[Meme pool|meme pool]] as a map with denser regions, called poles, and holds that minds caught in their gravity wells need a great deal of energy to get out.[2][3] The term was introduced by [[GRITCULT]] in 2018.[1][6]",
+  "The idea became a page on the [[MADRU]] Memetics Wiki, which linked it to [[Daniel Dennett]]'s description of the self as a \"center of narrative gravity\".[12][13][14]"
+ ],
+ "sections": [
+  {
+   "title": "Poles and gravity wells",
+   "paras": [
+    "A meme pool mapped as an ideological topology has areas of higher density, described as poles or pyramids of power.[2] The pull of those areas is put this way:",
+    {
+     "quote": "these memetic areas of increased gravity once caught into their gravity well would need high entropy to get out of",
+     "cite": 3,
+     "by": "GRITCULT"
+    },
+    "Capitalism, and communism too, are given as gravity wells in which whole societies are stuck.[3] High-gravity, low-entropy memes can leave the minds they take over stuck in first-order reasoning and blanket statements, and the idea was developed together with [[Memetic entropy|memetic entropy]].[4][6]",
+    "At the edge of the meme pool lies a memetic quasar, where the gravity of other memes gathers them into new [[Memeplex|memeplexes]]. The physics analogy is offered with some reserve, biological analogies for memes being preferred.[5]"
+   ]
+  },
+  {
+   "title": "Attention and velocity",
+   "paras": [
+    "Applied to social media, the idea implies that interacting with sources of memetic gravity increases one's own gravity.[7][8] Gravity is also related to how much velocity a meme can generate, and was to be formulated in terms of velocity, speed and the number of abstraction nodes; see [[Memetic velocity]].[9][10] Social media is described as attention gravity, a high-gravity area that dilates time; see [[Memetic time dilation]].[11]"
+   ]
+  },
+  {
+   "title": "On the MADRU wiki",
+   "paras": [
+    "The MADRU Memetics Wiki page \"Memetic gravity\", last edited on 13 March 2019, gathers the idea into notes. It treats memespace as a topology tied to the [[Attention economy|attention economy]], says low entropy memes have higher gravity because they are easier to abstract, and pairs memetic gravity with memetic entropy. It also discusses poles and gravity wells, the effect of over-exposure, and links to memetic drift, [[Memetic velocity]] and Dennett's narrative gravity.[12][13] A separate page on narrative gravity summarised Dennett's essay and suggested that the self has a similar anchoring pull towards certain memes and narratives.[15]"
+   ]
+  },
+  {
+   "title": "Relation to other ideas",
+   "paras": [
+    "In his 1992 essay \"The Self as a Center of Narrative Gravity\", Dennett argued that a self, like a physical centre of gravity, is a useful abstraction with no physical existence of its own.[14] Memetic gravity uses the image differently, as a pull between memes and minds in a shared space rather than a description of the self, and the MADRU pages cite Dennett as a neighbouring idea rather than a source of the term.[12][15] The notion that popular ideas draw in further attention also has a counterpart in research on the [[Attention economy|attention economy]] and [[Virality|virality]], but no formal measure of memetic gravity has been proposed.[10]"
+   ]
+  }
+ ],
+ "see_also": [
+  "Memetic entropy",
+  "Memetic velocity",
+  "Memetic time dilation",
+  "Meme pool",
+  "Daniel Dennett",
+  "MADRU"
+ ],
+ "sources": [
+  {
+   "kind": "post",
+   "id": "1027351427801403392",
+   "q": "concept : memetic gravity"
+  },
+  {
+   "kind": "post",
+   "id": "1027341726829174785",
+   "q": "this memepool ideological topology would have areas that have higher density ... i call these either poles or pyramids (of power)"
+  },
+  {
+   "kind": "post",
+   "id": "1027342164509028353",
+   "q": "these memetic areas of increased gravity once caught into their gravity well would need high entropy to get out of think how encroaching capitalism is we collectively stuck in the memetic gravity well of capitalism"
+  },
+  {
+   "kind": "post",
+   "id": "1027342843403218944",
+   "q": "due to some high gravity, low entropy memes that take over some minds they are prone to be stuck in 1st order reasoning"
+  },
+  {
+   "kind": "post",
+   "id": "1027569888590737408",
+   "q": "the bleeding edge = memetic quasar gravity of other memes, accrue and create new memeplexes ... i honestly prefered biological analogies of memes to physics ones"
+  },
+  {
+   "kind": "post",
+   "id": "1027955477005643778",
+   "q": "introduces concepts of memetic poles memetic gravity expands on memetic entropy"
+  },
+  {
+   "kind": "post",
+   "id": "1035666770114297861",
+   "q": "interacting with memetic gravity on social media => will increase your gravity"
+  },
+  {
+   "kind": "post",
+   "id": "1411034982009683975",
+   "q": "INTERACTING WITH MEMETIC GRAVITY ON SOCIAL MEDIA => WILL INCREASE YOUR GRAVITY"
+  },
+  {
+   "kind": "post",
+   "id": "1061444173864321025",
+   "q": "Gravity. Is related to how much velocity a meme can generate."
+  },
+  {
+   "kind": "post",
+   "id": "1097505423572287488",
+   "q": "Also can link to Memetic gravity. Which I still need to formulate. Would be linked to velocity speed and no. Abstraction nodes."
+  },
+  {
+   "kind": "post",
+   "id": "1317843772131201024",
+   "q": "social media as attention gravity, and as such this high gravity area, dilates time."
+  },
+  {
+   "kind": "madru",
+   "page": "Memetic gravity"
+  },
+  {
+   "kind": "archive",
+   "title": "Memetic gravity (MADRU Memetics Wiki, archived copy)",
+   "site": "Internet Archive",
+   "url": "https://web.archive.org/web/20240625090820/https://memetics.miraheze.org/wiki/Memetic_gravity"
+  },
+  {
+   "kind": "chapter",
+   "author": "Dennett, Daniel C.",
+   "year": 1992,
+   "title": "The Self as a Center of Narrative Gravity",
+   "book": "Self and Consciousness: Multiple Perspectives",
+   "editor": "Kessel, F. S.; Cole, P. M.; Johnson, D. L.",
+   "publisher": "Lawrence Erlbaum"
+  },
+  {
+   "kind": "madru",
+   "page": "Narrative gravity"
+  }
+ ]
+}

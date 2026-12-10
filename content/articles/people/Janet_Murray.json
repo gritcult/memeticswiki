@@ -1,0 +1,44 @@
+{
+  "title": "Janet Murray",
+  "type": "person",
+  "short": "American digital media scholar (born 1946) who linked the rhizome of Deleuze and Guattari to the aesthetics of hypertext.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Internet culture",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "6 August 1946",
+    "Nationality": "American",
+    "Fields": "Digital media, interactive narrative"
+  },
+  "lead": [
+    "**Janet Murray** (born 1946) is an American academic and writer on digital media.[1] She is mentioned in connection with [[A Thousand Plateaus]] and the [[Rhizome (philosophy)|rhizome]]: writers on digital media took up Deleuze and Guattari's book early, and Murray connected it with the aesthetics of hypertext.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Role in the reception of the rhizome",
+      "paras": [
+        "A Thousand Plateaus (1980) by [[Gilles Deleuze]] and [[Félix Guattari]] describes a rhizome as a network with no centre or fixed hierarchy. Murray tied this model to hypertext, the linked, non-linear text of early digital media. [[Espen Aarseth]] set the rhizome beside [[Umberto Eco]]'s notion of the net, and together these readings began a long habit of reading the internet through Deleuze and Guattari.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "A Thousand Plateaus",
+    "Rhizome (philosophy)"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Janet Murray (Q2761470)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2761470"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "A Thousand Plateaus",
+      "url": "https://en.wikipedia.org/wiki/A_Thousand_Plateaus"
+    }
+  ]
+}

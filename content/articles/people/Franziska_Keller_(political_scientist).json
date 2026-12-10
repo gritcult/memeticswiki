@@ -1,0 +1,63 @@
+{
+  "title": "Franziska Keller (political scientist)",
+  "type": "person",
+  "short": "Political scientist who, as an assistant professor at HKUST, studied the South Korean intelligence service's 2012 Twitter astroturfing campaign and how to detect such campaigns.",
+  "aliases": [
+    "Franziska Keller",
+    "Franziska B. Keller",
+    "Franziska Barbara Keller"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Fields": "Political science; social network analysis",
+    "Known for": "Research on political astroturfing on Twitter",
+    "Notable works": "\"Political Astroturfing on Twitter: How to Coordinate a Disinformation Campaign\" (2020, with David Schoch, Sebastian Stier and JungHwan Yang)"
+  },
+  "lead": [
+    "**Franziska Keller** is a political scientist who, as an assistant professor of social science at the Hong Kong University of Science and Technology, led research on [[Astroturfing|political astroturfing]], the coordinated posting of disinformation by agents who pose as ordinary citizens.[1][2] With David Schoch, Sebastian Stier and JungHwan Yang she studied the Twitter campaign run by South Korea's intelligence service during the 2012 presidential election.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Astroturfing research",
+      "paras": [
+        "The study drew on a list of campaign accounts published in South Korean court proceedings, which gave the researchers a verified sample of the agents.[3] What best set those accounts apart from ordinary users was not their individual features, the usual basis of social bot detection, but the traces of coordination among them, such as posting or retweeting the same message within a short time.[3][2] The team built a method on these patterns to find further likely campaign accounts, and found that the campaign was run mostly by people rather than automated bots and that its accounts had only limited influence on political discussion on Twitter.[3][1]",
+        "The authors analysed the campaign with the principal-agent framework, and the accounts' activity showed patterns that reflect the principal-agent problem.[3][1] The paper appeared in Political Communication in 2020, and in October 2019 Keller summarised lessons from eight political astroturfing campaigns in The Washington Post.[2][1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Astroturfing"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Co-tweets key to expose political astroturfing campaigns, suggested Keller",
+      "site": "HKUST Institute for Emerging Market Studies",
+      "url": "https://iems.ust.hk/updates/media-coverage/2019/keller-co-tweeting-humans-politcal-astroturfing-accounts-washington-post",
+      "date": "2019-10-28"
+    },
+    {
+      "kind": "paper",
+      "author": "Keller, Franziska B.; Schoch, David; Stier, Sebastian; Yang, JungHwan",
+      "year": 2020,
+      "title": "Political Astroturfing on Twitter: How to Coordinate a Disinformation Campaign",
+      "journal": "Political Communication",
+      "volume": "37",
+      "issue": "2",
+      "pages": "256-280",
+      "doi": "10.1080/10584609.2019.1661888"
+    },
+    {
+      "kind": "web",
+      "author": "Keller, Franziska; Schoch, David; Stier, Sebastian; Yang, JungHwan",
+      "title": "Political Astroturfing on Twitter: How to Coordinate a Disinformation Campaign (preprint)",
+      "site": "SocArXiv",
+      "url": "https://doi.org/10.31235/osf.io/a5gk6",
+      "date": "2019-07-31"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "title": "Horace Liveright",
+  "type": "person",
+  "short": "American publisher and theatre producer (1884 to 1933), co-founder of Boni & Liveright, the publisher of Edward Bernays's Propaganda in 1928.",
+  "aliases": [
+    "Liveright"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "10 December 1884, Osceola Mills, Pennsylvania",
+    "Died": "24 September 1933",
+    "Nationality": "American",
+    "Occupation": "Publisher; theatre producer",
+    "Known for": "Boni & Liveright; publishing Propaganda (1928)"
+  },
+  "lead": [
+    "**Horace Liveright** (1884 to 1933) was an American publisher and stage producer, the founder with Albert Boni of the firm Boni & Liveright, and the publisher of *[[Propaganda (book)|Propaganda]]* (1928) by [[Edward Bernays]].[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Publishing",
+      "paras": [
+        "Liveright began as a bond salesman and entered publishing with his father-in-law's financial backing.[1] He and Boni founded Boni & Liveright in New York in 1917 to publish contemporary American writing, and the firm also issued the Modern Library reprint line, which Liveright sold to Bennett Cerf in 1925.[1]",
+        "The house published T. S. Eliot's *The Waste Land*, Charles Fort's *The Book of the Damned*, Theodore Dreiser's *An American Tragedy* and [[Bertrand Russell]]'s *Marriage and Morals*, and it issued early books by Ernest Hemingway, William Faulkner, Hart Crane and Dorothy Parker.[1] Liveright lost control of the firm in 1928 and was fully pushed out by 1930.[1] He began producing plays in 1924.[1]"
+      ]
+    },
+    {
+      "title": "Propaganda",
+      "paras": [
+        "Bernays's *Propaganda*, which argues that the shaping of mass opinion by a small number of specialists is a normal part of democratic society, was published in New York by Horace Liveright in 1928.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Propaganda (book)",
+    "Edward Bernays"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Horace Liveright",
+      "url": "https://en.wikipedia.org/wiki/Horace_Liveright"
+    },
+    {
+      "kind": "book",
+      "author": "Bernays, Edward L.",
+      "year": 1928,
+      "title": "Propaganda",
+      "publisher": "Horace Liveright",
+      "place": "New York",
+      "pages": "9",
+      "url": "https://www.gutenberg.org/ebooks/78634"
+    }
+  ]
+}

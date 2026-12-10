@@ -1,0 +1,54 @@
+{
+  "title": "Vlad Tenev",
+  "type": "person",
+  "short": "Bulgarian-American entrepreneur (born 1987), co-founder and chief executive of Robinhood, who testified to Congress about the January 2021 GameStop trading restrictions.",
+  "aliases": [
+    "Tenev"
+  ],
+  "categories": [
+    "People",
+    "Memes and markets"
+  ],
+  "infobox": {
+    "Born": "13 February 1987",
+    "Nationality": "Bulgarian-American",
+    "Fields": "Business; financial technology",
+    "Known for": "Co-founding Robinhood"
+  },
+  "lead": [
+    "**Vlad Tenev** (born 1987) is a Bulgarian-American entrepreneur who co-founded the trading platform Robinhood with Baiju Bhatt in 2013 and is its chief executive.[1] He appears in the history of [[Meme stock|meme stocks]] because Robinhood restricted trading in GameStop and other shares during the [[GameStop short squeeze]] of January 2021.[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Tenev was born in Varna, Bulgaria, and moved to the United States at the age of five.[1] He has been Robinhood's sole chief executive since November 2020 and is also its chairman.[1]"
+      ]
+    },
+    {
+      "title": "GameStop testimony",
+      "paras": [
+        "On 18 February 2021 Tenev testified before the US House Committee on Financial Services, apologised for the trading halt and maintained that he had done nothing wrong.[1] He told the committee that the restrictions followed a tenfold rise in the collateral that Robinhood's clearing broker had to post with the clearinghouse compared with 25 January, and that they were not intended to help hedge funds.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "GameStop short squeeze",
+    "Meme stock"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Vlad Tenev",
+      "url": "https://en.wikipedia.org/wiki/Vlad_Tenev"
+    },
+    {
+      "kind": "web",
+      "author": "Committee on Financial Services, US House of Representatives",
+      "title": "Game Stopped? Who Wins and Loses When Short Sellers, Social Media, and Retail Investors Collide (hearing transcript, Serial No. 117-3)",
+      "site": "GovInfo",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-117hhrg43966/html/CHRG-117hhrg43966.htm",
+      "date": "2021-02-18"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "title": "Ralph Tegtmeier",
+  "type": "person",
+  "short": "German occultist (born 1952), co-founder of the Illuminates of Thanateros and a leading figure of pragmatic magic.",
+  "aliases": [
+    "Frater U∴D∴",
+    "Frater V∴D∴"
+  ],
+  "categories": [
+    "People",
+    "Occult and esoteric"
+  ],
+  "infobox": {
+    "Born": "1 November 1952",
+    "Nationality": "German",
+    "Fields": "Occultism",
+    "Known for": "Co-founding the Illuminates of Thanateros; cyber magic"
+  },
+  "lead": [
+    "**Ralph Tegtmeier** (born 1952), also known as Frater V.D. and Frater U.D., is a German occultist, a longtime member of the Fraternitas Saturni and co-founder of the Illuminates of Thanateros.[1] The encyclopaedist Horst Miers calls him the founder of pragmatic magic.[1]",
+    "Around 1990 the order split in a quarrel over a doctrine called ice magick, and a group around Tegtmeier left it; the quarrel features in the history of [[Chaos magic|chaos magic]].[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "From 1979 to 1981 Tegtmeier lived in Bonn and ran an occult bookshop named Horus.[1] During this time he translated and published [[Peter J. Carroll]]'s Liber Null under his Edition Magus label.[1] In the late 1980s he developed the concept of cyber magic.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Chaos magic"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Ralph Tegtmeier",
+      "url": "https://en.wikipedia.org/wiki/Ralph_Tegtmeier"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Illuminates of Thanateros",
+      "url": "https://en.wikipedia.org/wiki/Illuminates_of_Thanateros"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "The Book of the Pact",
+      "site": "Illuminates of Thanateros, British Isles Section",
+      "url": "https://iotbritishisles.com/the-book-of-the-pact/"
+    }
+  ]
+}

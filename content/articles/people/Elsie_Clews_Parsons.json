@@ -1,0 +1,50 @@
+{
+  "title": "Elsie Clews Parsons",
+  "type": "person",
+  "short": "American anthropologist (1874 to 1941) who translated Gabriel Tarde's The Laws of Imitation into English in 1903.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "27 November 1874",
+    "Died": "19 December 1941",
+    "Nationality": "American",
+    "Fields": "Anthropology; sociology",
+    "Known for": "English translation of The Laws of Imitation (1903)"
+  },
+  "lead": [
+    "**Elsie Clews Parsons** (1874 to 1941) was an American anthropologist.[1] She translated [[Gabriel Tarde]]'s *The Laws of Imitation* into English; the translation appeared in 1903.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Translator of Tarde",
+      "paras": [
+        "The English version of [[The Laws of Imitation]] was translated from the second French edition by Parsons, then a lecturer in sociology at Barnard College, with an introduction by the Columbia sociologist [[Franklin Henry Giddings|Franklin H. Giddings]].[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Gabriel Tarde",
+    "The Laws of Imitation"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Elsie Clews Parsons (Q523870)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q523870"
+    },
+    {
+      "kind": "book",
+      "author": "Tarde, Gabriel",
+      "year": 1903,
+      "title": "The Laws of Imitation",
+      "publisher": "Henry Holt and Company",
+      "place": "New York",
+      "pages": "87",
+      "url": "https://archive.org/details/lawsofimitation00tard"
+    }
+  ]
+}

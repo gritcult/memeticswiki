@@ -1,0 +1,40 @@
+{
+  "title": "Penelope Maddy",
+  "type": "person",
+  "short": "American philosopher of mathematics known for set-theoretic realism and mathematical naturalism.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "4 July 1950",
+    "Nationality": "American",
+    "Fields": "Philosophy of mathematics; logic",
+    "Known for": "Mathematical naturalism; set-theoretic realism"
+  },
+  "lead": [
+    "**Penelope Maddy** (born 4 July 1950) is an American philosopher and Distinguished Professor Emerita of Logic and Philosophy of Science and of Mathematics at the University of California, Irvine.[1] She is well known for work in the philosophy of mathematics on mathematical realism, especially set-theoretic realism, and on mathematical naturalism.[1]",
+    "In debates over [[Abstract object|abstract objects]], she is named among those who offered naturalistic accounts of mathematical knowledge, in contrast to [[Kurt Gödel]]'s appeal to a special kind of perception or intuition.[2]"
+  ],
+  "sections": [],
+  "see_also": [
+    "Abstract object"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Penelope Maddy",
+      "url": "https://en.wikipedia.org/wiki/Penelope_Maddy"
+    },
+    {
+      "kind": "web",
+      "author": "Falguera, José L.; Martínez-Vidal, Concha; Rosen, Gideon",
+      "title": "Abstract Objects",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/abstract-objects/",
+      "date": "2001-07-19"
+    }
+  ]
+}

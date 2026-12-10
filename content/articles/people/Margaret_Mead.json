@@ -1,0 +1,125 @@
+{
+  "title": "Margaret Mead",
+  "type": "person",
+  "short": "American cultural anthropologist (1901 to 1978), a participant in the Macy conferences on cybernetics and an early voice for second-order cybernetics and for an evolutionary view of culture.",
+  "aliases": [
+    "Mead",
+    "M. Mead"
+  ],
+  "categories": [
+    "People",
+    "Cybernetics",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "16 December 1901, Philadelphia, Pennsylvania",
+    "Died": "15 November 1978, New York City",
+    "Nationality": "American",
+    "Fields": "Cultural anthropology",
+    "Education": "Barnard College (BA 1923); Columbia University (MA 1924, PhD 1929)",
+    "Institutions": "American Museum of Natural History; Columbia University",
+    "Known for": "Coming of Age in Samoa; the Macy conferences; the address published as \"The Cybernetics of Cybernetics\"",
+    "Notable works": "Coming of Age in Samoa (1928); Balinese Character (1942, with Gregory Bateson); Continuities in Cultural Evolution (1964)"
+  },
+  "lead": [
+    "**Margaret Mead** (1901 to 1978) was an American cultural anthropologist, for more than two decades a curator of ethnology at the American Museum of Natural History, whose popular books, beginning with Coming of Age in Samoa (1928), brought anthropology to a wide public.[1][2][5]",
+    "Her place in the history of [[Memetics|memetics]] lies in two of its neighbouring traditions. With [[Gregory Bateson]], then her husband, she took part in the Macy conferences of 1946 to 1953, where [[Cybernetics|cybernetics]] took shape, and her 1967 keynote to the new American Society for Cybernetics, published as \"The Cybernetics of Cybernetics\", is counted among the starting points of [[Second-order cybernetics|second-order cybernetics]].[3][4] In Continuities in Cultural Evolution (1964) she argued for a fully evolutionary view of human culture and asked what the unit of cultural change should be.[5][6]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Mead was born in Philadelphia, took a BA at Barnard College in 1923, and studied anthropology at Columbia University under [[Franz Boas]] and Ruth Benedict, receiving an MA in 1924 and a PhD in 1929.[2][1] Her fieldwork in Samoa, New Guinea and Bali produced Coming of Age in Samoa (1928), Growing Up in New Guinea (1930), Sex and Temperament in Three Primitive Societies (1935) and, with Bateson, Balinese Character: A Photographic Analysis (1942).[2] She was curator of ethnology at the American Museum of Natural History from 1946 to 1969 and an adjunct professor at Columbia from 1954 to 1978.[2]",
+        "She was married to Bateson from 1936 to 1950; their daughter, [[Mary Catherine Bateson]], also became an anthropologist.[7][2] From 1983 the New Zealand anthropologist Derek Freeman attacked her Samoan findings in two books, and the dispute did lasting damage to her public reputation.[2] She died in New York in 1978 and was awarded the Presidential Medal of Freedom after her death.[2][1]"
+      ]
+    },
+    {
+      "title": "Role in cybernetics",
+      "paras": [
+        "Mead and Bateson were among those invited to a meeting on cerebral inhibition in May 1942, organised by Frank Fremont-Smith and Lawrence K. Frank, which covered hypnosis and the conditioned reflex, and both took part in the series of ten conferences on what came to be called cybernetics, held between March 1946 and April 1953.[3] The participants included [[Norbert Wiener]], [[John von Neumann]], [[Claude Shannon]] and [[Heinz von Foerster]].[8][3] Mead was co-editor, with von Foerster and Hans Lukas Teuber, of the published transactions of the sixth to tenth conferences, and she and Bateson also attended the Macy Foundation's later conferences on group processes.[3]",
+        "At the first meeting of the American Society for Cybernetics in 1967 she gave the keynote address. She described cybernetics as a way of looking at things and a language for expressing what one sees, urged cyberneticians to take responsibility for the social effects of their language and systems, and proposed that the society apply cybernetic analysis to its own organisation.[4] Von Foerster published the talk in the collection Purposive Systems (1968) under the title \"The Cybernetics of Cybernetics\", which he chose himself because Mead could not be reached during fieldwork.[4] The idea of turning cybernetics on itself, and so including the observer in the system observed, became the core of second-order cybernetics, which von Foerster and his circle developed in the following years with an important early push from Mead.[4]"
+      ]
+    },
+    {
+      "title": "Cultural evolution",
+      "paras": [
+        "Continuities in Cultural Evolution began as the Terry Lectures that Mead gave at Yale in 1957 and was published, after extensive revision, by Yale University Press in 1964.[5] Its aim was to develop an evolutionary vision of human culture and society, both to strengthen the historical dimension of ideas about culture and to keep historical and cultural diversity relevant to social, economic and political action.[5] One chapter set out what Mead called the unit of cultural micro-evolution. She argued that the study of cultural change needed detailed records of how a specific group of identified individuals had taken part in it, showing how the contributions of each person in such a group combined to produce an innovation of evolutionary significance.[6]"
+      ]
+    },
+    {
+      "title": "Selected works",
+      "paras": [
+        {
+          "list": [
+            "Coming of Age in Samoa (1928).[2]",
+            "Sex and Temperament in Three Primitive Societies (1935).[2]",
+            "With G. Bateson, Balinese Character: A Photographic Analysis (1942).[2]",
+            "Continuities in Cultural Evolution (Yale University Press, 1964).[5]",
+            "\"The Cybernetics of Cybernetics\", in H. von Foerster and others (eds), Purposive Systems (Spartan Books, 1968), pp. 1 to 11.[4]",
+            "Culture and Commitment (1970).[2]"
+          ]
+        }
+      ]
+    }
+  ],
+  "see_also": [
+    "Gregory Bateson",
+    "Cybernetics",
+    "Second-order cybernetics",
+    "Heinz von Foerster",
+    "Unit of cultural transmission"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Margaret Mead (Q180099)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q180099"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Margaret Mead",
+      "url": "https://en.wikipedia.org/wiki/Margaret_Mead"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Macy conferences",
+      "url": "https://en.wikipedia.org/wiki/Macy_conferences"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Second-order cybernetics",
+      "url": "https://en.wikipedia.org/wiki/Second-order_cybernetics"
+    },
+    {
+      "kind": "book",
+      "author": "Mead, Margaret",
+      "year": 2017,
+      "title": "Continuities in Cultural Evolution",
+      "publisher": "Routledge",
+      "note": "First published by Yale University Press, New Haven, 1964",
+      "isbn": "978-1-315-08043-7",
+      "doi": "10.4324/9781315080437"
+    },
+    {
+      "kind": "chapter",
+      "author": "Mead, Margaret",
+      "year": 2017,
+      "title": "The Unit of Cultural Micro-Evolution",
+      "journal": "Continuities in Cultural Evolution",
+      "publisher": "Routledge",
+      "pages": "170-191",
+      "doi": "10.4324/9781315080437-8"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Gregory Bateson",
+      "url": "https://en.wikipedia.org/wiki/Gregory_Bateson"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Cybernetics",
+      "url": "https://en.wikipedia.org/wiki/Cybernetics"
+    }
+  ]
+}

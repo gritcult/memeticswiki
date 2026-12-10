@@ -1,0 +1,147 @@
+{
+  "title": "Bruce Edmonds",
+  "type": "person",
+  "short": "Manchester-based social simulation researcher who directs the Centre for Policy Modelling, published the Journal of Memetics and in 2005 judged narrow memetics a failure.",
+  "aliases": [
+    "Edmonds",
+    "B. Edmonds"
+  ],
+  "categories": [
+    "People",
+    "History of memetics",
+    "Criticism",
+    "Systems theory"
+  ],
+  "infobox": {
+    "Based in": "Manchester, United Kingdom",
+    "Fields": "Social simulation, complexity, philosophy of modelling",
+    "Institution": "Centre for Policy Modelling, Manchester Metropolitan University",
+    "Education": "BA mathematics, Oxford (1983); PhD philosophy, Manchester (1999)",
+    "Known for": "Publishing the [[Journal of Memetics]]; \"Three Challenges for the Survival of Memetics\" (2002); \"The Revealed Poverty of the Gene-Meme Analogy\" (2005)"
+  },
+  "lead": [
+    "**Bruce Edmonds** is a researcher in social simulation and the philosophy of modelling, director of the Centre for Policy Modelling and a research professor at Manchester Metropolitan University.[1] From 1997 to 2005 he was the publisher and an editor of the [[Journal of Memetics]], which the Centre hosted.[2][3]",
+    "Edmonds is best known in memetics as one of its sharpest internal critics. In 2002 he set the field three challenges it would have to meet to survive, and in the journal's final issue in 2005 he argued that memetics in the narrow sense, built on a close analogy between genes and memes, had failed to produce substantive results and would not be widely missed.[4][5]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Edmonds took a BA in mathematics at Oxford in 1983 and a PhD in philosophy at the University of Manchester in 1999, with a thesis titled Syntactic Measures of Complexity, which analyses what complexity is and how it can be measured, and applies the analysis to formal languages.[1][6] He has spent his career at the Centre for Policy Modelling at Manchester Metropolitan University, which he now directs, and is a research professor in the university's business school.[1]",
+        "His research covers agent-based social simulation, context in cognition and artificial intelligence, socially situated intelligence, measures of complexity, and the social processes of science.[1] He is a founding member of the European Social Simulation Association, was its scientific chair in 2009, and has sat on the editorial board of the Journal of Artificial Societies and Social Simulation.[1] With Ruth Meyer he edited Simulating Social Complexity: A Handbook (Springer, 2013).[7]"
+      ]
+    },
+    {
+      "title": "Journal of Memetics",
+      "paras": [
+        "The [[Journal of Memetics]] began publishing online in May 1997, hosted by the Centre for Policy Modelling, with Edmonds named as both editor and publisher.[2][3] With Michael Best he edited a special issue on computational memetics in 2000 and 2001.[8]",
+        "His own first paper in the journal, \"On Modelling in Memetics\" (1998), distinguished between a priori models and black-box models, used an extended version of the El Farol Bar simulation as an example, and argued that memetic models should be linked to measured data through explicit chains of validation and verification.[9]"
+      ]
+    },
+    {
+      "title": "Three challenges",
+      "paras": [
+        "In a letter published in 2002, Edmonds wrote that memetics had reached a crunch point: unless it showed it was more than a conceptual framework, it would be selected out and could end up as a minor footnote in the history of science.[4] He set three tasks. The first was a conclusive case study of a cultural process that is evolutionary in the narrow sense, with a physical replicator outside the mind, copying faithful enough and lineages long enough for adaptation, success linked to identifiable advantages, and dynamics consistent with population genetics; he suggested nursery rhymes or legal phrases as candidates.[4] The second was a theory saying when a memetic model is more appropriate than a conventional, biologically grounded one. The third was a simulation in which a memetic process emerges from the interactions of agents.[4] He quoted David Hull's remark at the 1999 Cambridge conference: \"Stop talking about Memetics and start doing it.\"[4]",
+        "[[Michael Lissack]] replied in the journal in 2004 that the challenges could be met if memes were redefined as efficient pointers that call attention to particular features of a situation.[10]"
+      ]
+    },
+    {
+      "title": "The 2005 verdict",
+      "paras": [
+        "In \"The Revealed Poverty of the Gene-Meme Analogy\", published in the journal's final issue in 2005, Edmonds wrote that his challenges had not been met on his terms and that the journal in its current form had ceased because of a lack of quality submissions.[5] He separated a broad approach, evolutionary modelling of communication and social processes, which he said was thriving under other names in other journals, from the narrow approach of memetics proper, which he said had added no explanatory or predictive power beyond what was available without the gene-meme analogy.[5]",
+        "He criticised the field's habit of abstract theorising and over-ambition, such as attempts to explain religion or consciousness before any detailed causal models existed, and recommended agent-based simulation as a finer tool than discursive analogy.[5] Using counts of papers mentioning memetics in the ISI citation index and Google Scholar, excluding work on [[Memetic algorithm|memetic algorithms]], he argued that interest had peaked, and he contrasted the journal's fate with the success of the Journal of Artificial Societies and Social Simulation.[5] His closing line was: \"I am afraid that memetics, as an identifiable discipline, will not be widely missed.\"[5]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Journal of Memetics",
+    "Criticism of memetics",
+    "Memetics",
+    "History of memetics"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Edmonds, Bruce",
+      "title": "Bruce Edmonds' Home Page",
+      "site": "bruce.edmonds.name",
+      "url": "http://bruce.edmonds.name/"
+    },
+    {
+      "kind": "web",
+      "title": "Information about JoM-EMIT",
+      "site": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "url": "http://cfpm.org/jom-emit/about.html"
+    },
+    {
+      "kind": "paper",
+      "author": "The Editors",
+      "year": 1997,
+      "title": "Editorial",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "1",
+      "pages": "1-2",
+      "url": "http://cfpm.org/jom-emit/1997/vol1/editorial.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Edmonds, Bruce",
+      "year": 2002,
+      "title": "Three Challenges for the Survival of Memetics",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "6",
+      "url": "http://cfpm.org/jom-emit/2002/vol6/edmonds_b_letter.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Edmonds, Bruce",
+      "year": 2005,
+      "title": "The revealed poverty of the gene-meme analogy: why memetics per se has failed to produce substantive results",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "9",
+      "url": "http://cfpm.org/jom-emit/2005/vol9/edmonds_b.html"
+    },
+    {
+      "kind": "thesis",
+      "author": "Edmonds, Bruce",
+      "year": 1999,
+      "title": "Syntactic Measures of Complexity",
+      "publisher": "University of Manchester",
+      "url": "http://bruce.edmonds.name/thesis/"
+    },
+    {
+      "kind": "book",
+      "author": "Edmonds, Bruce; Meyer, Ruth (eds.)",
+      "year": 2013,
+      "title": "Simulating Social Complexity: A Handbook",
+      "publisher": "Springer",
+      "place": "Berlin and Heidelberg",
+      "doi": "10.1007/978-3-540-93813-2"
+    },
+    {
+      "kind": "web",
+      "title": "JoM-Emit, 2000/1, Volume 4",
+      "site": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "url": "http://cfpm.org/jom-emit/2000/vol4/index.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Edmonds, Bruce",
+      "year": 1998,
+      "title": "On Modelling in Memetics",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "2",
+      "pages": "118-134",
+      "url": "http://cfpm.org/jom-emit/1998/vol2/edmonds_b.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Lissack, Michael R.",
+      "year": 2004,
+      "title": "The Redefinition of Memes: Ascribing Meaning to an Empty Cliché",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "8",
+      "url": "http://cfpm.org/jom-emit/2004/vol8/lissack_mr.html"
+    }
+  ]
+}

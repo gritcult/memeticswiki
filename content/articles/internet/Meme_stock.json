@@ -1,0 +1,134 @@
+{
+  "title": "Meme stock",
+  "type": "concept",
+  "short": "A share whose price and trading are driven mainly by social media attention and online community enthusiasm rather than company fundamentals; GameStop and AMC are the classic cases.",
+  "aliases": [
+    "Meme stocks",
+    "Meme share",
+    "Meme shares"
+  ],
+  "categories": [
+    "Memes and markets",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Best-known examples": "GameStop, AMC Entertainment, Bed Bath & Beyond",
+    "Venue": "[[Reddit]] (r/WallStreetBets), YouTube, Twitter",
+    "Related": "[[GameStop short squeeze]], [[Memecoin]], [[Dogecoin]], [[Attention economy]]",
+    "Popularised": "January 2021"
+  },
+  "lead": [
+    "A **meme stock** is a company share whose price and trading volume rise sharply because it becomes popular on social media, often among individual investors who discuss it in jokes, images and slogans, rather than because of news about the company's business. The term spread in January 2021; a later report by the staff of the US Securities and Exchange Commission (SEC) recorded that GameStop and several other companies whose prices surged amid bullish social media posts \"became known as 'meme stocks'\".[1]",
+    "Meme stocks are the stock-market counterpart of [[Memecoin|memecoins]]. For students of memetics they show [[Internet meme|internet memes]] acting directly on prices: a ticker symbol becomes a shared joke and a badge of membership, and the spread of that joke through an online community shows up in trading volume.[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Characteristics",
+      "paras": [
+        "The SEC staff described the 2021 meme stocks as companies whose share prices \"skyrocketed\" as individual investors' bullish views filled social media, with attention growing as prices rose.[1] Many were heavily shorted: in January 2021 short interest as a share of float stood at 122.97 per cent for GameStop, 77.3 per cent for Dillard's and 66.02 per cent for Bed Bath & Beyond, although AMC Entertainment, another leading meme stock, had a short interest of only 11.4 per cent.[1]",
+        "In a 2021 study, Michele Costola, Matteo Iacopini and Carlo Santagiustina found that meme stocks shared common patterns in price, trading volume and social media activity, and used a regime-switching model to identify what they called meme stock \"mementum\", which behaved differently from other stocks that drew heavy social media discussion.[2] Studies of r/WallStreetBets have found that bursts of posting are followed within minutes by more trading, consistent with an attention-driven mechanism, though the posts did not appear to carry new information about the companies.[3]",
+        "Meme stock communities developed their own vocabulary. \"Diamond hands\", for holding an investment through losses, was in use on r/WallStreetBets by 2018 and spread widely with the meme stocks of 2021, while \"paper hands\" mocked those who sold.[4] AMC's retail shareholders called themselves the \"ape army\", and they nicknamed the company's chief executive, [[Adam Aron]], \"Silverback\".[5]"
+      ]
+    },
+    {
+      "title": "History",
+      "paras": [
+        "The defining episode was the [[GameStop short squeeze]] of January 2021, in which GameStop's closing price rose more than 1,600 per cent in just over two weeks, peaking at $347.51 on 27 January, while AMC, Bed Bath & Beyond, Koss and others rose alongside it.[1] Several retail brokers restricted purchases of these stocks on 28 January, and their prices fell back in the following weeks.[1]",
+        "Some companies used the attention to raise money. AMC, the cinema chain, sold about $500 million of new shares in January 2021 and roughly $1.26 billion more in May and June, building a cash reserve of more than $2 billion; analysts said that without the money it would probably have needed bankruptcy protection. AMC began speaking directly to retail shareholders through social media and set up an investor portal for them.[5]",
+        "Not every meme stock avoided collapse. Bed Bath & Beyond, a meme stock since 2021, filed for bankruptcy in April 2023 and began liquidating its stores, yet its over-the-counter shares more than tripled in price between early May and early July 2023 as some meme stock investors kept buying.[7]",
+        "The phenomenon returned in 2024. On 12 May 2024 Keith Gill, the investor known online as [[Keith Gill|Roaring Kitty]] who had been one of the best-known GameStop bulls in 2021, posted on X for the first time in about three years, sharing a meme image of a man leaning forward in his chair. GameStop shares rose 86 per cent by the next mid-morning.[6] On 7 June he appeared in his first YouTube livestream in more than three years; the shares, which had jumped when he announced it, fell more than 40 per cent from their morning peak, and trading was halted several times during the broadcast.[8]"
+      ]
+    },
+    {
+      "title": "Regulation and concerns",
+      "paras": [
+        "The SEC staff report on early 2021 did not treat meme stocks as a problem in themselves, noting that the episode showed broad participation in the market, but warned that investors may lose money when prices move fast and brokers suspend trading.[1] It identified areas for further study, including the reasons brokers restrict trading, payment for order flow, the two-day settlement cycle and the \"digital engagement practices\" of trading apps, such as behavioural prompts and game-like features.[1]"
+      ]
+    },
+    {
+      "title": "As a memetic phenomenon",
+      "paras": [
+        "Meme stocks are among the clearest cases of memes with measurable effects. A stock's popularity spreads by imitation, with each visible purchase, screenshot or slogan encouraging others, a pattern related to [[Information cascade|information cascades]] and [[Social contagion|social contagion]].[2][3] The SEC staff concluded that in GameStop's case it was \"the positive sentiment, not the buying-to-cover\" that sustained the rise, which makes the episode a rare measured case of shared belief, spread largely through jokes and images, holding up a market price.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "GameStop short squeeze",
+    "Memecoin",
+    "Dogecoin",
+    "Attention economy",
+    "Information cascade",
+    "Virality"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Staff of the US Securities and Exchange Commission",
+      "title": "Staff Report on Equity and Options Market Structure Conditions in Early 2021",
+      "site": "US Securities and Exchange Commission",
+      "url": "https://www.sec.gov/files/staff-report-equity-options-market-struction-conditions-early-2021.pdf",
+      "date": "2021-10-14"
+    },
+    {
+      "kind": "paper",
+      "author": "Costola, Michele; Iacopini, Matteo; Santagiustina, Carlo R. M. A.",
+      "year": 2021,
+      "title": "On the \"mementum\" of meme stocks",
+      "journal": "Economics Letters",
+      "volume": "207",
+      "pages": "110021",
+      "doi": "10.1016/j.econlet.2021.110021"
+    },
+    {
+      "kind": "paper",
+      "author": "Betzer, André; Harries, Jan Philipp",
+      "year": 2022,
+      "title": "How online discussion board activity affects stock trading: the case of GameStop",
+      "journal": "Financial Markets and Portfolio Management",
+      "volume": "36",
+      "issue": "4",
+      "pages": "443-472",
+      "doi": "10.1007/s11408-022-00407-w"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "diamond hands",
+      "site": "Dictionary.com",
+      "url": "https://www.dictionary.com/e/slang/diamond-hands/",
+      "date": "2021-08-24"
+    },
+    {
+      "kind": "web",
+      "author": "Whitten, Sarah",
+      "title": "How AMC rode the meme stock rally to revitalize its business",
+      "site": "CNBC",
+      "url": "https://www.cnbc.com/2022/01/26/how-amc-rode-the-meme-stock-rally-to-revitalize-its-business.html",
+      "date": "2022-01-26"
+    },
+    {
+      "kind": "web",
+      "author": "Morris, Chris",
+      "title": "'Roaring Kitty' is back - and GameStop stock is soaring",
+      "site": "Fortune",
+      "url": "https://fortune.com/2024/05/13/roaring-kitty-return-gamestop-stock-surge/",
+      "date": "2024-05-13"
+    },
+    {
+      "kind": "web",
+      "author": "Morris, Chris",
+      "title": "Bed Bath & Beyond is bankrupt and liquidating stores, so why has its stock gained over 350% since the beginning of May?",
+      "site": "Fortune",
+      "url": "https://fortune.com/2023/07/07/bed-bath-beyond-stock-rise-cohen-bankruptcy-meme-stock-ryan-cohen/",
+      "date": "2023-07-07"
+    },
+    {
+      "kind": "web",
+      "author": "Sloan, Dylan",
+      "title": "Roaring Kitty's diatribe on GameStop forced Nasdaq to halt trading 8 times in an hour",
+      "site": "Fortune",
+      "url": "https://fortune.com/2024/06/07/gamestop-gme-roaring-kitty-keith-gill-livestream-amc-memestock/",
+      "date": "2024-06-07"
+    }
+  ]
+}

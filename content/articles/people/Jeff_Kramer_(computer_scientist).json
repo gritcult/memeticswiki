@@ -1,0 +1,66 @@
+{
+  "title": "Jeff Kramer (computer scientist)",
+  "type": "person",
+  "short": "Software engineer and emeritus Professor of Distributed Computing at Imperial College London, who asked in 2007 whether abstraction is the key to computing.",
+  "aliases": [
+    "Jeff Kramer",
+    "Jeff Kramer (academic)"
+  ],
+  "categories": [
+    "People",
+    "Computing",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Fields": "Software engineering; distributed computing",
+    "Institutions": "Imperial College London",
+    "Known for": "CONIC and Darwin environments for distributed programming",
+    "Notable works": "\"Is abstraction the key to computing?\" (2007)"
+  },
+  "lead": [
+    "**Jeff Kramer** is a software engineer and emeritus Professor of Distributed Computing at Imperial College London, and a Fellow of the Royal Academy of Engineering.[1][2] In discussions of [[Abstraction (computer science)|abstraction in computer science]] he is cited for a 2007 article in Communications of the ACM that asked why some software engineers and computer scientists produce clear, elegant designs while others cannot, and found the answer largely in the ability to abstract.[3]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Kramer took a BSc in electrical engineering at the University of KwaZulu-Natal in 1971 and then an MSc (1972) and a PhD (1979) in computing at Imperial College, where he spent his academic career, becoming a professor in 1995 and emeritus professor in 2021.[1] He was head of the Department of Computing from 1999 to 2004, dean of the Faculty of Engineering from 2006 to 2009 and senior dean from 2009 to 2012, and he edited IEEE Transactions on Software Engineering from 2006 to 2009.[1][2]",
+        "His research covers software architecture, behaviour analysis, requirements engineering and adaptive systems, and he worked on the CONIC and Darwin environments for distributed programming and software architecture.[1]"
+      ]
+    },
+    {
+      "title": "Abstraction",
+      "paras": [
+        "In \"Is abstraction the key to computing?\" Kramer asked whether the skills behind good design can be improved through education and training, argued that abstraction is central to the question, and raised the matter of whether the ability to abstract can be taught and tested.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstraction (computer science)",
+    "Abstraction"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Jeff Kramer (academic)",
+      "url": "https://en.wikipedia.org/wiki/Jeff_Kramer_(academic)"
+    },
+    {
+      "kind": "web",
+      "title": "Professor Jeff Kramer, FREng",
+      "site": "Imperial College London",
+      "url": "https://profiles.imperial.ac.uk/j.kramer/about"
+    },
+    {
+      "kind": "paper",
+      "author": "Kramer, Jeff",
+      "year": 2007,
+      "title": "Is abstraction the key to computing?",
+      "journal": "Communications of the ACM",
+      "volume": "50",
+      "issue": "4",
+      "pages": "36-42",
+      "doi": "10.1145/1232743.1232745"
+    }
+  ]
+}

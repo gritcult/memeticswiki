@@ -1,0 +1,56 @@
+{
+  "title": "Albert Bandura",
+  "short": "Canadian-American psychologist (1925 to 2021) whose 1961 Bobo doll study showed children imitating an adult model's aggression.",
+  "aliases": [],
+  "infobox": {
+    "Born": "4 December 1925",
+    "Died": "26 July 2021",
+    "Nationality": "Canadian; American",
+    "Fields": "Psychology",
+    "Known for": "Social learning theory; the Bobo doll experiment (1961)"
+  },
+  "lead": [
+    "**Albert Bandura** (1925 to 2021) was a Canadian-American psychologist who spent his career at Stanford University.[1][2] He is best known for research on learning by observation, in particular the 1961 Bobo doll study, which is a standard example of [[Social learning]] and of imitation in human development.[3]"
+  ],
+  "sections": [
+    {
+      "title": "The Bobo doll study",
+      "paras": [
+        "In \"Transmission of aggression through imitation of aggressive models\" (1961), Bandura and Dorothea and Sheila Ross reported that children who watched an adult attack an inflatable doll often reproduced the aggression, including some of the adult's particular actions, when they were later left with the doll.[3] The finding was used to argue that behaviour can be acquired by watching a model, without direct reward, which became a cornerstone of what he later called social learning theory and social cognitive theory.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Social learning",
+    "Imitation (memetics)"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Albert Bandura (Q153753)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q153753"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Albert Bandura",
+      "url": "https://en.wikipedia.org/wiki/Albert_Bandura"
+    },
+    {
+      "kind": "paper",
+      "author": "Bandura, Albert; Ross, Dorothea; Ross, Sheila A.",
+      "year": 1961,
+      "title": "Transmission of aggression through imitation of aggressive models",
+      "journal": "Journal of Abnormal and Social Psychology",
+      "volume": "63",
+      "issue": "3",
+      "pages": "575-582",
+      "doi": "10.1037/h0045925"
+    }
+  ],
+  "type": "person",
+  "categories": [
+    "People",
+    "Cognitive science"
+  ]
+}

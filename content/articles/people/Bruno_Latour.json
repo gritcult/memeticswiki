@@ -1,0 +1,66 @@
+{
+  "title": "Bruno Latour",
+  "type": "person",
+  "short": "French sociologist and philosopher (1947 to 2022) who revived Gabriel Tarde for social theory.",
+  "categories": [
+    "People",
+    "Philosophy",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "1947",
+    "Died": "2022",
+    "Nationality": "French",
+    "Fields": "Sociology, anthropology, philosophy",
+    "Known for": "Actor-network theory"
+  },
+  "lead": [
+    "**Bruno Latour** (1947 to 2022) was a French sociologist and philosopher.[1] Memetics meets him as a champion of [[Gabriel Tarde]], whose theory of imitation is often named as a forerunner of the field.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Role in the revival of Tarde",
+      "paras": [
+        "In a 2002 chapter, \"Gabriel Tarde and the End of the Social\", Latour presented Tarde as a forgotten grandfather of actor-network theory, whose refusal to treat society as a thing apart from its associations had been vindicated.[2] The historian Laurent Mucchielli criticised this kind of revival in a 2000 article on what he called Tardomania.[2]",
+        "Latour also complained that [[The Meme Machine]] did not cite Tarde.[3] The complaint is a small sign of how social theorists saw the new memetics as a rival to, or a descendant of, older theories of imitation."
+      ]
+    }
+  ],
+  "see_also": [
+    "Gabriel Tarde",
+    "The Laws of Imitation",
+    "Imitation (memetics)"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Bruno Latour (Q355237)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q355237"
+    },
+    {
+      "kind": "chapter",
+      "author": "Latour, Bruno",
+      "year": 2002,
+      "title": "Gabriel Tarde and the End of the Social",
+      "book": "The Social in Question: New Bearings in History and the Social Sciences",
+      "editor": "Joyce, Patrick",
+      "publisher": "Routledge",
+      "place": "London",
+      "pages": "117 to 132",
+      "url": "https://www.bruno-latour.fr/node/181.html"
+    },
+    {
+      "kind": "chapter",
+      "author": "Latour, Bruno",
+      "year": 2002,
+      "title": "Gabriel Tarde and the End of the Social",
+      "book": "The Social in Question: New Bearings in History and the Social Sciences",
+      "editor": "Joyce, Patrick",
+      "publisher": "Routledge",
+      "place": "London",
+      "pages": "117 to 132",
+      "url": "https://www.bruno-latour.fr/node/181.html"
+    }
+  ]
+}

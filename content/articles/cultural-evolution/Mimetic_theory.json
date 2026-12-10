@@ -1,0 +1,180 @@
+{
+  "title": "Mimetic theory",
+  "type": "theory",
+  "short": "René Girard's theory that people learn what to desire by imitating others, that this breeds rivalry, and that scapegoating founded religion and culture.",
+  "aliases": [
+    "Mimetic desire",
+    "Girardian theory",
+    "Mimesis (Girard)",
+    "Mimetic rivalry",
+    "Scapegoat mechanism"
+  ],
+  "categories": [
+    "Cultural evolution",
+    "Philosophy",
+    "Criticism"
+  ],
+  "madru": "Mimesis",
+  "infobox": {
+    "Coined by": "[[René Girard]]",
+    "First use": "1961 (Mensonge romantique et vérité romanesque)",
+    "Field": "Literary criticism, anthropology of religion, philosophy",
+    "Related": "[[Imitation (memetics)|Imitation]], [[Memetics]], [[Social learning]]"
+  },
+  "lead": [
+    "**Mimetic theory** is the account of human desire, violence and religion developed by the French-American thinker [[René Girard]] from 1961 onwards. Its starting point is the claim that people do not desire objects spontaneously but copy the desires of others, whom Girard called models or mediators. Because imitated desires converge on the same objects, they turn models into rivals, and Girard argued that the resulting conflicts were resolved in early societies by uniting against a single victim, the scapegoat, an event he saw as the origin of ritual, myth and the sacred.[1][2][3]",
+    "Mimetic theory is often confused with [[Memetics|memetics]], since both words come from the Greek for imitation and both put imitation at the centre of human life. They are different theories. Memetics treats culture as made of units, [[Meme|memes]], that are copied and selected like genes; mimetic theory is about how imitating another person's desire shapes the self and leads to rivalry and violence. It makes no use of replicators or selection.[4][5][6]"
+  ],
+  "sections": [
+    {
+      "title": "Mimetic desire",
+      "paras": [
+        "Girard first set out the idea in Mensonge romantique et vérité romanesque (1961), translated as Deceit, Desire and the Novel. Reading Cervantes, Stendhal, Flaubert, Proust and Dostoevsky, he argued that the great novelists had discovered what romantic literature denied: that desire is borrowed. Don Quixote wants to be a knight errant because he imitates Amadis of Gaul, not because the idea arose in him.[1][2]",
+        "Girard described desire as triangular: a subject desires an object because a model desires it or is taken to possess it.[1] When the model is socially or imaginatively distant, as Amadis is from Don Quixote, Girard spoke of external mediation, and the two cannot become rivals. When the model is close at hand and an equal, internal mediation follows: subject and model reach for the same things and each becomes an obstacle to the other.[2] At its most intense, desire aims less at any object than at the model's being, which Girard called metaphysical desire, and it produces envy, resentment and fascination with the rival.[2]"
+      ]
+    },
+    {
+      "title": "Rivalry, crisis and the scapegoat",
+      "paras": [
+        "In Violence and the Sacred (1972) Girard extended the theory from literature to anthropology. As rivals imitate each other they come to resemble each other, and conflicts spread through a community until it faces a crisis of everyone against everyone. Girard argued that such crises end when the group's hostility converges on one victim, who is blamed, expelled or killed. The sudden return of peace is then attributed to the victim, who is remembered as both guilty and sacred.[3][2]",
+        "On this account, ritual sacrifice re-enacts the original killing under control, myth tells the story from the point of view of the persecutors and hides the victim's innocence, and prohibitions forbid the behaviour blamed for the crisis.[3][2] Girard developed the argument in The Scapegoat (1982, English 1986), where he read medieval persecution texts and myths as records of collective violence.[7][9]"
+      ]
+    },
+    {
+      "title": "The Bible and later work",
+      "paras": [
+        "In Things Hidden since the Foundation of the World (1978), a long dialogue with the psychiatrists [[Jean-Michel Oughourlian]] and Guy Lefort, Girard argued that the Hebrew Bible and above all the Gospels tell the story of collective violence from the side of the victim, and so expose the scapegoat mechanism that myth conceals.[8][2] He returned to the theme in I See Satan Fall Like Lightning (1999).[9] His later books applied mimetic theory to Shakespeare, to the origins of culture and to modern war.[9][2]"
+      ]
+    },
+    {
+      "title": "Links to imitation science",
+      "paras": [
+        "Girard's work came from literary criticism and theology rather than from experimental science, but later scholars have tried to connect it with research on imitation. A 2011 volume edited by the psychologist Scott Garrels, Mimesis and Science, brought together mimetic theorists and scientists, including the developmental psychologist Andrew Meltzoff, known for work on imitation in newborn infants, and the neuroscientist [[Vittorio Gallese]], one of the discoverers of mirror neurons.[10][11] The contributors argued that human beings are imitative from birth and that this fits Girard's picture of a mind formed through others.[10]"
+      ]
+    },
+    {
+      "title": "Reception and criticism",
+      "paras": [
+        "Mimetic theory has a dedicated scholarly community, the Colloquium on Violence and Religion, an international association of scholars of the theory that publishes the journal Contagion.[12] Critics have charged that its claims about the founding murder at the origin of culture cannot be tested, that it explains too much, and that its contrast between myth and the Bible is shaped by Girard's Christian commitments.[2] Defenders, including the contributors to Mimesis and Science, argue that the theory can be connected to empirical research on imitation and examined in its light.[10]"
+      ]
+    },
+    {
+      "title": "Mimetic theory and memetics",
+      "paras": [
+        "The two theories share a root and a theme. [[Richard Dawkins]] built the word meme by shortening mimeme, from the Greek for something imitated, and Girard's mimesis comes from the same family of words.[4][1] Both treat imitation as basic to human life and both describe things that spread through populations by contagion. But they answer different questions:[4][5]",
+        {
+          "list": [
+            "What is imitated. In memetics, information: a tune, an idea, a technique. In mimetic theory, another person's desire, and ultimately their being.[4][2]",
+            "The unit. Memetics posits discrete, copyable units with a fitness of their own. Mimetic theory has no unit; it describes a relation between a subject, a model and an object.[4][1]",
+            "The outcome. Memetics predicts the spread and competition of memes. Mimetic theory predicts rivalry, escalating conflict and its resolution through a victim.[4][3]",
+            "The framework. Memetics is Darwinian, built on the analogy of the gene. Mimetic theory is anthropological and theological and does not rely on natural selection.[4][2]"
+          ]
+        },
+        "The preserved MADRU wiki noted that mimesis and memetics are often confused, and described mimesis as more concerned with behaviour and action and memetics with abstracted concepts.[5] MADRU's memetics set the two views side by side, the Girardian claim that desire comes from imitating others and the memetic claim that the desire for memes [[Meme-gene coevolution|evolved alongside genes]], and preferred the second.[6]"
+      ]
+    }
+  ],
+  "see_also": [
+    "René Girard",
+    "Imitation (memetics)",
+    "Social learning",
+    "Memetics",
+    "Social contagion"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Girard, René",
+      "year": 1961,
+      "title": "Mensonge romantique et vérité romanesque",
+      "publisher": "Grasset",
+      "place": "Paris"
+    },
+    {
+      "kind": "web",
+      "author": "Andrade, Gabriel",
+      "title": "René Girard (1923-2015)",
+      "site": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/girard/"
+    },
+    {
+      "kind": "book",
+      "author": "Girard, René",
+      "year": 1977,
+      "title": "Violence and the Sacred",
+      "publisher": "Johns Hopkins University Press",
+      "place": "Baltimore",
+      "isbn": "0-8018-1963-6"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "chapter": "11, Memes: the new replicators"
+    },
+    {
+      "kind": "madru",
+      "page": "Mimesis"
+    },
+    {
+      "kind": "post",
+      "id": "1343038880237428736",
+      "q": "mimesis or girardians may say the desire comes from the mirror of fellow man"
+    },
+    {
+      "kind": "book",
+      "author": "Girard, René",
+      "year": 1986,
+      "title": "The Scapegoat",
+      "publisher": "Johns Hopkins University Press",
+      "place": "Baltimore",
+      "isbn": "0-8018-3315-9"
+    },
+    {
+      "kind": "book",
+      "author": "Girard, René",
+      "year": 1987,
+      "title": "Things Hidden since the Foundation of the World",
+      "publisher": "Stanford University Press",
+      "place": "Stanford",
+      "isbn": "0-8047-1403-7"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "René Girard",
+      "site": "Académie française",
+      "url": "https://www.academie-francaise.fr/les-immortels/rene-girard"
+    },
+    {
+      "kind": "book",
+      "author": "Garrels, Scott R. (ed.)",
+      "year": 2011,
+      "title": "Mimesis and Science: Empirical Research on Imitation and the Mimetic Theory of Culture and Religion",
+      "publisher": "Michigan State University Press",
+      "place": "East Lansing",
+      "doi": "10.14321/j.ctt7zt5kb"
+    },
+    {
+      "kind": "paper",
+      "author": "Meltzoff, Andrew N.; Moore, M. Keith",
+      "year": 1977,
+      "title": "Imitation of facial and manual gestures by human neonates",
+      "journal": "Science",
+      "volume": "198",
+      "issue": "4312",
+      "pages": "75-78",
+      "doi": "10.1126/science.198.4312.75"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Colloquium on Violence & Religion: International Association of Scholars of Mimetic Theory",
+      "site": "COV&R",
+      "url": "https://www.violenceandreligion.com/"
+    }
+  ]
+}

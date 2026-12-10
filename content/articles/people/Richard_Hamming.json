@@ -1,0 +1,42 @@
+{
+  "title": "Richard Hamming",
+  "type": "person",
+  "short": "American mathematician (1915 to 1998) of Hamming codes and the Turing Award, named by Bret Victor as an inspiration.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Computing",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "11 February 1915",
+    "Died": "7 January 1998",
+    "Nationality": "American",
+    "Fields": "Mathematics; information theory",
+    "Known for": "Hamming code; Hamming distance"
+  },
+  "lead": [
+    "**Richard Wesley Hamming** (1915 to 1998) was an American mathematician whose work had many implications for computer engineering and telecommunications, including the Hamming code, the Hamming window and the Hamming distance.[1] He worked on the Manhattan Project in 1945, joined Bell Telephone Laboratories in 1946, and received the ACM Turing Award in 1968.[1] After leaving Bell Labs in 1976 he taught at the Naval Postgraduate School in Monterey.[1]",
+    "In [[Up and Down the Ladder of Abstraction]], [[Bret Victor]] names Hamming, [[Alan Kay]] and Oliver Steele among his inspirations.[2]"
+  ],
+  "sections": [],
+  "see_also": [
+    "Up and Down the Ladder of Abstraction",
+    "Alan Kay"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Richard Hamming",
+      "url": "https://en.wikipedia.org/wiki/Richard_Hamming"
+    },
+    {
+      "kind": "web",
+      "author": "Victor, Bret",
+      "title": "Up and Down the Ladder of Abstraction: A Systematic Approach to Interactive Visualization",
+      "site": "worrydream.com",
+      "url": "https://worrydream.com/LadderOfAbstraction/",
+      "date": "2011-10"
+    }
+  ]
+}

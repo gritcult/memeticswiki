@@ -1,0 +1,54 @@
+{
+  "title": "Jim Ellis",
+  "type": "person",
+  "short": "American computer scientist (1956 to 2001) who co-created Usenet with Tom Truscott.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Internet culture",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "6 May 1956",
+    "Died": "28 June 2001",
+    "Nationality": "American",
+    "Fields": "Computer science",
+    "Known for": "Co-creator of Usenet"
+  },
+  "lead": [
+    "**Jim Ellis** (James Tice Ellis, 1956 to 2001) was an American computer scientist best known as the co-creator of [[Usenet]], with [[Tom Truscott]], and as the person who coined its name.[1] Usenet, a system for exchanging messages between computers, was created in 1979 by the Duke University graduate students Truscott and Ellis, and Duke's own account credits it with spreading emoticons, acronyms such as LOL and flame wars.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Usenet",
+      "paras": [
+        "Usenet grew into an international discussion network with more than 120,000 newsgroups, and it is an early home of behaviours later associated with internet memes.[2] Ellis and Truscott received the 1995 USENIX Lifetime Achievement Award.[1]"
+      ]
+    },
+    {
+      "title": "Career",
+      "paras": [
+        "Ellis studied at Duke, and afterwards worked at the Microelectronics Center of North Carolina in Research Triangle Park.[1] He later became an internet security consultant for Sun Microsystems and manager of technical development at CERT.[1] He died in June 2001, aged 45.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Usenet",
+    "History of internet memes"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Jim Ellis (computing)",
+      "url": "https://en.wikipedia.org/wiki/Jim_Ellis_(computing)"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "A Piece of Internet History",
+      "site": "Duke Today",
+      "url": "https://today.duke.edu/2010/05/usenet.html",
+      "date": "2010-05-17"
+    }
+  ]
+}

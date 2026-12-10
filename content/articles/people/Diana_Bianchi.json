@@ -1,0 +1,59 @@
+{
+  "title": "Diana Bianchi",
+  "type": "person",
+  "short": "American medical geneticist and neonatologist who reported in 1996 that fetal cells persist in mothers' blood for decades.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Memetics"
+  ],
+  "infobox": {
+    "Nationality": "American",
+    "Fields": "Medical genetics; neonatology",
+    "Known for": "Research on fetal cells in maternal blood (1996)"
+  },
+  "lead": [
+    "**Diana Bianchi** is an American medical geneticist and neonatologist.[1] She is cited in the article on [[Memetic chimerism]] for a 1996 study showing that fetal cells can remain in a mother's body for decades.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Fetal cells in maternal blood",
+      "paras": [
+        "In 1996 Bianchi and colleagues reported that cells from male fetuses could still be found in mothers' blood as long as 27 years after birth.[2] A 2012 study by other researchers found male DNA, most likely from sons carried in pregnancy, in the brains of women who had died.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetic chimerism"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Diana Bianchi (Q15989750)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q15989750"
+    },
+    {
+      "kind": "paper",
+      "author": "Bianchi, D. W.; Zickwolf, G. K.; Weil, G. J.; Sylvester, S.; DeMaria, M. A.",
+      "year": 1996,
+      "title": "Male fetal progenitor cells persist in maternal blood for as long as 27 years postpartum",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "93",
+      "issue": "2",
+      "pages": "705-708",
+      "doi": "10.1073/pnas.93.2.705"
+    },
+    {
+      "kind": "paper",
+      "author": "Chan, William F. N.; Gurnot, Cécile; Montine, Thomas J.; Sonnen, Joshua A.; Guthrie, Katherine A.; Nelson, J. Lee",
+      "year": 2012,
+      "title": "Male Microchimerism in the Human Female Brain",
+      "journal": "PLoS ONE",
+      "volume": "7",
+      "issue": "9",
+      "pages": "e45592",
+      "doi": "10.1371/journal.pone.0045592"
+    }
+  ]
+}

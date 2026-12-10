@@ -1,0 +1,159 @@
+{
+  "title": "Metamagical Themas",
+  "type": "work",
+  "short": "Douglas Hofstadter's Scientific American column (1981 to 1983) and 1985 book, whose essay on viral sentences spread the meme idea and the name memetics.",
+  "aliases": [
+    "Metamagical Themas: Questing for the Essence of Mind and Pattern"
+  ],
+  "categories": [
+    "Books",
+    "History of memetics",
+    "Memetics"
+  ],
+  "infobox": {
+    "Author": "[[Douglas Hofstadter]]",
+    "Published": "Column 1981 to 1983; book 1985",
+    "Publisher": "Scientific American (column); Basic Books (book)",
+    "Pages": "852 (first edition)",
+    "ISBN": "0-465-04540-5"
+  },
+  "lead": [
+    "**Metamagical Themas** was a column that [[Douglas Hofstadter]] wrote for Scientific American from January 1981 to mid-1983, and the title of the 1985 book that collected and expanded it.[1][2][3] The name is an anagram of Mathematical Games, the column by [[Martin Gardner]] that it followed.[2]",
+    "Its column of January 1983, on \"viral sentences\" and self-replicating ideas, gave many readers their first account of [[Richard Dawkins]]'s meme.[4] In a postscript written for the book, Hofstadter reported a reader's suggestion that the study of memes be called [[Memetics|memetics]], an early printed use of the word for the field.[4]"
+  ],
+  "sections": [
+    {
+      "title": "The column",
+      "paras": [
+        "Hofstadter's first column appeared in the January 1981 issue under the subtitle \"An anagrammatic title introduces a new contributor to this column\".[1] During 1981 it alternated with Gardner's Mathematical Games, and from January 1982 it ran monthly until July 1983.[2] The columns ranged over self-reference, the Rubik's Cube, the Lisp programming language, chaos and strange attractors, the Prisoner's Dilemma and the nature of creativity and analogy.[3][5]"
+      ]
+    },
+    {
+      "title": "Viral sentences and self-replicating structures",
+      "paras": [
+        "The January 1983 column, subtitled \"Virus-like sentences and self-replicating structures\", grew out of the mail that followed Hofstadter's earlier columns on self-referential sentences.[6][4] He built it around letters from two readers, Stephen Walton of New York City and Donald R. Going of Oxon Hill, Maryland, who had separately compared self-copying sentences to viruses that take over a host to make copies of themselves.[4] Walton's name for these was [[Viral sentence|viral sentences]]: sentences that get themselves reproduced by taking over the copying machinery of something more complex than themselves.[4]",
+        "Hofstadter traced the idea of competing, self-propagating ideas back through the neuroscientist [[Roger Sperry]]'s 1965 essay \"Mind, Brain, and Humanist Values\" and the last chapter of [[Jacques Monod]]'s Chance and Necessity (1970), which compared the evolution of ideas with the evolution of the biosphere; Hofstadter suggested calling the world of ideas the [[Ideosphere|ideosphere]].[4] He then summarised chapter 11 of [[The Selfish Gene]] at length, quoting Dawkins on tunes and catch-phrases as memes, on the god meme and on the meme for blind faith.[4]",
+        "The column's own contributions were a set of simple models. Walton began from the bare commands \"Say me!\" and \"Copy me!\" and showed how promises and threats, as in chain letters, make them more contagious.[4] Going described a belief system whose last sentence makes it a duty to convince others that the whole system is true; Going called that sentence the hook and the rest of the system the bait, and Hofstadter took up the terms, which later entered memetics glossaries, including the MADRU wiki's, as names for the parts of a self-spreading idea.[4][9][11] Hofstadter also used the single word scheme for a set of memes that travel together, in place of Dawkins's co-adapted meme complex (see [[Memeplex]]).[4][11]"
+      ]
+    },
+    {
+      "title": "The book and the naming of memetics",
+      "paras": [
+        "Metamagical Themas: Questing for the Essence of Mind and Pattern was published by Basic Books in New York in 1985.[3] It has 33 chapters in seven sections, many of them first published in Scientific American, with post scripta in which Hofstadter answers readers' letters; the viral sentences column is chapter 3, in the section \"Snags and Snarls\".[3][5][4]",
+        "In that chapter's post scriptum Hofstadter wrote that he had received much mail showing that many people had caught the \"meme\" meme. He reported that Arel Lucas had suggested the discipline that studies memes be known as memetics, by analogy with genetics, and said he hoped the suggestion would be adopted.[4] Hofstadter also drew attention to the unfinished book Abstract Evolution by [[Aaron Lynch]], then working at Fermilab, whose early chapters had reached him.[4][12] Lynch later published his work as [[Thought Contagion]] (Basic Books, 1996).[10]"
+      ]
+    },
+    {
+      "title": "Significance",
+      "paras": [
+        "The column and book carried the meme idea from a single chapter of a biology book to a large general readership interested in minds, computers and paradox, and they supplied memetics with its name and with images such as the viral sentence, the hook and the ideosphere.[4] The memetics writers of the 1990s, among them Lynch and [[Daniel Dennett]], drew on this material; Dennett had co-edited The Mind's I with Hofstadter in 1981.[7][8] For the wider story see [[History of memetics]]."
+      ]
+    }
+  ],
+  "see_also": [
+    "Douglas Hofstadter",
+    "Viral sentence",
+    "Memetics",
+    "The Selfish Gene",
+    "Gödel, Escher, Bach",
+    "History of memetics"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Hofstadter, Douglas R.",
+      "year": 1981,
+      "title": "Metamagical Themas: An anagrammatic title introduces a new contributor to this column",
+      "journal": "Scientific American",
+      "volume": "244",
+      "issue": "1",
+      "pages": "22",
+      "doi": "10.1038/scientificamerican0181-22",
+      "url": "https://www.scientificamerican.com/article/metamagical-themas-1981-01/"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Metamagical Themas",
+      "url": "https://en.wikipedia.org/wiki/Metamagical_Themas"
+    },
+    {
+      "kind": "book",
+      "author": "Hofstadter, Douglas R.",
+      "year": 1985,
+      "title": "Metamagical Themas: Questing for the Essence of Mind and Pattern",
+      "publisher": "Basic Books",
+      "place": "New York",
+      "pages": "852",
+      "isbn": "0-465-04540-5",
+      "url": "https://openlibrary.org/isbn/0465045405"
+    },
+    {
+      "kind": "chapter",
+      "author": "Hofstadter, Douglas R.",
+      "year": 1985,
+      "title": "On Viral Sentences and Self-Replicating Structures",
+      "book": "Metamagical Themas: Questing for the Essence of Mind and Pattern",
+      "publisher": "Basic Books",
+      "place": "New York",
+      "isbn": "0-465-04540-5",
+      "note": "Chapter 3, with post scriptum; first published as the January 1983 column"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Metamagical Themas: contents",
+      "site": "Cut the Knot",
+      "url": "https://www.cut-the-knot.org/books/hofstadter/content.shtml"
+    },
+    {
+      "kind": "paper",
+      "author": "Hofstadter, Douglas R.",
+      "year": 1983,
+      "title": "Metamagical Themas: Virus-like sentences and self-replicating structures",
+      "journal": "Scientific American",
+      "volume": "248",
+      "issue": "1",
+      "pages": "14",
+      "doi": "10.1038/scientificamerican0183-14",
+      "url": "https://www.scientificamerican.com/article/metamagical-themas-1983-01/"
+    },
+    {
+      "kind": "book",
+      "author": "Hofstadter, Douglas R.; Dennett, Daniel C. (eds)",
+      "year": 1981,
+      "title": "The Mind's I: Fantasies and Reflections on Self and Soul",
+      "publisher": "Basic Books",
+      "place": "New York"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Douglas Hofstadter",
+      "url": "https://en.wikipedia.org/wiki/Douglas_Hofstadter"
+    },
+    {
+      "kind": "madru",
+      "page": "Hook"
+    },
+    {
+      "kind": "book",
+      "author": "Lynch, Aaron",
+      "year": 1996,
+      "title": "Thought Contagion: How Belief Spreads Through Society",
+      "publisher": "Basic Books",
+      "place": "New York",
+      "isbn": "0-465-08466-4"
+    },
+    {
+      "kind": "web",
+      "author": "Tyler, Tim",
+      "title": "Posts labelled hofstadter",
+      "site": "On Memetics",
+      "url": "https://on-memetics.blogspot.com/search/label/hofstadter"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Aaron Lynch (writer)",
+      "url": "https://en.wikipedia.org/wiki/Aaron_Lynch_(writer)"
+    }
+  ]
+}

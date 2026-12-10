@@ -1,0 +1,55 @@
+{
+  "title": "George E. P. Box",
+  "type": "person",
+  "short": "British statistician (1919 to 2013) known for the Box-Jenkins models and for the remark that all models are wrong but some are useful.",
+  "aliases": [
+    "George E. P. Box",
+    "George Box"
+  ],
+  "categories": [
+    "People",
+    "Systems theory",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "18 October 1919, Gravesend",
+    "Died": "28 March 2013, Madison, Wisconsin",
+    "Nationality": "British",
+    "Fields": "Statistics",
+    "Known for": "Box-Jenkins models; \"all models are wrong\""
+  },
+  "lead": [
+    "**George Edward Pelham Box** (1919 to 2013) was a British statistician who worked at the University of Wisconsin-Madison, known for time-series analysis, experimental design and Bayesian inference.[1] In discussions of [[Map and territory]] he is cited for arguing in 1976 that all statistical models are wrong and that a scientist should look for an economical model that is wrong in ways that do not matter, not for a correct one.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Box worked at ICI and Princeton University, and in 1960 moved to Wisconsin, where he created the Department of Statistics and stayed until he retired in 1992.[1] His name is on the Box-Jenkins models, Box-Cox transformations, Box-Behnken designs and response-surface methodology.[1]",
+        "He wrote that \"all models are wrong but some are useful\" in several books and papers, and the aphorism is traced to his 1976 paper \"Science and Statistics\".[1][2] His books include *Statistics for Experimenters*, *Time Series Analysis: Forecasting and Control* (with Gwilym Jenkins and Gregory Reinsel) and *Bayesian Inference in Statistical Analysis* (1973, with George Tiao).[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Map and territory",
+    "Abstraction"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "George E. P. Box",
+      "url": "https://en.wikipedia.org/wiki/George_E._P._Box"
+    },
+    {
+      "kind": "paper",
+      "author": "Box, George E. P.",
+      "year": 1976,
+      "title": "Science and Statistics",
+      "journal": "Journal of the American Statistical Association",
+      "volume": "71",
+      "issue": "356",
+      "pages": "791-799",
+      "doi": "10.1080/01621459.1976.10480949"
+    }
+  ]
+}

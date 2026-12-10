@@ -1,0 +1,47 @@
+{
+  "title": "Elizabeth Spelke",
+  "type": "person",
+  "short": "American cognitive scientist whose work on core knowledge in infants underlies the priors assumed by the Abstraction and Reasoning Corpus.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Artificial intelligence"
+  ],
+  "infobox": {
+    "Born": "28 May 1949",
+    "Nationality": "American",
+    "Fields": "Developmental psychology; cognitive science",
+    "Known for": "Core knowledge"
+  },
+  "lead": [
+    "**Elizabeth Spelke** (born 1949) is an American cognitive scientist.[1] The [[Abstraction and Reasoning Corpus]] draws on her developmental psychology for the priors its tasks assume.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Core knowledge and the ARC",
+      "paras": [
+        "The tasks in the Abstraction and Reasoning Corpus assume only what François Chollet called Core Knowledge, a set of priors such as the idea of objects, basic topology and elementary counting, drawing on the developmental psychology of Spelke and colleagues.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstraction and Reasoning Corpus"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Elizabeth Spelke (Q3051273)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3051273"
+    },
+    {
+      "kind": "paper",
+      "author": "Chollet, François",
+      "year": 2019,
+      "title": "On the Measure of Intelligence",
+      "journal": "arXiv",
+      "url": "https://arxiv.org/abs/1911.01547"
+    }
+  ]
+}

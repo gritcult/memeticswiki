@@ -1,0 +1,54 @@
+{
+  "title": "Luke McCrohon",
+  "type": "person",
+  "short": "Researcher at the University of Tokyo who proposed a two-stage life cycle model of cultural replicators in 2012.",
+  "aliases": [
+    "McCrohon"
+  ],
+  "categories": [
+    "People",
+    "Memetics",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Affiliation": "University of Tokyo",
+    "Known for": "The two-stage life cycle of cultural replicators",
+    "Notable works": "\"The Two-Stage Life Cycle of Cultural Replicators\" (2012)"
+  },
+  "lead": [
+    "**Luke McCrohon** is a researcher affiliated with the University of Tokyo who wrote \"The Two-Stage Life Cycle of Cultural Replicators\", published in *Theoria et Historia Scientiarum* in December 2012.[1][2] The paper proposes a model in which a meme passes through two stages in its life cycle, and applies it to specialised memes.[1]"
+  ],
+  "sections": [
+    {
+      "title": "Two-stage life cycle",
+      "paras": [
+        "McCrohon argued that complex meme life cycles with specialised stages, such as the copy-the-instructions cycle, deserve further study, and that memes have many chances to add specialised stages.[1] He suggested that secret religious rituals could be an example: they do little to spread the related memes but may strengthen the individual's associated i-memes.[1]",
+        "He argued that a multi-stage model makes specialised memes easier to study because it defines how the different meme forms relate, and he proposed future research on how replication strategies depend on the costs of replication and learning, since where production is cheap, as in everyday speech, the replicators that succeed are expected to differ from those where it is costly.[1] In choosing his own terms he considered the vocabulary of [[F. T. Cloak]], to avoid suggesting that the products of memes are always material.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "F. T. Cloak",
+    "Meme",
+    "Memotype"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "McCrohon, Luke",
+      "title": "The Two-Stage Life Cycle of Cultural Replicators",
+      "site": "Theoria et Historia Scientiarum, Nicolaus Copernicus University",
+      "url": "https://apcz.umk.pl/THS/article/view/v10235-011-0009-y"
+    },
+    {
+      "kind": "paper",
+      "author": "McCrohon, Luke",
+      "year": 2012,
+      "title": "The Two-Stage Life Cycle of Cultural Replicators",
+      "journal": "Theoria et Historia Scientiarum",
+      "volume": "9",
+      "doi": "10.12775/v10235-011-0009-y",
+      "url": "https://apcz.umk.pl/THS/article/download/v10235-011-0009-y/3380/11099"
+    }
+  ]
+}

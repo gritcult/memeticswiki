@@ -1,0 +1,121 @@
+{
+  "title": "Rhizome seeding",
+  "type": "concept",
+  "short": "MADRU's model of organisation, in which small temporary project teams, or rhizomes, spin off horizontally from existing projects and then disband.",
+  "aliases": [
+    "Rhizomal seeding",
+    "Project Logic of Rhizome Seeding",
+    "Rhizomal model"
+  ],
+  "categories": [
+    "GRITCULT's concepts",
+    "MADRU",
+    "Organisations",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Developed by": "[[GRITCULT]], [[MADRU]]",
+    "First use": "2018",
+    "Period": "2018 to 2019",
+    "Based on": "[[Rhizome (philosophy)]]",
+    "Purpose": "Decentralised organisation of research projects",
+    "Related": "[[Proof of weight]], [[MADRU]], [[A Thousand Plateaus]]"
+  },
+  "lead": [
+    "**Rhizome seeding** was the organising model of [[MADRU]], in which work was done by small, temporary project teams called rhizomes that grew sideways from existing projects, kept their own norms and records, and broke up once their task was done.[1] The model took its image from the [[Rhizome (philosophy)|rhizome]] of [[Gilles Deleuze]] and [[Félix Guattari]], a root system that spreads horizontally without a centre, and its aims were speed, resistance to rent-seeking and rewarding merit.[1][2][3] It was developed by [[GRITCULT]] in 2018 and 2019 as a rhizomal model that creates localised clusters.[4][7]"
+  ],
+  "sections": [
+    {
+      "title": "On the MADRU page",
+      "paras": [
+        "The page \"The MADRU\" on the [[Memetics Wiki]] gave a section to the \"Project Logic of Rhizome Seeding\". It explained that rhizomes are \"a fast horizontal growing organism\" whose growth and \"decentralised networking\" the group hoped to copy, so that it would work like an organism rather than a machine.[1] It made three further points:[1]",
+        {
+          "list": [
+            "Decentralised is not the same as horizontal. Each rhizome has \"an internal micro hierarchy\", with someone who \"owns up to the mistakes\".",
+            "Rhizomes are temporary: a small group forms with its own norms, catalogues its data and then breaks up, to \"combat rent seeking\" and \"incentivise meritocracy\". The page compared this to how ARPA keeps innovating.",
+            "Rhizome seeding is \"the horizontal off-shoot of existing projects\", organised by aesthetic orientation."
+          ]
+        },
+        "A later section on facilitators borrowed tactical and governance meetings from the holacracy model of management, and described \"rhizomal seeding\" as putting a temporary team in place to work out best practice, with project rhizomes spinning off and, as they grew, producing their own off-shoots that would still work horizontally.[1][5] The page also noted the cost of the model: fast-moving rhizomal structures have trouble \"forming history\", which it proposed to solve by logging work on the wiki.[1]"
+      ]
+    },
+    {
+      "title": "Development",
+      "paras": [
+        "The model starts from a reading of the Deleuzian rhizome as a picture of knowledge that need not be hierarchical: decentralised and bottom up, in contrast to the tree.[2] It was meant to carry the rhizomatic pattern of online polymath networks into offline work, and to allow the seeding of new city states, each with a choice of autonomy.[6][7] Each project is called a rhizome rather than a franchise, chiefly for the purposes of crypto governance and DAOs, and the rhizomal model was preferred to other decentralised models because it creates localised clusters.[8][4]",
+        "Rhizome is also the name of a 2024 social media client built on the Farcaster protocol, a separate project from MADRU's organising model.[9][10]"
+      ]
+    },
+    {
+      "title": "Background",
+      "paras": [
+        "Deleuze and Guattari set out the rhizome in the introduction to [[A Thousand Plateaus]] (1980) as a model of thought and organisation with no root or centre, in which any point can connect to any other, against the branching, hierarchical model of the tree.[3] MADRU's use was practical rather than philosophical, and kept the hierarchy within each rhizome that Deleuze and Guattari's image tends to reject.[1][3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Rhizome (philosophy)",
+    "A Thousand Plateaus",
+    "MADRU",
+    "Proof of weight",
+    "Decentralised autonomous organisation"
+  ],
+  "sources": [
+    {
+      "kind": "madru",
+      "page": "The MADRU"
+    },
+    {
+      "kind": "post",
+      "id": "1024097462385041408",
+      "q": "GillesDeleuzean concept of rhizome. knowledge need not be hierarchical No rankings. - decentralised, bottom up Contrast w/ tree (traditional model of knowledge)"
+    },
+    {
+      "kind": "book",
+      "author": "Deleuze, Gilles; Guattari, Félix",
+      "year": 1987,
+      "title": "A Thousand Plateaus: Capitalism and Schizophrenia",
+      "publisher": "University of Minnesota Press",
+      "place": "Minneapolis",
+      "translator": "Brian Massumi"
+    },
+    {
+      "kind": "post",
+      "id": "1111971694967701505",
+      "q": "ive experimented with my own decentralised models, hierarchy is biological ive found a rhizomal model is much better. creates localised clusters."
+    },
+    {
+      "kind": "book",
+      "author": "Robertson, Brian J.",
+      "year": 2015,
+      "title": "Holacracy: The New Management System for a Rapidly Changing World",
+      "publisher": "Henry Holt",
+      "place": "New York"
+    },
+    {
+      "kind": "post",
+      "id": "1064422589005787136",
+      "q": "Is taking the rhizomatic model of polymath twitter and trying to implement into meat space."
+    },
+    {
+      "kind": "post",
+      "id": "1066307051264110593",
+      "q": "this constrained rhizomal model will also allow for \"seeding\" creation of other city states"
+    },
+    {
+      "kind": "post",
+      "id": "1102046313066233856",
+      "q": "But instead of franchise I call them rhizomes. And each project as a rhizome. But that's more for crypto governance and DAO stuff"
+    },
+    {
+      "kind": "post",
+      "id": "1836129335276921081",
+      "q": "Im building rhizome. web3 aesthetics first social media built on top of farcaster inspired by: pinterest/arena/tumblr."
+    },
+    {
+      "kind": "post",
+      "id": "1832020451079376932",
+      "q": "Working on @the_rhizome_com"
+    }
+  ]
+}

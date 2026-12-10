@@ -1,0 +1,188 @@
+{
+  "title": "Universal Darwinism",
+  "type": "theory",
+  "short": "The view that variation, selection and inheritance form a general process that can explain evolution in many domains beyond biology, including culture and memes.",
+  "aliases": [
+    "Generalized Darwinism",
+    "Generalised Darwinism",
+    "Universal selection theory",
+    "Universal selectionism"
+  ],
+  "categories": [
+    "Memetics",
+    "Core concepts",
+    "Cultural evolution",
+    "Philosophy"
+  ],
+  "madru": null,
+  "infobox": {
+    "Phrase used by": "[[Richard Dawkins]] (1983)",
+    "Forerunners": "Donald T. Campbell (blind variation and selective retention)",
+    "Key text": "[[Daniel Dennett]], [[Darwin's Dangerous Idea]] (1995)",
+    "Applications": "[[Memetics]], evolutionary epistemology, evolutionary economics, immunology, physics"
+  },
+  "lead": [
+    "**Universal Darwinism** is the family of views that treat Darwin's mechanism of variation, selection and inheritance as a general process, not limited to living things on Earth, and apply it to other domains such as knowledge, culture, economics, the immune system and physics.[1] [[Memetics]] is one of its best-known applications: the claim that ideas and practices evolve because they vary, are copied and compete for survival in human minds.[1][2]",
+    "The phrase may first have been used by [[Richard Dawkins]], as the title of a 1983 essay. The idea itself had been developed since the 1950s by the psychologist [[Donald T. Campbell]], and was later popularised by [[Daniel Dennett]], who described natural selection as a substrate-neutral algorithm.[1]"
+  ],
+  "sections": [
+    {
+      "title": "Origins",
+      "paras": [
+        "Evolutionary theories of society and economy predate Darwin, but they lacked the idea of natural selection.[1] Darwin himself suggested that the core principles of his theory might be generalised to social entities, and nineteenth-century social scientists extended them to political society and economic institutions.[3]",
+        "Donald T. Campbell revived the tradition from the 1950s. His 1960 paper on blind variation and selective retention in creative thought, as in other knowledge processes, proposed that new knowledge is gained by producing variations without foresight and keeping the ones that work, and it laid the basis for [[Evolutionary epistemology|evolutionary epistemology]].[1][4] His followers, including [[Gary Cziko]] and [[Francis Heylighen]], extended his scheme to other domains in the 1990s under names such as universal selection theory.[1]",
+        "[[Richard Lewontin]] gave the best-known statement of the abstract conditions for evolution by natural selection in 1970: a population needs variation, differences in fitness among the variants, and heritability of those differences.[5][6] Nothing in these conditions refers to genes, which is what makes them easy to generalise."
+      ]
+    },
+    {
+      "title": "Dawkins and the replicator",
+      "paras": [
+        "Dawkins framed the generalisation in terms of [[Replicator|replicators]]. In [[The Selfish Gene]] (1976) he wrote that the gene is not the only replicator and that a new one, the [[Meme|meme]], had arisen in human culture; in The Extended Phenotype (1982) he defined a replicator as anything of which copies are made.[2][7] His 1983 essay \"Universal Darwinism\", in the collection Evolution from Molecules to Men, conjectured that any life forms elsewhere in the universe would also evolve by natural selection. In an endnote to the 1989 edition of The Selfish Gene he described his wager that all life, everywhere in the universe, would turn out to have evolved by Darwinian means, and said the essay had spelled it out.[1][12]",
+        "The same year, Harris Bernstein and colleagues proposed in \"The Darwinian Dynamic\" that life, wherever it exists in the universe, evolves according to the same dynamical law.[1]"
+      ]
+    },
+    {
+      "title": "Dennett's algorithm",
+      "paras": [
+        "In [[Darwin's Dangerous Idea]] (1995) Dennett treated variation, selection and retention as an algorithm that does not depend on the material it runs in, and so could be applied well beyond biology. He compared the idea of natural selection to a \"universal acid\" that no vessel can hold, spreading into one field after another, and he pointed to memetics as a case in the social sciences.[1]",
+        "This framing became central to memetics. [[Susan Blackmore]] described memes as a second replicator, which humans let loose when they began to imitate, and argued that a third, digital information copied, varied and selected by machines, was now emerging.[8] The preserved MADRU wiki took the same line, describing natural selection as a mechanism that applies to any replicators under selective pressure, whether genes, memes or temes.[9]"
+      ]
+    },
+    {
+      "title": "Applications",
+      "paras": [
+        "Researchers have proposed Darwinian processes in many fields.[1]",
+        {
+          "list": [
+            "Knowledge and science: evolutionary epistemology treats theories as variants selected by testing.[1]",
+            "Culture: [[Memetics|memetics]], [[Dual inheritance theory|dual inheritance theory]] and evolutionary archaeology.[1]",
+            "Economics: [[Howard Aldrich]], [[Geoffrey Hodgson]], [[David Hull (philosopher)|David Hull]] and others defended a generalised Darwinism for social and economic entities in 2008, arguing that critics confuse generalisation with analogy and wrongly assume it means biological reductionism.[3]",
+            "The body: clonal selection in the immune system and neural Darwinism in the developing brain. The Stanford Encyclopedia of Philosophy calls the immune response the closest case to standard biological replication and selection.[1][6]",
+            "Computing: evolutionary computation, [[Genetic algorithm|genetic algorithms]] and artificial life, and the hybrid [[Memetic algorithm|memetic algorithms]].[1]",
+            "Physics: Wojciech Zurek's quantum Darwinism explains the classical world as the proliferation in the environment of many records of selected quantum states, and cosmological natural selection proposes that universes reproduce and are selected.[10][1]"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Criticism",
+      "paras": [
+        "Critics question whether so broad a principle explains anything in particular domains. In culture, the main objections are that cultural items are reconstructed rather than copied and do not form clear lineages, and that the real explanatory work is done by psychology rather than by selection; see [[Criticism of memetics]].[11] [[Peter Godfrey-Smith]] has argued that replicators are not needed for evolution by natural selection, which requires only variation, fitness differences and heritability, so that replicator-based accounts describe a special case.[6] Defenders of generalised Darwinism reply that generalising a mechanism is not the same as drawing an analogy with biology.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Replicator",
+    "Memetics",
+    "Meme's-eye view",
+    "Memetic selection",
+    "Memetic algorithm"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Universal Darwinism",
+      "url": "https://en.wikipedia.org/wiki/Universal_Darwinism"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "chapter": "11, Memes: the new replicators"
+    },
+    {
+      "kind": "paper",
+      "author": "Aldrich, Howard E.; Hodgson, Geoffrey M.; Hull, David L.; Knudsen, Thorbjørn; Mokyr, Joel; Vanberg, Viktor J.",
+      "year": 2008,
+      "title": "In defence of generalized Darwinism",
+      "journal": "Journal of Evolutionary Economics",
+      "volume": "18",
+      "issue": "5",
+      "pages": "577-596",
+      "doi": "10.1007/s00191-008-0110-z"
+    },
+    {
+      "kind": "paper",
+      "author": "Campbell, Donald T.",
+      "year": 1960,
+      "title": "Blind variation and selective retentions in creative thought as in other knowledge processes",
+      "journal": "Psychological Review",
+      "volume": "67",
+      "issue": "6",
+      "pages": "380-400",
+      "doi": "10.1037/h0040373"
+    },
+    {
+      "kind": "paper",
+      "author": "Lewontin, R. C.",
+      "year": 1970,
+      "title": "The Units of Selection",
+      "journal": "Annual Review of Ecology and Systematics",
+      "volume": "1",
+      "pages": "1-18",
+      "doi": "10.1146/annurev.es.01.110170.000245"
+    },
+    {
+      "kind": "web",
+      "author": "Wilkins, John S.; Bourrat, Pierrick",
+      "title": "Replication and Reproduction",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/replication/",
+      "date": "2022-10-27"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1999,
+      "title": "The Extended Phenotype: The Long Reach of the Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "edition": "revised edition (first published 1982)",
+      "chapter": "5, The active germ-line replicator"
+    },
+    {
+      "kind": "web",
+      "author": "Blackmore, Susan",
+      "title": "The Third Replicator",
+      "site": "The New York Times (Opinionator)",
+      "url": "https://opinionator.blogs.nytimes.com/2010/08/22/the-third-replicator/",
+      "date": "2010-08-22"
+    },
+    {
+      "kind": "madru",
+      "page": "Natural selection"
+    },
+    {
+      "kind": "paper",
+      "author": "Zurek, Wojciech Hubert",
+      "year": 2009,
+      "title": "Quantum Darwinism",
+      "journal": "Nature Physics",
+      "volume": "5",
+      "issue": "3",
+      "pages": "181-188",
+      "doi": "10.1038/nphys1202"
+    },
+    {
+      "kind": "web",
+      "author": "Lewens, Tim; Buskell, Andrew",
+      "title": "Cultural Evolution",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/evolution-cultural/",
+      "date": "2023-05-22"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1989,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "edition": "2nd edition",
+      "chapter": "endnotes to chapter 11"
+    }
+  ]
+}

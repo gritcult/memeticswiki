@@ -1,0 +1,150 @@
+{
+  "title": "GameStop short squeeze",
+  "type": "event",
+  "short": "January 2021 surge in GameStop shares driven by retail traders organising on Reddit's WallStreetBets; the defining episode of the meme stock era.",
+  "aliases": [
+    "GameStop squeeze",
+    "GME short squeeze",
+    "GameStop saga",
+    "2021 GameStop short squeeze"
+  ],
+  "categories": [
+    "Memes and markets",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Date": "January 2021 (peak 27 to 28 January)",
+    "Company": "GameStop Corp (NYSE: GME)",
+    "Closing high": "$347.51 (27 January 2021)",
+    "Intraday high": "$483.00 (28 January 2021)",
+    "Venue of discussion": "[[Reddit]] (r/WallStreetBets), YouTube, Twitter",
+    "Related": "[[Meme stock]], [[Dogecoin]], [[Memecoin]], [[Information cascade]]"
+  },
+  "lead": [
+    "The **GameStop short squeeze** was a rapid rise in the share price of the American video game retailer GameStop in January 2021, driven largely by individual investors who discussed and promoted the stock on social media, above all on the Reddit forum r/WallStreetBets. Between 11 and 27 January the closing price rose by more than 1,600 per cent, to $347.51, and on 28 January the shares reached an intraday high of $483.00.[1] Hedge funds that had bet against the company suffered heavy losses, several retail brokers temporarily restricted trading in the stock, and the episode led to a congressional hearing and a staff report by the United States Securities and Exchange Commission (SEC).[1][2][4][5]",
+    "The SEC staff noted that, as attention grew, GameStop and other heavily discussed companies became known as \"meme stocks\".[1] For the study of [[Internet meme|internet memes]] the episode is a rare case in which jokes, slogans and in-group language spread through an online community and moved a large public market, a phenomenon covered more broadly in [[Meme stock]].[1][6][7]"
+  ],
+  "sections": [
+    {
+      "title": "Background",
+      "paras": [
+        "By 2020 GameStop, which sold new and used games in physical shops, was widely seen as threatened by digital downloads, and it was one of the most heavily shorted stocks in the United States market. [[Gabe Plotkin|Gabriel Plotkin]], chief executive of the hedge fund Melvin Capital, told Congress that his fund had been short GameStop since its founding six years earlier because it expected digital sales to overtake the company's business.[2] Short interest in GameStop rose to around 100 per cent of shares outstanding in late 2020, reaching 109.26 per cent on 31 December 2020, and 122.97 per cent of the float in January 2021. Short interest can exceed 100 per cent when the same shares are lent and sold short more than once.[1]",
+        "The stock had been discussed on Reddit since 2019, including as a candidate for a short squeeze, and a short interest figure of 84 per cent was reportedly posted there in April 2020.[1] One of the best-known bulls was Keith Gill, a Massachusetts investor who posted on YouTube as [[Keith Gill|Roaring Kitty]] and on r/WallStreetBets. He began buying GameStop shares and call options in June 2019, arguing that the market was underrating the company's existing business and its potential to reinvent itself, and he shared his position and research publicly as it grew in value.[2][3] In August 2020 the activist investor [[Ryan Cohen]], of Chewy, disclosed a stake in GameStop, and on 11 January 2021 he was announced as joining its board.[1]"
+      ]
+    },
+    {
+      "title": "The squeeze",
+      "paras": [
+        "Trading accelerated after the board announcement. On 13 January the closing price rose from $19.95 to $31.40 on volume of about 144 million shares, compared with about 7 million the previous day. On 22 January the price rose from $43 to $72 in about three hours, on the month's highest volume of 197.2 million shares. Between 13 and 29 January an average of about 100 million shares changed hands each day, more than fifteen times the 2020 average.[1] The stock closed at $347.51 on 27 January and touched $483.00 the next day.[1]",
+        "On 25 January Melvin Capital announced that it had received $2.75 billion from Citadel and its partners ($2 billion) and Point72 ($750 million) in exchange for non-controlling revenue shares.[4] Other heavily discussed stocks rose at the same time, among them the cinema chain AMC, Bed Bath & Beyond, Dillard's and Koss.[1]",
+        "On 28 January a number of retail brokers, including the commission-free app Robinhood, restricted customers to selling, not buying, GameStop and several other stocks. Robinhood's chief executive, [[Vlad Tenev]], later told Congress that the restrictions followed a tenfold rise in the collateral that its clearing broker had to post with the clearinghouse compared with 25 January, and that they were not intended to help hedge funds.[2] The SEC staff found that on 27 January the National Securities Clearing Corporation had made intraday margin calls totalling $6.9 billion on 36 clearing members, bringing total required margin to $25.5 billion.[1] Opening the later hearing, the committee's chair, [[Maxine Waters]], said that many retail investors had appeared motivated by a wish to beat Wall Street at its own game, and that their losses had reinforced a belief that the system was rigged against them.[2] The price fell below $100 by 3 February and to $40.59 on 19 February, then rose back above $100 at the end of the month.[1]"
+      ]
+    },
+    {
+      "title": "Memes and language",
+      "paras": [
+        "The trading was carried by a shared vocabulary of in-jokes and slogans. Members of r/WallStreetBets praised \"diamond hands\", a term for holding an investment through losses that Dictionary.com traces on the forum to at least 2018 and that spread widely with the meme stocks of 2021, and mocked the \"paper hands\" who sold at the first fall.[8] The SEC staff noted that news coverage described the buying as an act of rebellion meant to humble professional short sellers who had targeted the stock.[1] Gill's line \"I like the stock\", which he repeated in his testimony to Congress, was widely quoted, and a version of it gave its title to a study of Reddit sentiment during the rally.[2][3][7]",
+        "Researchers have tried to measure how far this talk moved prices. André Betzer and Jan Philipp Harries matched Reddit posts to trading data and found a significant positive link between posts and trading in the following 30 minutes, consistent with an attention-driven mechanism, but no evidence that the posts carried information, and they could not show one-way causation.[6] Suwan Long, Brian Lucey and colleagues built a sentiment dictionary adapted to Reddit language and applied it to 10.8 million comments to study the link between r/WallStreetBets sentiment and GameStop's minute-by-minute returns.[7]"
+      ]
+    },
+    {
+      "title": "Hearing and investigation",
+      "paras": [
+        "On 18 February 2021 the House Committee on Financial Services held a virtual hearing titled \"Game Stopped? Who Wins and Loses When Short Sellers, Social Media, and Retail Investors Collide\". The witnesses were Tenev of Robinhood, [[Ken Griffin|Kenneth Griffin]] of Citadel, Plotkin of Melvin Capital, [[Steve Huffman]] of Reddit, Jennifer Schulp of the Cato Institute and Gill.[2] Gill opened by saying \"I am not a cat\" and that he was neither an institutional investor nor a hedge fund, called the claim that he had promoted the stock to unwitting investors \"preposterous\", and said he remained invested.[2] Plotkin described antisemitic abuse that had been directed at him on Reddit.[2]",
+        "In October 2021 the SEC staff published its report on the episode. It found that short sellers covering their positions had added to price rises at times, but that their buying was \"a small fraction of overall buy volume\", and concluded that \"it was the positive sentiment, not the buying-to-cover, that sustained the weeks-long price appreciation\".[1] It found no evidence of a \"gamma squeeze\" driven by call options, since the rise in individual options trading was mostly in puts and market makers were buying, not writing, calls.[1] The report raised questions for further study about why brokers restrict trading, payment for order flow, game-like digital engagement features in trading apps, and the two-day settlement cycle.[1]"
+      ]
+    },
+    {
+      "title": "Aftermath",
+      "paras": [
+        "Melvin Capital did not recover. On 18 May 2022 Plotkin told investors that he would wind down the fund and return their money, after losses continued into 2022.[5] The SEC staff called GameStop the most famous of the meme stocks.[1] Later rallies in other stocks and in cryptocurrencies such as [[Dogecoin]] and the wider [[Memecoin|memecoin]] market are covered in [[Meme stock]]."
+      ]
+    },
+    {
+      "title": "Significance for memetics",
+      "paras": [
+        "The squeeze is often cited as evidence that internet memes can act on the world outside the screen. A ticker symbol, a few slogans and an image of collective defiance spread through a large online community, each post making the next purchase more likely, in a pattern close to what economists describe as an [[Information cascade|information cascade]] and sociologists as [[Social contagion|social contagion]].[1][6] The SEC's finding that sentiment, not mechanical short covering, sustained the rise gives the episode particular interest as a measured case of shared belief setting a price.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Meme stock",
+    "Memecoin",
+    "Dogecoin",
+    "Information cascade",
+    "Social contagion",
+    "Attention economy"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Staff of the US Securities and Exchange Commission",
+      "title": "Staff Report on Equity and Options Market Structure Conditions in Early 2021",
+      "site": "US Securities and Exchange Commission",
+      "url": "https://www.sec.gov/files/staff-report-equity-options-market-struction-conditions-early-2021.pdf",
+      "date": "2021-10-14"
+    },
+    {
+      "kind": "web",
+      "author": "Committee on Financial Services, US House of Representatives",
+      "title": "Game Stopped? Who Wins and Loses When Short Sellers, Social Media, and Retail Investors Collide (hearing transcript, Serial No. 117-3)",
+      "site": "GovInfo",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-117hhrg43966/html/CHRG-117hhrg43966.htm",
+      "date": "2021-02-18"
+    },
+    {
+      "kind": "web",
+      "author": "Fitzgerald, Maggie",
+      "title": "'Roaring Kitty' Keith Gill defends GameStop posts, says he is as bullish as ever on the stock",
+      "site": "CNBC",
+      "url": "https://www.cnbc.com/2021/02/17/roaring-kitty-keith-gill-defends-gamestop-posts-says-he-is-as-as-bullish-as-ever-on-the-stock.html",
+      "date": "2021-02-17"
+    },
+    {
+      "kind": "web",
+      "author": "Melvin Capital Management",
+      "title": "Melvin Announces $2.75 Billion Investment from Citadel and Point72",
+      "site": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/melvin-announces-2-75-billion-investment-from-citadel-and-point72--301214477.html",
+      "date": "2021-01-25"
+    },
+    {
+      "kind": "web",
+      "author": "Li, Yun; Picker, Leslie; Miao, Hannah",
+      "title": "Melvin Capital says it's winding down funds and returning money to investors during market turmoil",
+      "site": "CNBC",
+      "url": "https://www.cnbc.com/2022/05/18/melvin-capital-says-it-plans-to-unwind-funds.html",
+      "date": "2022-05-18"
+    },
+    {
+      "kind": "paper",
+      "author": "Betzer, André; Harries, Jan Philipp",
+      "year": 2022,
+      "title": "How online discussion board activity affects stock trading: the case of GameStop",
+      "journal": "Financial Markets and Portfolio Management",
+      "volume": "36",
+      "issue": "4",
+      "pages": "443-472",
+      "doi": "10.1007/s11408-022-00407-w"
+    },
+    {
+      "kind": "paper",
+      "author": "Long, Suwan (Cheng); Lucey, Brian; Xie, Ying; Yarovaya, Larisa",
+      "year": 2023,
+      "title": "\"I just like the stock\": The role of Reddit sentiment in the GameStop share rally",
+      "journal": "Financial Review",
+      "volume": "58",
+      "issue": "1",
+      "pages": "19-37",
+      "doi": "10.1111/fire.12328"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "diamond hands",
+      "site": "Dictionary.com",
+      "url": "https://www.dictionary.com/e/slang/diamond-hands/",
+      "date": "2021-08-24"
+    }
+  ]
+}

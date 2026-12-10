@@ -1,0 +1,61 @@
+{
+  "title": "Gérard Lebovici",
+  "type": "person",
+  "short": "French film producer and publisher (1932 to 1984), founder of Éditions Champ Libre, who published and financed Guy Debord and was murdered in 1984.",
+  "aliases": [
+    "Gerard Lebovici",
+    "Lebovici"
+  ],
+  "categories": [
+    "People",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Born": "25 August 1932",
+    "Died": "5 March 1984, Paris",
+    "Nationality": "French",
+    "Occupation": "Talent agent; film producer; publisher",
+    "Known for": "Éditions Champ Libre; backing Guy Debord's films"
+  },
+  "lead": [
+    "**Gérard Lebovici** (1932 to 1984) was a French film producer, talent agent and publisher, the founder of the publishing house Éditions Champ Libre and the backer of [[Guy Debord]]'s films.[1] He matters to the history of the Situationist legacy because he published Debord's *The Society of the Spectacle* and financed his films.[1]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Lebovici co-founded a management agency in 1960 and later bought another that represented Jean-Paul Belmondo. He built Artmédia into a pan-European agency for writers, directors and actors, and in 1969 he founded Éditions Champ Libre.[1]"
+      ]
+    },
+    {
+      "title": "Relationship with Debord",
+      "paras": [
+        "Through Champ Libre he published Debord's *The Society of the Spectacle*, and he financed three of Debord's films, beginning with the 1973 film version of that book. He later bought a Paris cinema to show Debord's films exclusively.[1][2]",
+        "Lebovici was shot dead in his car in a car park on the Avenue Foch in Paris in March 1984. His killers were never caught, and the killing remains unsolved.[1][2] After his death Debord's films were withdrawn from circulation for nearly twenty years.[2][3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Guy Debord",
+    "Situationist International"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Gérard Lebovici",
+      "url": "https://en.wikipedia.org/wiki/G%C3%A9rard_Lebovici"
+    },
+    {
+      "kind": "web",
+      "author": "Knabb, Ken",
+      "title": "Guy Debord's films",
+      "site": "Bureau of Public Secrets",
+      "url": "https://www.bopsecrets.org/SI/debord.films/index.htm"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Guy Debord",
+      "url": "https://en.wikipedia.org/wiki/Guy_Debord"
+    }
+  ]
+}

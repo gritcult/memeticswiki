@@ -1,0 +1,52 @@
+{
+  "title": "Carrie Lam",
+  "type": "person",
+  "short": "Hong Kong politician and Chief Executive from 2017 to 2022, caricatured as Pepe the Frog during the 2019 protests.",
+  "aliases": [
+    "Lam"
+  ],
+  "categories": [
+    "People",
+    "Internet memes",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "13 May 1957",
+    "Role": "Chief Executive of Hong Kong (2017 to 2022)"
+  },
+  "lead": [
+    "**Carrie Lam** (born 1957) is a Hong Kong politician who served as the fourth Chief Executive of Hong Kong from 2017 to 2022.[1][2] She appears in discussions of [[Pepe the Frog]] because protesters in 2019 drew the character as her."
+  ],
+  "sections": [
+    {
+      "title": "Depiction in the 2019 Hong Kong protests",
+      "paras": [
+        "During the Hong Kong protests of 2019, demonstrators adopted Pepe the Frog as a symbol of their movement.[3] He appeared on posters, walls and messaging stickers dressed as a protester, as riot police and as the city's leader, Carrie Lam.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Pepe the Frog"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Carrie Lam (Q19217)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q19217"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Carrie Lam",
+      "url": "https://en.wikipedia.org/wiki/Carrie_Lam"
+    },
+    {
+      "kind": "web",
+      "author": "D'Amore, Rachael",
+      "title": "Hong Kong protesters are using Pepe the Frog as part of pro-democracy movement",
+      "site": "Global News",
+      "url": "https://globalnews.ca/news/5783767/hong-kong-protests-pepe-the-frog/",
+      "date": "2019-08-19"
+    }
+  ]
+}

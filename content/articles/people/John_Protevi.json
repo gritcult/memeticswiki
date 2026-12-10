@@ -1,0 +1,42 @@
+{
+  "title": "John Protevi",
+  "type": "person",
+  "short": "American philosopher who works on Deleuze and Guattari in relation to cognitive science, biology and politics.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Nationality": "American",
+    "Fields": "Continental philosophy, Deleuze studies",
+    "Known for": "Political Physics (2001); Life, War, Earth (2013)"
+  },
+  "lead": [
+    "**John Protevi** is an American philosopher and professor emeritus at Louisiana State University, whose work links [[Gilles Deleuze]] and [[Félix Guattari]] to cognitive science, biology and political theory.[1] In writing on [[A Thousand Plateaus]] he is cited, with Daniel Smith, as replying to the physicists [[Alan Sokal]] and [[Jean Bricmont]], who had charged Deleuze and Guattari with misusing scientific vocabulary; the reply held that the chapter in question was mostly a record of the critics' own incomprehension.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Selected works",
+      "paras": [
+        "His books include Political Physics: Deleuze, Derrida and the Body Politic (Athlone Press, 2001), Political Affect: Connecting the Social and the Somatic (University of Minnesota Press, 2009) and Life, War, Earth: Deleuze and the Sciences (University of Minnesota Press, 2013).[1] He edited the Edinburgh Dictionary of Continental Philosophy (2005) and wrote Deleuze and Geophilosophy: A Guide and Glossary (2004) with Mark Bonta.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "A Thousand Plateaus",
+    "Jean Bricmont"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "John Protevi",
+      "url": "https://en.wikipedia.org/wiki/John_Protevi"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "A Thousand Plateaus",
+      "url": "https://en.wikipedia.org/wiki/A_Thousand_Plateaus"
+    }
+  ]
+}

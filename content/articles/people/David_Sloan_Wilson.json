@@ -1,0 +1,53 @@
+{
+  "title": "David Sloan Wilson",
+  "type": "person",
+  "short": "American biologist who co-organised the 2015 workshop that laid the groundwork for the Cultural Evolution Society.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "1949",
+    "Nationality": "American",
+    "Fields": "Evolutionary biology",
+    "Known for": "Multilevel selection; applying evolution to human culture"
+  },
+  "lead": [
+    "**David Sloan Wilson** (born 1949) is an American biologist.[1] In memetics and cultural evolution he is named as a co-organiser, with the cultural psychologist [[Michele J. Gelfand|Michele Gelfand]], of a 2015 workshop that laid the groundwork for the [[Cultural Evolution Society]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "Cultural Evolution Society",
+      "paras": [
+        "The workshop, held in March 2015 at the University of Maryland, was organised by Gelfand, a cultural psychologist, and Wilson. It laid the groundwork for the society, whose participants strongly endorsed the need for one.[2] The society, established in 2016, held its first conference in Jena in 2017.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cultural Evolution Society",
+    "Cultural evolution"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "David Sloan Wilson (Q715615)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q715615"
+    },
+    {
+      "kind": "web",
+      "author": "Turchin, Peter",
+      "title": "A new society for the study of cultural evolution",
+      "site": "peterturchin.com",
+      "url": "https://peterturchin.com/a-new-society-for-the-study-of-cultural-evolution/"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "History of cultural evolution",
+      "site": "Cultural Evolution Society",
+      "url": "https://culturalevolutionsociety.org/about-cultural-evolution/history-of-cultural-evolution/"
+    }
+  ]
+}

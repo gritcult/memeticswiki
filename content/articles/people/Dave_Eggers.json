@@ -1,0 +1,52 @@
+{
+  "title": "Dave Eggers",
+  "type": "person",
+  "short": "American writer and publisher (born 1970), whom critics have described as a postironic author.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Born": "12 March 1970",
+    "Nationality": "American",
+    "Fields": "Fiction; editing; publishing",
+    "Notable works": "A Heartbreaking Work of Staggering Genius; What Is the What; Zeitoun"
+  },
+  "lead": [
+    "**Dave Eggers** (born 1970) is an American writer, editor and publisher, whose books include *A Heartbreaking Work of Staggering Genius*, *What Is the What* and *Zeitoun*.[1] Memetics discusses him as one of the authors that critics have called postironic.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Place in the post-irony debate",
+      "paras": [
+        "Critics have described [[David Foster Wallace]], Eggers and later writers as postironic, a label for writing that tries to move past the detached irony of postmodern fiction while keeping its self-awareness. The literary scholar [[Lee Konstantinou]] examined the idea at book length in *Cool Characters: Irony and American Fiction* (2016).[2][3] The same word was later applied to the layered, self-referential humour of internet memes; see [[Post-irony]].[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Post-irony",
+    "David Foster Wallace"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Dave Eggers (Q589497)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q589497"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Post-irony",
+      "url": "https://en.wikipedia.org/wiki/Post-irony"
+    },
+    {
+      "kind": "book",
+      "author": "Konstantinou, Lee",
+      "year": 2016,
+      "title": "Cool Characters: Irony and American Fiction",
+      "publisher": "Harvard University Press",
+      "place": "Cambridge, MA"
+    }
+  ]
+}

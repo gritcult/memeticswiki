@@ -1,0 +1,187 @@
+{
+  "title": "Cultural attraction theory",
+  "type": "theory",
+  "short": "The theory that culture stays stable because shared biases pull imperfect reconstructions towards the same forms, not because ideas are copied faithfully.",
+  "aliases": [
+    "Cultural attraction",
+    "Cultural attractor",
+    "Cultural attractors",
+    "CAT"
+  ],
+  "categories": [
+    "Cultural evolution",
+    "Cognitive science",
+    "Criticism"
+  ],
+  "madru": "Attractor",
+  "infobox": {
+    "Developed by": "[[Dan Sperber]], Nicolas Claidière, Olivier Morin, Thom Scott-Phillips",
+    "First use": "1996 to 2007 (attraction); grew from the [[Epidemiology of representations|epidemiology of representations]] (1985)",
+    "Field": "Cultural evolution, cognitive anthropology",
+    "Related": "[[Epidemiology of representations]], [[Memetics]], [[Dual inheritance theory]]"
+  },
+  "lead": [
+    "**Cultural attraction theory** (CAT) is an approach to [[Cultural evolution|cultural evolution]] which holds that cultural items, such as stories, words, recipes and rituals, are rarely copied faithfully from one person to the next. Each person rebuilds what they receive, and the results stay similar across a population because shared biases in minds, bodies and environments pull many independent reconstructions towards the same forms. These forms are called cultural attractors.[1][2]",
+    "The theory grew out of [[Dan Sperber]]'s [[Epidemiology of representations|epidemiology of representations]] and was developed with Nicolas Claidière, Olivier Morin, Thom Scott-Phillips and others.[3][4] It is the main rival within cultural evolution to selection-based models, and its founding argument was explicitly aimed at [[Memetics|memetics]]: if culture is mostly reconstructed rather than replicated, then most of it is not made of [[Meme|memes]].[5][2]"
+  ],
+  "sections": [
+    {
+      "title": "The puzzle of stability",
+      "paras": [
+        "Cultures contain items that recur for centuries while staying recognisably the same: a folk tale such as Little Red Riding Hood, a dish, a dance. The natural explanation is that the items are copied with high fidelity at each step, so that stability at the level of the culture reflects accuracy at the level of individual transmission.[2] Sperber argued that this is not what studies of transmission show. When people pass on a story or a skill without a mechanical copying technique, they mix preservation of the model with the construction of a version suited to their own abilities and interests, and the small changes at each step should, added up across a population, make the item drift away.[2][1]",
+        "Cultural attraction theory resolves the puzzle by noting that the changes are not random. If the transformations tend in the same directions across many people, they cancel one another out around a stable type instead of wandering off. Sperber's example was the happy ending of Little Red Riding Hood: someone who heard a version in which the wolf simply eats the girl would probably either not retell it or retell it with the rescue restored.[2]"
+      ]
+    },
+    {
+      "title": "Attractors and factors of attraction",
+      "paras": [
+        "In a 2014 paper Claidière, Scott-Phillips and Sperber defined an attractor as a type of cultural item whose frequency tends to rise because transformations in transmission lead towards it, and cultural attraction as the tendency itself. They stressed that attractors are statistical descriptions of what needs explaining; the explanation lies in factors of attraction.[3]",
+        "Factors of attraction fall into two broad classes: properties of the people in the population, such as perceptual systems, memory, evolved preferences and acquired knowledge, and properties of their environment, including the physical world and the other cultural traits already present.[3] The authors' examples include basic colour terms, whose meanings are stabilised by the way human vision picks out focal colours, and shamanism, which is supported where hallucinogenic plants grow and are already in use.[3] In Sperber's essay on the idea, round numbers and prices just below them are attractors because they are easy to remember, and efficiency is an attractor in the spread of tools, since there are few ways to make a bow that shoots well.[2]"
+      ]
+    },
+    {
+      "title": "Relation to selection",
+      "paras": [
+        "The theory does not deny that cultural selection happens. Claidière, Scott-Phillips and Sperber distinguished three nested kinds of population model: evolutionary models, in which earlier distributions of cultural types explain later ones; selectional models, in which types change in frequency because some are reproduced more than others; and replicative models, in which the reproduction is faithful copying. Memetics belongs to the narrowest of these.[3] On their view selection is one form that attraction can take, and replicator-based selection one form of selection, so the general theory should be built around attraction.[3]",
+        "Defenders of [[Dual inheritance theory|dual inheritance theory]] reply that their models already allow for biased, error-prone learning and do not need replicators, and that some of the dispute is about emphasis. In a 2015 review, Alberto Acerbi and [[Alex Mesoudi]] described the dispute as one about whether transmission is mainly preservative or reconstructive, found no substantive incompatibility between the approaches beyond a difference in focus, and treated the balance between the two kinds of process as an empirical question.[6][7] A 2018 paper by Scott-Phillips, Stefaan Blancke and Christophe Heintz reviewed the main critiques of the theory, replied to them, and set out its key notions as a naturalistic research agenda.[4]"
+      ]
+    },
+    {
+      "title": "Empirical work",
+      "paras": [
+        "Researchers in the attraction tradition have looked for cases where a cultural form drifts towards what minds find salient. Olivier Morin found that in European portrait painting, sitters' gaze moved over the centuries towards facing the viewer, a direction favoured by human sensitivity to eye contact.[8][3] Helena Miton, Claidière and [[Hugo Mercier]] argued that bloodletting became popular as a medical practice in many unrelated cultures because it fits universal intuitions about the body, and that its success cannot be explained only by its medical effects or by the prestige of Western physicians.[9] Morin's book How Traditions Live and Die (2016) developed the approach into a broad account of why some traditions last.[10]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Cultural attraction theory is the most direct scientific challenge to [[Memetics|memetics]]. Sperber accepted that genuine memes exist, citing chain letters as a clear case, since their content causes them to be copied and they spread whether or not they help those who copy them.[5] But he argued that such cases are rare, that most cultural learning is constructive, and that memeticists would have to show that imitation does nearly all the work in cultural transmission. He judged that \"the grand project of memetics\" was \"misguided\".[5]",
+        "Sperber also turned the point on the word meme itself. Its success, he noted, might look like a case of memetic spread, but people use the word with many overlapping, vague meanings that are not copies of one another, so the idea of a meme may not be a good example of a meme.[2] He suggested that the meme concept should be supplemented, if not replaced, by that of a cultural attractor.[2]",
+        "The preserved MADRU wiki used the related term attractor in a looser, dynamical-systems sense, for a state towards which a system tends over time, and applied it to memes and technologies that arise independently in different places.[11]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Epidemiology of representations",
+    "Dan Sperber",
+    "Criticism of memetics",
+    "Cultural transmission",
+    "Dual inheritance theory"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Claidière, Nicolas; Sperber, Dan",
+      "year": 2007,
+      "title": "The role of attraction in cultural evolution",
+      "journal": "Journal of Cognition and Culture",
+      "volume": "7",
+      "issue": "1-2",
+      "pages": "89-111",
+      "doi": "10.1163/156853707X171829"
+    },
+    {
+      "kind": "chapter",
+      "author": "Sperber, Dan",
+      "year": 2012,
+      "title": "Cultural attractors",
+      "book": "This Will Make You Smarter",
+      "editor": "Brockman, John",
+      "publisher": "Harper Perennial",
+      "place": "New York",
+      "pages": "180-183",
+      "url": "https://www.dan.sperber.fr/wp-content/uploads/2012_cultural_attractors.pdf"
+    },
+    {
+      "kind": "paper",
+      "author": "Claidière, Nicolas; Scott-Phillips, Thomas C.; Sperber, Dan",
+      "year": 2014,
+      "title": "How Darwinian is cultural evolution?",
+      "journal": "Philosophical Transactions of the Royal Society B",
+      "volume": "369",
+      "issue": "1642",
+      "pages": "20130368",
+      "doi": "10.1098/rstb.2013.0368"
+    },
+    {
+      "kind": "paper",
+      "author": "Scott-Phillips, Thom; Blancke, Stefaan; Heintz, Christophe",
+      "year": 2018,
+      "title": "Four misunderstandings about cultural attraction",
+      "journal": "Evolutionary Anthropology",
+      "volume": "27",
+      "issue": "4",
+      "pages": "162-173",
+      "doi": "10.1002/evan.21716"
+    },
+    {
+      "kind": "chapter",
+      "author": "Sperber, Dan",
+      "year": 2000,
+      "title": "An objection to the memetic approach to culture",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "editor": "Aunger, Robert",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "pages": "163-173",
+      "doi": "10.1093/acprof:oso/9780192632449.003.0008"
+    },
+    {
+      "kind": "paper",
+      "author": "Acerbi, Alberto; Mesoudi, Alex",
+      "year": 2015,
+      "title": "If we are all cultural Darwinians what's the fuss about? Clarifying recent disagreements in the field of cultural evolution",
+      "journal": "Biology and Philosophy",
+      "volume": "30",
+      "issue": "4",
+      "pages": "481-503",
+      "doi": "10.1007/s10539-015-9490-2"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph; Boyd, Robert; Richerson, Peter J.",
+      "year": 2008,
+      "title": "Five misunderstandings about cultural evolution",
+      "journal": "Human Nature",
+      "volume": "19",
+      "issue": "2",
+      "pages": "119-137",
+      "doi": "10.1007/s12110-008-9037-1"
+    },
+    {
+      "kind": "paper",
+      "author": "Morin, Olivier",
+      "year": 2013,
+      "title": "How portraits turned their eyes upon us: visual preferences and demographic change in cultural evolution",
+      "journal": "Evolution and Human Behavior",
+      "volume": "34",
+      "issue": "3",
+      "pages": "222-229",
+      "doi": "10.1016/j.evolhumbehav.2013.01.004"
+    },
+    {
+      "kind": "paper",
+      "author": "Miton, Helena; Claidière, Nicolas; Mercier, Hugo",
+      "year": 2015,
+      "title": "Universal cognitive mechanisms explain the cultural success of bloodletting",
+      "journal": "Evolution and Human Behavior",
+      "volume": "36",
+      "issue": "4",
+      "pages": "303-312",
+      "doi": "10.1016/j.evolhumbehav.2015.01.003"
+    },
+    {
+      "kind": "book",
+      "author": "Morin, Olivier",
+      "year": 2016,
+      "title": "How Traditions Live and Die",
+      "publisher": "Oxford University Press",
+      "place": "New York",
+      "isbn": "978-0-19-021049-6"
+    },
+    {
+      "kind": "madru",
+      "page": "Attractor"
+    }
+  ]
+}

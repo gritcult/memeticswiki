@@ -1,0 +1,164 @@
+{
+  "title": "Prestige bias",
+  "type": "concept",
+  "short": "The tendency to learn from people whom others admire, watch and defer to, used as a short cut to finding skilled models worth copying.",
+  "aliases": [
+    "Prestige-biased transmission",
+    "Prestige-biased social learning",
+    "Success bias",
+    "Model-based bias"
+  ],
+  "categories": [
+    "Cultural evolution",
+    "Core concepts"
+  ],
+  "infobox": {
+    "Type": "Model-based learning bias",
+    "Formalised by": "[[Joseph Henrich]] and Francisco Gil-White (2001), building on [[Robert Boyd]] and [[Peter Richerson]]'s indirect bias (1985)",
+    "Field": "Cultural evolution, evolutionary anthropology, social psychology",
+    "Related": "[[Social learning]], [[Conformist transmission]], [[Dual inheritance theory]]"
+  },
+  "lead": [
+    "**Prestige bias** is the tendency to copy people who are respected, admired and paid attention to by others. In cultural evolution theory it is a shortcut: since it is often hard to judge directly who is most skilled, learners use the deference and attention others give a person as a sign that he or she is worth learning from.[1][2] It is a form of what [[Robert Boyd]] and [[Peter Richerson]] called indirect or model-based bias, in which learners choose whom to copy rather than what.[3][4]",
+    "Prestige bias matters to [[Memetics|memetics]] because it means that whether an idea, habit or fashion is copied can depend on who displays it rather than on what it is. Because learners cannot tell which of a successful person's traits produce the success, they tend to copy many of them, so a [[Meme|meme]] can travel with a prestigious model whether or not it has anything to do with the model's skill.[1][3]"
+  ],
+  "sections": [
+    {
+      "title": "Theory",
+      "paras": [
+        "Boyd and Richerson argued that it pays to learn from people other than one's parents, and that a useful rule is to copy those who seem successful, since, as they later put it, judging who is a success is far easier than working out how to be one.[4][5] Because success is the product of many traits, an individual using such a rule will copy a range of the model's behaviour, including traits that have nothing to do with the success.[3]",
+        "In 2001 [[Joseph Henrich]] and Francisco Gil-White proposed that prestige itself evolved to serve this kind of learning. Learners who want access to a skilled person's know-how offer that person deference, such as attention, praise or help, in exchange for being allowed close enough to learn. Prestige, on this account, is freely conferred deference, which they distinguished from dominance, the deference extracted by force or threat.[1] Others' deference then becomes a cue that a new learner can use to find a good model without testing everyone's competence.[1][2]",
+        "Joey Cheng, Jessica Tracy and colleagues tested the two routes to status in small groups and found that people who used either dominance or prestige gained influence over others, but that prestigious individuals were liked and dominant ones were not.[6]"
+      ]
+    },
+    {
+      "title": "Evidence",
+      "paras": [
+        "Henrich and James Broesch studied learning networks in Fijian villages across three domains, fishing, growing yams and using medicinal plants. They found that villagers preferred to learn from people they saw as more successful or knowledgeable, both within a domain and across domains, along with biases for sex, age and proximity.[7] Maciej Chudek and colleagues found that young children were more likely to learn from an adult whom bystanders had watched than from one they had ignored, suggesting that children use others' attention as a cue.[8]",
+        "Charlotte Brand, Stephen Heap, [[Thomas J. H. Morgan|Thomas Morgan]] and [[Alex Mesoudi]] ran an online quiz in which participants could copy each other's answers, and measured prestige as how often a person had already been copied. Participants used this cue when it tracked success and when direct information about success was not available.[9] Reviewing the evidence in 2019, Ángel Jiménez and Mesoudi examined whether prestige tracks competence in valued domains, which cues people use to infer it, and the evidence for and against prestige bias in adults and children, and set out the questions still open.[2]"
+      ]
+    },
+    {
+      "title": "Criticism",
+      "paras": [
+        "The philosopher Azita Chellappoo argued in 2021 that the evidence does not clearly favour a dedicated prestige bias over a simpler account in which goal-directed learners copy whoever seems useful, and that the way experiments define prestige departs from the ordinary meaning of the word.[10] The Stanford Encyclopedia of Philosophy notes her critique alongside similar doubts about [[Conformist transmission|conformist transmission]].[4]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "In memetic terms, prestige bias means that a meme's chance of being copied depends partly on the standing of the person who carries it, an advantage that has nothing to do with the meme's content. Henrich and Gil-White's account explains why people would copy this way: learning from admired people is a strategy that usually pays, and its cost is that traits unrelated to skill are copied along with the rest.[1][3] Cultural evolution researchers frame the same process as a property of learners rather than of memes, which lets it be tested with experiments on who copies whom.[2][9]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Conformist transmission",
+    "Social learning",
+    "Joseph Henrich",
+    "Dual inheritance theory",
+    "Social contagion"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph; Gil-White, Francisco J.",
+      "year": 2001,
+      "title": "The evolution of prestige: freely conferred deference as a mechanism for enhancing the benefits of cultural transmission",
+      "journal": "Evolution and Human Behavior",
+      "volume": "22",
+      "issue": "3",
+      "pages": "165-196",
+      "doi": "10.1016/S1090-5138(00)00071-4"
+    },
+    {
+      "kind": "paper",
+      "author": "Jiménez, Ángel V.; Mesoudi, Alex",
+      "year": 2019,
+      "title": "Prestige-biased social learning: current evidence and outstanding questions",
+      "journal": "Palgrave Communications",
+      "volume": "5",
+      "pages": "20",
+      "doi": "10.1057/s41599-019-0228-7"
+    },
+    {
+      "kind": "book",
+      "author": "Boyd, Robert; Richerson, Peter J.",
+      "year": 1985,
+      "title": "Culture and the Evolutionary Process",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago",
+      "isbn": "0-226-06931-1"
+    },
+    {
+      "kind": "web",
+      "author": "Lewens, Tim; Buskell, Andrew",
+      "title": "Cultural Evolution",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/evolution-cultural/",
+      "date": "2023-05-22"
+    },
+    {
+      "kind": "book",
+      "author": "Richerson, Peter J.; Boyd, Robert",
+      "year": 2005,
+      "title": "Not by Genes Alone: How Culture Transformed Human Evolution",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago",
+      "isbn": "0-226-71284-2"
+    },
+    {
+      "kind": "paper",
+      "author": "Cheng, Joey T.; Tracy, Jessica L.; Foulsham, Tom; Kingstone, Alan; Henrich, Joseph",
+      "year": 2013,
+      "title": "Two ways to the top: evidence that dominance and prestige are distinct yet viable avenues to social rank and influence",
+      "journal": "Journal of Personality and Social Psychology",
+      "volume": "104",
+      "issue": "1",
+      "pages": "103-125",
+      "doi": "10.1037/a0030398"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph; Broesch, James",
+      "year": 2011,
+      "title": "On the nature of cultural transmission networks: evidence from Fijian villages for adaptive learning biases",
+      "journal": "Philosophical Transactions of the Royal Society B",
+      "volume": "366",
+      "issue": "1567",
+      "pages": "1139-1148",
+      "doi": "10.1098/rstb.2010.0323"
+    },
+    {
+      "kind": "paper",
+      "author": "Chudek, Maciej; Heller, Sarah; Birch, Susan; Henrich, Joseph",
+      "year": 2012,
+      "title": "Prestige-biased cultural learning: bystander's differential attention to potential models influences children's learning",
+      "journal": "Evolution and Human Behavior",
+      "volume": "33",
+      "issue": "1",
+      "pages": "46-56",
+      "doi": "10.1016/j.evolhumbehav.2011.05.005"
+    },
+    {
+      "kind": "paper",
+      "author": "Brand, Charlotte O.; Heap, Stephen; Morgan, Thomas J. H.; Mesoudi, Alex",
+      "year": 2020,
+      "title": "The emergence and adaptive use of prestige in an online social learning task",
+      "journal": "Scientific Reports",
+      "volume": "10",
+      "pages": "12095",
+      "doi": "10.1038/s41598-020-68982-4"
+    },
+    {
+      "kind": "paper",
+      "author": "Chellappoo, Azita",
+      "year": 2021,
+      "title": "Rethinking prestige bias",
+      "journal": "Synthese",
+      "volume": "198",
+      "issue": "9",
+      "pages": "8191-8212",
+      "doi": "10.1007/s11229-020-02565-8"
+    }
+  ]
+}

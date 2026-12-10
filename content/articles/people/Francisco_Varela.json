@@ -1,0 +1,154 @@
+{
+  "title": "Francisco Varela",
+  "type": "person",
+  "short": "Chilean biologist and neuroscientist (1946 to 2001) who coined autopoiesis with Humberto Maturana and co-founded the enactive approach to cognition.",
+  "aliases": [
+    "Francisco J. Varela",
+    "Francisco Javier Varela García",
+    "Varela"
+  ],
+  "categories": [
+    "People",
+    "Systems theory",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "7 September 1946, Talcahuano, Chile",
+    "Died": "28 May 2001, Paris, France",
+    "Nationality": "Chilean",
+    "Fields": "Biology, neuroscience, cognitive science, philosophy",
+    "Institutions": "University of Chile; École Polytechnique; CNRS",
+    "Education": "University of Chile; Harvard University (PhD, 1970)",
+    "Known for": "[[Autopoiesis]] (with [[Humberto Maturana]]); enactivism; neurophenomenology; the Mind and Life Institute",
+    "Notable works": "Autopoiesis and Cognition (1980, with Maturana); The Tree of Knowledge (1987, with Maturana); The Embodied Mind (1991, with Evan Thompson and Eleanor Rosch)"
+  },
+  "lead": [
+    "**Francisco Javier Varela García** (1946 to 2001) was a Chilean biologist, philosopher and neuroscientist who, with his teacher [[Humberto Maturana]], introduced the concept of [[Autopoiesis|autopoiesis]], the self-production that they took to define living systems.[1][2][3] With [[Evan Thompson]] and [[Eleanor Rosch]] he wrote The Embodied Mind (1991), which made \"enactive\" and embodied approaches to cognition current in cognitive science.[4][2]",
+    "His work is associated with [[Second-order cybernetics|second-order cybernetics]], and it offers [[Memetics|memetics]] a contrasting picture of life and mind: where Richard Dawkins defined evolving systems by the copying of information by [[Replicator|replicators]], Maturana and Varela defined life by self-maintenance and treated reproduction as secondary.[5][7][3][9]"
+  ],
+  "sections": [
+    {
+      "title": "Life",
+      "paras": [
+        "Varela was born in Talcahuano, Chile, studied medicine for a time at the Pontifical Catholic University of Chile and took a degree in biology at the University of Chile.[2][1] He completed a PhD in biology at Harvard University in 1970 with a thesis on information processing in the compound eye of insects, supervised by Torsten Wiesel.[2] After the military coup of 1973 he spent seven years in exile in the United States before returning to a biology professorship at the University of Chile.[2]",
+        "In 1986 he moved to France, teaching cognitive science and epistemology at the École Polytechnique and later neuroscience at the University of Paris, and from 1988 until his death he led a research group as a director of research at the CNRS.[2] A practitioner of Tibetan Buddhism from the 1970s, he co-founded the Mind and Life Institute in 1987 with R. Adam Engle to hold dialogues between scientists and the Dalai Lama.[2] He died in Paris in 2001.[2][1]"
+      ]
+    },
+    {
+      "title": "Autopoiesis",
+      "paras": [
+        "Maturana and Varela coined autopoiesis, from the Greek for self-making, in the early 1970s to state what distinguishes living things from non-living ones, with the cell as the model case.[3][8] They set out the idea in a Spanish book of 1972, De máquinas y seres vivos, later translated in Autopoiesis and Cognition: The Realization of the Living (1980).[8][3] In 1974 Varela, Maturana and the computer scientist Ricardo Uribe published a paper in BioSystems that defined autopoietic organisation and presented a simple computer model of a self-maintaining, cell-like structure.[9][8]",
+        "An autopoietic system is a network of processes that produces the components, including the boundary, that in turn regenerate the network. It is operationally closed: its environment cannot instruct it, only perturb it, and the history of such mutual perturbations is what Maturana and Varela called structural coupling.[8][3] They also treated a living system's activity in maintaining itself as a basic form of cognition, and presented the theory as a new cybernetics suited to the autonomy of living things.[8][5]"
+      ]
+    },
+    {
+      "title": "Enaction and neurophenomenology",
+      "paras": [
+        "The Embodied Mind (1991) proposed an \"enactive\" approach, in which cognition is the bringing forth of a world through the activity of a living organism, and drew on Buddhist meditative traditions as well as phenomenology.[4][2] Varela also promoted neurophenomenology, which joins the phenomenology of [[Edmund Husserl]] and Maurice Merleau-Ponty to neuroscience by asking trained observers to examine their own conscious experience with methods that can be checked.[2] With Maturana he wrote The Tree of Knowledge (1987), a popular account of the biological roots of understanding.[2]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Autopoiesis and memetics answer the question of what is alive in opposite ways. In the replicator view of [[Richard Dawkins]], bodies and minds are vehicles built by copied information; in Maturana and Varela's view, a living system is first of all something that maintains itself, and copying is something that happens to systems already able to do so.[7][3][9]",
+        "The contrast bears on theories of culture. The cognitive scientist [[Liane Gabora]] argued in 2004 that ideas are not true replicators, because they carry no instructions for their own copying, but that minds, as self-organising and self-mending networks of ideas, resemble the self-producing systems from which biological evolution began.[10] The sociologist [[Niklas Luhmann]] carried autopoiesis into a theory of society as a self-reproducing system of communications, another account of culture that does without replicating units.[6]"
+      ]
+    },
+    {
+      "title": "Selected works",
+      "paras": [
+        {
+          "list": [
+            "Varela, F. G., Maturana, H. R. and Uribe, R. (1974). \"Autopoiesis: The organization of living systems, its characterization and a model\". BioSystems 5 (4): 187 to 196.[9]",
+            "Principles of Biological Autonomy (1979).[2]",
+            "Maturana, H. R. and Varela, F. J. (1980). Autopoiesis and Cognition: The Realization of the Living. Reidel.[3]",
+            "Maturana, H. R. and Varela, F. J. (1987). The Tree of Knowledge: The Biological Roots of Human Understanding. Shambhala.[2]",
+            "Varela, F. J., Thompson, E. and Rosch, E. (1991). The Embodied Mind: Cognitive Science and Human Experience. MIT Press.[4]",
+            "Ethical Know-How: Action, Wisdom and Cognition (1999).[2]"
+          ]
+        }
+      ]
+    }
+  ],
+  "see_also": [
+    "Autopoiesis",
+    "Humberto Maturana",
+    "Embodied cognition",
+    "Second-order cybernetics",
+    "Evan Thompson"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Francisco Varela (Q923582)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q923582"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Francisco Varela",
+      "url": "https://en.wikipedia.org/wiki/Francisco_Varela"
+    },
+    {
+      "kind": "book",
+      "author": "Maturana, Humberto R.; Varela, Francisco J.",
+      "year": 1980,
+      "title": "Autopoiesis and Cognition: The Realization of the Living",
+      "publisher": "D. Reidel",
+      "place": "Dordrecht"
+    },
+    {
+      "kind": "book",
+      "author": "Varela, Francisco J.; Thompson, Evan; Rosch, Eleanor",
+      "year": 1991,
+      "title": "The Embodied Mind: Cognitive Science and Human Experience",
+      "publisher": "MIT Press",
+      "place": "Cambridge, Massachusetts"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Second-order cybernetics",
+      "url": "https://en.wikipedia.org/wiki/Second-order_cybernetics"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Niklas Luhmann",
+      "url": "https://en.wikipedia.org/wiki/Niklas_Luhmann"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Autopoiesis",
+      "url": "https://en.wikipedia.org/wiki/Autopoiesis"
+    },
+    {
+      "kind": "paper",
+      "author": "Varela, F. G.; Maturana, H. R.; Uribe, R.",
+      "year": 1974,
+      "title": "Autopoiesis: The organization of living systems, its characterization and a model",
+      "journal": "BioSystems",
+      "volume": "5",
+      "issue": "4",
+      "pages": "187-196",
+      "doi": "10.1016/0303-2647(74)90031-8"
+    },
+    {
+      "kind": "paper",
+      "author": "Gabora, Liane",
+      "year": 2004,
+      "title": "Ideas are not replicators but minds are",
+      "journal": "Biology and Philosophy",
+      "volume": "19",
+      "issue": "1",
+      "pages": "127-143",
+      "doi": "10.1023/B:BIPH.0000013234.87103.76"
+    }
+  ]
+}

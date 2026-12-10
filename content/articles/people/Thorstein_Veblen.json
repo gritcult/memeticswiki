@@ -1,0 +1,63 @@
+{
+  "title": "Thorstein Veblen",
+  "type": "person",
+  "short": "American economist and sociologist (1857 to 1929) who argued for an evolutionary economics built on Darwinian principles.",
+  "aliases": [
+    "Veblen"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "30 July 1857",
+    "Died": "3 August 1929",
+    "Nationality": "American",
+    "Fields": "Economics; sociology",
+    "Known for": "Evolutionary and institutional economics; conspicuous consumption",
+    "Notable works": "The Theory of the Leisure Class (1899)"
+  },
+  "lead": [
+    "**Thorstein Veblen** (1857 to 1929) was an American economist and sociologist, best known for The Theory of the Leisure Class (1899) and for introducing the idea of conspicuous consumption.[1] The Cultural Evolution Society's history of the field names him as an economist who called for an evolutionary economics.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Evolutionary economics",
+      "paras": [
+        "Veblen built an approach to economics on Darwinian principles, drawing also on anthropology, sociology and psychology.[1] He treated economic organisation as a continuing process of evolution, not a fixed system, and rejected theories that rested on individual action or personal motives, which he thought unscientific.[1] In his account, human instincts such as emulation, predation, workmanship, parental bent and idle curiosity drive that evolution, and economists should explain how social and cultural change shapes economic change.[1] His article \"Why Is Economics Not an Evolutionary Science?\" appeared in the Quarterly Journal of Economics in 1898.[1]",
+        "His emphasis on institutions and habits that change over time laid groundwork for institutional economics.[1]"
+      ]
+    },
+    {
+      "title": "Selected works",
+      "paras": [
+        {
+          "list": [
+            "The Theory of the Leisure Class (1899)[1]",
+            "The Theory of Business Enterprise (1904)[1]",
+            "The Instinct of Workmanship and the State of the Industrial Arts (1914)[1]",
+            "The Engineers and the Price System (1921)[1]"
+          ]
+        }
+      ]
+    }
+  ],
+  "see_also": [
+    "Cultural evolution"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Thorstein Veblen",
+      "url": "https://en.wikipedia.org/wiki/Thorstein_Veblen"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "History of cultural evolution",
+      "site": "Cultural Evolution Society",
+      "url": "https://culturalevolutionsociety.org/about-cultural-evolution/history-of-cultural-evolution/"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "title": "Jerome Bruner",
+  "type": "person",
+  "short": "American psychologist (1915 to 2016), a pioneer of the cognitive revolution and co-author of A Study of Thinking (1956).",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "1 October 1915",
+    "Died": "5 June 2016",
+    "Nationality": "American",
+    "Fields": "Cognitive, developmental and educational psychology",
+    "Known for": "A Study of Thinking (1956); scaffolding; narrative thinking"
+  },
+  "lead": [
+    "**Jerome Bruner** (1915 to 2016) was an American psychologist who worked in cognitive, developmental, educational and legal psychology and was one of the pioneers of cognitive psychology in the United States.[1][2] In the study of [[Concept formation]] he is cited as lead author of A Study of Thinking (1956), with [[Jacqueline Jarrett Goodnow|Jacqueline Goodnow]] and George Austin.[3]"
+  ],
+  "sections": [
+    {
+      "title": "Concept attainment",
+      "paras": [
+        "A Study of Thinking treated concept attainment as active problem solving. Participants were shown cards varying in shape, colour, number and borders and had to discover a rule, and the authors classified the strategies people used to test hypotheses, such as changing one attribute at a time.[3]"
+      ]
+    },
+    {
+      "title": "Other ideas",
+      "paras": [
+        "Bruner coined the term scaffolding for instruction that gives guidance and reduces help as the learner progresses.[1] He distinguished narrative thinking, which organises everyday experience in the form of stories, from paradigmatic thinking, the method of science, and described three modes of representing a task: through action, image and language.[1] His books include The Process of Education (1960) and Acts of Meaning (1990).[1]"
+      ]
+    },
+    {
+      "title": "Career",
+      "paras": [
+        "Bruner took his doctorate at Harvard in 1941 and taught there from 1945, later holding posts at the University of Oxford (1972 to 1980), the New School for Social Research and New York University.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Concept formation",
+    "Lev Vygotsky"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Jerome Bruner",
+      "url": "https://en.wikipedia.org/wiki/Jerome_Bruner"
+    },
+    {
+      "kind": "web",
+      "title": "Jerome Bruner (Q114867)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q114867"
+    },
+    {
+      "kind": "book",
+      "author": "Bruner, Jerome S.; Goodnow, Jacqueline J.; Austin, George A.",
+      "year": 1956,
+      "title": "A Study of Thinking",
+      "publisher": "Wiley",
+      "place": "New York"
+    }
+  ]
+}

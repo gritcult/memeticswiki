@@ -1,0 +1,50 @@
+{
+  "title": "Richard Bandler",
+  "type": "person",
+  "short": "American self-help author (born 1950) who co-founded neuro-linguistic programming with John Grinder.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Linguistics"
+  ],
+  "infobox": {
+    "Born": "1950",
+    "Nationality": "American",
+    "Fields": "Self-help; psychotherapy",
+    "Known for": "Neuro-linguistic programming",
+    "Notable works": "The Structure of Magic (1975, with John Grinder)"
+  },
+  "lead": [
+    "**Richard Bandler** (born 1950) is an American writer, consultant and public speaker in the field of self-help who founded the neuro-linguistic programming (NLP) approach to psychotherapy with [[John Grinder]] in the 1970s.[1]",
+    "With Grinder he took the principle that the map is not the territory from [[Alfred Korzybski]], crediting Science and Sanity, in The Structure of Magic (1975), the founding text of NLP.[2][3] The borrowing links NLP to [[General semantics|general semantics]].[2][3]",
+    "Bandler took a BA in philosophy and psychology at the University of California, Santa Cruz, in 1973 and an MA in psychology from Lone Mountain College in 1975.[1]"
+  ],
+  "sections": [],
+  "see_also": [
+    "General semantics",
+    "Alfred Korzybski"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Richard Bandler",
+      "url": "https://en.wikipedia.org/wiki/Richard_Bandler"
+    },
+    {
+      "kind": "book",
+      "author": "Bandler, Richard; Grinder, John",
+      "year": 1975,
+      "title": "The Structure of Magic I: A Book about Language and Therapy",
+      "publisher": "Science and Behavior Books",
+      "place": "Palo Alto, California"
+    },
+    {
+      "kind": "web",
+      "author": "Suciu, Gabriel R.",
+      "title": "The Map Is Not the Territory. The Cartographers, the Humans' Territories, and the Dragons' Territories",
+      "site": "Humanising Language Teaching",
+      "url": "https://hltmag.co.uk/apr18/page/?pid=49",
+      "date": "2018-04"
+    }
+  ]
+}

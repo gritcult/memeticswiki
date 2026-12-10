@@ -1,0 +1,142 @@
+{
+  "title": "Samuel Butler (novelist)",
+  "type": "person",
+  "short": "English novelist and critic (1835 to 1902), author of Erewhon, who treated heredity as unconscious memory and imagined machines evolving like living things.",
+  "aliases": [
+    "Samuel Butler",
+    "Samuel Butler (writer)",
+    "Cellarius"
+  ],
+  "categories": [
+    "People",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "4 December 1835, Langar, Nottinghamshire, England",
+    "Died": "18 June 1902, London",
+    "Nationality": "English",
+    "Education": "Shrewsbury School; St John's College, Cambridge",
+    "Fields": "Fiction, satire, evolutionary theory",
+    "Known for": "Erewhon; \"Darwin among the Machines\"; the theory of heredity as unconscious memory",
+    "Notable works": "Erewhon (1872); Life and Habit (1878); Unconscious Memory (1880); The Way of All Flesh (1903)"
+  },
+  "lead": [
+    "**Samuel Butler** (1835 to 1902) was an English novelist and critic, best known for the satirical novel Erewhon (1872) and the posthumous The Way of All Flesh (1903), who also wrote a series of books on evolution.[1]",
+    "He holds two places in the prehistory of [[Memetics|memetics]]. In Life and Habit (1878) and Unconscious Memory (1880) he argued that heredity is a form of memory, a view that [[Richard Semon]] acknowledged when he built his theory of the [[Mneme|mneme]], a word later proposed as a possible source of [[Meme|meme]].[2][3][4][8] And in \"Darwin among the Machines\" (1863) and Erewhon's \"Book of the Machines\" he applied Darwin's theory to machines, imagining them as a kind of life that keeps evolving.[5][6]"
+  ],
+  "sections": [
+    {
+      "title": "Life",
+      "paras": [
+        "Butler was born at Langar in Nottinghamshire, educated at Shrewsbury School and St John's College, Cambridge, where he took a first in classics in 1858, and in 1859 emigrated to New Zealand to farm sheep, drafting material there that went into Erewhon.[1] Erewhon, published anonymously in 1872, made his name. He accepted evolution but rejected Darwin's mechanism of natural selection, accused [[Charles Darwin]] of slighting predecessors such as Buffon, Erasmus Darwin and Lamarck, and after a dispute over Darwin's biography of Erasmus Darwin the two became completely estranged.[1] His autobiographical novel The Way of All Flesh was published after his death, in 1903, in a cut version.[1]"
+      ]
+    },
+    {
+      "title": "Heredity as memory",
+      "paras": [
+        "Life and Habit set out Butler's main biological thesis: that an organism is a continuation of its parents, not a separate being, and that what it does without being taught is remembered from its ancestors.[1][3] He started from the observation that whenever a person can do something complicated without thinking, he must have done it many times before, so that unconscious skill is the mark of long practice; instinct, on this view, is practice repeated over many generations.[3] A hen's egg, he wrote, sets about doing what the eggs that produced its parents did, and the inference that it remembers their course seems almost irresistible; it had, he added, often been remarked that a hen is only an egg's way of making another egg.[3]",
+        "While writing the book Butler learned that the Vienna physiologist [[Ewald Hering]] had already argued, in an address of 1870, that memory is a general function of organised matter.[2][4] Unconscious Memory (1880) was written largely to show how his views related to Hering's, and it contains Butler's translation of the address.[2] The biologist Marcus Hartog, a sympathetic editor, named the chief difficulty of what he called the Hering and Butler doctrine: it is hard to see how the germ cells, screened from the experiences of the body, could carry the memory of them.[2] Vernon Kellogg described Butler's position as a sort of Butlerized Lamarckism.[1]"
+      ]
+    },
+    {
+      "title": "Influence on Semon and the mneme",
+      "paras": [
+        "In Die Mneme (1904) Semon credited Hering, the English physician [[Thomas Laycock]] and Butler as forerunners.[4] In the preface to his first edition he wrote that Butler's Life and Habit had treated the problem in more detail than Hering, and that among much that was untenable it contained many brilliant ideas, but that on the whole it was a step back from Hering and had little influence.[2] The biologist Marcus Hartog, introducing a 1910 edition of Unconscious Memory, replied that Semon's treatment of hybrids read almost like a rewriting of the corresponding section of Life and Habit in the new vocabulary of engrams and mneme.[2] Semon's book gave the words [[Engram (Semon)|engram]] and mneme their technical sense, and in 1999 [[John Laurent]] suggested that mneme, from the Greek for remembering, was a more straightforward source for Dawkins's meme than the mimeme Dawkins himself cited.[7][8] See [[History of memetics]]."
+      ]
+    },
+    {
+      "title": "Machines that evolve",
+      "paras": [
+        "\"Darwin among the Machines\", a letter to the editor signed \"Cellarius\", appeared in The Press of Christchurch, New Zealand, on 13 June 1863. It proposed that machines are a form of mechanical life which is still evolving and which could one day replace humans as the dominant species.[5] Butler expanded the idea into \"The Book of the Machines\", three chapters of Erewhon in which the narrator translates a book explaining why a revolution in Erewhon, long before, had destroyed most of its machines.[5] Reviewers took the chapters as an attempt to reduce Darwin's theory to absurdity, which Butler denied; scholars still disagree how seriously he meant them.[5]",
+        "\"The Book of the Machines\" opens the section of forerunners in #Accelerate: The Accelerationist Reader (2014), beside Karl Marx's \"Fragment on Machines\".[6] The historian George Dyson borrowed the title of the 1863 letter for his book on the evolution of global intelligence, and Frank Herbert's Butlerian Jihad in Dune is often taken as a reference to Butler.[5] See [[Universal Darwinism]]."
+      ]
+    },
+    {
+      "title": "Selected works",
+      "paras": [
+        {
+          "list": [
+            "\"Darwin among the Machines\", The Press, Christchurch, 13 June 1863.[5]",
+            "Erewhon, or Over the Range (1872).[1]",
+            "Life and Habit (1878).[3]",
+            "Evolution, Old and New (1879).[1]",
+            "Unconscious Memory (1880).[2]",
+            "Luck, or Cunning? (1887).[1]",
+            "The Way of All Flesh (1903).[1]"
+          ]
+        }
+      ]
+    }
+  ],
+  "see_also": [
+    "Richard Semon",
+    "Ewald Hering",
+    "Mneme",
+    "Universal Darwinism",
+    "History of memetics"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Samuel Butler (novelist)",
+      "url": "https://en.wikipedia.org/wiki/Samuel_Butler_(novelist)"
+    },
+    {
+      "kind": "book",
+      "author": "Butler, Samuel",
+      "year": 1910,
+      "title": "Unconscious Memory",
+      "publisher": "A. C. Fifield",
+      "place": "London",
+      "note": "New edition with an introduction by Marcus Hartog; first published 1880. Project Gutenberg eBook 6605",
+      "url": "https://www.gutenberg.org/ebooks/6605"
+    },
+    {
+      "kind": "book",
+      "author": "Butler, Samuel",
+      "year": 1910,
+      "title": "Life and Habit",
+      "publisher": "Jonathan Cape",
+      "place": "London",
+      "note": "First published 1878; chapter VIII. Project Gutenberg eBook 6138",
+      "url": "https://www.gutenberg.org/ebooks/6138"
+    },
+    {
+      "kind": "book",
+      "author": "Semon, Richard",
+      "year": 1921,
+      "title": "The Mneme",
+      "publisher": "George Allen and Unwin",
+      "place": "London",
+      "pages": "9 to 13, 24, 27, 148",
+      "url": "https://archive.org/details/cu31924100387210",
+      "note": "Translated by Louis Simon from Die Mneme als erhaltendes Prinzip im Wechsel des organischen Geschehens (1904)"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Darwin among the Machines",
+      "url": "https://en.wikipedia.org/wiki/Darwin_among_the_Machines"
+    },
+    {
+      "kind": "web",
+      "title": "#Accelerate: The Accelerationist Reader",
+      "site": "Urbanomic",
+      "url": "https://www.urbanomic.com/book/accelerate/"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Richard Semon",
+      "url": "https://en.wikipedia.org/wiki/Richard_Semon"
+    },
+    {
+      "kind": "paper",
+      "author": "Laurent, John",
+      "year": 1999,
+      "title": "A Note on the Origin of 'Memes'/'Mnemes'",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "3",
+      "pages": "20-21",
+      "url": "http://cfpm.org/jom-emit/1999/vol3/laurent_j.html"
+    }
+  ]
+}

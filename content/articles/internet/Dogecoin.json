@@ -1,0 +1,130 @@
+{
+  "title": "Dogecoin",
+  "type": "concept",
+  "short": "Cryptocurrency launched in December 2013 as a joke based on the Doge meme; the first memecoin, it rose sharply in 2021 amid attention from Elon Musk.",
+  "aliases": [
+    "DOGE",
+    "Dogecoin (cryptocurrency)"
+  ],
+  "categories": [
+    "Memes and markets",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Created by": "Billy Markus and Jackson Palmer",
+    "Launched": "6 December 2013",
+    "Mascot": "[[Doge (meme)|Doge]] (Kabosu the Shiba Inu)",
+    "Related": "[[Memecoin]], [[Meme stock]], [[Doge (meme)]]"
+  },
+  "lead": [
+    "**Dogecoin** (ticker DOGE) is a cryptocurrency created in late 2013 by Billy Markus and [[Jackson Palmer (software engineer)|Jackson Palmer]] as a joke about the speculative excitement around Bitcoin. Its name and logo come from the [[Doge (meme)|doge]] meme, built on photos of the Shiba Inu Kabosu, and it launched on 6 December 2013.[1][2]",
+    "Dogecoin is usually counted as the first [[Memecoin|memecoin]]: a coin whose value rests mainly on a shared joke, an online community and attention rather than on distinct technology or cash flows. It gained a lasting following on Reddit as a tipping currency and for charity drives, and in 2021 its market value rose into the tens of billions of dollars, driven in part by posts and public appearances by [[Elon Musk]].[1][3][4]"
+  ],
+  "sections": [
+    {
+      "title": "Creation",
+      "paras": [
+        "According to the project's own history, Markus and Palmer created Dogecoin because they felt cryptocurrency was \"taken far too seriously\".[1] Palmer, an Australian technologist, had joked on Twitter about investing in a coin based on the doge meme; Markus, a software engineer in the United States who later used the pseudonym Shibetoshi Nakamoto, offered to build it.[1][2][6] Palmer created the website and was the project's public face, while Markus wrote the first four software releases alone.[1] The coin adopted the doge image of Kabosu as its logo, linking the cryptocurrency to the meme that [[Know Your Meme]] had named top meme of 2013.[1][5]"
+      ]
+    },
+    {
+      "title": "Early community",
+      "paras": [
+        "Dogecoin spread quickly on [[Reddit]], where users tipped each other small amounts for posts and comments. The project reports that two weeks after launch it was handling more daily transactions than Bitcoin, and that its website had over a million unique visitors in its first month.[1] Both founders stepped back from development in 2014, when a volunteer core development team took over.[1]",
+        "The community became known for charitable stunts. In early 2014 it raised about 26.5 million DOGE, then worth roughly US$30,000, to help send the Jamaican bobsleigh team to the Winter Olympics in Sochi, and in March 2014 it raised over 40 million DOGE for clean-water wells in Kenya.[1] On 4 May 2014 a doge-themed car backed by Dogecoin and Reddit users raced in a NASCAR event at Talladega.[5] Palmer later wrote that scammers had exploited the coin's community in 2014 at a cost of millions of dollars to its members.[6]"
+      ]
+    },
+    {
+      "title": "The 2021 rally",
+      "paras": [
+        "Dogecoin's price climbed steeply in early 2021, during the same period as the [[GameStop short squeeze]] and the wider wave of retail speculation in [[Meme stock|meme stocks]]. By early May it had gained more than 13,000 per cent since the start of the year.[3] Elon Musk, who had repeatedly posted about the coin, hosted the American comedy programme Saturday Night Live on 8 May 2021; during the broadcast, in which he joked that Dogecoin was \"a hustle\", its price fell by as much as 30 per cent, from $0.64 to $0.49, erasing close to $20 billion in market value.[3]",
+        "Researchers have measured the effect of Musk's posts. In a 2023 event study of 47 cryptocurrency-related Twitter events, Lennart Ante found significant positive abnormal returns and trading volume after Musk's posts.[4] In an earlier account of the work, Ante reported that Musk's tweet \"One word: Doge\" was followed by a Dogecoin abnormal return of 8.16 per cent after five minutes, peaking at 17.31 per cent after an hour.[7]"
+      ]
+    },
+    {
+      "title": "Founders' views",
+      "paras": [
+        "Palmer distanced himself from cryptocurrency. In a July 2021 series of posts he described it as \"an inherently right-wing, hyper-capitalistic technology\" built to increase its proponents' wealth, said it was controlled by a powerful cartel of wealthy figures, and said he would not return to the field.[6][8]"
+      ]
+    },
+    {
+      "title": "As a meme",
+      "paras": [
+        "For the study of memes, Dogecoin shows a joke acquiring a second life as a financial asset. Its price depended heavily on attention, community identity and humour, the same forces that spread the doge image, and its biggest moves followed bursts of online attention from a few highly followed accounts.[3][4] Its success opened the way for the many later coins built on memes, from Shiba Inu to coins named after [[Pepe the Frog]], which are covered in [[Memecoin]]."
+      ]
+    }
+  ],
+  "see_also": [
+    "Doge (meme)",
+    "Memecoin",
+    "Meme stock",
+    "GameStop short squeeze",
+    "Attention economy",
+    "Virality"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "",
+      "title": "History of Dogecoin",
+      "site": "Dogecoin (Dogepedia)",
+      "url": "https://dogecoin.com/dogepedia/articles/history-of-dogecoin/"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Dogecoin",
+      "url": "https://en.wikipedia.org/wiki/Dogecoin"
+    },
+    {
+      "kind": "web",
+      "author": "Hackett, Robert",
+      "title": "Dogecoin price tumbles 30% as Elon Musk delivers crypto jokes on Saturday Night Live",
+      "site": "Fortune",
+      "url": "https://fortune.com/2021/05/09/dogecoin-price-stock-buy-elon-musk-snl-host/",
+      "date": "2021-05-09"
+    },
+    {
+      "kind": "paper",
+      "author": "Ante, Lennart",
+      "year": 2023,
+      "title": "How Elon Musk's Twitter activity moves cryptocurrency markets",
+      "journal": "Technological Forecasting and Social Change",
+      "volume": "186",
+      "pages": "122112",
+      "doi": "10.1016/j.techfore.2022.122112"
+    },
+    {
+      "kind": "thesis",
+      "author": "Peck, Andrew",
+      "year": 2017,
+      "title": "The Memetic Vernacular: Everyday Argument in the Digital Age",
+      "publisher": "University of Wisconsin-Madison",
+      "degree": "PhD dissertation",
+      "url": "https://asset.library.wisc.edu/1711.dl/ZPZFB6YGYWVDS8I/R/file-5655b.pdf"
+    },
+    {
+      "kind": "web",
+      "author": "Gault, Matthew; Pearson, Jordan",
+      "title": "Dogecoin Co-Creator Says Crypto Is 'Right-Wing, Hyper Capitalist'",
+      "site": "Vice",
+      "url": "https://www.vice.com/en/article/dogecoin-co-creator-says-crypto-is-right-wing-hyper-capitalist/",
+      "date": "2021-07-15"
+    },
+    {
+      "kind": "web",
+      "author": "Ante, Lennart",
+      "title": "The 'Musk Effect' in cryptocurrency markets",
+      "site": "Oxford Business Law Blog",
+      "url": "https://blogs.law.ox.ac.uk/business-law-blog/blog/2021/04/musk-effect-cryptocurrency-markets",
+      "date": "2021-04-22"
+    },
+    {
+      "kind": "web",
+      "author": "Li, Nicolaus",
+      "title": "Dogecoin Co-Creator Says Cryptocurrency Is Now \"Controlled by a Powerful Cartel of Wealthy Figures\"",
+      "site": "Hypebeast",
+      "url": "https://hypebeast.com/2021/7/dogecoin-co-creator-jackason-palmer-cryptocurrency-scathing-twitter-thread-info",
+      "date": "2021-07-15"
+    }
+  ]
+}

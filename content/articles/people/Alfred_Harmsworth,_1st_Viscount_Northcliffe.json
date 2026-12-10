@@ -1,0 +1,68 @@
+{
+  "title": "Alfred Harmsworth, 1st Viscount Northcliffe",
+  "short": "British newspaper proprietor (1865 to 1922), founder of the Daily Mail and wartime head of British propaganda against enemy countries in 1918.",
+  "aliases": [
+    "Viscount Northcliffe",
+    "Lord Northcliffe",
+    "Alfred Harmsworth"
+  ],
+  "infobox": {
+    "Born": "15 July 1865",
+    "Died": "14 August 1922",
+    "Nationality": "British",
+    "Occupation": "Newspaper proprietor, publisher",
+    "Known for": "Daily Mail; Director of Propaganda in Enemy Countries (1918)"
+  },
+  "lead": [
+    "**Alfred Harmsworth, 1st Viscount Northcliffe** (1865 to 1922) was a British publisher and newspaper proprietor.[1] He is part of the history of [[Psychological operations]] as the man put in charge of British propaganda aimed at enemy countries in the last year of the First World War.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Propaganda in 1918",
+      "paras": [
+        "Northcliffe built his fortune in popular journalism, launching the Daily Mail in 1896 with his brother Harold and later rescuing The Times in 1908.[2][4]",
+        "In February 1918 Northcliffe became the first Director of Propaganda in Enemy Countries and established his department at Crewe House, the London home of Lord Crewe.[5] By the Armistice, British units had launched more than 35,000 paper balloons carrying over 20 million leaflets across the German lines, and the German army offered soldiers cash for every leaflet they handed in.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Psychological operations",
+    "Propaganda"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Alfred Harmsworth, 1st Viscount Northcliffe (Q335193)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q335193"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Alfred Harmsworth, 1st Viscount Northcliffe",
+      "url": "https://en.wikipedia.org/wiki/Alfred_Harmsworth,_1st_Viscount_Northcliffe"
+    },
+    {
+      "kind": "web",
+      "author": "Cook, Chaveso; Cowen, David",
+      "title": "Psychological Operations versus Military Information Support Operations and an Analysis of Organizational Change (Military Review, 6 March 2018)",
+      "site": "Psywarrior (reprint)",
+      "url": "https://psywarrior.com/PSYOPvsMiso.htm",
+      "date": "2018-03-06"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Daily Mail",
+      "url": "https://en.wikipedia.org/wiki/Daily_Mail"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Department of Propaganda in Enemy Countries",
+      "url": "https://en.wikipedia.org/wiki/Department_of_Propaganda_in_Enemy_Countries"
+    }
+  ],
+  "type": "person",
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ]
+}

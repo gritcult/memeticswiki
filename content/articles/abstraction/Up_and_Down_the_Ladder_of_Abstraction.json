@@ -1,0 +1,32 @@
+{
+  "title": "Up and Down the Ladder of Abstraction",
+  "type": "work",
+  "short": "Bret Victor's 2011 interactive essay on understanding systems by moving between concrete instances and abstractions over them.",
+  "aliases": ["Ladder of Abstraction (Bret Victor)", "Up and Down the Ladder of Abstraction: A Systematic Approach to Interactive Visualization"],
+  "categories": ["Abstraction", "Computing"],
+  "infobox": {
+    "Author": "[[Bret Victor]]",
+    "Published": "October 2011",
+    "Publisher": "worrydream.com (self-published online)",
+    "Related": "[[Ladder of abstraction]], [[Abstraction (computer science)]]"
+  },
+  "lead": [
+    "**Up and Down the Ladder of Abstraction: A Systematic Approach to Interactive Visualization** is an interactive essay by the American interface designer [[Bret Victor]], published on his website in October 2011.[1] Using a simple simulated car that steers itself along a road, it argues that people come to understand a system by climbing to higher levels of abstraction, where they see its behaviour across many cases at once, and stepping back down to concrete cases, and that the movement between levels is where insight comes from.[1]",
+    "The essay borrows the image of a [[Ladder of abstraction|ladder of abstraction]], best known from [[S. I. Hayakawa]]'s writing on language, but gives it a different sense: its rungs are levels of abstraction over the variables of a dynamic system rather than levels of generality in words.[1][2]"
+  ],
+  "sections": [
+    {"title": "Content", "paras": [
+      "The essay begins \"standing on concrete\": a car with a sensor that reports whether it is on the road, left of it or right of it, and a rule that turns the car at a fixed rate to correct itself. The reader first controls time with a slider and watches a single run.[1] Victor then abstracts over time, drawing the car's whole trajectory at once, and over the parameters of the algorithm, plotting the result for every turning rate together, and finally over the data, showing how the behaviour changes across many shapes of road.[1] At each level the reader can point at any part of an abstract plot to step back down and see the concrete run it summarises.[1]",
+      "Victor credits the computer science idea of \"abstracting over a variable\" as his model for each step up the ladder, and names [[Richard Hamming]], [[Alan Kay]] and Oliver Steele among his inspirations.[1] He states his thesis in one line: the movement up and down the ladder is \"where the deepest insights are born\".[1] Appendices discuss implementation tools and compare the approach with symbolic abstraction in mathematics, arguing that designers should build their own tools for exploring a system.[1]"
+    ]},
+    {"title": "Significance", "paras": [
+      "The essay is itself an example of what it recommends: the reader manipulates the model directly instead of reading a fixed account of it.[1] For the study of [[Abstraction|abstraction]] it is a clear modern statement of an old idea: that an abstraction is useful only while it can be traced back to the concrete cases it compresses. This links it to [[Alfred Korzybski]]'s warnings about confusing levels of abstraction and to the computing idea of an [[Abstraction layer|abstraction layer]], while turning both into a method for design rather than a warning.[2][3]"
+    ]}
+  ],
+  "see_also": ["Ladder of abstraction", "Abstraction", "Abstraction (computer science)", "Map and territory", "S. I. Hayakawa"],
+  "sources": [
+    {"kind": "web", "author": "Victor, Bret", "title": "Up and Down the Ladder of Abstraction: A Systematic Approach to Interactive Visualization", "site": "worrydream.com", "url": "https://worrydream.com/LadderOfAbstraction/", "date": "2011-10"},
+    {"kind": "book", "author": "Hayakawa, S. I.", "year": 1941, "title": "Language in Action: A Guide to Accurate Thinking, Reading and Writing", "publisher": "Harcourt, Brace and Company", "place": "New York", "pages": "94-97", "url": "https://archive.org/details/languageinaction00inhaya"},
+    {"kind": "book", "author": "Korzybski, Alfred", "year": 1994, "title": "Science and Sanity: An Introduction to Non-Aristotelian Systems and General Semantics", "edition": "5th", "publisher": "Institute of General Semantics", "place": "Englewood, New Jersey", "isbn": "0-937298-01-8"}
+  ]
+}

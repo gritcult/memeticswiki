@@ -1,0 +1,48 @@
+{
+  "title": "Edmund Husserl",
+  "type": "person",
+  "short": "German philosopher (1859 to 1938), founder of phenomenology, grouped with Brentano's pupils among early realists about abstract entities.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "8 April 1859",
+    "Died": "27 April 1938",
+    "Nationality": "German (born in the Austrian Empire)",
+    "Fields": "Philosophy",
+    "Known for": "Phenomenology"
+  },
+  "lead": [
+    "**Edmund Husserl** (1859 to 1938) was a German philosopher, known as the father of phenomenology.[1] In the philosophy of [[Abstract object|abstract objects]] he is named among the thinkers who, after [[Bernard Bolzano]], held that some entities exist outside space, time and mind.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Place in the abstract objects debate",
+      "paras": [
+        "Bernard Bolzano had made claims of this kind in 1837, as did [[Franz Brentano]] and his pupils [[Alexius Meinong]] and Husserl.[2] Frege did not call these entities abstract; the older word was enlisted for them as the new realism was absorbed into English-speaking philosophy.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstract object"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Edmund Husserl (Q58586)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q58586"
+    },
+    {
+      "kind": "web",
+      "author": "Falguera, José L.; Martínez-Vidal, Concha; Rosen, Gideon",
+      "title": "Abstract Objects",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/abstract-objects/",
+      "date": "2001-07-19"
+    }
+  ]
+}

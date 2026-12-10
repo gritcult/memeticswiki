@@ -1,0 +1,129 @@
+{
+  "title": "Keith Henson",
+  "type": "person",
+  "short": "American engineer and writer (born 1942), co-founder of the L5 Society, who coined the word memeoid and wrote early essays on memes.",
+  "aliases": [
+    "H. Keith Henson",
+    "Howard Keith Henson",
+    "Henson"
+  ],
+  "categories": [
+    "People",
+    "Memetics",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "1942",
+    "Nationality": "American",
+    "Education": "University of Arizona (electrical engineering)",
+    "Occupation": "Electrical engineer, writer",
+    "Known for": "Co-founding the L5 Society; the terms memeoid and belief-space",
+    "Notable works": "\"Memes, L5 and the Religion of the Space Colonies\" (1985); \"Memetics and the Modular-Mind\" (1987); \"Evolutionary Psychology, Memes and the Origin of War\" (2006)"
+  },
+  "lead": [
+    "**H. Keith Henson** (born 1942) is a US electronics engineer and author who in 1975 co-founded the L5 Society, an organisation promoting space colonies.[1][2] He wrote about [[Meme|memes]] from the mid-1980s, following [[Richard Dawkins]] and [[Douglas Hofstadter]], and is credited with the word memeoid, for a person so taken over by a meme that their own survival stops mattering to them.[3][1][4]",
+    "Glenn Grant's [[Memetic Lexicon]] of 1990 credited Henson with several of its entries, including belief-space, the memeoid, and observations on cults, memetic drift and tolerance, and those credits passed into the MADRU wiki.[4][5] In 1987 he argued that memetics needed evolutionary psychology to understand the hosts of memes, a theme he returned to in later work on war.[3][6]"
+  ],
+  "sections": [
+    {
+      "title": "Life",
+      "paras": [
+        "Henson studied electrical engineering at the University of Arizona and worked as a designer of analogue electronics before setting up his own company.[1] After reading Gerard K. O'Neill's proposals for space colonies in 1974, he and his then wife [[Carolyn Meinel]] founded the L5 Society in 1975; it merged with the National Space Institute in 1987 to form the National Space Society.[1][2] He co-wrote papers on space manufacturing with [[K. Eric Drexler|Eric Drexler]] for conferences at Princeton.[1]",
+        "From 1985 Henson was involved with the cryonics organisation Alcor, for whose magazine he wrote a column, and he later moved to Silicon Valley, where his work included software for Project Xanadu.[1] By his own account he was for a time the memetics editor of the transhumanist magazine Extropy.[2]",
+        "Henson was also an online critic of the Church of Scientology, and in April 2001 a jury in Riverside County, California, convicted him on a single misdemeanour charge of threatening to interfere with Scientologists' free exercise of religion, a verdict the Electronic Frontier Foundation said appeared to violate his right to free speech.[7]"
+      ]
+    },
+    {
+      "title": "Memetics",
+      "paras": [
+        "Henson's interest in memes grew out of the L5 Society. Looking back in a 2003 interview, he described the space colony idea as a meme that spread as an answer to the anxiety caused by the Limits to Growth meme of the early 1970s, and the society's work as an attempt to infect as many people as possible with it.[2] Hofstadter's Metamagical Themas (1985) credits his wife, Arel Lucas, with proposing memetics as the name for the study of memes.[8][1]",
+        "In \"Memes, L5 and the Religion of the Space Colonies\", in L5 News in September 1985, Henson introduced the word memeoid; Dawkins quoted his definition and cited the article in the expanded second edition of [[The Selfish Gene]] (1989).[11][1] In August 1987 he published \"Memetics and the Modular-Mind\" in the science fiction magazine Analog, which made the case that memetics must take account of the evolved psychology of a meme's hosts, and wrote \"Memes, Meta-Memes and Politics\", which circulated online before it was printed.[3][1]",
+        "Grant's [[Memetic Lexicon]] drew on these essays. It credited Henson with the idea of belief-space, the limit on how many memes one person can carry and pass on, over which memes compete; with a definition of the memeoid as someone \"whose behavior is so strongly influenced by a [meme] that their own survival becomes inconsequential in their own minds\"; with a list of the features of cult memes; with the remark that written texts slow the [[Memetic drift|memetic drift]] of dogmas; and with an account of tolerance as a meta-meme that evolved much as co-operation did.[4] The MADRU wiki kept these entries, with the credits to Henson, on its pages for belief space, memeoid and tolerance.[5][9][10]",
+        "In later work Henson connected memetics with evolutionary psychology and the causes of war, in a 2006 paper titled \"Evolutionary Psychology, Memes and the Origin of War\".[6]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetic Lexicon",
+    "Mind virus",
+    "Memetic drift",
+    "Metamagical Themas",
+    "Memeplex"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Keith Henson",
+      "url": "https://en.wikipedia.org/wiki/Keith_Henson"
+    },
+    {
+      "kind": "archive",
+      "author": "Sirius, R. U.",
+      "year": 2007,
+      "title": "Keith Henson Talks about Memetics, Evolutionary Psychology & Scientology",
+      "site": "10 Zen Monkeys, Wayback Machine capture of 3 April 2007",
+      "url": "https://web.archive.org/web/20070403004147/http://www.10zenmonkeys.com/2007/02/05/a-reprint-of-an-interview-with-keith-henson-by-ru-sirius-2/"
+    },
+    {
+      "kind": "madru",
+      "page": "Memetics"
+    },
+    {
+      "kind": "web",
+      "author": "Grant, Glenn",
+      "title": "Memetic Lexicon",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/MEMLEX.html"
+    },
+    {
+      "kind": "madru",
+      "page": "Belief space"
+    },
+    {
+      "kind": "paper",
+      "author": "Henson, H. Keith",
+      "year": 2006,
+      "title": "Evolutionary Psychology, Memes and the Origin of War",
+      "journal": "Mankind Quarterly",
+      "volume": "46",
+      "issue": "4",
+      "pages": "443-459",
+      "doi": "10.46469/mq.2006.46.4.3"
+    },
+    {
+      "kind": "web",
+      "title": "Conviction of Scientology Critic Raises Free Speech Issue (EFFector vol. 14, no. 13)",
+      "site": "Electronic Frontier Foundation",
+      "url": "https://www.eff.org/effector/14/13",
+      "date": "2001-06-29"
+    },
+    {
+      "kind": "chapter",
+      "author": "Hofstadter, Douglas R.",
+      "year": 1985,
+      "title": "On Viral Sentences and Self-Replicating Structures",
+      "book": "Metamagical Themas: Questing for the Essence of Mind and Pattern",
+      "publisher": "Basic Books",
+      "place": "New York",
+      "isbn": "0-465-04540-5"
+    },
+    {
+      "kind": "madru",
+      "page": "Memeoid"
+    },
+    {
+      "kind": "madru",
+      "page": "Tolerance"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1989,
+      "title": "The Selfish Gene",
+      "edition": "2nd edition",
+      "chapter": "endnotes to chapter 11, and bibliography item 94",
+      "publisher": "Oxford University Press",
+      "place": "Oxford"
+    }
+  ]
+}

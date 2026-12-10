@@ -1,0 +1,204 @@
+{
+  "title": "Memetics Wiki",
+  "type": "work",
+  "short": "MADRU's wiki on memetics and abstraction, hosted on Miraheze from December 2018 until its closure in 2026; 241 of its pages survive in archived copies.",
+  "aliases": [
+    "MADRU wiki",
+    "memetics.miraheze.org",
+    "MADRU Memetics Wiki"
+  ],
+  "categories": [
+    "MADRU",
+    "Memetics",
+    "Organisations"
+  ],
+  "infobox": {
+    "Type": "Wiki (MediaWiki)",
+    "Host": "Miraheze, memetics.miraheze.org",
+    "Created": "21 December 2018",
+    "Publisher": "[[MADRU]]",
+    "Licence": "CC BY 4.0",
+    "Status": "Closed for inactivity in 2026, later deleted",
+    "Pages preserved": "241"
+  },
+  "lead": [
+    "The **Memetics Wiki** was the wiki of [[MADRU]], the Memetics and Abstraction Decentralised Research Unit founded by [[GRITCULT]]. It ran on the free wiki host Miraheze at memetics.miraheze.org, where it was created on 21 December 2018, and it served as MADRU's main public output: a collaborative glossary of [[Memetics|memetics]], [[Abstraction|abstraction]], cybernetics and related fields, together with the group's onboarding page and manifesto.[1][3][5]",
+    "Most of its surviving pages were last edited in the first five months of 2019. Users asked Miraheze's stewards to reopen it in late 2022 so that its contents could be saved, and in 2026 it was closed under Miraheze's dormancy rules and then deleted.[13][14][15][16] Copies of 241 of its pages made by the Internet Archive between 2021 and 2025 were used to rebuild them, and they are now published on this site alongside its own articles.[6][17]"
+  ],
+  "sections": [
+    {
+      "title": "Creation",
+      "paras": [
+        "The wiki was being set up by 20 December 2018, and the next day a Miraheze steward confirmed that the requested wiki had been created at memetics.miraheze.org.[2][1] The oldest last-edited dates among the surviving pages are 29 December 2018, on the pages \"Information theory and memetics\" and \"Memetic typology\".[17][18]",
+        "MADRU's onboarding page described the wiki as a conceptual network of nodes, each holding a definition or exposition of a concept, joined by typed links into a loose hierarchy of parent and child nodes.[3][4] That description, and parts of the manifesto beside it, were adapted from the overview of the [[Principia Cybernetica Project]], the collaborative cybernetics project that [[Valentin Turchin]] and [[Cliff Joslyn]] founded in the late 1980s and [[Francis Heylighen]] joined in 1990, which the page cites in its notes.[3][7][23] The page listed the wiki's aims as open-source research, collaborative theory-building, the logging of mental models and a semantic network that could become the starting point for a journal.[3]"
+      ]
+    },
+    {
+      "title": "Growth and content, 2019 to 2021",
+      "paras": [
+        "At MADRU's public launch on 18 February 2019, an open-source wiki on memetics and abstraction headed the list of its projects.[8] The domain madru.org was set up as a frame around the wiki's main page.[19] Anyone who wanted to contribute was invited to create an account and start a page, and a later plan divided the wiki into introductory, intermediate and academic tiers.[9][10]",
+        "Of the 241 pages that survive, 224 were last edited in 2019, and the busiest months were January to May of that year.[17] The Main Page was an alphabetical directory of terms, from \"abstract\" to \"Zeno effect\", which by 2025 held several hundred entries; 157 of its links pointed to pages that had never been written.[6] Most surviving pages are short: 77 have fewer than 50 words.[17] Alongside notes on MADRU's own terms, such as [[Memetic gravity]], [[Memetic time dilation]], [[Epimemetics]], [[Vaccime]], [[Dennett's number]] and [[Blackmore's law]], the wiki gathered definitions from established memetics and neighbouring fields.[5][17] Fifteen short entries carry the \"(GMG)\" tag of Glenn Grant's 1990 [[Memetic Lexicon]], and several long pages reproduce outside texts with a link to their source, among them Principia Cybernetica's Cybernetic Manifesto and a 2011 blog post on memetic organisms.[17][20][21]",
+        "The pace slowed after 2019. By March 2020 MADRU was described as having a community problem and a quiet Discord server, and in June 2020 the wiki was summed up as essentially a collection of resources and bookmarks.[11][12] In August 2020 it was still online and drawing traffic, and an audit of its pages was planned after a period of neglect.[22] The page \"Memetics\", one of the longest, was last edited in May 2021.[17]"
+      ]
+    },
+    {
+      "title": "Reopening requests, 2022",
+      "paras": [
+        "Miraheze closes wikis that go without edits for long periods. In November 2022 two users asked its stewards to reopen the memetics wiki so that its contents could be kept and backed up.[13] A steward first replied that the wiki was neither closed nor deleted, then withdrew the reply, and both requests were marked done on 1 December 2022.[13] The Main Page and the onboarding page were edited again on 21 March 2023, and the Main Page once more in August 2025.[5][6]"
+      ]
+    },
+    {
+      "title": "Final closure and deletion",
+      "paras": [
+        "An archived copy from 12 March 2026 shows a notice that the wiki had been marked inactive after 60 days without edits and would be closed under Miraheze's dormancy policy if no activity followed.[14] By 4 April 2026 the notice said the wiki had been closed automatically after 120 days without edits and could be deleted if not reopened within six months.[15] On 5 December 2026 the address returned a \"Wiki deleted\" page.[16]"
+      ]
+    },
+    {
+      "title": "Preservation",
+      "paras": [
+        "The Internet Archive saved the Main Page many times between August 2019 and November 2026, and saved most of the other pages at least once.[6][15] The 241 pages kept on this site were rebuilt from those copies, captured between March 2021 and April 2025, with each page's last-edited date taken from the archived footer.[17] The wiki's text was published under the Creative Commons Attribution 4.0 licence, which allows it to be reused with credit.[6] On this site a preserved page appears as a MADRU tab on the matching article, so the original definitions can be read beside the new ones."
+      ]
+    }
+  ],
+  "see_also": [
+    "MADRU",
+    "GRITCULT",
+    "Principia Cybernetica Project",
+    "Memetic Lexicon",
+    "We Are Hosts for Memes"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Void (Miraheze steward)",
+      "title": "User talk:ExGenesis: Wiki created",
+      "site": "Miraheze Meta",
+      "url": "https://meta.miraheze.org/wiki/User_talk:ExGenesis",
+      "date": "2018-12-21"
+    },
+    {
+      "kind": "post",
+      "id": "1075725233737342976",
+      "q": "Currently creating a wiki."
+    },
+    {
+      "kind": "madru",
+      "page": "The MADRU"
+    },
+    {
+      "kind": "archive",
+      "title": "The MADRU (MADRU Memetics Wiki, archived copy)",
+      "site": "Internet Archive",
+      "url": "https://web.archive.org/web/20240625075634/https://memetics.miraheze.org/wiki/The_MADRU"
+    },
+    {
+      "kind": "madru",
+      "page": "Main Page"
+    },
+    {
+      "kind": "archive",
+      "title": "Main Page (memetics.miraheze.org, archived 6 December 2025)",
+      "site": "Internet Archive",
+      "url": "https://web.archive.org/web/20251206183604/https://memetics.miraheze.org/wiki/Main_Page",
+      "date": "2025-12-06"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis; Joslyn, Cliff; Turchin, Valentin",
+      "title": "Overview of Principia Cybernetica",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/NUTSHELL.html",
+      "date": "2001-01-16"
+    },
+    {
+      "kind": "post",
+      "id": "1097620966740541441",
+      "q": "Memetics & abstraction open source wiki"
+    },
+    {
+      "kind": "post",
+      "id": "1083639330948681728",
+      "q": "create an account n spin up a page on the wiki"
+    },
+    {
+      "kind": "post",
+      "id": "1103655802215256064",
+      "q": "need to create tiered sections of the wiki. intro, intermediate, academic."
+    },
+    {
+      "kind": "post",
+      "id": "1236428082673836032",
+      "q": "does have a \"community problem\", but there are some good connections in the discord, but very quiet."
+    },
+    {
+      "kind": "post",
+      "id": "1274159724519440384",
+      "q": "its essentially a wiki of resources and bookmarks."
+    },
+    {
+      "kind": "web",
+      "title": "Steward requests/Reopening wikis/Archive 12",
+      "site": "Miraheze Meta",
+      "url": "https://meta.miraheze.org/wiki/Steward_requests/Reopening_wikis/Archive_12",
+      "date": "2022-12-01"
+    },
+    {
+      "kind": "archive",
+      "title": "Main Page (memetics.miraheze.org, archived 12 March 2026)",
+      "site": "Internet Archive",
+      "url": "https://web.archive.org/web/20260312080454/https://memetics.miraheze.org/wiki/Main_Page",
+      "date": "2026-03-12"
+    },
+    {
+      "kind": "archive",
+      "title": "Main Page (memetics.miraheze.org, archived 4 April 2026)",
+      "site": "Internet Archive",
+      "url": "https://web.archive.org/web/20260404083655/https://memetics.miraheze.org/wiki/Main_Page",
+      "date": "2026-04-04"
+    },
+    {
+      "kind": "web",
+      "title": "Wiki deleted (memetics.miraheze.org)",
+      "site": "Miraheze",
+      "url": "https://memetics.miraheze.org/wiki/Main_Page",
+      "date": "2026-12-05"
+    },
+    {
+      "kind": "archive",
+      "title": "memetics.miraheze.org/wiki/* (index of Internet Archive captures)",
+      "site": "Internet Archive",
+      "url": "https://web.archive.org/web/*/memetics.miraheze.org/wiki/*"
+    },
+    {
+      "kind": "madru",
+      "page": "Information theory and memetics"
+    },
+    {
+      "kind": "archive",
+      "title": "MADRU (madru.org, archived 23 February 2019)",
+      "site": "Internet Archive",
+      "url": "https://web.archive.org/web/20190223015328/http://madru.org/",
+      "date": "2019-02-23"
+    },
+    {
+      "kind": "madru",
+      "page": "Cybernetic manifesto"
+    },
+    {
+      "kind": "madru",
+      "page": "Memetic organism"
+    },
+    {
+      "kind": "post",
+      "id": "1295840171431211011",
+      "q": "been on the back burner for a while"
+    },
+    {
+      "kind": "web",
+      "title": "History of the Principia Cybernetica Project",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/HISTORY.html",
+      "date": "1998-06-19"
+    }
+  ]
+}

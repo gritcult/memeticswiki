@@ -1,0 +1,121 @@
+{
+  "title": "Adam Kuper",
+  "type": "person",
+  "short": "South African-born British social anthropologist (born 1941), a leading critic of memetics who denied that culture is made of separable, gene-like units.",
+  "aliases": [
+    "Kuper"
+  ],
+  "categories": [
+    "People",
+    "Criticism",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "29 December 1941, Johannesburg",
+    "Nationality": "British (born in South Africa)",
+    "Fields": "Social anthropology, history of anthropology",
+    "Institutions": "Makerere University; University College London; Leiden University; Brunel University; London School of Economics",
+    "Education": "University of the Witwatersrand (BA, 1961); University of Cambridge (PhD, 1966)",
+    "Known for": "Critiques of the culture concept and of memetics",
+    "Notable works": "The Invention of Primitive Society (1988); Culture: The Anthropologists' Account (1999); \"If memes are the answer, what is the question?\" (2000)"
+  },
+  "lead": [
+    "**Adam Kuper** (born 1941) is a South African-born British social anthropologist and historian of anthropology, who taught at Leiden University and Brunel University and is a Fellow of the British Academy.[1][2]",
+    "He is one of the main critics of [[Memetics|memetics]]. In his chapter for [[Darwinizing Culture]] (2000), \"If memes are the answer, what is the question?\", he argued that the culture which memetics set out to explain is itself an incoherent target, that cultural traits are not separable, gene-like particles, and that memetics had yet to produce an original and plausible analysis of any cultural or social process.[3][4]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Kuper was born in Johannesburg on 29 December 1941. He took a BA at the University of the Witwatersrand in 1961 and a PhD at the University of Cambridge in 1966, as a graduate student of King's College, with a thesis on kinship and politics in a Kgalagari village.[1][2] He taught at Makerere University from 1967 to 1970 and at University College London from 1970 to 1976, was professor of African anthropology at Leiden from 1976 to 1985, and from 1985 to 2008 worked at Brunel University, where he was the first head of human sciences. He later held visiting posts at Boston University and the London School of Economics.[2]",
+        "He was the first president of the European association of social anthropologists. He was elected a Fellow of the British Academy in 2000 and received the Royal Anthropological Institute's Rivers Memorial Medal in 2000 and its Huxley Memorial Medal in 2007.[2]"
+      ]
+    },
+    {
+      "title": "Critique of the culture concept",
+      "paras": [
+        "Much of Kuper's work examines the history of anthropology's own ideas, in books such as The Invention of Primitive Society (1988), The Chosen Primate (1994) and Culture: The Anthropologists' Account (1999).[2] In Culture he argued against cultural determinism and held that political and economic forces, social institutions and biological processes all belong in any complete explanation of why people think and act as they do.[5]"
+      ]
+    },
+    {
+      "title": "Critique of memetics",
+      "paras": [
+        "Kuper's chapter in Robert Aunger's volume Darwinizing Culture: The Status of Memetics as a Science, where he wrote alongside critics such as [[Dan Sperber]] and [[Maurice Bloch]] and defenders such as [[Susan Blackmore]], carried his doubts about the culture concept over to memes.[3][6] He argued that the notion of culture on which [[Richard Dawkins|Dawkins]] relied was out of date, since the word had once meant the refined taste of an elite and now mostly meant shared beliefs, and that culture so understood was an incoherent target.[4]",
+        "He put the central objection plainly: \"Unlike genes, cultural traits are not particulate.\"[4] An idea about God, for example, cannot be lifted out of the other ideas it is bound up with in a particular religion.[4][7] He added that cultural traits are not philosophical ideas and are not shaped mainly by other ideas, and concluded that memetics had not yet offered an original, plausible analysis of any cultural or social process.[4]"
+      ]
+    },
+    {
+      "title": "Reception",
+      "paras": [
+        "Accounts of the debate list Kuper with Sperber, [[Robert Boyd]] and [[Peter Richerson]], and [[Stephen Jay Gould]] among the strongest critics of memetics, and his point that culture does not come in separable units remains one of the standard objections to meme-based models of culture.[7][4] See [[Criticism of memetics]]."
+      ]
+    }
+  ],
+  "see_also": [
+    "Criticism of memetics",
+    "Darwinizing Culture",
+    "Dan Sperber",
+    "Memetics"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Adam Kuper (Q4679378)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4679378"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Adam Kuper",
+      "url": "https://en.wikipedia.org/wiki/Adam_Kuper"
+    },
+    {
+      "kind": "book",
+      "author": "Aunger, Robert (ed.)",
+      "year": 2000,
+      "title": "Darwinizing Culture: The Status of Memetics as a Science",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "isbn": "0-19-263244-2",
+      "doi": "10.1093/acprof:oso/9780192632449.001.0001"
+    },
+    {
+      "kind": "chapter",
+      "author": "Kuper, Adam",
+      "year": 2000,
+      "title": "If memes are the answer, what is the question?",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "publisher": "Oxford University Press",
+      "pages": "174-188",
+      "doi": "10.1093/acprof:oso/9780192632449.003.0009",
+      "url": "https://academic.oup.com/book/34698/chapter/296197844"
+    },
+    {
+      "kind": "book",
+      "author": "Kuper, Adam",
+      "year": 1999,
+      "title": "Culture: The Anthropologists' Account",
+      "publisher": "Harvard University Press",
+      "place": "Cambridge, Massachusetts",
+      "isbn": "0-674-17957-9"
+    },
+    {
+      "kind": "chapter",
+      "author": "Boyd, Robert; Richerson, Peter J.",
+      "year": 2000,
+      "title": "Memes: Universal acid or a better mousetrap?",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "publisher": "Oxford University Press",
+      "pages": "142-162",
+      "doi": "10.1093/acprof:oso/9780192632449.003.0007"
+    },
+    {
+      "kind": "web",
+      "author": "Lewens, Tim; Buskell, Andrew",
+      "title": "Cultural Evolution",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/evolution-cultural/",
+      "date": "2023-05-22"
+    }
+  ]
+}

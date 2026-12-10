@@ -1,0 +1,49 @@
+{
+  "title": "Adrian Chen",
+  "type": "person",
+  "short": "American journalist who described the Internet Research Agency's St Petersburg office for The New York Times Magazine in 2015.",
+  "aliases": [
+    "Chen"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Born": "23 November 1984",
+    "Nationality": "American",
+    "Fields": "Journalism",
+    "Known for": "\"The Agency\" (2015)"
+  },
+  "lead": [
+    "**Adrian Chen** (born 1984) is an American journalist and blogger, born in New York City.[1] He is cited for \"The Agency\", his 2015 report on the [[Internet Research Agency]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "The Agency",
+      "paras": [
+        "In June 2015 Chen described the agency's office building at 55 Savushkina Street in St Petersburg for The New York Times Magazine, and linked the agency to a September 2014 hoax that falsely reported a chemical plant explosion in Louisiana.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Internet Research Agency"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Adrian Chen (Q16203182)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q16203182"
+    },
+    {
+      "kind": "web",
+      "author": "Chen, Adrian",
+      "title": "The Agency",
+      "site": "The New York Times Magazine",
+      "url": "https://www.nytimes.com/2015/06/07/magazine/the-agency.html",
+      "date": "2015-06-02"
+    }
+  ]
+}

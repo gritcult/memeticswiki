@@ -1,0 +1,80 @@
+{
+  "title": "Charles Darwin",
+  "type": "person",
+  "short": "English naturalist (1809 to 1882) whose Descent of Man is cited as a forerunner of cultural evolution and group selection theory.",
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "12 February 1809",
+    "Died": "19 April 1882",
+    "Nationality": "English",
+    "Fields": "Natural history, evolutionary biology",
+    "Known for": "Theory of evolution by natural selection",
+    "Notable works": "The Descent of Man (1871)"
+  },
+  "lead": [
+    "**Charles Darwin** (1809 to 1882) was an English naturalist, geologist and biologist, known for the theory of evolution by natural selection.[1] [[Cultural evolution]] and memetics draw on his argument that the processes that shape species also shape human culture.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Role in cultural evolution",
+      "paras": [
+        "In The Descent of Man (1871) Darwin drew on the philologists of his day to argue that languages, like species, develop gradually, and he described the two processes as curiously parallel.[3] Alex Mesoudi took the phrase for the title of a 2017 survey of the prospects for a science of cultural evolution.[2]",
+        "The same book carries an early statement of [[Cultural group selection]]. Darwin suggested that a tribe whose members were courageous, sympathetic and loyal to each other would tend to defeat a tribe whose members were not, and used this to explain how moral qualities could spread.[4][5]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cultural evolution",
+    "Cultural group selection",
+    "Donald T. Campbell"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Charles Darwin (Q1035)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1035"
+    },
+    {
+      "kind": "paper",
+      "author": "Mesoudi, Alex",
+      "year": 2017,
+      "title": "Pursuing Darwin's curious parallel: prospects for a science of cultural evolution",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "114",
+      "issue": "30",
+      "pages": "7853-7860",
+      "doi": "10.1073/pnas.1620741114"
+    },
+    {
+      "kind": "book",
+      "author": "Darwin, Charles",
+      "year": 1871,
+      "title": "The Descent of Man, and Selection in Relation to Sex",
+      "publisher": "John Murray",
+      "place": "London",
+      "pages": "vol. 1, 59-61"
+    },
+    {
+      "kind": "web",
+      "author": "Lewens, Tim; Buskell, Andrew",
+      "title": "Cultural Evolution",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/evolution-cultural/",
+      "date": "2023-05-22"
+    },
+    {
+      "kind": "book",
+      "author": "Darwin, Charles",
+      "year": 1871,
+      "title": "The Descent of Man, and Selection in Relation to Sex",
+      "publisher": "John Murray",
+      "place": "London",
+      "pages": "vol. 1, 162"
+    }
+  ]
+}

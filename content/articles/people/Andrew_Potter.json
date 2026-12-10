@@ -1,0 +1,113 @@
+{
+  "title": "Andrew Potter",
+  "type": "person",
+  "short": "Canadian philosopher and journalist (born 1972), co-author with Joseph Heath of The Rebel Sell (2004), a critique of counterculture and culture jamming.",
+  "aliases": [
+    "Potter"
+  ],
+  "categories": [
+    "People",
+    "Criticism"
+  ],
+  "infobox": {
+    "Born": "1972, Teulon, Manitoba",
+    "Nationality": "Canadian",
+    "Fields": "Philosophy, journalism, public policy",
+    "Institutions": "Trent University; Ottawa Citizen; McGill University",
+    "Education": "McGill University (BA); University of Toronto (MA, PhD)",
+    "Known for": "Critique of countercultural rebellion and culture jamming",
+    "Notable works": "The Rebel Sell (2004, with Joseph Heath); The Authenticity Hoax (2010)"
+  },
+  "lead": [
+    "**Andrew Potter** (born 1972) is a Canadian philosopher, journalist and editor, formerly editor-in-chief of the Ottawa Citizen and an associate professor at McGill University's Max Bell School of Public Policy.[1][2]",
+    "With the philosopher [[Joseph Heath]] he wrote The Rebel Sell: Why the Culture Can't Be Jammed (2004), published in the United States as Nation of Rebels, which argued that countercultural rebellion, including the [[Culture jamming|culture jamming]] promoted by [[Adbusters]], does not threaten consumer capitalism but helps to drive it.[3][4][5][6]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Potter was born in Teulon, Manitoba, in 1972. He took a BA in philosophy at McGill University and an MA and PhD in philosophy at the University of Toronto, followed by postdoctoral work at the ethics research centre (CREUM) of the University of Montreal.[2][1] He taught philosophy at Trent University in Peterborough from 2001 to 2004.[2]",
+        "He then moved into journalism, writing a column for Maclean's from 2007 to 2012 and working as features editor of Canadian Business before joining the Ottawa Citizen, where he became managing editor in 2011 and editor-in-chief in December 2013.[2] In 2013 he and the paper received the Michener Award for reporting on the robocalls scandal.[2] He became director of the McGill Institute for the Study of Canada in 2016, resigned the post in March 2017 after a Maclean's article on what he called Quebec's social malaise, and remained at McGill as an associate professor.[2]"
+      ]
+    },
+    {
+      "title": "The Rebel Sell",
+      "paras": [
+        "The Rebel Sell was published by HarperCollins in Toronto in 2004, and as Nation of Rebels: Why Counter Culture Became Consumer Culture by HarperBusiness in the United States in 2005.[3][6][4] Heath and Potter argued that consumer spending is driven less by conformity than by competitive consumption, the pursuit of status and distinction through what one buys, and that self-styled rebels and nonconformists are among its main drivers.[4][6] Because rebellion supplies the market with novelty and fashion, rebels cannot sell out; they were never outside the market to begin with.[6]",
+        "In this account the rebel consumer is never subversive, and culture jamming is largely inconsequential, letting people claim political meaning for lifestyle choices.[4] The authors traced most social problems to collective action problems and favoured institutional remedies, such as removing the tax deduction for advertising.[4][5] Adbusters and Naomi Klein were among their main targets, along with films such as American Beauty and Fight Club.[5] See [[Kalle Lasn]]."
+      ]
+    },
+    {
+      "title": "Reception",
+      "paras": [
+        "Reviews were mixed. A review in The Guardian called the argument important and original but found it in places unfair, light on evidence and repetitively polemical.[4] Geoff Hamilton judged it a persuasive critique of the habit of equating all deviance with dissent, though the authors \"can, at times, seem unfairly dismissive of the discontent\" behind the movements they criticised.[5] Publishers Weekly found the arguments familiar but freshened by their market-based scrutiny.[6] Gordon Phinn in Books in Canada was hostile, calling it \"overwrought\" cultural handwringing.[7] Derrick O'Keefe argued that it was less a case for a more effective left than a defence of markets.[4] Heath and Potter replied to critics in later editions and interviews.[4]"
+      ]
+    },
+    {
+      "title": "Later work",
+      "paras": [
+        "Potter's The Authenticity Hoax: How We Get Lost Finding Ourselves (2010) extended the argument to the modern search for authenticity, which he traced to discontent with the secular, liberal market society that took shape between about 1500 and 1800.[8] He argued that much of that search, from the critique of suburbia to the marketing of vintage jeans and unspoiled tourist destinations, is class-based status-seeking presented as principle.[8]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Culture jamming",
+    "Adbusters",
+    "Kalle Lasn"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Andrew Potter (Q4758298)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4758298"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Andrew Potter",
+      "url": "https://en.wikipedia.org/wiki/Andrew_Potter"
+    },
+    {
+      "kind": "book",
+      "author": "Heath, Joseph; Potter, Andrew",
+      "year": 2004,
+      "title": "The Rebel Sell: Why the Culture Can't Be Jammed",
+      "publisher": "HarperCollins",
+      "place": "Toronto",
+      "isbn": "0-00-200790-8"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "The Rebel Sell",
+      "url": "https://en.wikipedia.org/wiki/The_Rebel_Sell"
+    },
+    {
+      "kind": "web",
+      "author": "Hamilton, Geoff",
+      "title": "Review of The Rebel Sell: Why the Culture Can't Be Jammed",
+      "site": "Canadian Book Review Annual Online",
+      "url": "https://cbra.library.utoronto.ca/items/show/14757"
+    },
+    {
+      "kind": "web",
+      "author": "Publishers Weekly",
+      "title": "Nation of Rebels: Why Counter Culture Became Consumer Culture",
+      "site": "Publishers Weekly",
+      "url": "https://www.publishersweekly.com/9780060745868"
+    },
+    {
+      "kind": "web",
+      "author": "Phinn, Gordon",
+      "title": "Review of The Rebel Sell",
+      "site": "Books in Canada",
+      "url": "https://www.booksincanada.ca/article_view.asp?id=3911"
+    },
+    {
+      "kind": "web",
+      "title": "The Authenticity Hoax by Andrew Potter",
+      "site": "Kirkus Reviews",
+      "url": "https://www.kirkusreviews.com/book-reviews/andrew-potter/the-authenticity-hoax/",
+      "date": "2010-01-15"
+    }
+  ]
+}

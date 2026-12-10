@@ -1,0 +1,124 @@
+{
+  "title": "Image macro",
+  "type": "term",
+  "short": "A picture with a caption laid over it, classically in white Impact capitals at the top and bottom; the dominant format of internet memes from the mid-2000s.",
+  "aliases": [
+    "Image macros",
+    "Macro",
+    "Top text bottom text",
+    "Advice animals"
+  ],
+  "categories": [
+    "Internet memes",
+    "Internet culture"
+  ],
+  "infobox": {
+    "First use": "Mid-2000s, Something Awful forums",
+    "Field": "Internet culture",
+    "Related": "[[Lolcats]], [[Rage comics]], [[Doge (meme)]], [[Internet meme]]"
+  },
+  "lead": [
+    "An **image macro** is a picture with text superimposed on it, made to be copied and re-captioned. The classic form uses a fixed photograph or drawing with a short set-up line at the top and a punchline at the bottom, set in white capitals in the Impact typeface with a black outline.[1][2] Image macros were the most recognisable format of [[Internet meme|internet memes]] from the mid-2000s to the mid-2010s, from [[Lolcats|LOLcats]] to the \"advice animal\" genre on [[Reddit]].[2][3]",
+    "Because one image can carry endless captions, the image macro is a clear case of what [[Limor Shifman]] calls a meme: a family of related texts in which a stable form carries changing content.[3][4] Scholars of the format have stressed how its fixed template made it both easy to join and instantly recognisable.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Origin of the term",
+      "paras": [
+        "The name comes from the forums of the comedy website [[Something Awful]]. There a \"macro\" was a short piece of text that the forum software expanded into a predefined image, borrowing the computing sense of a macro as an instruction that expands into a longer sequence; the captioned pictures that users posted this way came to be called image macros.[1] The term later came to cover captioned images in general, whether or not any forum shortcut was involved.[1]"
+      ]
+    },
+    {
+      "title": "Impact and the template",
+      "paras": [
+        "Impact is a heavy condensed sans-serif designed by Geoffrey Lee in 1965 and sold to the English foundry Stephenson Blake.[5] Microsoft included it in its core fonts for the web in the 1990s, so it was installed on nearly every Windows computer, and its thick letterforms, usually given a black border, stay legible on top of almost any photograph.[6] In 2014 Kate Brideau and Charles Berret published a short study of it in the Journal of Visual Culture under the title \"A Brief Introduction to Impact: 'The Meme Font'\".[7]",
+        "Captioning websites fixed the template in place. Making an early image macro meant editing the picture in software such as Photoshop; from early 2009 memegenerator.net and its many imitators stored a catalogue of base images and let anyone add text through a web form. The communication scholar [[Andrew Peck (media scholar)|Andrew Peck]], drawing on Brideau and Berret, notes that these sites made Impact the default and standardised the format, and that the genre spread rapidly from 2009 onwards.[2]"
+      ]
+    },
+    {
+      "title": "Advice animals and stock characters",
+      "paras": [
+        "The best-documented image macro lineage is the advice animal. According to Peck, it began in September 2006 on a Nintendo fan forum, where a user answered another member's question with an edited picture of a puppy on a rainbow background and the words \"Just do it, man\"; forum members voted it the top post of the year.[2] The picture moved to YTMND and [[4chan]], where users added crude or malicious advice in short lines above and below the dog's face, a set-up and punchline arrangement that became the genre's grammar.[2]",
+        "Variants followed, each with its own character and purpose: Courage Wolf offered extreme advice, Socially Awkward Penguin recounted embarrassing moments, and Philosoraptor mused on philosophy. By 2010 Reddit had a subforum devoted to advice animals, and the genre grew to include photographs of people treated as types, such as Bad Luck Brian, Good Guy Greg and Scumbag Steve.[2] Shifman calls these \"stock character macros\" and argues that photo-based meme genres work as \"operative signs\", texts designed as invitations for others to act on them.[4]"
+      ]
+    },
+    {
+      "title": "Significance",
+      "paras": [
+        "The image macro gave internet memes a shared, low-skill format at the point when social platforms were turning audiences into producers. Its fixed parts (the image, the font, the two-line layout) made each new version recognisable as part of a family, while the caption could be changed freely, a balance between stability and variation that Peck and Shifman both treat as the engine of memetic spread.[2][4] Later formats such as [[Rage comics|rage comics]], [[Doge (meme)|doge]] and the reaction image kept the core idea of a reusable picture with changing text.[1][2][3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Internet meme",
+    "Lolcats",
+    "Rage comics",
+    "History of internet memes",
+    "Memes in Digital Culture",
+    "Copypasta"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Image macro",
+      "url": "https://en.wikipedia.org/wiki/Image_macro"
+    },
+    {
+      "kind": "thesis",
+      "author": "Peck, Andrew",
+      "year": 2017,
+      "title": "The Memetic Vernacular: Everyday Argument in the Digital Age",
+      "publisher": "University of Wisconsin-Madison",
+      "degree": "PhD dissertation",
+      "pages": "67-71",
+      "url": "https://asset.library.wisc.edu/1711.dl/ZPZFB6YGYWVDS8I/R/file-5655b.pdf"
+    },
+    {
+      "kind": "book",
+      "author": "Shifman, Limor",
+      "year": 2013,
+      "title": "Memes in Digital Culture",
+      "publisher": "MIT Press",
+      "place": "Cambridge, MA",
+      "isbn": "978-0-262-52543-5"
+    },
+    {
+      "kind": "paper",
+      "author": "Shifman, Limor",
+      "year": 2014,
+      "title": "The Cultural Logic of Photo-Based Meme Genres",
+      "journal": "Journal of Visual Culture",
+      "volume": "13",
+      "issue": "3",
+      "pages": "340-358",
+      "doi": "10.1177/1470412914546577"
+    },
+    {
+      "kind": "web",
+      "author": "Espinoza, Joshua",
+      "title": "We Now Know Why All Internet Memes Use the Same Font",
+      "site": "Complex",
+      "url": "https://www.complex.com/style/2015/07/heres-why-every-meme-uses-impact-font",
+      "date": "2015-07-30"
+    },
+    {
+      "kind": "web",
+      "author": "Ferro, Shaunacy",
+      "title": "Why Do All Memes Use the Same Typeface?",
+      "site": "Mental Floss",
+      "url": "https://www.mentalfloss.com/culture/internet/why-do-all-memes-use-same-typeface",
+      "date": "2015-08-03"
+    },
+    {
+      "kind": "paper",
+      "author": "Brideau, Kate; Berret, Charles",
+      "year": 2014,
+      "title": "A Brief Introduction to Impact: 'The Meme Font'",
+      "journal": "Journal of Visual Culture",
+      "volume": "13",
+      "issue": "3",
+      "pages": "307-313",
+      "doi": "10.1177/1470412914544515"
+    }
+  ]
+}

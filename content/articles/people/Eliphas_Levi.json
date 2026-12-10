@@ -1,0 +1,74 @@
+{
+  "title": "Éliphas Lévi",
+  "type": "person",
+  "short": "French occult writer and poet (1810 to 1875) whose Le Grand Arcane is an early modern source for the egregore.",
+  "aliases": [
+    "Eliphas Levi",
+    "Éliphas Levi",
+    "Alphonse Louis Constant"
+  ],
+  "categories": [
+    "People",
+    "Memetics"
+  ],
+  "infobox": {
+    "Born": "8 February 1810, Paris",
+    "Died": "31 May 1875, Paris",
+    "Nationality": "French",
+    "Fields": "Occultism",
+    "Known for": "Occult writings; early modern account of the [[Egregore]]",
+    "Notable works": "Dogme et Rituel de la Haute Magie (1854 to 1856); Le Grand Arcane (written 1868 to 1869, published 1898)"
+  },
+  "lead": [
+    "**Éliphas Lévi** (born Alphonse Louis Constant, 1810 to 1875) was a French occultist, poet and writer.[1][2] Memetics meets him through the [[Egregore]], the idea of a collective entity formed by a group's shared thought, which he discussed in *Le Grand Arcane* (written 1868 to 1869, published 1898).[3][4]"
+  ],
+  "sections": [
+    {
+      "title": "Life",
+      "paras": [
+        "Constant was born in Paris, studied for the Catholic priesthood at Saint-Sulpice from 1832 and left in 1836. He took the name Éliphas Lévi as a Hebrew rendering of his given names, and died in Paris in 1875.[2]"
+      ]
+    },
+    {
+      "title": "Writings",
+      "paras": [
+        "His main works include Dogme et Rituel de la Haute Magie (1854 to 1856), Histoire de la magie (1860) and Le Grand Arcane, ou l'occultisme dévoilé, which was written in 1868 and published after his death.[2] He built a magical theory on the Astral Light, the Will and the Imagination, and brought the Tarot into Western occult practice. His ideas influenced the Hermetic Order of the Golden Dawn and [[Aleister Crowley]].[2]"
+      ]
+    },
+    {
+      "title": "Role in the egregore concept",
+      "paras": [
+        "In Le Grand Arcane, Lévi took up the egregores, linking them to the Kabbalistic lore of the watchers who fathered the Nephilim and describing them as vast, terrible beings unaware of the humans they crush.[4][3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Egregore"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Éliphas Lévi (Q274681)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q274681"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Éliphas Lévi",
+      "url": "https://en.wikipedia.org/wiki/%C3%89liphas_L%C3%A9vi"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Egregore",
+      "url": "https://en.wikipedia.org/wiki/Egregore"
+    },
+    {
+      "kind": "book",
+      "author": "Lévi, Éliphas",
+      "year": 1898,
+      "title": "Le Grand Arcane, ou l'occultisme dévoilé",
+      "publisher": "Chamuel",
+      "place": "Paris"
+    }
+  ]
+}

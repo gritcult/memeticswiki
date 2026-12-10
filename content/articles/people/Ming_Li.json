@@ -1,0 +1,69 @@
+{
+  "title": "Ming Li",
+  "type": "person",
+  "short": "Canadian computer scientist who, with Charles Bennett and Bin Ma, reconstructed the family tree of a chain letter from 33 versions.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Internet culture",
+    "Computing"
+  ],
+  "infobox": {
+    "Nationality": "Canadian",
+    "Fields": "Bioinformatics, computer science",
+    "Known for": "\"Chain Letters and Evolutionary Histories\" (2003, with Charles Bennett and Bin Ma)"
+  },
+  "lead": [
+    "**Ming Li** is a Canadian computer scientist and bioinformatician.[1] With Charles Bennett and Bin Ma he collected 33 versions of a chain letter that circulated between 1980 and 1995 and used computational methods from evolutionary biology to reconstruct their family tree.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Chain letters",
+      "paras": [
+        "The team published a popular account, \"Chain Letters and Evolutionary Histories\", in Scientific American in 2003, and kept a Chain Letters Home Page for the data.[2][3] The work showed how the text of a chain letter mutated as it was retyped, a case study for [[Copypasta]] and the [[Internet meme]] as a copied, changing text.[2][4]",
+        "In 1994 Oliver Goodenough and Richard Dawkins had described the St Jude chain letter in Nature as a parasitic piece of information that persuades its hosts to copy it.[4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Copypasta",
+    "Internet meme"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Ming Li (Q19561574)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q19561574"
+    },
+    {
+      "kind": "paper",
+      "author": "Bennett, Charles H.; Li, Ming; Ma, Bin",
+      "year": 2003,
+      "title": "Chain Letters and Evolutionary Histories",
+      "journal": "Scientific American",
+      "volume": "288",
+      "issue": "6",
+      "pages": "76-81",
+      "doi": "10.1038/scientificamerican0603-76"
+    },
+    {
+      "kind": "web",
+      "author": "Bennett, Charles; Li, Ming; Ma, Bin",
+      "title": "Chain Letters Home Page",
+      "site": "University of Waterloo",
+      "url": "https://cs.uwaterloo.ca/~mli/chain.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Goodenough, Oliver R.; Dawkins, Richard",
+      "year": 1994,
+      "title": "The 'St Jude' mind virus",
+      "journal": "Nature",
+      "volume": "371",
+      "issue": "6492",
+      "pages": "23-24",
+      "doi": "10.1038/371023a0"
+    }
+  ]
+}

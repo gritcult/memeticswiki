@@ -1,0 +1,75 @@
+{
+  "title": "Barbara Liskov",
+  "type": "person",
+  "short": "American computer scientist, born 1939, who with Stephen Zilles proposed abstract data types, a central form of abstraction in programming.",
+  "aliases": [
+    "Liskov"
+  ],
+  "categories": [
+    "People",
+    "Abstraction",
+    "Computing"
+  ],
+  "infobox": {
+    "Born": "7 November 1939",
+    "Nationality": "American",
+    "Fields": "Computer science",
+    "Known for": "[[Abstract data type|Abstract data types]]",
+    "Notable works": "\"Programming with abstract data types\" (1974, with Stephen Zilles)"
+  },
+  "lead": [
+    "**Barbara Liskov** (born 1939) is an American computer scientist and university teacher.[1] She appears in the history of [[Abstraction (computer science)|abstraction in computer science]] as the co-author, with Stephen Zilles, of an early paper on abstract data types, which made abstraction a design tool for programmers."
+  ],
+  "sections": [
+    {
+      "title": "Abstract data types",
+      "paras": [
+        "In 1974 Liskov and Zilles published \"Programming with abstract data types\" in ACM SIGPLAN Notices.[2] The idea is that a programmer defines a kind of data by the operations that may be performed on it, and hides how it is stored. Users of the type depend only on the operations, so the internal representation can change without breaking them.",
+        "Histories of programming place the paper in a line of thought that includes Edsger Dijkstra's layered operating system and his writing on programming method, and [[David Parnas]]'s principle of [[Information hiding|information hiding]].[3][4][2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstraction (computer science)",
+    "Abstract data type",
+    "Information hiding"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Barbara Liskov (Q16080922)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q16080922"
+    },
+    {
+      "kind": "paper",
+      "author": "Liskov, Barbara; Zilles, Stephen",
+      "year": 1974,
+      "title": "Programming with abstract data types",
+      "journal": "ACM SIGPLAN Notices",
+      "volume": "9",
+      "issue": "4",
+      "pages": "50-59",
+      "doi": "10.1145/942572.807045"
+    },
+    {
+      "kind": "web",
+      "author": "Misra, Jayadev; Richards, Hamilton",
+      "title": "In Memoriam: Edsger Wybe Dijkstra (1930-2002), Memorial Resolution",
+      "site": "The University of Texas at Austin",
+      "url": "https://www.cs.utexas.edu/~EWD/MemRes(USLtr).pdf",
+      "date": "2003-08-25"
+    },
+    {
+      "kind": "paper",
+      "author": "Parnas, D. L.",
+      "year": 1972,
+      "title": "On the criteria to be used in decomposing systems into modules",
+      "journal": "Communications of the ACM",
+      "volume": "15",
+      "issue": "12",
+      "pages": "1053-1058",
+      "doi": "10.1145/361598.361623"
+    }
+  ]
+}

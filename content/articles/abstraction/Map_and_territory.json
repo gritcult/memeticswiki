@@ -1,0 +1,197 @@
+{
+  "title": "Map and territory",
+  "type": "concept",
+  "short": "Korzybski's principle that a description is never the thing it describes, only a partial model whose value lies in sharing its structure.",
+  "aliases": [
+    "The map is not the territory",
+    "Map-territory relation",
+    "Map is not the territory"
+  ],
+  "categories": [
+    "Abstraction",
+    "Philosophy",
+    "Linguistics"
+  ],
+  "infobox": {
+    "Coined by": "[[Alfred Korzybski]]",
+    "First use": "1931 (paper read in New Orleans); printed in 1933",
+    "Field": "[[General semantics]], epistemology",
+    "Related": "[[Ladder of abstraction]], [[Abstraction]], [[Gregory Bateson]]"
+  },
+  "lead": [
+    "**Map and territory** names the distinction between a representation and the thing it represents, summed up in the phrase \"the map is not the territory\". It was coined by the Polish-American engineer and philosopher [[Alfred Korzybski]], who used it as the founding premise of [[General semantics|general semantics]]: words, theories, perceptions and memories are maps, useful only to the degree that their structure matches the structure of what they map.[1][2]",
+    "The phrase passed from Korzybski into anthropology and [[Cybernetics|cybernetics]] through [[Gregory Bateson]], into literature through older and later fables of a map as large as the land, and into everyday talk about models, statistics and self-deception.[3][4][5] It is one of the clearest statements of what [[Abstraction|abstraction]] costs: every map leaves things out. MADRU, which paired abstraction with [[Memetics|memetics]], treated the phrase as a working rule.[6]"
+  ],
+  "sections": [
+    {
+      "title": "Origin",
+      "paras": [
+        "Korzybski first presented the formulation in a paper titled \"A Non-Aristotelian System and its Necessity for Rigour in Mathematics and Physics\", which he gave in New Orleans to a joint session of the American Mathematical Society and the mathematics section of the AAAS, during a meeting that ran from 28 December 1931 to 2 January 1932. The paper was later printed as Supplement III of his book [[Science and Sanity]] (1933).[2][8]",
+        "In the main text of Science and Sanity the idea appears in the chapter \"On Structure\", where Korzybski states that a map is not the territory it represents but, when correct, shares a similar structure with it, \"which accounts for its usefulness\".[1][13] The point of the analogy was structural. His example was a territory in which Paris, Dresden and Warsaw lie in that order from west to east: a map that placed Paris between Dresden and Warsaw would mislead a traveller however carefully it was drawn, because the order on the paper would not match the order on the ground. For Korzybski, language and science were maps in the same sense, and their only content was structure.[1]"
+      ]
+    },
+    {
+      "title": "The three premises",
+      "paras": [
+        "Later teachers of general semantics condensed Korzybski's position into three premises, as set out for example by the New York Society for General Semantics:[9]",
+        {
+          "list": [
+            "Non-identity: the map is not the territory. A word is not the thing it names, and a belief is not the situation it is about.[9]",
+            "Non-allness: no map represents all of its territory. Every description omits characteristics, so there is always more to say.[9]",
+            "Self-reflexiveness: an ideal map would include a map of itself, and that map a map of itself, and so on. Language can talk about language, and each such statement is a map at a higher order of abstraction.[1]"
+          ]
+        },
+        "Korzybski tied these premises to his account of the nervous system. Perception itself abstracts from events, and naming, describing and theorising abstract further, so that a person deals at each step with a selection of a selection. He called the habit of mistaking a higher-order abstraction for the lower-order event \"identification\", and he held that much private unhappiness and public conflict came from it.[1] The orders of abstraction he described were later popularised as the [[Ladder of abstraction|ladder of abstraction]] by [[S. I. Hayakawa]]."
+      ]
+    },
+    {
+      "title": "Bateson and difference",
+      "paras": [
+        "[[Gregory Bateson]] gave the nineteenth annual Korzybski Memorial Lecture, \"Form, Substance and Difference\", on 9 January 1970, and reprinted it in Steps to an Ecology of Mind (1972).[3] Bateson accepted Korzybski's premise and asked what, exactly, passes from a territory onto a map. His answer was difference: a change of altitude, of vegetation or of population is what a map records, and \"the territory does not get onto the map\".[3] From this he drew his definition of a unit of information as \"a difference which makes a difference\".[3]"
+      ]
+    },
+    {
+      "title": "The map as large as the land",
+      "paras": [
+        "Two fables make the same point by imagining a map with no abstraction at all. In [[Lewis Carroll]]'s Sylvie and Bruno Concluded (1893), the character Mein Herr boasts that his country made a map on the scale of a mile to the mile; it was never unrolled because farmers complained it would block the sunlight, so the country is now used as its own map.[4] [[Jorge Luis Borges]]'s one-paragraph story \"On Exactitude in Science\" (1946) imagines an empire whose cartographers draw a map the size of the empire, which later generations abandon to rot in the desert.[10] Both stories show that a perfect map would be useless, because a map is valuable for what it leaves out.",
+        "The French theorist [[Jean Baudrillard]] opened Simulacra and Simulation (1981; English translation 1994) with Borges's fable and reversed it, arguing that in a culture of media images the map now comes first and produces the territory, a condition he called the precession of simulacra.[5] His reading is contested, but it carried the map and territory theme into media theory and later writing on internet culture, where the copy often matters more than any original."
+      ]
+    },
+    {
+      "title": "Related ideas",
+      "paras": [
+        "Similar warnings appear in other traditions. [[Alfred North Whitehead]] described the \"fallacy of misplaced concreteness\", the error of treating an abstraction as if it were a concrete thing, in Science and the Modern World (1925).[11] The statistician [[George E. P. Box]] argued in 1976 that all statistical models are wrong and that a scientist should look for an economical model that is wrong in ways that do not matter, rather than a correct one.[12] Both ideas share Korzybski's view that a representation is judged by its usefulness for a purpose, never by identity with its object."
+      ]
+    },
+    {
+      "title": "In memetics and MADRU",
+      "paras": [
+        "Because a [[Meme|meme]] is a copied pattern of information, the map and territory distinction applies to it twice: a meme is itself a map of something, and each host holds a slightly different copy of the map. Memetic writers have used this to explain why labels, slogans and stereotypes spread more easily than the situations they describe, since a short map copies with less effort than a detailed one.",
+        "The old MADRU wiki quoted Korzybski on its page \"Abstract\", glossing his point as the view that words are tools for mapping and that science builds more accurate maps.[6] The phrase was among the notes behind MADRU's [[Abstraction theory of mind|abstraction theory of mind]], which treats memes as abstractions of reality copied between minds.[7]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Alfred Korzybski",
+    "General semantics",
+    "Science and Sanity",
+    "Ladder of abstraction",
+    "Abstraction",
+    "Leaky abstraction",
+    "Gregory Bateson"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Korzybski, Alfred",
+      "year": 1994,
+      "title": "Science and Sanity: An Introduction to Non-Aristotelian Systems and General Semantics",
+      "edition": "5th",
+      "publisher": "Institute of General Semantics",
+      "place": "Englewood, New Jersey",
+      "pages": "58",
+      "isbn": "0-937298-01-8"
+    },
+    {
+      "kind": "web",
+      "author": "Kodish, Bruce I.",
+      "title": "Korzybski: A Biography (Free Online Edition), Chapter 38: General Semantics, Part 4",
+      "site": "Korzybski Files",
+      "url": "https://korzybskifiles.blogspot.com/2015/01/chapter-38-general-semantics-part-4.html",
+      "date": "2015-01-03"
+    },
+    {
+      "kind": "chapter",
+      "author": "Bateson, Gregory",
+      "year": 1972,
+      "title": "Form, Substance, and Difference",
+      "book": "Steps to an Ecology of Mind",
+      "publisher": "Chandler Publishing Company",
+      "place": "San Francisco",
+      "url": "https://faculty.washington.edu/jernel/521/Form.htm",
+      "note": "Nineteenth Annual Korzybski Memorial Lecture, 9 January 1970; first printed in General Semantics Bulletin No. 37 (1970)"
+    },
+    {
+      "kind": "book",
+      "author": "Carroll, Lewis",
+      "year": 1893,
+      "title": "Sylvie and Bruno Concluded",
+      "publisher": "Macmillan",
+      "place": "London",
+      "pages": "chapter XI",
+      "url": "https://gutenberg.org/cache/epub/48795/pg48795.txt"
+    },
+    {
+      "kind": "book",
+      "author": "Baudrillard, Jean",
+      "year": 1994,
+      "title": "Simulacra and Simulation",
+      "translator": "Sheila Faria Glaser",
+      "publisher": "University of Michigan Press",
+      "place": "Ann Arbor",
+      "isbn": "0-472-06521-1"
+    },
+    {
+      "kind": "madru",
+      "page": "Abstract"
+    },
+    {
+      "kind": "post",
+      "id": "962387531856793600",
+      "q": "note : the map is not the territory"
+    },
+    {
+      "kind": "book",
+      "author": "Korzybski, Alfred",
+      "year": 1933,
+      "title": "Science and Sanity: An Introduction to Non-Aristotelian Systems and General Semantics",
+      "publisher": "International Non-Aristotelian Library Publishing Company",
+      "place": "Lancaster, Pennsylvania and New York",
+      "url": "https://archive.org/details/sciencesanityint00korz"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "About general semantics",
+      "site": "New York Society for General Semantics",
+      "url": "https://nysgs.org/About"
+    },
+    {
+      "kind": "book",
+      "author": "Borges, Jorge Luis",
+      "year": 1998,
+      "title": "Collected Fictions",
+      "translator": "Andrew Hurley",
+      "publisher": "Viking",
+      "place": "New York",
+      "note": "Contains \"On Exactitude in Science\" (first published 1946)"
+    },
+    {
+      "kind": "book",
+      "author": "Whitehead, Alfred North",
+      "year": 1925,
+      "title": "Science and the Modern World",
+      "publisher": "Macmillan",
+      "place": "New York"
+    },
+    {
+      "kind": "paper",
+      "author": "Box, George E. P.",
+      "year": 1976,
+      "title": "Science and Statistics",
+      "journal": "Journal of the American Statistical Association",
+      "volume": "71",
+      "issue": "356",
+      "pages": "791-799",
+      "doi": "10.1080/01621459.1976.10480949"
+    },
+    {
+      "kind": "web",
+      "author": "Edney, Matthew H.",
+      "title": "Maps, Territory, and Self-Reflexivity: Confusions of/by/about Korzybski",
+      "site": "Mapping as Process",
+      "url": "https://www.mappingasprocess.net/blog/2026/3/13/maps-territory-and-self-reflexivity-confusions-ofbyabout-korzybski",
+      "date": "2026-03-13"
+    }
+  ]
+}

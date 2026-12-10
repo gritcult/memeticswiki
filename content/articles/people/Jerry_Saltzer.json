@@ -1,0 +1,64 @@
+{
+  "title": "Jerry Saltzer",
+  "type": "person",
+  "short": "American computer scientist at MIT, co-author with David Reed and David Clark of the 1984 end-to-end argument.",
+  "aliases": [
+    "Jerome Saltzer"
+  ],
+  "categories": [
+    "People",
+    "Computing",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "9 October 1939",
+    "Nationality": "American",
+    "Fields": "Computer science",
+    "Known for": "The end-to-end argument; Multics; Project Athena"
+  },
+  "lead": [
+    "**Jerome H. Saltzer**, known as Jerry Saltzer (born 1939), is an American computer scientist at the Massachusetts Institute of Technology.[1][2] He is cited in accounts of the [[Abstraction layer]] as co-author, with [[David P. Reed|David Reed]] and [[David D. Clark|David Clark]], of the 1984 paper \"End-to-end arguments in system design\".[3]"
+  ],
+  "sections": [
+    {
+      "title": "The end-to-end argument",
+      "paras": [
+        "The paper argued that functions such as reliable delivery often cannot be completed correctly in the lower layers of a network and are better placed at the endpoints, so that building them into lower layers can add cost without adding correctness.[3] It appeared in ACM Transactions on Computer Systems in 1984.[1]"
+      ]
+    },
+    {
+      "title": "Career",
+      "paras": [
+        "Saltzer took his doctorate at MIT in 1966 and joined its faculty that year.[1] He worked on the Compatible Time-Sharing System in the early 1960s, led a team on the Multics operating system, and was technical director of Project Athena from 1984 to 1988.[1] He received a NIST Computer Systems Security Award in 2010.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstraction layer",
+    "Leaky abstraction"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Jerry Saltzer",
+      "url": "https://en.wikipedia.org/wiki/Jerry_Saltzer"
+    },
+    {
+      "kind": "web",
+      "title": "Jerry Saltzer (Q6184376)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q6184376"
+    },
+    {
+      "kind": "paper",
+      "author": "Saltzer, J. H.; Reed, D. P.; Clark, D. D.",
+      "year": 1984,
+      "title": "End-to-end arguments in system design",
+      "journal": "ACM Transactions on Computer Systems",
+      "volume": "2",
+      "issue": "4",
+      "pages": "277-288",
+      "doi": "10.1145/357401.357402"
+    }
+  ]
+}

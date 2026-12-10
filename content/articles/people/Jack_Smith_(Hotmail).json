@@ -1,0 +1,55 @@
+{
+  "title": "Jack Smith (Hotmail)",
+  "type": "person",
+  "short": "American engineer and entrepreneur, co-founder of the free web email service Hotmail in 1996, an early example of viral marketing.",
+  "aliases": [
+    "Jack Smith"
+  ],
+  "categories": [
+    "People",
+    "Internet culture",
+    "Computing"
+  ],
+  "infobox": {
+    "Born": "c. 1968",
+    "Nationality": "American",
+    "Occupation": "Engineer; entrepreneur",
+    "Known for": "Co-founding Hotmail (1996)"
+  },
+  "lead": [
+    "**Jack Smith** is an American engineer and entrepreneur who co-founded the web-based email service Hotmail with [[Sabeer Bhatia]], and served as its chief technology officer.[1] Hotmail, launched in 1996, was the central example in [[Steve Jurvetson]] and [[Tim Draper]]'s account of [[Viral marketing]].[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Smith designed integrated circuits for PowerPC workstations at FirePower Systems, a subsidiary of Canon, and later worked on early PowerBook computers at Apple.[1] Hotmail opened on 4 July 1996 and is described as the first free web-based email service.[1]",
+        "In December 1997 Bhatia sold Hotmail to Microsoft for a reported 400 million dollars, and Smith joined Microsoft through the acquisition, first leading the Hotmail engineering division.[1] He later co-founded Akamba Corporation and became its chief executive, was named chief executive of Proximex in 2007, and has been chief executive of Verifyle since 2015.[1]"
+      ]
+    },
+    {
+      "title": "Hotmail and viral marketing",
+      "paras": [
+        "Jurvetson and Draper wrote that Draper suggested adding an advertisement to every email sent by a Hotmail user, so that each message carried an implied endorsement from the sender.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Viral marketing"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Jack Smith (Hotmail)",
+      "url": "https://en.wikipedia.org/wiki/Jack_Smith_(Hotmail)"
+    },
+    {
+      "kind": "archive",
+      "author": "Jurvetson, Steve; Draper, Tim",
+      "title": "Viral Marketing: Viral Marketing phenomenon explained",
+      "site": "Draper Fisher Jurvetson",
+      "url": "http://web.archive.org/web/20160927102420/http://dfj.com/news/article_26.shtml",
+      "date": "1997-01-01"
+    }
+  ]
+}

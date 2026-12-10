@@ -1,0 +1,50 @@
+{
+  "title": "Eric Nakagawa",
+  "type": "person",
+  "short": "American software developer who co-founded the I Can Has Cheezburger? site, an early home of lolcats.",
+  "aliases": [
+    "Eric Nakagawa"
+  ],
+  "categories": [
+    "People",
+    "Internet culture",
+    "Internet memes"
+  ],
+  "infobox": {
+    "Nationality": "American",
+    "Occupation": "Software developer; author",
+    "Known for": "Co-founding I Can Has Cheezburger? (2007)"
+  },
+  "lead": [
+    "**Eric Nakagawa** is an American software developer and author, known for co-founding the humour site *I Can Has Cheezburger?* in 2007, which helped bring [[Lolcats]] and the caption style called lolspeak to a wide audience.[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Role in lolcats",
+      "paras": [
+        "In January 2007 Nakagawa, then a programmer in Honolulu, had a bad day at work, and his friend Kari Unebasami, a web editor, sent him cat pictures from her collection to cheer him up.[2] Pictures with lolspeak captions led the pair to start the site, which Nakagawa and Unebasami sold to [[Ben Huh]] in July 2007.[1] The site popularised the animal image macro as an internet format.[1]",
+        "His book *I Can Has Cheezburger?* reached the New York Times Best Sellers list in January 2009, and he spoke at SXSW in 2008.[1] Later he co-founded the travel site SimpleHoney in 2012, which Ripple acquired in 2013.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Lolcats",
+    "Image macro",
+    "Ben Huh"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Eric Nakagawa",
+      "url": "https://en.wikipedia.org/wiki/Eric_Nakagawa"
+    },
+    {
+      "kind": "web",
+      "author": "Engle, Erika",
+      "title": "Hawaii entrepreneurs sitting in catbird seat",
+      "site": "Honolulu Star-Bulletin",
+      "url": "https://archives.starbulletin.com/2008/09/21/business/story01.html",
+      "date": "2008-09-21"
+    }
+  ]
+}

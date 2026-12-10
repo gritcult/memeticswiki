@@ -1,0 +1,260 @@
+{
+  "title": "Darwinizing Culture",
+  "type": "work",
+  "short": "2000 Oxford volume edited by Robert Aunger from the 1999 Cambridge conference on whether memes account for culture; memeticists and their critics side by side.",
+  "aliases": [
+    "Darwinizing Culture: The Status of Memetics as a Science",
+    "Do Memes Account for Culture?",
+    "1999 Cambridge memetics conference"
+  ],
+  "categories": [
+    "Books",
+    "History of memetics",
+    "Memetics",
+    "Criticism"
+  ],
+  "infobox": {
+    "Editor": "[[Robert Aunger]]",
+    "Foreword": "[[Daniel Dennett]]",
+    "Published": "2000",
+    "Publisher": "Oxford University Press",
+    "Pages": "xiii + 242",
+    "ISBN": "0-19-263244-2",
+    "Based on": "\"Do Memes Account for Culture?\", King's College, Cambridge, June 1999"
+  },
+  "lead": [
+    "**Darwinizing Culture: The Status of Memetics as a Science** is a collection of essays edited by the anthropologist [[Robert Aunger]], with a foreword by [[Daniel Dennett]], published by Oxford University Press in 2000.[1][2] It grew out of a conference called \"Do Memes Account for Culture?\", held at King's College, Cambridge, in June 1999, which brought supporters of [[Memetics|memetics]] together with sceptical biologists, psychologists and social anthropologists.[3]",
+    "The book is the main record of the moment when memetics was examined by the neighbouring sciences of culture. Its contributors include [[Susan Blackmore]] and [[David Hull (philosopher)|David Hull]] on the side of memetics, and critics such as [[Dan Sperber]], [[Adam Kuper]] and [[Maurice Bloch]], with [[Robert Boyd]] and [[Peter Richerson]] representing the rival field of [[Dual inheritance theory|dual inheritance theory]].[1][11]"
+  ],
+  "sections": [
+    {
+      "title": "The Cambridge conference",
+      "paras": [
+        "Aunger, then in the Department of Biological Anthropology at the University of Cambridge, published a report on the meeting in the [[Journal of Memetics]] in 1999. The workshops were organised by discipline: evolutionary biology, psychology and social science.[3] He described the book then in preparation, including a chapter by Boyd and Richerson.[3]",
+        "In the biology workshop participants agreed that the concept of a meme should for now be kept substrate neutral, not tied to thoughts, behaviours or artefacts alone, and that memes and genes should be seen as coevolving; Kevin Laland gave the spread of dairying and lactose tolerance as an example of culture changing gene frequencies.[3] A central unsolved problem was what plays the role of the phenotype for a meme. Sperber pointed out that information is lost when a meme passes between brains, so that each receiver has to reconstruct the message and faithful copying becomes unlikely; one way out he suggested was a general decoder in the brain that infers what the sender meant.[3] Liane Gabora argued that memes work as parts of whole conceptual networks or worldviews, which should be the unit of analysis.[3]",
+        "The psychology workshop asked whether memetics could treat the brain as a black box. Blackmore defended restricting memes to what is passed on by imitation, but many participants preferred to count all social learning, citing the spread among European birds of the habit of opening milk bottle tops.[3] In the social science workshop critics said memetics was so far a promise without results, that it ignored a long anthropological literature on cultural change, that evolutionary psychology could explain cultural change without any social learning, and that it risked repeating the overreach of sociobiology; a common refrain among the social anthropologists, Aunger reported, was \"been there, done that\".[3] David Hull's advice at the meeting, later quoted by [[Bruce Edmonds]], was to stop talking about memetics and start doing it.[4]"
+      ]
+    },
+    {
+      "title": "Contents",
+      "paras": [
+        "The chapters, in order, are:",
+        {
+          "list": [
+            "Robert Aunger, \"Introduction\" (pp. xiv to 23).[5]",
+            "Susan Blackmore, \"The memes' eye view\" (pp. 24 to 42).[6]",
+            "David L. Hull, \"Taking memetics seriously: memetics will be what we make it\" (pp. 43 to 67).[7]",
+            "[[Henry Plotkin]], \"Culture and psychological mechanisms\" (pp. 68 to 82).[8]",
+            "[[Rosaria Conte]], \"Memes through (social) minds\" (pp. 83 to 119).[9]",
+            "[[Kevin Lala|Kevin N. Laland]] and John Odling-Smee, \"The evolution of the meme\" (pp. 120 to 141).[10]",
+            "Robert Boyd and Peter J. Richerson, \"Memes: universal acid or a better mousetrap?\" (pp. 142 to 162).[11]",
+            "Dan Sperber, \"An objection to the memetic approach to culture\" (pp. 163 to 173).[12]",
+            "Adam Kuper, \"If memes are the answer, what is the question?\" (pp. 174 to 188).[13]",
+            "Maurice Bloch, \"A well-disposed social anthropologist's problems with memes\" (pp. 189 to 203).[14]",
+            "Robert Aunger, \"Conclusion\" (pp. 204 to 232).[15]"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Reception",
+      "paras": [
+        "The book was reviewed in the main journals of anthropology and biology, including Current Anthropology, where Daniel Nettle's review was titled \"The Elusive Science of the Meme\", American Anthropologist (reviewed by [[Jonathan Marks]]) and The Quarterly Review of Biology (reviewed by Joseph Poulshock).[16][17][2]",
+        "The meeting's arguments carried on in the [[Journal of Memetics]]. When Edmonds set memeticists three challenges in 2002 (a conclusive case study, a theory of when memetic models apply, and a simulation of an emerging memetic process), he quoted Hull's remark at the Cambridge meeting as the spirit of the exercise.[4] Aunger himself went on to propose a neural theory of the meme in [[The Electric Meme]] (2002).[18]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Robert Aunger",
+    "Journal of Memetics",
+    "Criticism of memetics",
+    "Epidemiology of representations",
+    "Dual inheritance theory",
+    "The Electric Meme"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Aunger, Robert (ed.)",
+      "year": 2000,
+      "title": "Darwinizing Culture: The Status of Memetics as a Science",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "isbn": "0-19-263244-2",
+      "doi": "10.1093/acprof:oso/9780192632449.001.0001"
+    },
+    {
+      "kind": "paper",
+      "author": "Poulshock, Joseph",
+      "year": 2002,
+      "title": "Review of Darwinizing Culture: The Status of Memetics as a Science, edited by Robert Aunger, foreword by Daniel Dennett",
+      "journal": "The Quarterly Review of Biology",
+      "volume": "77",
+      "issue": "2",
+      "pages": "174-175",
+      "doi": "10.1086/343904"
+    },
+    {
+      "kind": "paper",
+      "author": "Aunger, Robert",
+      "year": 1999,
+      "title": "A Report on the Conference \"Do Memes Account for Culture?\" Held at King's College, Cambridge",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "3",
+      "pages": "123-131",
+      "url": "http://cfpm.org/jom-emit/1999/vol3/cambridge_conference.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Edmonds, Bruce",
+      "year": 2002,
+      "title": "Three Challenges for the Survival of Memetics",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "6",
+      "url": "http://cfpm.org/jom-emit/2002/vol6/edmonds_b_letter.html"
+    },
+    {
+      "kind": "chapter",
+      "author": "Aunger, Robert",
+      "year": 2000,
+      "title": "Introduction",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "publisher": "Oxford University Press",
+      "doi": "10.1093/acprof:oso/9780192632449.003.0001",
+      "pages": "xiv-23"
+    },
+    {
+      "kind": "chapter",
+      "author": "Blackmore, Susan",
+      "year": 2000,
+      "title": "The memes' eye view",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "publisher": "Oxford University Press",
+      "pages": "24-42",
+      "doi": "10.1093/acprof:oso/9780192632449.003.0002"
+    },
+    {
+      "kind": "chapter",
+      "author": "Hull, David L.",
+      "year": 2000,
+      "title": "Taking memetics seriously: Memetics will be what we make it",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "publisher": "Oxford University Press",
+      "pages": "43-67",
+      "doi": "10.1093/acprof:oso/9780192632449.003.0003"
+    },
+    {
+      "kind": "chapter",
+      "author": "Plotkin, Henry",
+      "year": 2000,
+      "title": "Culture and psychological mechanisms",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "publisher": "Oxford University Press",
+      "pages": "68-82",
+      "doi": "10.1093/acprof:oso/9780192632449.003.0004"
+    },
+    {
+      "kind": "chapter",
+      "author": "Conte, Rosaria",
+      "year": 2000,
+      "title": "Memes through (social) minds",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "publisher": "Oxford University Press",
+      "pages": "83-119",
+      "doi": "10.1093/acprof:oso/9780192632449.003.0005"
+    },
+    {
+      "kind": "chapter",
+      "author": "Laland, Kevin N.; Odling-Smee, John",
+      "year": 2000,
+      "title": "The evolution of the meme",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "publisher": "Oxford University Press",
+      "pages": "120-141",
+      "doi": "10.1093/acprof:oso/9780192632449.003.0006"
+    },
+    {
+      "kind": "chapter",
+      "author": "Boyd, Robert; Richerson, Peter J.",
+      "year": 2000,
+      "title": "Memes: Universal acid or a better mousetrap?",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "publisher": "Oxford University Press",
+      "pages": "142-162",
+      "doi": "10.1093/acprof:oso/9780192632449.003.0007"
+    },
+    {
+      "kind": "chapter",
+      "author": "Sperber, Dan",
+      "year": 2000,
+      "title": "An objection to the memetic approach to culture",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "publisher": "Oxford University Press",
+      "pages": "163-173",
+      "doi": "10.1093/acprof:oso/9780192632449.003.0008"
+    },
+    {
+      "kind": "chapter",
+      "author": "Kuper, Adam",
+      "year": 2000,
+      "title": "If memes are the answer, what is the question?",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "publisher": "Oxford University Press",
+      "pages": "174-188",
+      "doi": "10.1093/acprof:oso/9780192632449.003.0009"
+    },
+    {
+      "kind": "chapter",
+      "author": "Bloch, Maurice",
+      "year": 2000,
+      "title": "A well-disposed social anthropologist's problems with memes",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "publisher": "Oxford University Press",
+      "pages": "189-203",
+      "doi": "10.1093/acprof:oso/9780192632449.003.0010"
+    },
+    {
+      "kind": "chapter",
+      "author": "Aunger, Robert",
+      "year": 2000,
+      "title": "Conclusion",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "publisher": "Oxford University Press",
+      "pages": "204-232",
+      "doi": "10.1093/acprof:oso/9780192632449.003.0011"
+    },
+    {
+      "kind": "paper",
+      "author": "Nettle, Daniel",
+      "year": 2002,
+      "title": "The Elusive Science of the Meme (review of Darwinizing Culture)",
+      "journal": "Current Anthropology",
+      "volume": "43",
+      "issue": "2",
+      "pages": "344-346",
+      "doi": "10.1086/339386"
+    },
+    {
+      "kind": "paper",
+      "author": "Marks, Jonathan",
+      "year": 2002,
+      "title": "Darwinizing Culture: The Status of Memetics as a Science (review)",
+      "journal": "American Anthropologist",
+      "volume": "104",
+      "issue": "1",
+      "pages": "341-342",
+      "doi": "10.1525/aa.2002.104.1.341"
+    },
+    {
+      "kind": "paper",
+      "author": "Lachapelle, Jean; Faucher, Luc; Poirier, Pierre",
+      "year": 2005,
+      "title": "The Electric Meme: A New Theory of How We Think, Robert Aunger (review)",
+      "journal": "Dialogue",
+      "volume": "44",
+      "issue": "2",
+      "pages": "410-412",
+      "doi": "10.1017/S0012217300006338"
+    }
+  ]
+}

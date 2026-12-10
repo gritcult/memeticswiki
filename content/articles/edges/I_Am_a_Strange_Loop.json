@@ -1,0 +1,99 @@
+{
+  "title": "I Am a Strange Loop",
+  "type": "work",
+  "short": "Douglas Hofstadter's 2007 book arguing that the self is a strange loop, a self-referring pattern that can partly live on in other brains.",
+  "aliases": [
+    "IAASL"
+  ],
+  "categories": [
+    "Books",
+    "Philosophy",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Author": "[[Douglas Hofstadter]]",
+    "Published": "26 March 2007",
+    "Publisher": "Basic Books",
+    "ISBN": "978-0-465-03078-1"
+  },
+  "lead": [
+    "**I Am a Strange Loop** (Basic Books, 2007) is the cognitive scientist [[Douglas Hofstadter]]'s attempt to explain the sense of 'I' using the idea of the [[Strange loop|strange loop]] that he had introduced in [[Gödel, Escher, Bach]] (1979).[1][2] Its thesis is that a self is a pattern of self-reference in the brain, a loop of symbols that represent the system that contains them, rather than a thing or a soul.[1][3]",
+    "The book is also a personal work. Hofstadter wrote it partly in response to the death of his wife Carol in 1993, and argues that because a self is a pattern, fragments of a person's pattern can survive in the minds of those who knew them well, a view that brings his account of the self close to [[Memetics|memetics]].[4][1]"
+  ],
+  "sections": [
+    {
+      "title": "Background",
+      "paras": [
+        "Hofstadter had been disappointed by the reception of Gödel, Escher, Bach, which many readers took as a collection of clever puzzles about logic, art and music. In the preface to its twentieth anniversary edition he restated its real subject: how animate beings, and selves, can arise from inanimate matter.[2] I Am a Strange Loop was written to make that central message explicit, without the dialogues and puzzles of the earlier book.[2]"
+      ]
+    },
+    {
+      "title": "Argument",
+      "paras": [
+        "The book starts from Gödel's incompleteness proof, in which a formula about numbers turns out to say something about itself, and argues that brains do something similar.[2][3] As a brain builds up categories through experience, it eventually forms a symbol for itself, and the resulting loop of self-perception is the 'I'.[3] Hofstadter compares this with video feedback, in which a camera filming its own screen produces an endlessly nested image, but argues that a brain's loop works on meanings and categories rather than on raw signals.[3]",
+        "On this view the self is, in a sense, a hallucination, but a real and causally effective one: we explain our behaviour in terms of our desires and beliefs because that level of description is the one that matters, even though at the level of neurons there is no 'I' to be found.[3][1] Because the pattern is what matters, Hofstadter argues, it can in principle be copied, at least in part, into another brain, and degrees of consciousness can be ranked by how rich a self-model a system can sustain.[3][1]"
+      ]
+    },
+    {
+      "title": "Reception",
+      "paras": [
+        "The book was generally well reviewed; The Wall Street Journal called it fascinating and original.[2] The philosopher [[Slavoj Žižek]] criticised it in Less Than Nothing, arguing that Hofstadter's account of the self as an illusion produced by self-referring loops misses a necessary 'downward causality', and that a person's dignity has nothing to do with how many other selves their soul has absorbed.[2]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Hofstadter had written about Dawkins's memes in his Scientific American column of January 1983, later collected in Metamagical Themas, and I Am a Strange Loop applies a memetic picture to the self.[5][1] If a person is a pattern of information, then people are partly made of copies of each other: we carry, with loss, versions of the patterns of those we have loved and imitated, much as [[Susan Blackmore]] described the self as a 'selfplex', a [[Memeplex|memeplex]] built from copied ideas.[1][6] The difference is one of emphasis. Blackmore treated the self as a set of memes using the brain for their own replication; Hofstadter treated the copying of patterns between minds as the basis of love, empathy and a limited survival after death.[6][1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Strange loop",
+    "Gödel, Escher, Bach",
+    "Douglas Hofstadter",
+    "Memeplex"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Hofstadter, Douglas R.",
+      "year": 2007,
+      "title": "I Am a Strange Loop",
+      "publisher": "Basic Books",
+      "place": "New York",
+      "isbn": "978-0-465-03078-1"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "I Am a Strange Loop",
+      "url": "https://en.wikipedia.org/wiki/I_Am_a_Strange_Loop"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Strange loop",
+      "url": "https://en.wikipedia.org/wiki/Strange_loop"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Douglas Hofstadter",
+      "url": "https://en.wikipedia.org/wiki/Douglas_Hofstadter"
+    },
+    {
+      "kind": "book",
+      "author": "Hofstadter, Douglas R.",
+      "year": 1985,
+      "title": "Metamagical Themas: Questing for the Essence of Mind and Pattern",
+      "publisher": "Basic Books",
+      "place": "New York"
+    },
+    {
+      "kind": "book",
+      "author": "Blackmore, Susan",
+      "year": 1999,
+      "title": "The Meme Machine",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "isbn": "978-0-19-286212-0"
+    }
+  ]
+}

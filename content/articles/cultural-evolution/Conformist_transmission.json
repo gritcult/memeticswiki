@@ -1,0 +1,237 @@
+{
+  "title": "Conformist transmission",
+  "type": "concept",
+  "short": "A learning bias in which people adopt the commonest behaviour or belief around them more often than its frequency alone would predict.",
+  "aliases": [
+    "Conformist bias",
+    "Conformity bias",
+    "Copy the majority",
+    "Positive frequency-dependent bias"
+  ],
+  "categories": [
+    "Cultural evolution",
+    "Core concepts"
+  ],
+  "infobox": {
+    "Type": "Frequency-dependent learning bias",
+    "Formalised by": "[[Robert Boyd]] and [[Peter Richerson]] (1985); [[Joseph Henrich]] and Boyd (1998)",
+    "Field": "Cultural evolution, social psychology, animal behaviour",
+    "Related": "[[Social learning]], [[Prestige bias]], [[Cultural group selection]]"
+  },
+  "lead": [
+    "**Conformist transmission**, or conformist bias, is the tendency to adopt the most common variant of a behaviour, belief or skill in one's population with a probability greater than its frequency. If 70 per cent of the people a learner observes do something one way, a conformist learner picks that way more than 70 per cent of the time, so that common variants become more common still.[1][2] It is one of the transmission biases in the theory of [[Dual inheritance theory|dual inheritance]] developed by [[Robert Boyd]] and [[Peter Richerson]], who classed it as a form of frequency-dependent bias.[3]",
+    "For [[Memetics|memetics]], conformity names a pressure that has nothing to do with what a [[Meme|meme]] says: a variant spreads because it is already popular. Cultural evolution researchers have also used conformity to argue that traditions can stay stable even when individual copying is inaccurate, which weakens the memetic assumption that culture needs high-fidelity replicators.[4][5]"
+  ],
+  "sections": [
+    {
+      "title": "Theory",
+      "paras": [
+        "Boyd and Richerson introduced frequency-dependent bias in Culture and the Evolutionary Process (1985) as one way that learners could choose among the variants they encounter.[3] [[Joseph Henrich]] and Boyd's 1998 model asked when natural selection would favour such a bias. They found that a strong conformist bias is favoured across a wide range of conditions in which environments differ from place to place and individuals find it hard to work out the best behaviour for themselves, and that conformity keeps neighbouring groups culturally different even when people move between them.[1] The Stanford Encyclopedia of Philosophy notes that this result depends on assuming that individuals are poor at inferring what others think.[2]",
+        "The second result made conformity central to the theory of [[Cultural group selection|cultural group selection]], which needs stable differences between groups for selection between them to act on.[1][6]",
+        "Not all modellers agree. Kimmo Eriksson, Magnus Enquist and Stefano Ghirlanda argued in 2007 that earlier models relied on unrealistic assumptions, such as that every learner knows every variant, and that when these are relaxed a strategy of copying at random does better than copying the majority. They found neither strong empirical evidence nor a strong theoretical case for a general conformist bias.[7] The philosopher [[Tim Lewens]] has also suggested that both the theoretical and empirical case for the bias may be weaker than it first appears.[2][8]"
+      ]
+    },
+    {
+      "title": "Evidence in humans",
+      "paras": [
+        "Social psychologists studied conformity long before cultural evolution did. In Solomon Asch's experiments of the 1950s, participants asked to judge the lengths of lines often gave the wrong answer when a unanimous group of other people, secretly working for the experimenter, had given it first.[9] Nicolas Claidière and [[Andrew Whiten]] argued in 2012 that this tradition, with its distinction between informational and normative conformity, could clarify disputes in the newer evolutionary work.[10]",
+        "Experiments designed to test the evolutionary models have found that people's use of social information is broadly adaptive. [[Thomas J. H. Morgan|Thomas Morgan]] and colleagues found that the number of demonstrators, how far they agreed, the subject's confidence and the difficulty of the task all affected how much people copied, in ways the models predicted.[11] Charles Efferson and colleagues found large differences between individuals, with some participants behaving as conformists and others, whom they called mavericks, largely going their own way.[12] [[Michael Muthukrishna]], Morgan and Henrich found in 2016 that social learning and the strength of conformity both rose with the number of options, their payoff relevance and the accuracy of transmission, and argued that experiments offering only two options had underestimated conformity.[13]"
+      ]
+    },
+    {
+      "title": "Evidence in animals",
+      "paras": [
+        "Field and captive studies have reported conformity in other species. Whiten, Victoria Horner and [[Frans de Waal]] seeded two groups of captive chimpanzees with different techniques for getting food from a device and found that each technique spread through its group and that some animals who discovered the other method went back to their group's.[14] Erica van de Waal and colleagues trained wild vervet monkey groups to avoid one of two foods by making it taste bitter; months later, infants adopted their mothers' choice, and males who moved to groups with the opposite preference switched to the local norm.[15] Lucy Aplin and colleagues introduced alternative ways of opening a feeder to wild great tits and found that each sub-population settled on the technique it was first given, a tradition that persisted over two generations.[16]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "In memetic terms, conformity is frequency-dependent selection on memes: a variant's chance of being copied depends on how common it already is rather than on its content.[2][3] That fits the familiar memetic picture of ideas spreading by contagion, but it points to a different source of stability. Memetics assumed that traditions persist because memes are copied faithfully. Henrich and Boyd argued in 2002 that even very inaccurate copying by individuals is compatible with accurate transmission at the level of the population when learning is biased, so that cultural inertia and cumulative adaptation do not require faithful replication of a unit.[5] Henrich, Boyd and Richerson later listed the belief that cultural evolution needs replicators as one of five common misunderstandings of their field.[4]",
+        "[[GRITCULT]] described the same pressure from the user's side, arguing that social networks enforce rigid conformity behind an appearance of diversity.[17]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Prestige bias",
+    "Social learning",
+    "Cultural group selection",
+    "Dual inheritance theory",
+    "Social contagion"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph; Boyd, Robert",
+      "year": 1998,
+      "title": "The evolution of conformist transmission and the emergence of between-group differences",
+      "journal": "Evolution and Human Behavior",
+      "volume": "19",
+      "issue": "4",
+      "pages": "215-241",
+      "doi": "10.1016/S1090-5138(98)00018-X"
+    },
+    {
+      "kind": "web",
+      "author": "Lewens, Tim; Buskell, Andrew",
+      "title": "Cultural Evolution",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/evolution-cultural/",
+      "date": "2023-05-22"
+    },
+    {
+      "kind": "book",
+      "author": "Boyd, Robert; Richerson, Peter J.",
+      "year": 1985,
+      "title": "Culture and the Evolutionary Process",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago",
+      "isbn": "0-226-06931-1"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph; Boyd, Robert; Richerson, Peter J.",
+      "year": 2008,
+      "title": "Five misunderstandings about cultural evolution",
+      "journal": "Human Nature",
+      "volume": "19",
+      "issue": "2",
+      "pages": "119-137",
+      "doi": "10.1007/s12110-008-9037-1"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph; Boyd, Robert",
+      "year": 2002,
+      "title": "On modeling cognition and culture: why cultural evolution does not require replication of representations",
+      "journal": "Journal of Cognition and Culture",
+      "volume": "2",
+      "issue": "2",
+      "pages": "87-112",
+      "doi": "10.1163/156853702320281836"
+    },
+    {
+      "kind": "paper",
+      "author": "Richerson, Peter; Baldini, Ryan; Bell, Adrian V.; Demps, Kathryn; Frost, Karl; Hillis, Vicken; et al.",
+      "year": 2016,
+      "title": "Cultural group selection plays an essential role in explaining human cooperation: a sketch of the evidence",
+      "journal": "Behavioral and Brain Sciences",
+      "volume": "39",
+      "pages": "e30",
+      "doi": "10.1017/S0140525X1400106X"
+    },
+    {
+      "kind": "paper",
+      "author": "Eriksson, Kimmo; Enquist, Magnus; Ghirlanda, Stefano",
+      "year": 2007,
+      "title": "Critical points in current theory of conformist social learning",
+      "journal": "Journal of Evolutionary Psychology",
+      "volume": "5",
+      "issue": "1",
+      "pages": "67-87",
+      "doi": "10.1556/JEP.2007.1009"
+    },
+    {
+      "kind": "book",
+      "author": "Lewens, Tim",
+      "year": 2015,
+      "title": "Cultural Evolution: Conceptual Challenges",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "doi": "10.1093/acprof:oso/9780199674183.001.0001"
+    },
+    {
+      "kind": "paper",
+      "author": "Asch, Solomon E.",
+      "year": 1956,
+      "title": "Studies of independence and conformity: I. A minority of one against a unanimous majority",
+      "journal": "Psychological Monographs: General and Applied",
+      "volume": "70",
+      "issue": "9",
+      "pages": "1-70",
+      "doi": "10.1037/h0093718"
+    },
+    {
+      "kind": "paper",
+      "author": "Claidière, Nicolas; Whiten, Andrew",
+      "year": 2012,
+      "title": "Integrating the study of conformity and culture in humans and nonhuman animals",
+      "journal": "Psychological Bulletin",
+      "volume": "138",
+      "issue": "1",
+      "pages": "126-145",
+      "doi": "10.1037/a0025868"
+    },
+    {
+      "kind": "paper",
+      "author": "Morgan, T. J. H.; Rendell, L. E.; Ehn, M.; Hoppitt, W.; Laland, K. N.",
+      "year": 2012,
+      "title": "The evolutionary basis of human social learning",
+      "journal": "Proceedings of the Royal Society B",
+      "volume": "279",
+      "issue": "1729",
+      "pages": "653-662",
+      "doi": "10.1098/rspb.2011.1172"
+    },
+    {
+      "kind": "paper",
+      "author": "Efferson, Charles; Lalive, Rafael; Richerson, Peter J.; McElreath, Richard; Lubell, Mark",
+      "year": 2008,
+      "title": "Conformists and mavericks: the empirics of frequency-dependent cultural transmission",
+      "journal": "Evolution and Human Behavior",
+      "volume": "29",
+      "issue": "1",
+      "pages": "56-64",
+      "doi": "10.1016/j.evolhumbehav.2007.08.003"
+    },
+    {
+      "kind": "paper",
+      "author": "Muthukrishna, Michael; Morgan, Thomas J. H.; Henrich, Joseph",
+      "year": 2016,
+      "title": "The when and who of social learning and conformist transmission",
+      "journal": "Evolution and Human Behavior",
+      "volume": "37",
+      "issue": "1",
+      "pages": "10-20",
+      "doi": "10.1016/j.evolhumbehav.2015.05.004"
+    },
+    {
+      "kind": "paper",
+      "author": "Whiten, Andrew; Horner, Victoria; de Waal, Frans B. M.",
+      "year": 2005,
+      "title": "Conformity to cultural norms of tool use in chimpanzees",
+      "journal": "Nature",
+      "volume": "437",
+      "issue": "7059",
+      "pages": "737-740",
+      "doi": "10.1038/nature04047"
+    },
+    {
+      "kind": "paper",
+      "author": "van de Waal, Erica; Borgeaud, Christèle; Whiten, Andrew",
+      "year": 2013,
+      "title": "Potent social learning and conformity shape a wild primate's foraging decisions",
+      "journal": "Science",
+      "volume": "340",
+      "issue": "6131",
+      "pages": "483-485",
+      "doi": "10.1126/science.1232769"
+    },
+    {
+      "kind": "paper",
+      "author": "Aplin, Lucy M.; Farine, Damien R.; Morand-Ferron, Julie; Cockburn, Andrew; Thornton, Alex; Sheldon, Ben C.",
+      "year": 2015,
+      "title": "Experimentally induced innovations lead to persistent culture via conformity in wild birds",
+      "journal": "Nature",
+      "volume": "518",
+      "issue": "7540",
+      "pages": "538-541",
+      "doi": "10.1038/nature13998"
+    },
+    {
+      "kind": "post",
+      "id": "964500239888642050",
+      "q": "social networks enforce rigid conformity"
+    }
+  ]
+}

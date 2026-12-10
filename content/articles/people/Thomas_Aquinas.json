@@ -1,0 +1,77 @@
+{
+  "title": "Thomas Aquinas",
+  "type": "person",
+  "short": "Italian Dominican friar and philosopher (1225 to 1274) who built the fullest medieval theory of abstraction.",
+  "aliases": [
+    "Aquinas",
+    "St Thomas Aquinas",
+    "Saint Thomas Aquinas"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "1225",
+    "Died": "7 March 1274",
+    "Nationality": "Italian",
+    "Fields": "Philosophy, theology",
+    "Known for": "Theory of abstraction; Thomism",
+    "Notable works": "Summa Theologica; Summa contra Gentiles"
+  },
+  "lead": [
+    "**Thomas Aquinas** (about 1225 to 1274) was an Italian Dominican friar, theologian and philosopher who studied and taught at the Universities of Naples and Paris.[1] He is central to the history of [[Abstraction (philosophy)|abstraction]] for his account of how the intellect forms universal concepts from sense experience.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Theory of abstraction",
+      "paras": [
+        "On Aquinas's view the senses deliver images, called phantasms; the agent intellect, 'a power on the side of intellect to actualize intelligible things by abstracting the species from material conditions', draws an intelligible species from them; and the possible intellect, a blank slate at birth, receives it.[2] He rejects innate ideas, so every concept originates in sense experience.[2] The nature abstracted, considered in itself, is neither in individual things nor in the mind, yet it can be recognised as one and the same only through abstraction.[3]"
+      ]
+    },
+    {
+      "title": "The problem of universals",
+      "paras": [
+        "Aquinas held that a common nature exists in many individuals, made individual by matter, and that the agent intellect abstracts it from sense images to form a universal concept.[4] The position is placed between Plato's Forms and the nominalism of [[William of Ockham]] in the [[Problem of universals]].[4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstraction (philosophy)",
+    "Problem of universals",
+    "William of Ockham"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Thomas Aquinas (Q9438)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q9438"
+    },
+    {
+      "kind": "web",
+      "author": "Pasnau, Robert",
+      "title": "Thomas Aquinas",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/aquinas/",
+      "date": "2022-12-07"
+    },
+    {
+      "kind": "web",
+      "author": "Klima, Gyula",
+      "title": "The Medieval Problem of Universals",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/universals-medieval/",
+      "date": "2000-09-10"
+    },
+    {
+      "kind": "web",
+      "author": "Klima, Gyula",
+      "title": "The Medieval Problem of Universals",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/universals-medieval/",
+      "date": "2000-09-10"
+    }
+  ]
+}

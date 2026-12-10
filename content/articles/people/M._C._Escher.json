@@ -1,0 +1,50 @@
+{
+  "title": "M. C. Escher",
+  "type": "person",
+  "short": "Dutch graphic artist (1898 to 1972) whose prints of impossible objects and self-referring hands illustrate strange loops in Gödel, Escher, Bach.",
+  "aliases": [
+    "Maurits Cornelis Escher",
+    "Escher"
+  ],
+  "categories": [
+    "People",
+    "Abstraction",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "1898, Leeuwarden",
+    "Died": "1972, Hilversum",
+    "Nationality": "Dutch",
+    "Occupation": "Graphic artist",
+    "Known for": "Woodcuts, lithographs and mezzotints exploring tessellation and impossible space"
+  },
+  "lead": [
+    "**M. C. Escher** (1898 to 1972) was a Dutch graphic artist who worked mainly in woodcuts, lithographs and mezzotints and is known for prints that blend art with mathematics.[1] His drawing of two hands drawing each other is one of the examples [[Douglas Hofstadter]] used for the [[Strange loop]] in [[Gödel, Escher, Bach]] (1979), a book that links his prints with the mathematics of [[Kurt Gödel]] and the music of [[Johann Sebastian Bach|J. S. Bach]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "Work",
+      "paras": [
+        "Escher's best-known works include Drawing Hands (1948), Relativity (1953), with staircases running in conflicting directions under several gravitational viewpoints, and Ascending and Descending (1960), an endless procession of monks on a looping staircase.[1]",
+        "He had no formal mathematical training, but after visiting the Alhambra in 1936 he became absorbed in tessellation, and went on to explore symmetry, impossible objects, the Möbius strip and hyperbolic geometry. He corresponded with mathematicians such as [[Roger Penrose]] and H. S. M. Coxeter.[1] Scientists admired his work, though the art world largely overlooked him for most of his life.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Gödel, Escher, Bach",
+    "Strange loop",
+    "Douglas Hofstadter"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "M. C. Escher",
+      "url": "https://en.wikipedia.org/wiki/M._C._Escher"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Gödel, Escher, Bach",
+      "url": "https://en.wikipedia.org/wiki/G%C3%B6del,_Escher,_Bach"
+    }
+  ]
+}

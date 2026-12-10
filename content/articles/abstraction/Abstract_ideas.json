@@ -1,0 +1,124 @@
+{
+  "title": "Abstract ideas",
+  "type": "theory",
+  "short": "Locke's doctrine that general ideas are made by abstraction from particulars, and the critique of it by Berkeley and Hume.",
+  "aliases": [
+    "Abstract general ideas",
+    "Abstract idea",
+    "Doctrine of abstract ideas",
+    "Berkeley's critique of abstraction"
+  ],
+  "categories": [
+    "Abstraction",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Proposed by": "[[John Locke]], *An Essay Concerning Human Understanding* (1689)",
+    "Criticised by": "[[George Berkeley]] (1710), [[David Hume]] (1739)",
+    "Field": "Epistemology, philosophy of mind, philosophy of language",
+    "Related": "[[Abstraction (philosophy)]], [[Problem of universals]], [[Nominalism]]"
+  },
+  "lead": [
+    "**Abstract ideas**, or abstract general ideas, are in [[John Locke]]'s philosophy the general ideas the mind forms by separating from particular ideas everything that ties them to a particular time, place or individual, so that each can represent every thing of a kind.[1][2] Locke set out the doctrine in *An Essay Concerning Human Understanding* (1689) as his account of how general words get their meaning.[1][2]",
+    "[[George Berkeley]] attacked it in the introduction to *A Treatise Concerning the Principles of Human Knowledge* (1710), arguing that no one can frame such ideas, and [[David Hume]] endorsed and extended his critique in *A Treatise of Human Nature* (1739).[3][4] The dispute became a standard episode in the empiricist theory of concepts and fed into the modern [[Problem of universals]].[5]"
+  ],
+  "sections": [
+    {
+      "title": "Locke's doctrine",
+      "paras": [
+        "Locke reasoned that if every particular idea needed its own name, names would be endless. The mind avoids this by considering ideas apart from the circumstances of real existence, such as time and place, which makes them general representatives of everything of the same kind; this, he wrote, is called abstraction.[1] His example is whiteness: having seen the same colour in chalk or snow that it saw yesterday in milk, the mind keeps that appearance alone, names it, and uses it to recognise the colour wherever it occurs.[1]",
+        "In Book III he traced the process in a child. The child's first ideas of its nurse and mother are particular, like pictures of them; later it notices that many other people resemble them and forms an idea of man by leaving out what is peculiar to Peter and James, Mary and Jane, while keeping what they share.[1] Words become general by standing for general ideas, and generality and universality, Locke concluded, \"belong not to the real existence of things\" but are creatures of the understanding.[1] He held that the power of abstraction separates human beings from animals, which show no use of general signs.[1]",
+        "Locke admitted that such ideas are hard to form. The general idea of a triangle must be \"neither oblique nor rectangle, neither equilateral, equicrural, nor scalinon; but all and none of these at once\"; it is \"something imperfect, that cannot exist\", which the mind needs for communication and the growth of knowledge.[1] Interpreters disagree over what Locke took such ideas to be. Berkeley's objection rests partly on imagism, the view that all ideas are images, since no image can be at once right-angled and equilateral. [[Michael Ayers]] argued that Locke too was an imagist, which would make Berkeley's criticism apt, but his reading has been disputed.[2]"
+      ]
+    },
+    {
+      "title": "Berkeley's critique",
+      "paras": [
+        "Berkeley quoted Locke's triangle passage and took it as a confession.[3] He granted that he could imagine a man with two heads, or consider a hand or an eye apart from the rest of the body. But any hand he imagined had some shape and colour, any man some colour and stature, and he could form no idea of motion that was neither swift nor slow.[3] He allowed abstraction in one sense, considering separately qualities that could exist separately, and denied it in the two senses that mattered: conceiving apart qualities that cannot exist apart, and framing a general notion by abstracting from particulars.[3] He added that ordinary people never claim to have abstract notions.[3]",
+        "Berkeley did not deny that there are general ideas. A particular idea becomes general when it is made to stand for all other particular ideas of the same sort. A geometer who draws a black line an inch long to show how to bisect a line reasons about that particular line, but what he proves holds of all lines, because the line is used as a sign for them.[3] Berkeley also conceded that one may consider a figure merely as triangular, without attending to its angles or sides, or consider Peter only as a man, without thereby forming an abstract idea of triangle or man.[3]",
+        "The critique was not a side issue for him. He argued that the notions a materialist needs to describe matter, such as bare being or extension apart from all other qualities, are just such abstractions, so his rejection of abstract ideas supported his immaterialism.[6] He urged readers to strip away the words that cloud their ideas, claiming that we need only \"draw the curtain of words\" to reach the tree of knowledge.[3]"
+      ]
+    },
+    {
+      "title": "Hume's account",
+      "paras": [
+        "Hume opened the section 'Of abstract ideas' in his *Treatise* by crediting \"a great philosopher\", identified in a note as Berkeley, with showing that all general ideas are particular ones attached to a term that gives them wider use. He called this one of the greatest and most valuable discoveries made in recent years.[4]",
+        "Hume added a psychological mechanism. When we notice a resemblance among objects we give them a common name; once we have the custom, hearing the name calls up the idea of one of the objects together with a readiness to produce any of the others as the occasion requires. The other ideas are present only \"in power\", not in fact.[4] Later commentators, following [[Don Garrett]], call the group of ideas that a term can call up its 'revival set'.[7]",
+        "The same theory explained what the scholastics called a distinction of reason. Faced with a globe of white marble, we receive one impression of white colour in a certain form and cannot separate the two. Only after comparing it with a globe of black marble and a cube of white marble do we learn to attend to its shape or its colour, each time by tacitly attending to a different resemblance.[4]"
+      ]
+    },
+    {
+      "title": "Later assessment",
+      "paras": [
+        "[[Bertrand Russell]] granted in *The Problems of Philosophy* (1912) that Berkeley and Hume gave a largely true account of actual thinking: in geometry we do reason about a particular triangle while taking care to use only what it shares with others. He argued, though, that their position did not dispose of universals, because the resemblance by which other triangles are grouped with the chosen one must itself be a universal. They missed this, he said, because they thought only of qualities and ignored relations.[5] For the wider history of the idea of abstraction see [[Abstraction (philosophy)]] and [[Abstraction]]."
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstraction (philosophy)",
+    "Problem of universals",
+    "Nominalism",
+    "Abstract object",
+    "Concept formation",
+    "Abstract and concrete concepts"
+  ],
+  "sources": [
+    {
+      "kind": "archive",
+      "author": "Locke, John",
+      "year": 1689,
+      "title": "An Essay Concerning Human Understanding (II.xi.9-10, III.iii.6-11, IV.vii.9), Project Gutenberg volumes 1 and 2",
+      "site": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10615"
+    },
+    {
+      "kind": "web",
+      "author": "Uzgalis, William",
+      "title": "John Locke",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/locke/",
+      "date": "2001-09-02"
+    },
+    {
+      "kind": "archive",
+      "author": "Berkeley, George",
+      "year": 1710,
+      "title": "A Treatise Concerning the Principles of Human Knowledge, Introduction, sections 6-24",
+      "site": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/4723"
+    },
+    {
+      "kind": "archive",
+      "author": "Hume, David",
+      "year": 1739,
+      "title": "A Treatise of Human Nature, Book I, Part I, Section VII: Of Abstract Ideas",
+      "site": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/4705"
+    },
+    {
+      "kind": "book",
+      "author": "Russell, Bertrand",
+      "year": 1912,
+      "title": "The Problems of Philosophy",
+      "publisher": "Williams and Norgate",
+      "place": "London",
+      "pages": "chapter 9",
+      "url": "https://www.gutenberg.org/ebooks/5827"
+    },
+    {
+      "kind": "web",
+      "author": "Downing, Lisa; Hilbert, David",
+      "title": "George Berkeley",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/berkeley/",
+      "date": "2004-09-10"
+    },
+    {
+      "kind": "book",
+      "author": "Garrett, Don",
+      "year": 1997,
+      "title": "Cognition and Commitment in Hume's Philosophy",
+      "publisher": "Oxford University Press"
+    }
+  ]
+}

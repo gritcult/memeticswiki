@@ -1,0 +1,54 @@
+{
+  "title": "Martin Cohen",
+  "type": "person",
+  "short": "British philosopher and editor of The Philosopher, who reviewed Hofstadter and Sander's Surfaces and Essences for Times Higher Education.",
+  "aliases": [
+    "Martin Cohen (philosopher)"
+  ],
+  "categories": [
+    "People",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "1964",
+    "Nationality": "British",
+    "Fields": "Philosophy; philosophy of science; political philosophy",
+    "Known for": "Editor of The Philosopher; popular philosophy books"
+  },
+  "lead": [
+    "**Martin Cohen** (born 1964) is a British philosopher, editor and reviewer who writes on philosophy, the philosophy of science and political philosophy.[1] He is cited in discussions of [[Surfaces and Essences]], the 2013 book by [[Douglas Hofstadter]] and [[Emmanuel Sander]], because of his review of it for Times Higher Education.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Cohen has been editor-in-chief of The Philosopher since 1995 and a frequent contributor and reviewer for the Times Higher Education Supplement.[1] His books include 101 Philosophy Problems (1999), Wittgenstein's Beetle and Other Classic Thought Experiments (2004), Philosophy For Dummies (UK edition, 2010), Paradigm Shift (2015) and Rethinking Thinking (2022).[1]"
+      ]
+    },
+    {
+      "title": "Review of Surfaces and Essences",
+      "paras": [
+        "Reviewing the English edition in 2013, Cohen called the book profound and original but too long and repetitive, closer to an earnest seminar than a tight argument. He added that it left philosophical questions open: its idea of concepts as patterns comes close to Plato's Forms.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Surfaces and Essences",
+    "Douglas Hofstadter"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Martin Cohen (philosopher)",
+      "url": "https://en.wikipedia.org/wiki/Martin_Cohen_(philosopher)"
+    },
+    {
+      "kind": "web",
+      "author": "Cohen, Martin",
+      "title": "Surfaces and Essences: Analogy As the Fuel and Fire of Thinking, by Douglas R. Hofstadter and Emmanuel Sander",
+      "site": "Times Higher Education",
+      "url": "https://www.timeshighereducation.com/node/114457",
+      "date": "2013-07-18"
+    }
+  ]
+}

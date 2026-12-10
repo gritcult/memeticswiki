@@ -1,0 +1,61 @@
+{
+  "title": "Slavoj Žižek",
+  "type": "person",
+  "short": "Slovenian philosopher (born 1949) who criticised Hofstadter's account of the self as a strange loop.",
+  "aliases": [
+    "Slavoj Zizek",
+    "Žižek",
+    "Zizek"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Cognitive science",
+    "Criticism"
+  ],
+  "infobox": {
+    "Born": "21 March 1949",
+    "Nationality": "Slovenian",
+    "Fields": "Philosophy, psychoanalysis, cultural criticism",
+    "Known for": "Hegelian-Lacanian cultural theory",
+    "Notable works": "Less Than Nothing"
+  },
+  "lead": [
+    "**Slavoj Žižek** (born 1949) is a Slovenian philosopher and cultural theorist, born in Ljubljana, who is a senior researcher at the University of Ljubljana's Institute for Sociology and Philosophy, a professor at the European Graduate School and was international director of the Birkbeck Institute for the Humanities from 2004 to 2025.[1][4] He is cited in discussion of Douglas Hofstadter's [[Strange loop]] and *[[I Am a Strange Loop]]* for an objection in his book *Less Than Nothing*.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Objection to Hofstadter",
+      "paras": [
+        "In *Less Than Nothing* Žižek criticised Hofstadter's account of the self as an illusion produced by self-referring loops. He argued that it leaves out the 'downward causality' that a subject needs, and that a person's dignity has nothing to do with how many other selves their soul has absorbed.[2][3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Strange loop",
+    "I Am a Strange Loop"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Slavoj Žižek (Q184750)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q184750"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "I Am a Strange Loop",
+      "url": "https://en.wikipedia.org/wiki/I_Am_a_Strange_Loop"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "I Am a Strange Loop",
+      "url": "https://en.wikipedia.org/wiki/I_Am_a_Strange_Loop"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Slavoj Žižek",
+      "url": "https://en.wikipedia.org/wiki/Slavoj_%C5%BDi%C5%BEek"
+    }
+  ]
+}

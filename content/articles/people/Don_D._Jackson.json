@@ -1,0 +1,55 @@
+{
+  "title": "Don D. Jackson",
+  "type": "person",
+  "short": "American psychiatrist (1920 to 1968), co-author with Gregory Bateson of the 1956 double bind paper.",
+  "aliases": [
+    "Don Jackson",
+    "Donald deAvila Jackson"
+  ],
+  "categories": [
+    "People",
+    "Cybernetics",
+    "Systems theory"
+  ],
+  "infobox": {
+    "Born": "28 January 1920",
+    "Died": "29 January 1968",
+    "Nationality": "American",
+    "Fields": "Psychiatry; family therapy",
+    "Known for": "The double bind hypothesis (with Bateson, Haley and Weakland)",
+    "Notable works": "\"Toward a theory of schizophrenia\" (1956)"
+  },
+  "lead": [
+    "**Don D. Jackson** (Donald deAvila Jackson, 1920 to 1968) was an American psychiatrist.[1] He is named in memetics and cybernetics as a co-author, with [[Gregory Bateson]], [[Jay Haley]] and [[John Weakland]], of the 1956 paper that introduced the double bind.[2]"
+  ],
+  "sections": [
+    {
+      "title": "The double bind",
+      "paras": [
+        "In \"Toward a theory of schizophrenia\", published in *Behavioral Science* in 1956, Bateson, Jackson, Haley and Weakland argued that schizophrenia could arise in families where a person repeatedly receives contradictory messages at different levels, and cannot escape or comment on the contradiction.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Gregory Bateson"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Don D. Jackson (Q321585)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q321585"
+    },
+    {
+      "kind": "paper",
+      "author": "Bateson, Gregory; Jackson, Don D.; Haley, Jay; Weakland, John",
+      "year": 1956,
+      "title": "Toward a theory of schizophrenia",
+      "journal": "Behavioral Science",
+      "volume": "1",
+      "issue": "4",
+      "pages": "251-264",
+      "doi": "10.1002/bs.3830010402"
+    }
+  ]
+}

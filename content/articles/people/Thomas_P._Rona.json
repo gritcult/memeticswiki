@@ -1,0 +1,71 @@
+{
+  "title": "Thomas P. Rona",
+  "type": "person",
+  "short": "Hungarian-born American engineer and science adviser (1923 to 1997), usually credited with the first military use of the term information war, in a 1976 Boeing study.",
+  "aliases": [
+    "Thomas Rona",
+    "Rona"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "7 January 1923",
+    "Died": "27 December 1997",
+    "Nationality": "Hungarian-born American",
+    "Fields": "Electrical engineering; defence and space policy",
+    "Known for": "Coining the military sense of information war",
+    "Notable works": "Weapon Systems and Information War (1976)"
+  },
+  "lead": [
+    "**Thomas P. Rona** (1923 to 1997) was a Hungarian-born American engineer who worked for the Boeing company and later held science and space policy posts in the US government.[1] He is usually credited with the first military use of the term [[Information warfare|information war]], in a 1976 Boeing report.[2][3][4]"
+  ],
+  "sections": [
+    {
+      "title": "Life",
+      "paras": [
+        "Rona was born in Budapest and trained at the École supérieure d'électricité in Paris and at the Massachusetts Institute of Technology, where he took a master's degree and a doctorate in electrical engineering.[1] He worked for Boeing in Seattle from 1959 to 1984.[1] In the 1980s he was Special Assistant for Space Policy at the Department of Defense and then an official in the White House Office of Science and Technology Policy, and in 1989 he served briefly as acting science adviser to President George H. W. Bush.[1] He died at his home in Bethesda, Maryland, in 1997.[1]"
+      ]
+    },
+    {
+      "title": "Information war",
+      "paras": [
+        "The origin of the term is hard to trace, but Rona, then at Boeing, is usually credited with its first military use, in the July 1976 study \"Weapon Systems and Information War\".[2][3][4] He argued that modern weapon systems had become so complex that their performance depended on the flow of information inside and outside them, and he discussed the advantages of striking the information and communication systems an opponent relies on.[3][4] Douglas H. Dearth, writing in a US Army intelligence bulletin, later called Rona the probable originator of the term.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Information warfare"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Thomas P. Rona",
+      "url": "https://en.wikipedia.org/wiki/Thomas_P._Rona"
+    },
+    {
+      "kind": "web",
+      "author": "Dearth, Douglas H.",
+      "title": "Rethinking the Application of Power in the 21st Century",
+      "site": "Military Intelligence Professional Bulletin, via Federation of American Scientists",
+      "url": "https://irp.fas.org/agency/army/mipb/1997-1/dearth.htm"
+    },
+    {
+      "kind": "web",
+      "author": "Brumley, Lachlan N.; Kopp, Carlo; Korb, Kevin B.",
+      "title": "Cutting Through the Tangled Web: An Information-Theoretic Perspective on Information Warfare",
+      "site": "Air Power Australia Analysis 2012-02",
+      "url": "https://ausairpower.net/APA-2012-02.html",
+      "date": "2012-10-20"
+    },
+    {
+      "kind": "archive",
+      "author": "Rona, Thomas P.",
+      "year": 1976,
+      "title": "Weapon Systems and Information War (Boeing Aerospace Company, July 1976; declassified copy)",
+      "url": "https://www.esd.whs.mil/Portals/54/Documents/FOID/Reading%20Room/MDA/09-F-0070_Weapon_Systems_and_Information_War.pdf"
+    }
+  ]
+}

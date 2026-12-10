@@ -1,0 +1,138 @@
+{
+  "title": "Rhizome (philosophy)",
+  "type": "concept",
+  "short": "Deleuze and Guattari's image of thought as a network without centre or root, where any point can connect to any other; contrasted with the tree.",
+  "aliases": [
+    "Rhizome",
+    "Rhizomatic",
+    "Rhizomatics",
+    "Rhizomatic thought",
+    "Rhizomal",
+    "Arborescent"
+  ],
+  "categories": [
+    "Philosophy",
+    "Systems theory",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Coined by": "Gilles Deleuze and Félix Guattari",
+    "First use": "Kafka: Toward a Minor Literature (1975)",
+    "Main texts": "Rhizome (1976); introduction to [[A Thousand Plateaus]] (1980)",
+    "From": "Greek rhízōma, 'mass of roots'",
+    "Opposed to": "Arborescent (tree-like) structures",
+    "Related": "[[A Thousand Plateaus]], hypertext, [[Rhizome seeding]]"
+  },
+  "lead": [
+    "The **rhizome** is a concept in the philosophy of [[Gilles Deleuze]] and [[Félix Guattari]] for a network in which any element can connect to any other, with no fixed order, centre or point of entry.[1] They took the word from botany, where a rhizome is an underground stem that spreads sideways, and set it against the tree, their image of hierarchical thought that grows from a single root through trunk and branches.[1][4] The idea first appeared in their 1975 book on Kafka, was set out in a short book called Rhizome in 1976, and became the introduction to [[A Thousand Plateaus]] in 1980.[1][2][3]",
+    "The rhizome became one of the most borrowed ideas of post-structuralism and was soon applied to hypertext, the internet and decentralised organisations.[1][5] For [[Memetics|memetics]] it offers a picture of culture in which ideas spread sideways through a network of connections rather than descending through a single line of inheritance."
+  ],
+  "sections": [
+    {
+      "title": "Origin",
+      "paras": [
+        "The term first appears in their Kafka: Toward a Minor Literature (1975), where they treat Kafka's writing as something without a single line of narrative, a work a reader can enter anywhere and map through its links to other points.[1] In 1976 the Paris publisher Éditions de Minuit issued their short book Rhizome.[2][6] A revised version opened A Thousand Plateaus (1980), the second volume of their Capitalism and Schizophrenia, where the rhizome covers networks that link chains of signs, organisations of power and circumstances in the arts, sciences and social struggles.[1][3][5] [[Brian Massumi]]'s English translation of the whole book, with the rhizome essay as its introduction, appeared in 1987.[4]"
+      ]
+    },
+    {
+      "title": "Tree and rhizome",
+      "paras": [
+        "The concept is built on a contrast. Arborescent, or tree-like, structures fix an order: a root, a trunk and branches, so that every point has a place in a hierarchy and a line of descent.[1] Deleuze and Guattari extended the image from botanical trees to the trees of graph theory and of linguistics, and to the way Western thought has organised knowledge from first principles.[1][8] A rhizome has no such root. It can be entered anywhere, and it grows by adding connections. In their words, \"The tree is filiation, but the rhizome is alliance, uniquely alliance\"; where the tree imposes the verb 'to be', the rhizome works by the conjunction \"and… and… and…\".[4]",
+        "The French Wikipedia describes the resulting view of knowledge as anti-foundationalist: knowledge is not deduced from a set of first principles but is built up from every point at once, as observations influence one another.[8]"
+      ]
+    },
+    {
+      "title": "Principles",
+      "paras": [
+        "In A Thousand Plateaus Deleuze and Guattari admit that the rhizome takes very diverse forms, and list what they call its approximate characteristics:[1][4]",
+        {
+          "list": [
+            "Connection and heterogeneity: any point of a rhizome can and must be connected to any other, and the things connected need not be of the same kind.[1]",
+            "Multiplicity: the many is treated as a thing in its own right, a multiplicity, with no relation to a unifying One.[1]",
+            "Asignifying rupture: a rhizome can be broken at any spot, but it starts up again on one of its old lines or on new ones.[1]",
+            "Cartography and decalcomania: a rhizome is a map, not a tracing. A tracing reproduces a structure that already exists; a map is open, has many entrances and can be connected and changed in every direction.[1][8]"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Uses and reception",
+      "paras": [
+        "Deleuze and Guattari described A Thousand Plateaus itself as a rhizome whose chapters can be read in any order.[5] Later writers took the image into new fields. The digital media theorist [[Janet Murray]] linked the book to the aesthetic of hypertext, and [[Espen Aarseth]] compared the rhizome with [[Umberto Eco]]'s idea of the net.[5] In education, rhizomatic learning names teaching practices in which the learning community itself becomes the curriculum, in place of objectives fixed before students take part.[7] The concept has also drawn scepticism; one writer on rhizomatic learning doubted what rhizomes add beyond describing a curriculum as decentralised, adaptive and organic.[7]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Memetics usually pictures ideas in tree-like terms, as lineages of [[Meme|memes]] copied from parent to offspring and sorted by selection. The rhizome offers a different picture of culture, in which ideas join across lines rather than only descending along them, and in which a broken network starts again on old lines or new ones.[1] It fits the way memes travel between unrelated communities online, and the way an idea suppressed in one place can return in another.",
+        "[[MADRU]], which ran the original [[Memetics Wiki]], described itself as a rhizomal organisation and proposed [[Rhizome seeding|rhizome seeding]]: small temporary project teams that branch off existing projects, set their own norms, gather what they learn and then break up.[9]"
+      ]
+    }
+  ],
+  "see_also": [
+    "A Thousand Plateaus",
+    "Rhizome seeding",
+    "Accelerationism",
+    "Cybernetic Culture Research Unit",
+    "Global brain"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Rhizome (philosophy)",
+      "url": "https://en.wikipedia.org/wiki/Rhizome_(philosophy)"
+    },
+    {
+      "kind": "book",
+      "author": "Deleuze, Gilles; Guattari, Félix",
+      "year": 1976,
+      "title": "Rhizome",
+      "publisher": "Éditions de Minuit",
+      "place": "Paris",
+      "isbn": "2-7073-0113-2"
+    },
+    {
+      "kind": "book",
+      "author": "Deleuze, Gilles; Guattari, Félix",
+      "year": 1980,
+      "title": "Mille plateaux: Capitalisme et schizophrénie 2",
+      "publisher": "Éditions de Minuit",
+      "place": "Paris",
+      "isbn": "2-7073-0307-0"
+    },
+    {
+      "kind": "book",
+      "author": "Deleuze, Gilles; Guattari, Félix",
+      "year": 1987,
+      "title": "A Thousand Plateaus: Capitalism and Schizophrenia",
+      "translator": "Brian Massumi",
+      "publisher": "University of Minnesota Press",
+      "place": "Minneapolis",
+      "isbn": "0-8166-1402-4"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "A Thousand Plateaus",
+      "url": "https://en.wikipedia.org/wiki/A_Thousand_Plateaus"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Gilles Deleuze",
+      "url": "https://en.wikipedia.org/wiki/Gilles_Deleuze"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Rhizomatic learning",
+      "url": "https://en.wikipedia.org/wiki/Rhizomatic_learning"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Rhizome (philosophie)",
+      "url": "https://fr.wikipedia.org/wiki/Rhizome_(philosophie)"
+    },
+    {
+      "kind": "madru",
+      "page": "The MADRU"
+    }
+  ]
+}

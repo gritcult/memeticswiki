@@ -1,0 +1,41 @@
+{
+  "title": "Richard Lipton",
+  "type": "person",
+  "short": "American computer scientist, co-author with De Millo and Perlis of a paper on program verification that Dijkstra attacked.",
+  "aliases": [
+    "Richard J. Lipton"
+  ],
+  "categories": [
+    "People",
+    "Computing"
+  ],
+  "infobox": {
+    "Born": "6 September 1946",
+    "Nationality": "American",
+    "Fields": "Theoretical computer science; cryptography; DNA computing",
+    "Known for": "Karp-Lipton theorem"
+  },
+  "lead": [
+    "**Richard Jay Lipton** (born 1946) is an American computer scientist and professor at the Georgia Institute of Technology, who has worked in computer science theory, cryptography and DNA computing.[1] He took a PhD at Carnegie Mellon in 1973 and taught at Yale, Berkeley and Princeton before joining Georgia Tech in 2000.[1] With Richard M. Karp he proved the Karp-Lipton theorem in 1980.[1]",
+    "He is named in the account of [[Edsger W. Dijkstra]] as a co-author, with [[Richard DeMillo]] and [[Alan Perlis]], of a well-known paper on program verification that Dijkstra attacked as a political pamphlet from the Middle Ages.[2]"
+  ],
+  "sections": [],
+  "see_also": [
+    "Edsger W. Dijkstra"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Richard Lipton",
+      "url": "https://en.wikipedia.org/wiki/Richard_Lipton"
+    },
+    {
+      "kind": "web",
+      "author": "Misra, Jayadev; Richards, Hamilton",
+      "title": "In Memoriam: Edsger Wybe Dijkstra (1930-2002), Memorial Resolution",
+      "site": "The University of Texas at Austin",
+      "url": "https://www.cs.utexas.edu/~EWD/MemRes(USLtr).pdf",
+      "date": "2003-08-25"
+    }
+  ]
+}

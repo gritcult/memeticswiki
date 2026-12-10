@@ -1,0 +1,56 @@
+{
+  "title": "Robert Park",
+  "type": "person",
+  "short": "American urban sociologist (1864 to 1944) of the Chicago School, whose work on crowds and collective behaviour drew on Gabriel Tarde.",
+  "aliases": [
+    "Robert E. Park",
+    "Park"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "14 February 1864",
+    "Died": "7 February 1944",
+    "Nationality": "American",
+    "Fields": "Sociology",
+    "Known for": "Human ecology; Chicago School; collective behaviour",
+    "Notable works": "Introduction to the Science of Sociology (1921, with Ernest Burgess); The City (1925)"
+  },
+  "lead": [
+    "**Robert Park** (1864 to 1944) was an American sociologist, one of the founders of the Chicago School of sociology.[1] Chicago sociologists, among them Park and [[Ernest Burgess]], used [[Gabriel Tarde]]'s accounts of interaction and diffusion.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Park worked at the Tuskegee Institute from 1905 to 1914, where he collaborated with Booker T. Washington, then at the University of Chicago from 1914 to 1933, and afterwards at Fisk University in Nashville until his death.[1]"
+      ]
+    },
+    {
+      "title": "Collective behaviour and human ecology",
+      "paras": [
+        "His 1904 dissertation, Masse und Publikum, translated as \"Crowd and Public\", dealt with collective behaviour, and later essays were gathered in On Social Control and Collective Behavior (1967).[1] With Ernest Burgess he wrote Introduction to the Science of Sociology (1921), and in The City (1925) he set out concentric zone theory.[1] His human ecology applied ideas about competition among plants and animals to human communities.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Gabriel Tarde",
+    "Crowd psychology"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Robert E. Park",
+      "url": "https://en.wikipedia.org/wiki/Robert_E._Park"
+    },
+    {
+      "kind": "web",
+      "author": "Clark, Terry N.",
+      "title": "Tarde, Gabriel",
+      "site": "International Encyclopedia of the Social Sciences, via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/tarde-gabriel"
+    }
+  ]
+}

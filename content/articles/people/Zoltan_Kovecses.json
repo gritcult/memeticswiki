@@ -1,0 +1,63 @@
+{
+  "title": "Zoltán Kövecses",
+  "type": "person",
+  "short": "Hungarian linguist and professor emeritus at Eötvös Loránd University, known for work on metaphor and culture.",
+  "aliases": [
+    "Kövecses",
+    "Zoltan Kovecses"
+  ],
+  "categories": [
+    "People",
+    "Memetics"
+  ],
+  "infobox": {
+    "Born": "23 September 1946",
+    "Nationality": "Hungarian",
+    "Fields": "Cognitive linguistics; metaphor",
+    "Known for": "[[Conceptual metaphor]] and culture; Metaphor in Culture (2005)",
+    "Notable works": "Metaphor and Emotion (2000); Metaphor in Culture: Universality and Variation (2005)"
+  },
+  "lead": [
+    "**Zoltán Kövecses** (born 1946) is a Hungarian linguist and professor emeritus at Eötvös Loránd University in Budapest, known for research on metaphor in cognitive linguistics.[1][2] His work on how [[Conceptual metaphor|conceptual metaphors]] vary across cultures argues that bodily-grounded metaphors recur across languages while complex ones vary between cultures.[3]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Kövecses took his MA at Eötvös Loránd University in 1972 and a doctorate from the Hungarian Academy of Sciences in 1988. He became a full professor at the university in 1998 and has also taught at the University of California, Berkeley, and other institutions.[2]"
+      ]
+    },
+    {
+      "title": "Contribution to metaphor research",
+      "paras": [
+        "In Metaphor in Culture: Universality and Variation (2005) he argued that primary metaphors grounded in the body tend to recur across languages, while complex metaphors vary between cultures and within them, and change over time.[3]",
+        "His other books include Metaphor and Emotion (2000) and Metaphor: A Practical Introduction (2010).[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Conceptual metaphor"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Zoltán Kövecses (Q11955635)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11955635"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Zoltán Kövecses",
+      "url": "https://en.wikipedia.org/wiki/Zolt%C3%A1n_K%C3%B6vecses"
+    },
+    {
+      "kind": "book",
+      "author": "Kövecses, Zoltán",
+      "year": 2005,
+      "title": "Metaphor in Culture: Universality and Variation",
+      "publisher": "Cambridge University Press",
+      "place": "Cambridge",
+      "doi": "10.1017/CBO9780511614408"
+    }
+  ]
+}

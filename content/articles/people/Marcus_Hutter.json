@@ -1,0 +1,137 @@
+{
+  "title": "Marcus Hutter",
+  "type": "person",
+  "short": "German computer scientist (born 1967), creator of the AIXI theory of universal artificial intelligence and founder of the Hutter Prize for compressing human knowledge.",
+  "aliases": [
+    "Hutter",
+    "M. Hutter"
+  ],
+  "categories": [
+    "People",
+    "Artificial intelligence",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "14 April 1967, Munich, Germany",
+    "Nationality": "German and Australian",
+    "Fields": "Artificial intelligence, algorithmic information theory, physics",
+    "Education": "Technical University of Munich (physics and computer science); doctorate 1996",
+    "Institutions": "IDSIA (Switzerland); Australian National University; DeepMind",
+    "Known for": "AIXI; universal artificial intelligence; the [[Hutter Prize]]; the Legg and Hutter definition of universal intelligence",
+    "Notable works": "Universal Artificial Intelligence (2005); An Introduction to Universal Artificial Intelligence (2024, with Quarel and Catt)"
+  },
+  "lead": [
+    "**Marcus Hutter** (born 1967) is a German computer scientist who developed universal artificial intelligence, a mathematical theory of an ideal intelligent agent known by the name of its central model, AIXI.[1][2][3] He is a senior staff researcher at DeepMind in London and an honorary professor at the Australian National University.[3]",
+    "Hutter's place in the study of [[Abstraction|abstraction]] comes from his claim that compressing data well and acting intelligently are closely related, since to compress anything one has to find its regularities. In 2006 he founded the [[Hutter Prize]], which pays for lossless compression of a fixed extract of English Wikipedia, on the view that the ultimate compressor of so large a body of human knowledge would have to understand it.[4] The claim of the [[Abstraction theory of mind|abstraction theory of mind]] that compression is abstraction parallels the reasoning behind the prize.[5][6]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Hutter was born in Munich and studied physics and computer science at the Technical University of Munich; his doctoral thesis, Instantons in QCD (1996), was in particle physics, supervised by Harald Fritzsch.[1][2] In 2000 he joined Jürgen Schmidhuber's group at the Dalle Molle Institute for Artificial Intelligence Research (IDSIA) in Switzerland, and he later became a professor in computer science at the Australian National University in Canberra.[2][3] He moved to DeepMind in London in 2019.[3]"
+      ]
+    },
+    {
+      "title": "Universal artificial intelligence",
+      "paras": [
+        "Hutter describes his research as a mathematical, top-down approach to artificial intelligence built from Kolmogorov complexity, algorithmic probability, [[Ray Solomonoff]]'s universal induction, Occam's razor, sequential decision theory and reinforcement learning.[3] Two of these traditions had developed apart: sequential decision theory suits agents acting in environments they know, while algorithmic information theory suits passive prediction in environments they do not. Hutter unified them into a single parameter-free theory of an optimal reinforcement learning agent placed in an arbitrary unknown environment.[7] He presented it in Universal Artificial Intelligence: Sequential Decisions Based on Algorithmic Probability (Springer, 2005), arguing that most if not all problems of artificial intelligence can be stated within the theory, which turns conceptual problems into purely computational ones.[7][2]",
+        "With his doctoral student Shane Legg he proposed a formal definition of intelligence. Their paper \"Universal Intelligence: A Definition of Machine Intelligence\" (Minds and Machines, 2007) collected informal definitions of human intelligence from experts, identified what they shared, and turned them into a general mathematical measure that could apply to any machine, linked to the theory of universal optimal learning agents.[2][9] In 2024 Hutter, David Quarel and Elliot Catt published An Introduction to Universal Artificial Intelligence, a textbook account of the theory covering two decades of work since the first book, including a chapter on the safety of artificial superintelligence.[8][2]"
+      ]
+    },
+    {
+      "title": "The Hutter Prize",
+      "paras": [
+        "Hutter launched the prize in 2006 with a fund of 50,000 euros for compressing a 100 MB extract of English Wikipedia, and in 2020 multiplied the file size, the fund, and the allowances of time, memory and disk by ten, so that the task became compressing the 1 GB file enwik9 for a fund of 500,000 euros.[4][2] Awards are paid in proportion to the improvement on the previous record, with a minimum of one per cent, and by December 2026 the prize had paid out 85,485 euros.[4]",
+        "The prize states his thesis in practical form: intelligence is a slippery concept but file sizes are hard numbers, so a compressor that beats the existing ones must be smarter than they are.[4] Its rules add the size of the compression program to the size of the compressed archive.[4] The prize site traces the idea from [[William of Ockham]]'s razor through Solomonoff's algorithmic probability of 1964.[4]"
+      ]
+    },
+    {
+      "title": "Selected works",
+      "paras": [
+        {
+          "list": [
+            "Universal Artificial Intelligence: Sequential Decisions Based on Algorithmic Probability (Springer, 2005).[7]",
+            "With S. Legg, \"Universal Intelligence: A Definition of Machine Intelligence\", Minds and Machines 17, no. 4 (2007), pp. 391 to 444.[9]",
+            "With D. Quarel and E. Catt, An Introduction to Universal Artificial Intelligence (Chapman and Hall, 2024).[8]"
+          ]
+        }
+      ]
+    }
+  ],
+  "see_also": [
+    "Hutter Prize",
+    "Abstraction",
+    "Abstraction theory of mind",
+    "Ray Solomonoff",
+    "Abstraction and Reasoning Corpus"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Marcus Hutter (Q6758241)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q6758241"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Marcus Hutter",
+      "url": "https://en.wikipedia.org/wiki/Marcus_Hutter"
+    },
+    {
+      "kind": "web",
+      "author": "Hutter, Marcus",
+      "title": "Homepage of Marcus Hutter",
+      "site": "hutter1.net",
+      "url": "http://www.hutter1.net/"
+    },
+    {
+      "kind": "web",
+      "author": "Hutter, Marcus",
+      "title": "500'000 euro Prize for Compressing Human Knowledge",
+      "site": "Hutter Prize",
+      "url": "http://prize.hutter1.net/"
+    },
+    {
+      "kind": "post",
+      "id": "1032960112418324481",
+      "q": "mind is limited by meatware...compression is abstraction"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Hutter Prize",
+      "url": "https://en.wikipedia.org/wiki/Hutter_Prize"
+    },
+    {
+      "kind": "book",
+      "author": "Hutter, Marcus",
+      "year": 2005,
+      "title": "Universal Artificial Intelligence: Sequential Decisions Based on Algorithmic Probability",
+      "publisher": "Springer",
+      "place": "Berlin",
+      "isbn": "3-540-22139-5",
+      "doi": "10.1007/b138233",
+      "url": "http://www.hutter1.net/ai/uaibook.htm"
+    },
+    {
+      "kind": "book",
+      "author": "Hutter, Marcus; Quarel, David; Catt, Elliot",
+      "year": 2024,
+      "title": "An Introduction to Universal Artificial Intelligence",
+      "publisher": "Chapman and Hall/CRC",
+      "isbn": "978-1-032-60702-3",
+      "doi": "10.1201/9781003460299",
+      "url": "http://www.hutter1.net/ai/uaibook2.htm"
+    },
+    {
+      "kind": "paper",
+      "author": "Legg, Shane; Hutter, Marcus",
+      "year": 2007,
+      "title": "Universal Intelligence: A Definition of Machine Intelligence",
+      "journal": "Minds and Machines",
+      "volume": "17",
+      "issue": "4",
+      "pages": "391-444",
+      "doi": "10.1007/s11023-007-9079-x"
+    }
+  ]
+}

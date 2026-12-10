@@ -1,0 +1,64 @@
+{
+  "title": "Eva Jablonka",
+  "type": "person",
+  "short": "Israeli evolutionary theorist (born 1952) known for work on epigenetic inheritance and animal traditions.",
+  "aliases": [
+    "Eva Jablonka"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "1952, Poland",
+    "Nationality": "Israeli",
+    "Fields": "Evolutionary biology, genetics, philosophy of biology",
+    "Notable works": "Evolution in Four Dimensions (2005, with Marion Lamb); Animal Traditions (2000, with Eytan Avital)"
+  },
+  "lead": [
+    "**Eva Jablonka** (born 1952) is an Israeli evolutionary theorist and geneticist at the Cohn Institute for the History and Philosophy of Science and Ideas, Tel Aviv University.[1] She is known for work on non-genetic inheritance and is a leading proponent of the extended evolutionary synthesis.[1] The [[Extended phenotype]] literature cites her among authors who pushed the debate toward [[Niche construction]] and non-genetic inheritance.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Non-genetic inheritance and culture",
+      "paras": [
+        "Jablonka wrote *Epigenetic Inheritance and Evolution: The Lamarckian Dimension* (1995) and *Evolution in Four Dimensions* (2005) with Marion Lamb. The second book argues that heritable variation passes between generations through genetic, epigenetic, behavioural and symbolic channels.[1]",
+        "In *Animal Traditions* (2000), written with Eytan Avital, she extended models of human cultural transmission to other animals and argued that cultural evolution has been important in them. *Evolution in Four Dimensions* treats traditions such as food preferences spread by social learning as one level of inheritance.[1] Later books with Simona Ginsburg include *The Evolution of the Sensitive Soul* (2019) and *Picturing the Mind* (2022).[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Extended phenotype",
+    "Niche construction",
+    "Cultural transmission"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Eva Jablonka",
+      "url": "https://en.wikipedia.org/wiki/Eva_Jablonka"
+    },
+    {
+      "kind": "paper",
+      "author": "Turner, J. Scott",
+      "year": 2004,
+      "title": "Extended Phenotypes and Extended Organisms",
+      "journal": "Biology and Philosophy",
+      "volume": "19",
+      "issue": "3",
+      "pages": "327-352",
+      "doi": "10.1023/B:BIPH.0000036115.65522.a1"
+    },
+    {
+      "kind": "paper",
+      "author": "Dawkins, Richard",
+      "year": 2004,
+      "title": "Extended Phenotype: But Not Too Extended. A Reply to Laland, Turner and Jablonka",
+      "journal": "Biology and Philosophy",
+      "volume": "19",
+      "issue": "3",
+      "pages": "377-396",
+      "doi": "10.1023/B:BIPH.0000036180.14904.96"
+    }
+  ]
+}

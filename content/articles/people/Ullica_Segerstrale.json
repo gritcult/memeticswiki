@@ -1,0 +1,57 @@
+{
+  "title": "Ullica Segerstråle",
+  "type": "person",
+  "short": "Finnish-American sociologist of science (born 1945), author of Defenders of the Truth, the standard account of the sociobiology debate.",
+  "aliases": [
+    "Ullica Segerstrale",
+    "Segerstråle"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "10 October 1945",
+    "Nationality": "Finnish-American",
+    "Fields": "Sociology of science; history of science",
+    "Known for": "Defenders of the Truth (2000)",
+    "Notable works": "Defenders of the Truth (2000); Beyond the Science Wars (2000, editor); Nature's Oracle (2013)"
+  },
+  "lead": [
+    "**Ullica Segerstråle** (born 1945) is a Finnish-American sociologist who teaches at the Illinois Institute of Technology and studies the history and sociology of science.[1] Her book Defenders of the Truth (2000) is the detailed account of the [[Sociobiology]] controversy, the dispute that surrounded [[E. O. Wilson]]'s work and divided scientists along both scientific and political lines.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Work",
+      "paras": [
+        "Defenders of the Truth: The Battle for Science in the Sociobiology Debate and Beyond was published by Oxford University Press in 2000.[2] In the same year she edited Beyond the Science Wars.[1] Her later book, Nature's Oracle (2013), is the first biography of the evolutionary biologist [[W. D. Hamilton]].[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Sociobiology",
+    "E. O. Wilson"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Ullica Segerstråle",
+      "url": "https://en.wikipedia.org/wiki/Ullica_Segerstr%C3%A5le"
+    },
+    {
+      "kind": "book",
+      "author": "Segerstråle, Ullica",
+      "year": 2000,
+      "title": "Defenders of the Truth: The Battle for Science in the Sociobiology Debate and Beyond",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "isbn": "0-19-850505-1"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "E. O. Wilson",
+      "url": "https://en.wikipedia.org/wiki/E._O._Wilson"
+    }
+  ]
+}

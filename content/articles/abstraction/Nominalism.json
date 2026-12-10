@@ -1,0 +1,218 @@
+{
+  "title": "Nominalism",
+  "type": "theory",
+  "short": "The view that there are no universals, or no abstract objects: everything that exists is particular or concrete.",
+  "aliases": [
+    "Nominalist",
+    "Nominalists",
+    "Ostrich nominalism",
+    "Resemblance nominalism"
+  ],
+  "categories": [
+    "Abstraction",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Field": "Metaphysics, philosophy of mathematics",
+    "Opposed to": "realism about universals, [[Platonism|platonism]]",
+    "Medieval figures": "Roscelin, [[Peter Abelard]], [[William of Ockham]], John Buridan",
+    "Modern figures": "[[Nelson Goodman]], [[Willard Van Orman Quine]], [[Hartry Field]]",
+    "Related": "[[Problem of universals]], [[Abstract object]], [[Abstract ideas]]"
+  },
+  "lead": [
+    "**Nominalism** is the philosophical position that there are no universals, or, in a second sense that became common in the twentieth century, that there are no [[Abstract object|abstract objects]]. On the first view everything that exists is particular; on the second everything that exists is concrete.[1]",
+    "Medieval nominalists held that universality belongs only to names (Latin *nomina*) and concepts, and their *via moderna* had won a strong following in European universities by the fifteenth century.[2] Modern nominalism took a mathematical turn with [[Nelson Goodman]] and [[Willard Van Orman Quine]]'s 1947 programme for doing without abstract entities, and with later attempts to show that science can do without numbers.[1][3]"
+  ],
+  "sections": [
+    {
+      "title": "Two kinds of nominalism",
+      "paras": [
+        "Nominalism about universals denies that there are entities wholly shared by many things, such as a single redness present in every red thing. It is one answer to the [[Problem of universals]]. Nominalism about abstract objects denies that there are numbers, sets, propositions or other abstracta. The two can come apart: a philosopher may reject universals while accepting sets, as class nominalists do, or accept tropes, which are particular yet are sometimes described as abstract.[1][4]"
+      ]
+    },
+    {
+      "title": "Medieval nominalism",
+      "paras": [
+        "Roscelin of Compiègne, Abelard's teacher, was remembered for treating universals as mere spoken sounds. [[Peter Abelard]] (1079 to 1142) argued that universality is a feature of words, because only words are predicated of many things, and grounded the shared use of a name in the *status* of things, such as being a man.[2][5]",
+        "The fullest medieval nominalism is [[William of Ockham]]'s (c. 1287 to 1347). Only individuals exist; a universal is a concept or a word that can be predicated of many things. Ockham treated concepts as natural signs whose meaning is fixed by nature, not convention. He first held that universal concepts are mental objects with a merely thought-of existence and later that they are acts of thinking, each a singular quality of a particular mind.[6] He reduced [[Aristotle]]'s ten categories of being to two, substance and quality, treating the rest as ways of talking about substances and qualities.[6] The principle of parsimony associated with him, 'Ockham's razor', does not appear in his writings in its famous form, though he did hold that entities should be posited only on the grounds of reason, experience or scriptural authority.[6] His approach was systematised by [[John Buridan]] and became the *via moderna*, against the realist *via antiqua*.[2]"
+      ]
+    },
+    {
+      "title": "Early modern nominalism",
+      "paras": [
+        "[[Thomas Hobbes]] wrote in *Leviathan* (1651) that there is \"nothing in the world Universall but Names\", since the things named are each individual and singular.[7] [[John Locke]] agreed that generality belongs only to words and ideas, but explained general ideas by [[Abstraction (philosophy)|abstraction]]; [[George Berkeley]] and [[David Hume]] kept the particularism while rejecting abstract ideas (see [[Abstract ideas]]).[8]"
+      ]
+    },
+    {
+      "title": "Varieties of nominalism about universals",
+      "paras": [
+        "Modern nominalists offer different accounts of what makes it true that two things share a character.[1][4]",
+        {
+          "list": [
+            "Trope theory: properties are real but particular. The redness of one apple is a different entity from the redness of another, and the two resemble each other (Donald Williams, 1953; [[Keith Campbell (philosopher)|Keith Campbell]], 1990).[1][4]",
+            "Predicate and concept nominalism: a thing is red because the predicate 'red', or the concept of redness, applies to it.[1]",
+            "Class nominalism: a property is the class of the things that have it.[1]",
+            "Mereological nominalism: a property is the scattered whole made up of all its instances.[1]",
+            "Resemblance nominalism: facts of resemblance between particulars are basic and explain their shared classification ([[Gonzalo Rodriguez-Pereyra]], 2002).[1]",
+            "Austere or 'ostrich' nominalism: the fact that a stop sign and an apple are both red needs no further metaphysical explanation. The nickname began as a jibe by [[David Armstrong (philosopher)|David Armstrong]] in 1978; Quine is regarded as the view's leading exponent, and [[Michael Devitt]] defended it in 1980.[1][9]"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Nominalism about abstract objects",
+      "paras": [
+        "The modern form of the debate began with Goodman and Quine's 'Steps Toward a Constructive Nominalism' (1947), which tried to rebuild as much mathematics as possible without abstract entities. Quine later abandoned the project and argued instead, in 'On What There Is' (1948) and later work, that we are committed to whatever our best theories quantify over, mathematics included.[3][10][11] This indispensability argument became the main challenge for nominalists.[1]",
+        "[[Hartry Field]]'s *Science Without Numbers* (1980) answered it by reconstructing Newtonian physics with quantification over concrete regions of space-time, and treated mathematics as a useful fiction.[3][12] [[Hilary Putnam]] and [[Geoffrey Hellman]] separately reformulated mathematical theories in modal logic so as to avoid asserting that mathematical objects exist.[3] [[John P. Burgess|John Burgess]] and Gideon Rosen's *A Subject with No Object* (1997) sorted these strategies into hermeneutic nominalism, which claims to state what scientific theories really meant, and revolutionary nominalism, which proposes to replace them.[1][13]"
+      ]
+    },
+    {
+      "title": "Arguments",
+      "paras": [
+        "Arguments for nominalism include the causal and epistemic worry pressed by [[Paul Benacerraf]] in 1973, that we could have no knowledge of entities that cause nothing; the Eleatic principle that only what is causally active exists; appeals to economy in what a theory posits; and Benacerraf's 1965 observation that numbers can be identified with different sets equally well, which suggests that no set is the number.[1][14]",
+        "Arguments against it start from the apparent truth of sentences such as 'seven is a prime number', which seem to refer to an abstract object; from Quine's criterion of ontological commitment combined with the indispensability of mathematics; and from the claim that universals or abstracta explain laws of nature, meaning and resemblance.[1] [[Bertrand Russell]] argued in 1912 that resemblance nominalism collapses, because resemblance must itself be a universal shared by many pairs of things.[15]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Problem of universals",
+    "Abstract object",
+    "Abstract ideas",
+    "Abstraction (philosophy)",
+    "Abstraction"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Cowling, Sam; Giberman, Daniel",
+      "title": "Nominalism in Metaphysics",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/nominalism-metaphysics/",
+      "date": "2025-04-21"
+    },
+    {
+      "kind": "web",
+      "author": "Klima, Gyula",
+      "title": "The Medieval Problem of Universals",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/universals-medieval/",
+      "date": "2000-09-10"
+    },
+    {
+      "kind": "web",
+      "author": "Falguera, José L.; Martínez-Vidal, Concha; Rosen, Gideon",
+      "title": "Abstract Objects",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/abstract-objects/",
+      "date": "2001-07-19"
+    },
+    {
+      "kind": "web",
+      "author": "Orilia, Francesco; Paolini Paoletti, Michele",
+      "title": "Properties",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/properties/",
+      "date": "1999-09-23"
+    },
+    {
+      "kind": "web",
+      "author": "King, Peter; Arlig, Andrew",
+      "title": "Peter Abelard",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/abelard/",
+      "date": "2004-08-03"
+    },
+    {
+      "kind": "web",
+      "author": "Spade, Paul Vincent; Panaccio, Claude; Pelletier, Jenny",
+      "title": "William of Ockham",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/ockham/",
+      "date": "2002-08-16"
+    },
+    {
+      "kind": "archive",
+      "author": "Hobbes, Thomas",
+      "year": 1651,
+      "title": "Leviathan, chapter 4: Of Speech",
+      "site": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/3207"
+    },
+    {
+      "kind": "archive",
+      "author": "Locke, John",
+      "year": 1689,
+      "title": "An Essay Concerning Human Understanding, Book III, chapter iii: Of General Terms",
+      "site": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10616"
+    },
+    {
+      "kind": "paper",
+      "author": "Devitt, Michael",
+      "year": 1980,
+      "title": "'Ostrich Nominalism' or 'Mirage Realism'?",
+      "journal": "Pacific Philosophical Quarterly",
+      "volume": "61",
+      "pages": "433-439",
+      "doi": "10.1111/j.1468-0114.1980.tb00031.x"
+    },
+    {
+      "kind": "paper",
+      "author": "Goodman, Nelson; Quine, W. V. O.",
+      "year": 1947,
+      "title": "Steps Toward a Constructive Nominalism",
+      "journal": "The Journal of Symbolic Logic",
+      "volume": "12",
+      "issue": "4",
+      "pages": "105-122",
+      "doi": "10.2307/2266485"
+    },
+    {
+      "kind": "paper",
+      "author": "Quine, W. V. O.",
+      "year": 1948,
+      "title": "On What There Is",
+      "journal": "The Review of Metaphysics",
+      "volume": "2",
+      "issue": "5",
+      "pages": "21-38"
+    },
+    {
+      "kind": "book",
+      "author": "Field, Hartry",
+      "year": 1980,
+      "title": "Science Without Numbers",
+      "publisher": "Princeton University Press",
+      "place": "Princeton"
+    },
+    {
+      "kind": "book",
+      "author": "Burgess, John P.; Rosen, Gideon",
+      "year": 1997,
+      "title": "A Subject with No Object: Strategies for Nominalistic Interpretation of Mathematics",
+      "publisher": "Oxford University Press",
+      "place": "Oxford"
+    },
+    {
+      "kind": "paper",
+      "author": "Benacerraf, Paul",
+      "year": 1973,
+      "title": "Mathematical Truth",
+      "journal": "The Journal of Philosophy",
+      "volume": "70",
+      "issue": "19",
+      "pages": "661-679",
+      "doi": "10.2307/2025075"
+    },
+    {
+      "kind": "book",
+      "author": "Russell, Bertrand",
+      "year": 1912,
+      "title": "The Problems of Philosophy",
+      "publisher": "Williams and Norgate",
+      "place": "London",
+      "pages": "chapter 9",
+      "url": "https://www.gutenberg.org/ebooks/5827"
+    }
+  ]
+}

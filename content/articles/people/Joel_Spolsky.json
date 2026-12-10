@@ -1,0 +1,102 @@
+{
+  "title": "Joel Spolsky",
+  "type": "person",
+  "short": "American software developer and writer (born 1965), co-founder of Stack Overflow, who stated the law of leaky abstractions in 2002.",
+  "aliases": [
+    "Spolsky"
+  ],
+  "categories": [
+    "People",
+    "Abstraction",
+    "Computing"
+  ],
+  "infobox": {
+    "Born": "1965, Albuquerque, New Mexico",
+    "Nationality": "American and Israeli",
+    "Education": "Yale University (BS computer science, 1991)",
+    "Occupation": "Software developer, writer, entrepreneur",
+    "Known for": "Joel on Software; Fog Creek Software; Stack Overflow; Trello; the law of [[Leaky abstraction|leaky abstractions]]",
+    "Notable works": "\"The Law of Leaky Abstractions\" (2002); Joel on Software (2004)"
+  },
+  "lead": [
+    "**Joel Spolsky** (born 1965) is an American software developer, writer and entrepreneur who wrote the blog Joel on Software from 2000, founded Fog Creek Software in 2000 and co-founded the programmers' question-and-answer site Stack Overflow with [[Jeff Atwood]] in 2008.[1][2]",
+    "In the study of [[Abstraction|abstraction]] he is known for the law of [[Leaky abstraction|leaky abstractions]], stated in a 2002 essay: \"All non-trivial abstractions, to some degree, are leaky.\"[3] The law says that a layer built to hide complexity will sometimes let that complexity through, so that its users must understand the layer below. In software it gives much the same warning as [[Alfred Korzybski]]'s maxim that [[Map and territory|the map is not the territory]].[3][6]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Spolsky was born in Albuquerque, New Mexico, in 1965. After military service in Israel's Paratroopers Brigade he studied at the University of Pennsylvania and then at Yale, where he took a BS in computer science in 1991.[2][1] From 1991 to 1994 he was a program manager on Microsoft's Excel team, where he designed Excel Basic and drove the strategy for Visual Basic for Applications.[2]",
+        "He founded Fog Creek Software in 2000 and in the same year began Joel on Software, one of the first blogs set up by a business owner, whose essays on programming and software management were collected in Joel on Software (2004) and More Joel on Software (2008).[2][5] With Jeff Atwood he launched Stack Overflow in 2008 and ran it as chief executive until October 2019; the company was sold in 2021 for $1.8 billion, after which he stepped down as chairman.[2] Fog Creek also produced the project management tool Trello, launched in 2011 and bought by Atlassian in 2017, and was later renamed Glitch.[2]"
+      ]
+    },
+    {
+      "title": "The law of leaky abstractions",
+      "paras": [
+        "The essay \"The Law of Leaky Abstractions\" appeared on Joel on Software on 11 November 2002.[3] Its main example is the internet's [[Abstraction layer|layered design]]: TCP offers a reliable connection on top of IP, which delivers packets without guarantees, yet if a cable is cut or the network is badly overloaded the reliability disappears and the user sees the failure.[3] Spolsky gave further cases: iterating over a large two-dimensional array can be far slower in one direction than the other because of how memory is paged; logically equivalent SQL queries can differ hugely in speed; network file systems that behave like local disks can fail; and C++ string classes still expose raw character pointers.[3]",
+        "His conclusion was that abstractions \"save us time working, but they don't save us time learning\".[3] Because every layer can fail in ways that only make sense in terms of the layer beneath, a programmer who relies on high-level tools still needs to know what they hide, and the more layers are added, the harder it becomes to master the whole stack.[3]"
+      ]
+    },
+    {
+      "title": "Architecture astronauts",
+      "paras": [
+        "A year earlier, in \"Don't Let Architecture Astronauts Scare You\" (21 April 2001), Spolsky had attacked the opposite failure: thinkers who notice that many different things share a pattern and keep generalising until their concepts mean nothing useful. In his words, \"When you go too far up, abstraction-wise, you run out of oxygen.\"[4] His example was the file-sharing service Napster: enthusiasts fixed on its peer-to-peer architecture and missed what users wanted from it, the ability to type the name of a song and hear it at once.[4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Leaky abstraction",
+    "Abstraction layer",
+    "Abstraction (computer science)",
+    "Map and territory",
+    "Jeff Atwood"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Joel Spolsky (Q2387083)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2387083"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Joel Spolsky",
+      "url": "https://en.wikipedia.org/wiki/Joel_Spolsky"
+    },
+    {
+      "kind": "web",
+      "author": "Spolsky, Joel",
+      "title": "The Law of Leaky Abstractions",
+      "site": "Joel on Software",
+      "url": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/",
+      "date": "2002-11-11"
+    },
+    {
+      "kind": "web",
+      "author": "Spolsky, Joel",
+      "title": "Don't Let Architecture Astronauts Scare You",
+      "site": "Joel on Software",
+      "url": "https://www.joelonsoftware.com/2001/04/21/dont-let-architecture-astronauts-scare-you/",
+      "date": "2001-04-21"
+    },
+    {
+      "kind": "book",
+      "author": "Spolsky, Joel",
+      "year": 2004,
+      "title": "Joel on Software",
+      "publisher": "Apress",
+      "isbn": "1-59059-389-8"
+    },
+    {
+      "kind": "book",
+      "author": "Korzybski, Alfred",
+      "year": 1994,
+      "title": "Science and Sanity: An Introduction to Non-Aristotelian Systems and General Semantics",
+      "edition": "5th",
+      "publisher": "Institute of General Semantics",
+      "place": "Englewood, New Jersey",
+      "pages": "58",
+      "isbn": "0-937298-01-8"
+    }
+  ]
+}

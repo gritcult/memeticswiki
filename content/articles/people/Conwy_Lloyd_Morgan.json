@@ -1,0 +1,66 @@
+{
+  "title": "Conwy Lloyd Morgan",
+  "type": "person",
+  "short": "British psychologist (1852 to 1936) who, with James Mark Baldwin and Henry Fairfield Osborn, is credited with the principle later called the Baldwin effect.",
+  "aliases": [
+    "C. Lloyd Morgan",
+    "Lloyd Morgan",
+    "Conwy Lloyd-Morgan"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "6 February 1852",
+    "Died": "6 March 1936",
+    "Nationality": "British",
+    "Fields": "Psychology, zoology, ethology, philosophy",
+    "Known for": "Morgan's canon; independent statement of the Baldwin effect"
+  },
+  "lead": [
+    "**Conwy Lloyd Morgan** (1852 to 1936) was a British psychologist, zoologist and philosopher, the originator of Morgan's canon, which cautions against explaining animal behaviour by higher mental faculties when a lower one will do.[1] In the history of [[Cultural evolution|cultural evolution]] he is named as one of three writers who put forward, independently and at about the same time, the idea now called the Baldwin effect."
+  ],
+  "sections": [
+    {
+      "title": "The Baldwin effect",
+      "paras": [
+        "James Mark Baldwin acknowledged in Development and Evolution (1902) that Lloyd Morgan and the palaeontologist [[Henry Fairfield Osborn]] had published the same principle independently.[2] It holds that individual learning and adaptation during a lifetime can shape which inherited variations are favoured by selection. The palaeontologist George Gaylord Simpson's 1953 paper \"The Baldwin Effect\" fixed the name now used.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "James Mark Baldwin",
+    "Gene-culture coevolution"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "C. Lloyd Morgan (Q1129523)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1129523"
+    },
+    {
+      "kind": "book",
+      "author": "Baldwin, James Mark",
+      "year": 1902,
+      "title": "Development and Evolution",
+      "publisher": "Macmillan",
+      "place": "New York",
+      "pages": "39 to 40, 53 to 54",
+      "url": "https://archive.org/details/developmentande00baldgoog"
+    },
+    {
+      "kind": "paper",
+      "author": "Simpson, George Gaylord",
+      "year": 1953,
+      "title": "The Baldwin Effect",
+      "journal": "Evolution",
+      "volume": "7",
+      "issue": "2",
+      "pages": "110 to 117",
+      "doi": "10.1111/j.1558-5646.1953.tb00069.x"
+    }
+  ]
+}

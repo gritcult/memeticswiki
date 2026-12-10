@@ -1,0 +1,249 @@
+{
+  "title": "Social learning",
+  "type": "concept",
+  "short": "Learning that is shaped by watching or interacting with others or their products, the route by which culture passes between individuals.",
+  "aliases": [
+    "Observational learning",
+    "Social learning strategies",
+    "Copying"
+  ],
+  "categories": [
+    "Cultural evolution",
+    "Cognitive science",
+    "Core concepts"
+  ],
+  "infobox": {
+    "Field": "Comparative psychology, behavioural ecology, cultural evolution",
+    "Mechanisms": "Stimulus enhancement, observational conditioning, emulation, imitation, teaching",
+    "Key figures": "Cecilia Heyes, Kevin Laland, Andrew Whiten, [[Michael Tomasello]], [[Robert Boyd]], [[Peter Richerson]]",
+    "Related": "[[Imitation (memetics)|Imitation]], [[Cultural transmission]], [[Cumulative culture]]"
+  },
+  "lead": [
+    "**Social learning** is learning that is influenced by observing or interacting with other individuals, or with the things they leave behind, as opposed to asocial learning by one's own trial and error.[1][2] It is widespread among animals and is the process by which behaviours, skills and beliefs pass from one individual to another, so it is the foundation of [[Cultural transmission|cultural transmission]] and of [[Cultural evolution|cultural evolution]].[1][3]",
+    "For [[Memetics|memetics]], social learning is the copying machinery on which everything else depends. [[Richard Dawkins]] said that memes spread by imitation in a broad sense, and [[Susan Blackmore]] built her theory on the claim that true imitation, which she took to be rare outside humans, is what makes a [[Meme|meme]] possible.[4][5] Research on social learning has since shown that copying comes in several forms and that much of it is not imitation at all, which bears directly on how faithfully memes could be passed on.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Mechanisms",
+      "paras": [
+        "Students of animal behaviour distinguish several ways in which another individual can shape what an animal learns. In stimulus or local enhancement, an observer's attention is drawn to a place or object, and it then learns about it for itself. In observational conditioning, it learns what to fear or seek by seeing another react. In emulation, it learns what result can be achieved, for instance that a box can be opened, and finds its own way to the goal. In imitation in the narrow sense, it copies the form of the actions themselves.[2][3] [[Andrew Whiten]] and Rebecca Ham reappraised a century of research on imitation in animals in 1992, and Hoppitt and Laland's 2013 textbook sets out the many mechanisms that experiments must tell apart.[6][3]",
+        "[[Cecilia Heyes]] argued in 1994 that these categories had been defined by mechanisms nobody understood, and proposed instead to align them with the standard categories of asocial learning: stimulus enhancement with learning about a single stimulus, observational conditioning with Pavlovian conditioning, and observational learning with instrumental learning.[2] On this view, much social learning uses the same associative processes as ordinary learning, with another animal as part of the input.[2][3]",
+        "In human development, [[Michael Tomasello]] and colleagues described a specifically human cultural learning, made up of imitative, instructed and collaborative learning, which depends on understanding others as agents with goals.[7] In psychology the phrase social learning is also associated with [[Albert Bandura]], whose 1961 study with Dorothea and Sheila Ross showed that children who watched an adult attack an inflatable doll often reproduced the aggression.[8]"
+      ]
+    },
+    {
+      "title": "Imitation, emulation and over-imitation",
+      "paras": [
+        "Comparisons of apes and children have sharpened the distinction between copying actions and copying outcomes. Victoria Horner and Andrew Whiten showed chimpanzees and young children how to retrieve a reward from a puzzle box using a mix of necessary and unnecessary actions. With an opaque box, the chimpanzees copied everything; with a clear box, where they could see that some actions did nothing, they skipped them. The children copied the unnecessary actions in both conditions.[9]",
+        "Derek Lyons, Andrew Young and Frank Keil called this tendency over-imitation and argued that it is not a purely social habit. In their experiments children automatically treated an adult's deliberate actions on a new object as causally meaningful, which let them learn about opaque systems quickly but led them to copy actions that were plainly useless.[10] Over-imitation is often cited as evidence that human children copy with unusually high fidelity, the property that memetics and the theory of [[Cumulative culture|cumulative culture]] both treat as important.[3][11]"
+      ]
+    },
+    {
+      "title": "Why copy, and whom",
+      "paras": [
+        "A central result in the theory of social learning is [[Alan R. Rogers|Alan Rogers]]' 1988 model, in which copying only saves the cost of learning. Copiers then spread until the population is no fitter on average than one in which everyone learns for themselves, because long chains of copying pass on information that has gone out of date. This finding became known as Rogers' paradox.[12][17] [[Robert Boyd]] and [[Peter Richerson]] showed that social learning can raise average fitness when it is used selectively, with individuals learning for themselves when that is cheap and reliable and copying otherwise.[13][17]",
+        "[[Kevin Lala|Kevin Laland]] called the rules that govern when and from whom to copy social learning strategies. Examples include copying when uncertain, copying the majority and copying when others do better.[11] Two of the best-studied strategies have their own articles: [[Conformist transmission|conformist transmission]], a disproportionate tendency to adopt the commonest behaviour, and [[Prestige bias|prestige bias]], the tendency to copy people others defer to.[11][14]",
+        "In 2010 Luke Rendell and colleagues ran a computer tournament in which entrants submitted strategies for combining social and asocial learning in a changing environment. Strategies that relied heavily on copying did remarkably well, even when learning alone cost no more, because individuals tended to perform their best-paying behaviour and so filtered information for those who copied them. The winning entry relied almost entirely on social learning.[1] A 2018 review by Rachel Kendal and colleagues added that people switch flexibly between strategies and often use several at once.[14]"
+      ]
+    },
+    {
+      "title": "Cognitive gadgets",
+      "paras": [
+        "In Cognitive Gadgets (2018) Heyes argued that imitation, mind reading and language are themselves products of cultural evolution rather than genetic adaptations. On her account, general learning mechanisms build these specialised abilities during development from information in the social environment, and the abilities are then passed on through social learning, so that the machinery of cultural transmission is partly cultural too.[15][16]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Dawkins introduced the meme as a unit passed from brain to brain by imitation, and Blackmore made imitation the defining feature of memes: only information copied by imitation, broadly defined, counted as memetic, and she drew on the animal learning literature to argue that true imitation is largely a human capacity.[4][5] The research on social learning both supports and complicates this. It confirms that children copy the form of actions more readily than chimpanzees do, but it also shows that much social learning runs through enhancement, conditioning and emulation, routes in which the learner copies a place, a reaction or a goal rather than a fixed piece of behaviour.[9][2][3] Cultural evolution researchers responded by modelling the rules of social learning directly, without assuming that what passes between people is a discrete replicator.[13][3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Imitation (memetics)",
+    "Cultural transmission",
+    "Conformist transmission",
+    "Prestige bias",
+    "Cumulative culture",
+    "Mimetic theory"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Rendell, L.; Boyd, R.; Cownden, D.; Enquist, M.; Eriksson, K.; Feldman, M. W.; Fogarty, L.; Ghirlanda, S.; Lillicrap, T.; Laland, K. N.",
+      "year": 2010,
+      "title": "Why copy others? Insights from the social learning strategies tournament",
+      "journal": "Science",
+      "volume": "328",
+      "issue": "5975",
+      "pages": "208-213",
+      "doi": "10.1126/science.1184719"
+    },
+    {
+      "kind": "paper",
+      "author": "Heyes, C. M.",
+      "year": 1994,
+      "title": "Social learning in animals: categories and mechanisms",
+      "journal": "Biological Reviews",
+      "volume": "69",
+      "issue": "2",
+      "pages": "207-231",
+      "doi": "10.1111/j.1469-185X.1994.tb01506.x"
+    },
+    {
+      "kind": "book",
+      "author": "Hoppitt, William; Laland, Kevin N.",
+      "year": 2013,
+      "title": "Social Learning: An Introduction to Mechanisms, Methods, and Models",
+      "publisher": "Princeton University Press",
+      "place": "Princeton",
+      "doi": "10.23943/princeton/9780691150703.001.0001"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "chapter": "11, Memes: the new replicators"
+    },
+    {
+      "kind": "book",
+      "author": "Blackmore, Susan",
+      "year": 1999,
+      "title": "The Meme Machine",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "isbn": "978-0-19-286212-0"
+    },
+    {
+      "kind": "paper",
+      "author": "Whiten, A.; Ham, R.",
+      "year": 1992,
+      "title": "On the nature and evolution of imitation in the animal kingdom: reappraisal of a century of research",
+      "journal": "Advances in the Study of Behavior",
+      "pages": "239-283",
+      "doi": "10.1016/S0065-3454(08)60146-1"
+    },
+    {
+      "kind": "paper",
+      "author": "Tomasello, Michael; Kruger, Ann Cale; Ratner, Hilary Horn",
+      "year": 1993,
+      "title": "Cultural learning",
+      "journal": "Behavioral and Brain Sciences",
+      "volume": "16",
+      "issue": "3",
+      "pages": "495-511",
+      "doi": "10.1017/S0140525X0003123X"
+    },
+    {
+      "kind": "paper",
+      "author": "Bandura, Albert; Ross, Dorothea; Ross, Sheila A.",
+      "year": 1961,
+      "title": "Transmission of aggression through imitation of aggressive models",
+      "journal": "Journal of Abnormal and Social Psychology",
+      "volume": "63",
+      "issue": "3",
+      "pages": "575-582",
+      "doi": "10.1037/h0045925"
+    },
+    {
+      "kind": "paper",
+      "author": "Horner, Victoria; Whiten, Andrew",
+      "year": 2005,
+      "title": "Causal knowledge and imitation/emulation switching in chimpanzees (Pan troglodytes) and children (Homo sapiens)",
+      "journal": "Animal Cognition",
+      "volume": "8",
+      "issue": "3",
+      "pages": "164-181",
+      "doi": "10.1007/s10071-004-0239-6"
+    },
+    {
+      "kind": "paper",
+      "author": "Lyons, Derek E.; Young, Andrew G.; Keil, Frank C.",
+      "year": 2007,
+      "title": "The hidden structure of overimitation",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "104",
+      "issue": "50",
+      "pages": "19751-19756",
+      "doi": "10.1073/pnas.0704452104"
+    },
+    {
+      "kind": "paper",
+      "author": "Laland, Kevin N.",
+      "year": 2004,
+      "title": "Social learning strategies",
+      "journal": "Learning & Behavior",
+      "volume": "32",
+      "issue": "1",
+      "pages": "4-14",
+      "doi": "10.3758/BF03196002"
+    },
+    {
+      "kind": "paper",
+      "author": "Rogers, Alan R.",
+      "year": 1988,
+      "title": "Does biology constrain culture?",
+      "journal": "American Anthropologist",
+      "volume": "90",
+      "issue": "4",
+      "pages": "819-831",
+      "doi": "10.1525/aa.1988.90.4.02a00030"
+    },
+    {
+      "kind": "paper",
+      "author": "Boyd, Robert; Richerson, Peter J.",
+      "year": 1995,
+      "title": "Why does culture increase human adaptability?",
+      "journal": "Ethology and Sociobiology",
+      "volume": "16",
+      "issue": "2",
+      "pages": "125-143",
+      "doi": "10.1016/0162-3095(94)00073-G"
+    },
+    {
+      "kind": "paper",
+      "author": "Kendal, Rachel L.; Boogert, Neeltje J.; Rendell, Luke; Laland, Kevin N.; Webster, Mike; Jones, Patricia L.",
+      "year": 2018,
+      "title": "Social learning strategies: bridge-building between fields",
+      "journal": "Trends in Cognitive Sciences",
+      "volume": "22",
+      "issue": "7",
+      "pages": "651-665",
+      "doi": "10.1016/j.tics.2018.04.003"
+    },
+    {
+      "kind": "book",
+      "author": "Heyes, Cecilia",
+      "year": 2018,
+      "title": "Cognitive Gadgets: The Cultural Evolution of Thinking",
+      "publisher": "Belknap Press of Harvard University Press",
+      "place": "Cambridge, MA",
+      "isbn": "978-0-674-98015-0",
+      "doi": "10.4159/9780674985155"
+    },
+    {
+      "kind": "paper",
+      "author": "Heyes, Cecilia",
+      "year": 2019,
+      "title": "Précis of Cognitive Gadgets: The Cultural Evolution of Thinking",
+      "journal": "Behavioral and Brain Sciences",
+      "volume": "42",
+      "pages": "e169",
+      "doi": "10.1017/S0140525X18002145"
+    },
+    {
+      "kind": "paper",
+      "author": "Boyd, Robert; Richerson, Peter J.; Henrich, Joseph",
+      "year": 2011,
+      "title": "The cultural niche: why social learning is essential for human adaptation",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "108",
+      "issue": "Supplement 2",
+      "pages": "10918-10925",
+      "doi": "10.1073/pnas.1100290108"
+    }
+  ]
+}

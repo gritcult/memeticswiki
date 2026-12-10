@@ -1,0 +1,57 @@
+{
+  "title": "Franz Boas",
+  "type": "person",
+  "short": "German-American anthropologist (1858 to 1942) who rejected nineteenth-century stage theories of cultural evolution.",
+  "aliases": [
+    "Franz Boas"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "9 July 1858, Minden",
+    "Died": "21 December 1942",
+    "Nationality": "German-American",
+    "Fields": "Anthropology",
+    "Known for": "Historical particularism; cultural relativism",
+    "Notable works": "The Central Eskimo (1888); The Mind of Primitive Man (1911)"
+  },
+  "lead": [
+    "**Franz Boas** (1858 to 1942) was a German-born American anthropologist, often called the father of American anthropology.[1] In the history of [[Cultural evolution]] he is the figure who in the early twentieth century attacked the stage theories of culture as racist and empirically unsupported, showing that customs and technologies often spread between societies by diffusion and that societies do not pass through a fixed sequence of stages.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Boas took a doctorate in physics in 1881, moved to the United States in 1887 and worked first as a museum curator at the Smithsonian.[1] In 1899 he became professor of anthropology at Columbia University, where he stayed.[1] He helped establish the four-field approach, which joins archaeology, physical anthropology, ethnology and descriptive linguistics.[1]"
+      ]
+    },
+    {
+      "title": "Opposition to unilineal evolution",
+      "paras": [
+        "Boas is associated with historical particularism and cultural relativism, and opposed the nineteenth-century unilineal theories of [[Lewis H. Morgan|Lewis Henry Morgan]] and [[Edward Burnett Tylor]].[1] Evolutionary theories of culture fell out of favour in the social sciences for much of the following century.[2] His books include *The Central Eskimo* (1888) and *The Mind of Primitive Man* (1911).[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cultural evolution",
+    "Edward Burnett Tylor",
+    "Diffusion of innovations"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Franz Boas",
+      "url": "https://en.wikipedia.org/wiki/Franz_Boas"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "History of cultural evolution",
+      "site": "Cultural Evolution Society",
+      "url": "https://culturalevolutionsociety.org/about-cultural-evolution/history-of-cultural-evolution/"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "title": "Tulpa",
+  "type": "concept",
+  "short": "A being said to be created by concentrated thought; a Western occult idea credited to Tibet, revived online as the practice of tulpamancy.",
+  "aliases": [
+    "Tulpas",
+    "Tulpamancy",
+    "Tulpamancer",
+    "Sprul pa"
+  ],
+  "categories": [
+    "Occult and esoteric",
+    "Internet culture",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "From": "Tibetan sprul pa, 'emanation' or 'phantom'",
+    "Popularised by": "Alexandra David-Néel, Magic and Mystery in Tibet (1929 in French)",
+    "Modern practice": "tulpamancy, online from about 2009",
+    "Related": "[[Thoughtform]], [[Egregore]]"
+  },
+  "lead": [
+    "A **tulpa** is, in Western esoteric belief, a being or companion created by intense concentration and imagination, which comes to seem independent of the person who made it.[1] The word is borrowed from Tibetan, but scholars have shown that the idea as it is known in the West was built mainly by European and American writers of the early twentieth century, above all the explorer [[Alexandra David-Néel]], rather than taken directly from Tibetan Buddhist teaching.[2][1]",
+    "Since about 2009 the word has been taken up by online communities of 'tulpamancers', who deliberately cultivate imagined companions that they experience as having minds of their own, and who mostly explain them in psychological rather than supernatural terms.[3][4] Tulpas interest [[Memetics|memetics]] as an extreme case of an idea that takes on its own voice inside a single host.[4]"
+  ],
+  "sections": [
+    {
+      "title": "Tibetan background",
+      "paras": [
+        "In Tibetan Buddhism, sprul pa refers to an emanation or magical projection, as in sprul sku (tulku), the recognised reincarnation of a teacher, a term tied to the doctrine of the emanation body of a buddha.[1] The Western 'tulpa' takes the word in a narrower sense, as a thought-made phantom. In their study 'Tracking the Tulpa', the scholars of religion Natasha Mikles and [[Joseph Laycock]] argue that this Western concept developed through Theosophy and the writings of European travellers, largely independent of Tibetan usage.[2]"
+      ]
+    },
+    {
+      "title": "David-Néel and the occult tradition",
+      "paras": [
+        "The modern idea comes chiefly from Alexandra David-Néel's Mystiques et magiciens du Thibet (1929), translated as Magic and Mystery in Tibet.[5][1] She described tulpas as magical formations produced by powerful concentration of thought, and told how she had tried the practice herself, creating the phantom of a jolly monk in the manner of Friar Tuck.[5][1] By her account the figure developed a will of its own, was seen by other people and in the end had to be destroyed; she also allowed that she might simply have created her own hallucination.[1]",
+        "Her account joined an existing occult language. [[Annie Besant]] and [[Charles Webster Leadbeater|C. W. Leadbeater]]'s Thought-Forms (1905) had already described thoughts as shapes in subtle matter that could take on a temporary life, and later writers treated the tulpa as a Tibetan name for the same thing.[1] Occult authors now often link tulpas with [[Thoughtform|thoughtforms]] and with the group-generated [[Egregore|egregore]].[1][6]"
+      ]
+    },
+    {
+      "title": "Tulpamancy",
+      "paras": [
+        "The practice moved online in 2009, when it was discussed on 4chan, and grew sharply in 2012 when adult fans of My Little Pony began a forum on Reddit and set out to create tulpas based on characters from the show.[3] Practitioners gather on dedicated websites and forums. They use meditation-like exercises, called 'forcing', to give a tulpa a form, a voice and a personality, often within an imagined inner landscape; some report 'switching', in which the tulpa is said to take temporary control of the body.[3]",
+        "The anthropologist Samuel Veissière, then at McGill University, made the first academic study of the community. In his surveys most practitioners were young, urban and middle class, and about three quarters of those asked explained their tulpas as psychological phenomena rather than metaphysical ones; most also said the practice had improved their lives, and many reported loneliness or social anxiety as reasons for starting.[10][4][3] Veissière interprets tulpas as an intensified form of the ordinary human capacity to simulate other minds, which he connects to hypnosis and to the social nature of personhood.[4][10]",
+        "Psychologists have since studied tulpamancy alongside other unusual experiences. A study by Emma Palmer-Cooper and colleagues, published online in 2021, compared tulpamancers and people who experience autonomous sensory meridian response (ASMR), and examined how such experiences relate to hallucination-proneness and to metacognition.[7]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Memetics treats the self as something built from memes, in [[Susan Blackmore]]'s phrase a 'selfplex', and the philosopher [[Daniel Dennett]] described the self as a centre of narrative gravity rather than a thing.[8][9] Tulpamancy can be read as a deliberate experiment in building a second such narrative inside one brain: a character, rehearsed until it speaks back. In that sense a tulpa is an idea that has acquired the apparent autonomy that the [[Meme's-eye view|meme's-eye view]] attributes to all successful ideas.[8]",
+        "The concept has also been applied to collective fictions. Writers on internet folklore have described the online monster Slender Man as a kind of tulpa produced by many people believing and elaborating the same story, and [[Gary Lachman]] asked whether [[Pepe the Frog]] had become an egregore or tulpa during the 2016 'meme magic' episode.[1][6] These uses shade into the [[Egregore|egregore]] and into [[Hyperstition|hyperstition]], the idea of fictions that make themselves real."
+      ]
+    }
+  ],
+  "see_also": [
+    "Thoughtform",
+    "Egregore",
+    "Chaos magic",
+    "Hyperstition"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Tulpa",
+      "url": "https://en.wikipedia.org/wiki/Tulpa"
+    },
+    {
+      "kind": "paper",
+      "author": "Mikles, Natasha L.; Laycock, Joseph P.",
+      "year": 2015,
+      "title": "Tracking the Tulpa: Exploring the 'Tibetan' Origins of a Contemporary Paranormal Idea",
+      "journal": "Nova Religio",
+      "volume": "19",
+      "issue": "1",
+      "pages": "87-97",
+      "doi": "10.1525/nr.2015.19.1.87"
+    },
+    {
+      "kind": "web",
+      "author": "Thompson, Nathan",
+      "title": "The Internet's Newest Subculture Is All About Creating Imaginary Friends",
+      "site": "Vice",
+      "url": "https://www.vice.com/en/article/tulpamancy-internet-subculture-892/",
+      "date": "2014-09-03"
+    },
+    {
+      "kind": "chapter",
+      "author": "Veissière, Samuel",
+      "year": 2016,
+      "title": "Varieties of Tulpa Experiences: The Hypnotic Nature of Human Sociality, Personhood, and Interphenomenality",
+      "journal": "Hypnosis and Meditation: Towards an Integrative Science of Conscious Planes, ed. Amir Raz and Michael Lifshitz",
+      "publisher": "Oxford University Press",
+      "place": "Oxford"
+    },
+    {
+      "kind": "book",
+      "author": "David-Néel, Alexandra",
+      "year": 2000,
+      "title": "Magic and Mystery in Tibet",
+      "publisher": "Book Tree",
+      "place": "Escondido, California",
+      "isbn": "1-58509-097-2"
+    },
+    {
+      "kind": "book",
+      "author": "Lachman, Gary",
+      "year": 2018,
+      "title": "Dark Star Rising: Magick and Power in the Age of Trump",
+      "publisher": "TarcherPerigee",
+      "place": "New York"
+    },
+    {
+      "kind": "paper",
+      "author": "Palmer-Cooper, Emma; McGuire, Nicola; Wright, Abigail",
+      "year": 2022,
+      "title": "Unusual experiences and their association with metacognition: investigating ASMR and Tulpamancy",
+      "journal": "Cognitive Neuropsychiatry",
+      "volume": "27",
+      "issue": "2-3",
+      "pages": "86-104",
+      "doi": "10.1080/13546805.2021.1999798"
+    },
+    {
+      "kind": "book",
+      "author": "Blackmore, Susan",
+      "year": 1999,
+      "title": "The Meme Machine",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "isbn": "978-0-19-286212-0"
+    },
+    {
+      "kind": "book",
+      "author": "Dennett, Daniel C.",
+      "year": 1991,
+      "title": "Consciousness Explained",
+      "publisher": "Little, Brown",
+      "place": "Boston"
+    },
+    {
+      "kind": "web",
+      "author": "Veissière, Samuel",
+      "title": "Varieties of Tulpa Experiences: Sentient Imaginary Friends, Embodied Joint Attention, and Hypnotic Sociality in a Wired World",
+      "site": "Somatosphere",
+      "url": "http://somatosphere.net/2015/varieties-of-tulpa-experiences-sentient-imaginary-friends-embodied-joint-attention-and-hypnotic-sociality-in-a-wired-world.html/",
+      "date": "2015-04-03"
+    }
+  ]
+}

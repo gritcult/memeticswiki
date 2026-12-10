@@ -1,0 +1,57 @@
+{
+  "title": "Thomas Gresham",
+  "type": "person",
+  "short": "English merchant and financier (about 1519 to 1579) after whom Gresham's law, that bad money drives out good, is named.",
+  "aliases": [
+    "Sir Thomas Gresham",
+    "Gresham"
+  ],
+  "categories": [
+    "People",
+    "Memes and markets"
+  ],
+  "infobox": {
+    "Born": "about 1519",
+    "Died": "21 November 1579",
+    "Nationality": "English",
+    "Fields": "Finance; trade",
+    "Known for": "Royal Exchange; Gresham College; Gresham's law"
+  },
+  "lead": [
+    "**Sir Thomas Gresham** (about 1519 to 1579) was an English merchant and financier who acted as financial agent to Edward VI, Mary I and Elizabeth I.[1] The economist [[Henry Dunning Macleod]] named Gresham's law after him in 1858.[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Gresham worked in the Low Countries, based in Antwerp, and proposed and funded the Royal Exchange in London, modelled on the Antwerp bourse, which opened in 1571.[1] His bequest funded Gresham College, which opened in 1597.[1]"
+      ]
+    },
+    {
+      "title": "Gresham's law",
+      "paras": [
+        "The law is named for him because he urged Elizabeth I to restore England's debased currency, though he never formulated it himself.[1] Macleod published the name in The Elements of Political Economy (1858).[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Blackmore's law"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Thomas Gresham",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Gresham"
+    },
+    {
+      "kind": "book",
+      "author": "Macleod, Henry Dunning",
+      "year": 1858,
+      "title": "The Elements of Political Economy",
+      "publisher": "Longman, Brown, Green, Longmans and Roberts",
+      "place": "London",
+      "pages": "476 to 477",
+      "url": "https://archive.org/details/elementspolitic01maclgoog"
+    }
+  ]
+}

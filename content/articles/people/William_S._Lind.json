@@ -1,0 +1,57 @@
+{
+  "title": "William S. Lind",
+  "type": "person",
+  "short": "American writer on military affairs (born 1947), co-author of the 1989 article that launched the theory of fourth-generation warfare.",
+  "aliases": [
+    "Lind"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "9 July 1947",
+    "Nationality": "American",
+    "Fields": "Military theory; political writing",
+    "Known for": "Fourth-generation warfare; the Maneuver Warfare Handbook",
+    "Notable works": "\"The Changing Face of War: Into the Fourth Generation\" (1989); Maneuver Warfare Handbook (1985)"
+  },
+  "lead": [
+    "**William S. Lind** (born 1947) is an American writer on military affairs and politics.[1] In October 1989 he and four US Army and Marine Corps officers, Keith Nightengale, John F. Schmitt, Joseph W. Sutton and Gary I. Wilson, published \"The Changing Face of War: Into the Fourth Generation\" in the Marine Corps Gazette, the article from which later theories such as [[Fifth-generation warfare]] descend.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Lind was born in Cleveland, Ohio, graduated from Dartmouth College in 1969 and took a master's degree in history at Princeton in 1971.[1] He worked for the Republican senator Robert Taft Jr. from 1973 to 1976 and later for the Democratic senator Gary Hart, and directed the Free Congress Foundation's Center for Cultural Conservatism from 1986 to 2009.[1] His books include the Maneuver Warfare Handbook (1985).[1]"
+      ]
+    },
+    {
+      "title": "Generations of war",
+      "paras": [
+        "The 1989 article described modern war as moving through generations, from massed manpower to massed firepower to manoeuvre, and predicted a fourth generation in which the lines between war and politics, and between soldiers and civilians, would blur.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Fifth-generation warfare"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "William S. Lind",
+      "url": "https://en.wikipedia.org/wiki/William_S._Lind"
+    },
+    {
+      "kind": "paper",
+      "author": "Lind, William S.; Nightengale, Keith; Schmitt, John F.; Sutton, Joseph W.; Wilson, Gary I.",
+      "year": 1989,
+      "title": "The Changing Face of War: Into the Fourth Generation",
+      "journal": "Marine Corps Gazette",
+      "volume": "73",
+      "issue": "10",
+      "pages": "22 to 26",
+      "url": "https://ia802503.us.archive.org/6/items/the-fourth-generation-warfare/The%20Changing%20Face%20of%20War%20-%20Into%20the%20Fourth%20Generation.pdf"
+    }
+  ]
+}

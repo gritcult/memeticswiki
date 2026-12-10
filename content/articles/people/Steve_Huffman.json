@@ -1,0 +1,52 @@
+{
+  "title": "Steve Huffman",
+  "type": "person",
+  "short": "American web entrepreneur, co-founder and chief executive of Reddit, who testified to Congress about the GameStop short squeeze in 2021.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Internet culture",
+    "Memes and markets"
+  ],
+  "infobox": {
+    "Born": "12 November 1983",
+    "Nationality": "American",
+    "Fields": "Web development; entrepreneurship",
+    "Known for": "Co-founding Reddit"
+  },
+  "lead": [
+    "**Steve Huffman** (born 1983) is an American web developer and entrepreneur who co-founded Reddit with Alexis Ohanian in 2005.[1] He was one of the witnesses at the congressional hearing on the [[GameStop short squeeze]], speaking for Reddit.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Reddit launched in June 2005 with funding from Y Combinator.[1] In 2010 Huffman co-created the airfare search site Hipmunk with Adam Goldstein, which shut down in 2020.[1] Reddit rehired him as chief executive on 10 July 2015 after Ellen Pao resigned.[1]"
+      ]
+    },
+    {
+      "title": "GameStop hearing",
+      "paras": [
+        "The witnesses at the hearing included Tenev of Robinhood, [[Ken Griffin|Kenneth Griffin]] of Citadel, Plotkin of Melvin Capital, Huffman, Jennifer Schulp of the Cato Institute and Gill.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "GameStop short squeeze"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Steve Huffman",
+      "url": "https://en.wikipedia.org/wiki/Steve_Huffman"
+    },
+    {
+      "kind": "web",
+      "author": "Committee on Financial Services, US House of Representatives",
+      "title": "Game Stopped? Who Wins and Loses When Short Sellers, Social Media, and Retail Investors Collide (hearing transcript, Serial No. 117-3)",
+      "site": "GovInfo",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-117hhrg43966/html/CHRG-117hhrg43966.htm",
+      "date": "2021-02-18"
+    }
+  ]
+}

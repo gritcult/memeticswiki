@@ -1,0 +1,55 @@
+{
+  "title": "Anders Sandberg",
+  "short": "Swedish computer scientist, futurist and philosopher, co-author of a 2019 paper on information hazards in biotechnology.",
+  "aliases": [],
+  "infobox": {
+    "Born": "11 July 1972",
+    "Nationality": "Swedish",
+    "Fields": "Computational neuroscience, futurism",
+    "Known for": "Work on existential risk and transhumanism"
+  },
+  "lead": [
+    "**Anders Sandberg** (born 1972) is a Swedish researcher, futurist and transhumanist with a doctorate in computational neuroscience.[1][3] He is one of the authors of \"Information Hazards in Biotechnology\" (2019), a paper in Risk Analysis on the dangers of spreading dangerous information, a subject covered under [[Information hazard]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "Information hazards in biotechnology",
+      "paras": [
+        "With Gregory Lewis, Piers Millett, Andrew Snyder-Beattie and Gigi Gronvall, Sandberg argued in 2019 that biological information, and not biological material, was becoming the main security concern, and that existing biosecurity rules were poorly suited to it.[2] The paper applies the idea of an information hazard, a risk that arises from the spread of true information, to the life sciences.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Information hazard"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Anders Sandberg (Q3545269)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3545269"
+    },
+    {
+      "kind": "paper",
+      "author": "Lewis, Gregory; Millett, Piers; Sandberg, Anders; Snyder-Beattie, Andrew; Gronvall, Gigi",
+      "year": 2019,
+      "title": "Information Hazards in Biotechnology",
+      "journal": "Risk Analysis",
+      "volume": "39",
+      "issue": "5",
+      "pages": "975-981",
+      "doi": "10.1111/risa.13235"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Anders Sandberg",
+      "url": "https://en.wikipedia.org/wiki/Anders_Sandberg"
+    }
+  ],
+  "type": "person",
+  "categories": [
+    "People",
+    "Philosophy",
+    "Meme warfare and propaganda"
+  ]
+}

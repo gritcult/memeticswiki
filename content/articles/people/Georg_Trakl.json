@@ -1,0 +1,46 @@
+{
+  "title": "Georg Trakl",
+  "type": "person",
+  "short": "Austrian Expressionist poet (1887 to 1914), the subject of Nick Land's doctoral thesis on Heidegger's reading of his poetry.",
+  "aliases": [
+    "Georg Trakl"
+  ],
+  "categories": [
+    "People",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "3 February 1887, Salzburg",
+    "Died": "3 November 1914, Krakow",
+    "Nationality": "Austrian",
+    "Occupation": "Poet; pharmacist",
+    "Notable works": "Gedichte (1913); Sebastian im Traum (1915)"
+  },
+  "lead": [
+    "**Georg Trakl** (1887 to 1914) was an Austrian poet and pharmacist, considered one of the most important Austrian Expressionists and best known for the poem \"Grodek\".[1] He enters the history of [[Nick Land]] because Land's 1987 doctoral thesis at the University of Essex, supervised by [[David Farrell Krell]], dealt with Martin Heidegger's essay on the poetry of Trakl.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Life and works",
+      "paras": [
+        "Trakl was born in Salzburg and died in Krakow aged 27 from a cocaine overdose.[1] His collections were *Gedichte* (Poems, 1913) and *Sebastian im Traum* (Sebastian in the Dream, 1915).[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Nick Land",
+    "David Farrell Krell"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Georg Trakl",
+      "url": "https://en.wikipedia.org/wiki/Georg_Trakl"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Nick Land",
+      "url": "https://en.wikipedia.org/wiki/Nick_Land"
+    }
+  ]
+}

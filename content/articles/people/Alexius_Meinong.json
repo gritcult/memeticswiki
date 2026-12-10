@@ -1,0 +1,54 @@
+{
+  "title": "Alexius Meinong",
+  "short": "Austrian philosopher (1853 to 1920), a pupil of Brentano whose realism about non-existent and abstract objects frames the modern debate on abstract objects.",
+  "aliases": [],
+  "infobox": {
+    "Born": "17 July 1853",
+    "Died": "27 November 1920",
+    "Nationality": "Austrian",
+    "Fields": "Philosophy, psychology",
+    "Known for": "Theory of objects"
+  },
+  "lead": [
+    "**Alexius Meinong** (1853 to 1920) was an Austrian philosopher and psychologist.[1] He belongs to the history of thought about [[Abstract object|abstract objects]] as one of the pupils of [[Franz Brentano]] who defended a realist view of such entities.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Realism about abstract entities",
+      "paras": [
+        "In the standard account, [[Bernard Bolzano]] had made claims in 1837 that entities such as propositions exist independently of minds, and Brentano and his pupils Meinong and [[Edmund Husserl]] made similar claims.[2] [[Gottlob Frege]] did not call these entities abstract; the older word was enlisted for them as the new realism was absorbed into English-speaking philosophy.[2]",
+        "Meinong is best known for a theory of objects, set out in the 1904 volume Investigations in Theory of Objects and Psychology, that allows the study of things that do not exist.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstract object"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Alexius Meinong (Q78600)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q78600"
+    },
+    {
+      "kind": "web",
+      "author": "Falguera, José L.; Martínez-Vidal, Concha; Rosen, Gideon",
+      "title": "Abstract Objects",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/abstract-objects/",
+      "date": "2001-07-19"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Alexius Meinong",
+      "url": "https://en.wikipedia.org/wiki/Alexius_Meinong"
+    }
+  ],
+  "type": "person",
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ]
+}

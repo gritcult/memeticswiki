@@ -1,0 +1,63 @@
+{
+  "title": "Max Black",
+  "type": "person",
+  "short": "Russian-born British-American philosopher (1909 to 1988) who gave a critical examination of Korzybski's general semantics.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Linguistics"
+  ],
+  "infobox": {
+    "Born": "24 February 1909",
+    "Died": "27 August 1988",
+    "Nationality": "British-American",
+    "Fields": "Philosophy of language; philosophy of mathematics and science",
+    "Notable works": "Language and Philosophy (1949)"
+  },
+  "lead": [
+    "**Max Black** (1909 to 1988) was a Russian-born British-American philosopher, a leading figure in analytic philosophy after the Second World War, who worked on the philosophy of language, mathematics, science and art.[1][2] Writers on [[General semantics]] cite him for a critical examination of [[Alfred Korzybski]]'s system in Language and Philosophy: Studies in Method (Cornell University Press, 1949).[3]"
+  ],
+  "sections": [
+    {
+      "title": "Work",
+      "paras": [
+        "Black was born in Baku and died in Ithaca, New York.[1] His contributions to the philosophy of language, of mathematics and science, and of art made him an influential analytic philosopher of his generation.[2] He also published studies of Frege, and his translation of Frege's philosophical writings, made with Peter Geach, became a classic text.[2]",
+        "His 1949 book gave general semantics a philosophical assessment from outside the movement. In the same literature [[Martin Gardner]] placed general semantics among the pseudoscientific movements in Fads and Fallacies in the Name of Science (1957).[3][4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "General semantics",
+    "Alfred Korzybski"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Max Black (Q687424)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q687424"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Max Black",
+      "url": "https://en.wikipedia.org/wiki/Max_Black"
+    },
+    {
+      "kind": "book",
+      "author": "Black, Max",
+      "year": 1949,
+      "title": "Language and Philosophy: Studies in Method",
+      "publisher": "Cornell University Press",
+      "place": "Ithaca, New York"
+    },
+    {
+      "kind": "book",
+      "author": "Gardner, Martin",
+      "year": 1957,
+      "title": "Fads and Fallacies in the Name of Science",
+      "publisher": "Dover",
+      "place": "New York"
+    }
+  ]
+}

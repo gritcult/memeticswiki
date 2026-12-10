@@ -1,0 +1,49 @@
+{
+  "title": "Ernest Burgess",
+  "type": "person",
+  "short": "Canadian-American urban sociologist (1886 to 1966) of the Chicago School, known for the concentric zone model.",
+  "aliases": [
+    "Ernest Burgess"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "16 May 1886, Tilbury, Ontario",
+    "Died": "27 December 1966, Chicago",
+    "Nationality": "Canadian-American",
+    "Fields": "Sociology",
+    "Notable works": "Introduction to the Science of Sociology (1921); The City (1925)"
+  },
+  "lead": [
+    "**Ernest Watson Burgess** (1886 to 1966) was a Canadian-American urban sociologist at the University of Chicago and a leading figure of the Chicago School.[1] Memetics meets him through [[Gabriel Tarde]], whose accounts of interaction and diffusion Chicago sociologists, among them Burgess and [[Robert Park]], drew on.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Work",
+      "paras": [
+        "Burgess taught at the University of Chicago from 1916 and later served as president of the American Sociological Association.[1] With Robert Park he wrote *Introduction to the Science of Sociology* (1921), widely called the \"Bible of Sociology\", and *The City* (1925), which set out the concentric zone model, a picture of urban space as rings running from the central business district outward through transitional, working-class and commuter zones.[1]",
+        "He also developed an early method for predicting parole success by scoring factors as 0 or 1 and summing them, and with Leonard Cottrell wrote *Predicting Success or Failure in Marriage* (1939).[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Gabriel Tarde",
+    "Social contagion"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Ernest Burgess",
+      "url": "https://en.wikipedia.org/wiki/Ernest_Burgess"
+    },
+    {
+      "kind": "web",
+      "author": "Clark, Terry N.",
+      "title": "Tarde, Gabriel",
+      "site": "International Encyclopedia of the Social Sciences, via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/tarde-gabriel"
+    }
+  ]
+}

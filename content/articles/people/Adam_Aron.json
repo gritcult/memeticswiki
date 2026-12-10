@@ -1,0 +1,48 @@
+{
+  "title": "Adam Aron",
+  "type": "person",
+  "short": "American businessman, chief executive of AMC Entertainment, nicknamed 'Silverback' by its retail shareholders during the 2021 meme stock rally.",
+  "aliases": [
+    "Aron"
+  ],
+  "categories": [
+    "People",
+    "Memes and markets"
+  ],
+  "infobox": {
+    "Born": "30 September 1954",
+    "Nationality": "American",
+    "Fields": "Business",
+    "Known for": "Chief executive of AMC Entertainment during the 2021 meme stock rally"
+  },
+  "lead": [
+    "**Adam Aron** (born 1954) is an American businessman, born in Philadelphia and educated at Harvard and Harvard Business School.[1] He appears in the history of the [[Meme stock]] phenomenon as the chief executive of AMC Entertainment, whose retail shareholders called themselves the 'ape army' and nicknamed him 'Silverback'.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Meme stocks",
+      "paras": [
+        "CNBC reported in January 2022 on how AMC rode the meme stock rally to revitalise its business.[2] The shareholders' nickname for Aron fitted their own: they called themselves the 'ape army'.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Meme stock"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Adam Aron (Q18205237)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q18205237"
+    },
+    {
+      "kind": "web",
+      "author": "Whitten, Sarah",
+      "title": "How AMC rode the meme stock rally to revitalize its business",
+      "site": "CNBC",
+      "url": "https://www.cnbc.com/2022/01/26/how-amc-rode-the-meme-stock-rally-to-revitalize-its-business.html",
+      "date": "2022-01-26"
+    }
+  ]
+}

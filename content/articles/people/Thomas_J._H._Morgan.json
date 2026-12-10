@@ -1,0 +1,65 @@
+{
+  "title": "Thomas J. H. Morgan",
+  "type": "person",
+  "short": "Evolutionary anthropologist at Arizona State University who studies social learning, conformity and prestige in cultural evolution.",
+  "aliases": [
+    "Thomas Morgan",
+    "Thomas Morgan (anthropologist)",
+    "T. J. H. Morgan",
+    "Thomas J. H. Morgan"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Fields": "Evolutionary anthropology, social learning",
+    "Known for": "Experiments on conformist transmission and prestige"
+  },
+  "lead": [
+    "**Thomas J. H. Morgan** is an evolutionary anthropologist, an associate professor at the School of Human Evolution and Social Change at Arizona State University and a research scientist at its Institute of Human Origins.[1] He is cited in the study of [[Conformist transmission]] and [[Prestige bias]] for experiments on how people copy others.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Social learning experiments",
+      "paras": [
+        "In 'The evolutionary basis of human social learning' (Proceedings of the Royal Society B, 2012), Morgan and colleagues found that the number of demonstrators, how far they agreed, the subject's confidence and the difficulty of the task all affected how much people copied, in ways the models predicted.[2]",
+        "With Charlotte Brand, Stephen Heap and [[Alex Mesoudi]], Morgan ran an online quiz in which participants could copy each other's answers, and measured prestige as how often a person had already been copied.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Conformist transmission",
+    "Prestige bias",
+    "Alex Mesoudi"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Thomas Morgan",
+      "site": "Arizona State University",
+      "url": "https://search.asu.edu/profile/2722459"
+    },
+    {
+      "kind": "paper",
+      "author": "Morgan, T. J. H.; Rendell, L. E.; Ehn, M.; Hoppitt, W.; Laland, K. N.",
+      "year": 2012,
+      "title": "The evolutionary basis of human social learning",
+      "journal": "Proceedings of the Royal Society B",
+      "volume": "279",
+      "issue": "1729",
+      "pages": "653-662",
+      "doi": "10.1098/rspb.2011.1172"
+    },
+    {
+      "kind": "paper",
+      "author": "Brand, Charlotte O.; Heap, Stephen; Morgan, Thomas J. H.; Mesoudi, Alex",
+      "year": 2020,
+      "title": "The emergence and adaptive use of prestige in an online social learning task",
+      "journal": "Scientific Reports",
+      "volume": "10",
+      "pages": "12095",
+      "doi": "10.1038/s41598-020-68982-4"
+    }
+  ]
+}

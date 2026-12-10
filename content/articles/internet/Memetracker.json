@@ -1,0 +1,110 @@
+{
+  "title": "Memetracker",
+  "type": "work",
+  "short": "Research project and dataset (2009) by Jure Leskovec, Lars Backstrom and Jon Kleinberg that tracked quoted phrases as 'memes' across 90 million news and blog articles.",
+  "aliases": [
+    "MemeTracker",
+    "Meme-tracking",
+    "Meme tracking",
+    "memetracker.org"
+  ],
+  "categories": [
+    "Internet culture",
+    "Computing",
+    "Memetics"
+  ],
+  "infobox": {
+    "Authors": "Jure Leskovec, Lars Backstrom, Jon Kleinberg",
+    "Published": "2009 (ACM SIGKDD conference, Paris)",
+    "Data": "90 million articles from 1.65 million sites, 1 August to 31 October 2008",
+    "Website": "memetracker.org",
+    "Related": "[[Virality]], [[Information cascade]], [[Attention economy]], [[Social contagion]]"
+  },
+  "lead": [
+    "**Memetracker** (also MemeTracker) is a research project and dataset created by the computer scientists [[Jure Leskovec]], [[Lars Backstrom]] and [[Jon Kleinberg]], then at Cornell University, which followed short quoted phrases as they spread and changed across online news and blogs. Their paper \"Meme-tracking and the dynamics of the news cycle\", presented at the 2009 ACM SIGKDD conference on knowledge discovery and data mining, analysed 90 million articles from the last three months of the 2008 United States presidential campaign and offered one of the first quantitative pictures of the news cycle.[1]",
+    "The project took the language of memetics literally as a research method. The authors treated distinctive phrases as the analogue of genetic signatures for memes and found that, like genes, they remain recognisable while undergoing significant mutation as they are copied.[1] The dataset was released publicly and has been used in many later studies of how information spreads and changes online.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Method",
+      "paras": [
+        "Earlier approaches to tracking ideas online either followed broad topics over long periods or followed hyperlinks and rare names over short ones. Leskovec, Backstrom and Kleinberg aimed at the time scale of days, on which people experience news, and used quotations as tracers, since quotes appear in nearly all news stories and follow a story as it develops.[1]",
+        "Using data obtained through the Spinn3r service, they collected about one million documents a day from 1 August to 31 October 2008: 90 million blog posts and news articles from 1.65 million sites, including the roughly 20,000 news sites indexed by Google News.[1] They extracted 112 million quotes and, after filtering, clustered 47 million phrase occurrences so that each cluster held all the mutated variants of a single phrase.[1]"
+      ]
+    },
+    {
+      "title": "Findings",
+      "paras": [
+        {
+          "list": [
+            "Popularity was highly unequal. Phrase volumes followed power-law distributions, and the largest cluster, built around the phrase \"lipstick on a pig\" from the campaign, had a much heavier tail than the rest, which the authors described as a sign of unusual stickiness.[1]",
+            "Memes competed for attention in daily and weekly rhythms. A simple model with two ingredients, imitation of what other sources cover and a preference for recent stories, reproduced the observed patterns; neither ingredient alone could.[1]",
+            "Attention to a phrase peaked sharply. Close to the peak, volume rose roughly logarithmically, while further away it rose and fell exponentially.[1]",
+            "News media typically peaked first and blogs about 2.5 hours later. News coverage rose and fell quickly, while blogs took up phrases quickly and discussed them for longer, producing what the authors called a heartbeat-like handoff between the two.[1]",
+            "Only about 3.5 per cent of the stories they studied first appeared mainly in blogs and then moved into the mainstream media; flow in the other direction was much more common.[1]"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Dataset and later work",
+      "paras": [
+        "The Stanford Network Analysis Project distributes a larger MemeTracker dataset covering August 2008 to April 2009, with 96.6 million documents, more than 17 million distinct phrases and about 211 million phrase mentions, of which roughly 54 per cent came from blogs and 46 per cent from news media.[2]",
+        "Later studies built on the approach. [[Matthew Simmons (information scientist)|Matthew Simmons]], [[Lada Adamic]] and Eytan Adar examined how quoted text, which should change least as it is copied, nevertheless mutated frequently, with the chance of change depending on the authority of the source and the type of site copying it; they concluded that information evolves as it is processed collectively online.[3] Jaewon Yang and Leskovec clustered the time series of attention to online content in a set of 580 million tweets and 170 million blog posts and news articles, and found six main shapes in which online content gains and loses attention.[4]"
+      ]
+    },
+    {
+      "title": "Significance for memetics",
+      "paras": [
+        "Memetracker is one of the clearest examples of the meme concept being used as an operational tool in computer science. It measured the three properties that memetic theory emphasises, copying, variation and competition for limited attention, in a near-complete record of online news over a defined period.[1] Its findings, that a few phrases capture most attention, that phrases mutate as they spread, and that new content constantly displaces old, give empirical support to the picture of an [[Attention economy|attention economy]] in which memes compete.[1][3][4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Virality",
+    "Information cascade",
+    "Social contagion",
+    "Attention economy",
+    "Copypasta",
+    "Criticism of memetics"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Leskovec, Jure; Backstrom, Lars; Kleinberg, Jon",
+      "year": 2009,
+      "title": "Meme-tracking and the dynamics of the news cycle",
+      "journal": "Proceedings of the 15th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+      "pages": "497-506",
+      "doi": "10.1145/1557019.1557077",
+      "url": "https://www.cs.cornell.edu/home/kleinber/kdd09-quotes.pdf"
+    },
+    {
+      "kind": "web",
+      "author": "Leskovec, Jure",
+      "title": "MemeTracker data",
+      "site": "Stanford Network Analysis Project (SNAP)",
+      "url": "https://snap.stanford.edu/data/memetracker9.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Simmons, Matthew; Adamic, Lada; Adar, Eytan",
+      "year": 2011,
+      "title": "Memes Online: Extracted, Subtracted, Injected, and Recollected",
+      "journal": "Proceedings of the International AAAI Conference on Web and Social Media",
+      "volume": "5",
+      "issue": "1",
+      "pages": "353-360",
+      "doi": "10.1609/icwsm.v5i1.14120"
+    },
+    {
+      "kind": "paper",
+      "author": "Yang, Jaewon; Leskovec, Jure",
+      "year": 2011,
+      "title": "Patterns of temporal variation in online media",
+      "journal": "Proceedings of the Fourth ACM International Conference on Web Search and Data Mining",
+      "pages": "177-186",
+      "doi": "10.1145/1935826.1935863"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "title": "Robert MacNeil",
+  "type": "person",
+  "short": "Canadian-American broadcaster and writer (1931 to 2024), co-creator of the MacNeil/Lehrer NewsHour and author of The Story of English.",
+  "aliases": [
+    "MacNeil"
+  ],
+  "categories": [
+    "People",
+    "Linguistics",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "19 January 1931",
+    "Died": "12 April 2024",
+    "Nationality": "Canadian-American",
+    "Fields": "Broadcast journalism; writing",
+    "Known for": "MacNeil/Lehrer NewsHour; The Story of English"
+  },
+  "lead": [
+    "**Robert MacNeil** (1931 to 2024) was a Canadian-American broadcaster and writer, born in Montreal, who co-created the *MacNeil/Lehrer NewsHour*, which became the PBS NewsHour.[1] He introduced the fifth edition of S. I. Hayakawa's *[[Language in Thought and Action]]*, published by Harcourt Brace Jovanovich in 1990.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "MacNeil graduated from Carleton University in 1955 and worked in news for ITV, Reuters, NBC News and the BBC.[1] In 1975 he and Jim Lehrer created *The Robert MacNeil Report*, later renamed *The MacNeil/Lehrer NewsHour*, and he retired from nightly appearances in 1995.[1]"
+      ]
+    },
+    {
+      "title": "Writing on language",
+      "paras": [
+        "His interest in language produced *The Story of English* (1986), a nine-part PBS and BBC series on the development of English with a companion book, *Wordstruck: A Memoir* (1989), and *Do You Speak American* (2004), a book with William Cran that accompanied a 2005 PBS miniseries.[1] In 1990 he introduced the fifth edition of [[S. I. Hayakawa]]'s *Language in Thought and Action*.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Language in Thought and Action",
+    "S. I. Hayakawa"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Robert MacNeil",
+      "url": "https://en.wikipedia.org/wiki/Robert_MacNeil"
+    },
+    {
+      "kind": "book",
+      "author": "Hayakawa, S. I.; Hayakawa, Alan R.",
+      "year": 1990,
+      "title": "Language in Thought and Action",
+      "edition": "5th",
+      "publisher": "Harcourt Brace Jovanovich",
+      "place": "San Diego",
+      "isbn": "0-15-648240-1"
+    }
+  ]
+}

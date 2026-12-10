@@ -1,0 +1,40 @@
+{
+  "title": "Pope Benedict XVI",
+  "type": "person",
+  "short": "Head of the Catholic Church from 2005 to 2013, who as Joseph Ratzinger praised aspects of Teilhard de Chardin's Christology.",
+  "aliases": [
+    "Joseph Ratzinger",
+    "Benedict XVI"
+  ],
+  "categories": [
+    "People",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "16 April 1927",
+    "Died": "31 December 2022",
+    "Nationality": "German",
+    "Fields": "Theology",
+    "Known for": "Pope 2005 to 2013"
+  },
+  "lead": [
+    "**Pope Benedict XVI** (born Joseph Alois Ratzinger, 1927 to 2022) was head of the Catholic Church from 2005 until his resignation in 2013 and a prominent theologian of his time.[1] Before his election he was a professor of theology, Archbishop of Munich and Freising, and Prefect of the Congregation for the Doctrine of the Faith.[1]",
+    "He appears in the reception of [[Pierre Teilhard de Chardin]]. As Joseph Ratzinger, the future pope praised aspects of Teilhard's Christology.[2]"
+  ],
+  "sections": [],
+  "see_also": [
+    "Pierre Teilhard de Chardin"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Pope Benedict XVI",
+      "url": "https://en.wikipedia.org/wiki/Pope_Benedict_XVI"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Pierre Teilhard de Chardin",
+      "url": "https://en.wikipedia.org/wiki/Pierre_Teilhard_de_Chardin"
+    }
+  ]
+}

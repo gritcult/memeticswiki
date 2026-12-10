@@ -1,0 +1,49 @@
+{
+  "title": "Antonio Negri",
+  "short": "Italian political philosopher (1933 to 2023), co-author with Michael Hardt of Empire (2000), which drew on A Thousand Plateaus.",
+  "aliases": [],
+  "infobox": {
+    "Born": "1 August 1933",
+    "Died": "16 December 2023",
+    "Nationality": "Italian",
+    "Fields": "Political philosophy",
+    "Known for": "Empire (2000, with Michael Hardt)"
+  },
+  "lead": [
+    "**Antonio Negri** (1933 to 2023) was an Italian political philosopher and writer who taught at the University of Padua.[1][3] He appears in the history of ideas around [[A Thousand Plateaus]] as the co-author, with [[Michael Hardt]], of Empire (2000), a book that drew on it.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Reception of A Thousand Plateaus",
+      "paras": [
+        "Hardt and Negri drew on the book by [[Gilles Deleuze]] and [[Félix Guattari|Felix Guattari]] in Empire (2000).[2] [[Manuel DeLanda]] separately turned the book's notion of the assemblage into a social theory in A New Philosophy of Society (2006).[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "A Thousand Plateaus"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Antonio Negri (Q310341)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q310341"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "A Thousand Plateaus",
+      "url": "https://en.wikipedia.org/wiki/A_Thousand_Plateaus"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Antonio Negri",
+      "url": "https://en.wikipedia.org/wiki/Antonio_Negri"
+    }
+  ],
+  "type": "person",
+  "categories": [
+    "People",
+    "Philosophy"
+  ]
+}

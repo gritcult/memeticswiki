@@ -1,0 +1,50 @@
+{
+  "title": "Don Joyce",
+  "type": "person",
+  "short": "American member of the sound-collage band Negativland, usually credited with coining the term culture jamming.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Internet culture",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Died": "2015",
+    "Nationality": "American",
+    "Fields": "Sound collage; radio",
+    "Known for": "Negativland; the radio show Over the Edge; coining culture jamming"
+  },
+  "lead": [
+    "**Don Joyce** was a member of the American sound-collage band Negativland and the presenter of its radio show *Over the Edge* on KPFA.[1] He is generally credited with coining the term [[Culture jamming]].[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Culture jamming",
+      "paras": [
+        "Joyce is generally credited with the coinage, which came from the band [[Negativland]].[1] Kalle Lasn later described it as a tribute to the ham radio pranksters who fill the airwaves with noise, and took it up in his book *Culture Jam* (2000).[2] KQED reported his death in July 2015.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Culture jamming",
+    "Negativland"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Jones, Kevin L.",
+      "title": "Negativland's Don Joyce, DJ Behind KPFA's 'Over The Edge,' Has Died",
+      "site": "KQED",
+      "url": "https://www.kqed.org/arts/10856058/negativlands-don-joyce-dj-behind-kpfas-over-the-edge-has-died",
+      "date": "2015-07-23"
+    },
+    {
+      "kind": "book",
+      "author": "Lasn, Kalle",
+      "year": 2000,
+      "title": "Culture Jam: How to Reverse America's Suicidal Consumer Binge, and Why We Must",
+      "publisher": "Quill (HarperCollins)",
+      "place": "New York"
+    }
+  ]
+}

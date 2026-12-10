@@ -1,0 +1,116 @@
+{
+  "title": "Copypasta",
+  "type": "term",
+  "short": "A block of text copied and pasted again and again across forums and social media; the internet's version of the chain letter.",
+  "aliases": [
+    "Copypastas",
+    "Copy-pasta"
+  ],
+  "categories": [
+    "Internet memes",
+    "Internet culture"
+  ],
+  "infobox": {
+    "First use": "2006 (first Urban Dictionary entry, per Dictionary.com)",
+    "Field": "Internet culture",
+    "Related": "Chain letter, [[Shitposting]], [[4chan]], [[Mind virus]]"
+  },
+  "lead": [
+    "A **copypasta** is a block of text that people copy and paste repeatedly across online forums, comment sections and social media. The word joins \"copy and paste\" with a pun on pasta; Dictionary.com dates its first appearance on Urban Dictionary to 20 April 2006, and it is usually associated with [[4chan]].[1][2] Merriam-Webster's definition covers any text or other data that is copied and passed around widely on the internet.[3]",
+    "Copypasta is the purest textual form of the [[Internet meme|internet meme]]: the unit of transmission is a fixed string of words, copied with high fidelity by many hands. It descends from the chain letter, which memeticists treated as a model case of a self-replicating idea.[1][4]"
+  ],
+  "sections": [
+    {
+      "title": "Forms",
+      "paras": [
+        "Many copypastas are absurd stories, rants or mock-serious declarations that get reposted as jokes, often in reply to something unrelated, and some become running jokes that users recognise from the first line.[1] Well-known examples include \"Katy the Penguin of Doom\" and the Navy Seal copypasta, a furious boast by a supposed internet tough guy that has been endlessly reworded and parodied.[1] The horror genre called creepypasta takes its name from the format, because its stories spread in the same way.[1] Pasting such texts into unrelated threads is a common form of [[Shitposting|shitposting]].",
+        "The format is also used for serious ends. Dictionary.com notes a New York Times report of a white supremacist text that was pasted repeatedly across forums.[1] In 2020 researchers at Indiana University's Observatory on Social Media found 35 Twitter accounts that had posted 4,401 tweets with identical content, pushing misleading claims about COVID-19 and election fraud with messages \"copied and pasted from a shared source with minor variations\"; Twitter and Facebook suspended some of the accounts.[5] Identical text posted by many accounts is one of the signals such researchers use to detect coordinated campaigns.[5]"
+      ]
+    },
+    {
+      "title": "Chain letters and memetics",
+      "paras": [
+        "The chain letter, the copypasta's offline ancestor, was an early test case for [[Memetics|memetics]]. In 1994 Oliver Goodenough and [[Richard Dawkins]] published \"The 'St Jude' mind virus\" in Nature, treating a widely circulated chain letter as a parasitic piece of information that persuades its hosts to copy it.[4] Such letters typically combine a promise of good luck for those who pass them on with a threat of misfortune for those who break the chain, and their texts change as they are retyped: words are misspelt, sentences swapped and passages added or dropped.[6]",
+        "Two later studies measured this. Charles Bennett, [[Ming Li]] and Bin Ma collected 33 versions of a chain letter circulating between 1980 and 1995 and used computational methods from evolutionary biology to reconstruct their family tree, publishing a popular account in Scientific American in 2003.[6][7] In 2008 David Liben-Nowell and [[Jon Kleinberg]] reconstructed the paths of massively forwarded internet chain letters person by person and found that they spread not in a broad, shallow \"small-world\" burst but in narrow, very deep trees that ran for hundreds of steps.[8]",
+        "Compared with the chain letter, copypasta usually spreads without threats or promises: it is copied because it is funny or because knowing it marks the poster as an insider. Digital copying also removes most accidental errors, so its variants tend to come from deliberate rewording, as in the many parodies of the Navy Seal text.[1][6] In the language of [[Fidelity, fecundity and longevity|fidelity, fecundity and longevity]], copypasta trades some of the chain letter's coercive fecundity for near-total fidelity."
+      ]
+    }
+  ],
+  "see_also": [
+    "Internet meme",
+    "Shitposting",
+    "Mind virus",
+    "Viral sentence",
+    "4chan",
+    "Godwin's law"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "",
+      "title": "copypasta",
+      "site": "Dictionary.com",
+      "url": "https://www.dictionary.com/e/slang/copypasta/"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Copypasta",
+      "url": "https://en.wikipedia.org/wiki/Copypasta"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "copypasta",
+      "site": "Merriam-Webster",
+      "url": "https://www.merriam-webster.com/dictionary/copypasta"
+    },
+    {
+      "kind": "paper",
+      "author": "Goodenough, Oliver R.; Dawkins, Richard",
+      "year": 1994,
+      "title": "The 'St Jude' mind virus",
+      "journal": "Nature",
+      "volume": "371",
+      "issue": "6492",
+      "pages": "23-24",
+      "doi": "10.1038/371023a0"
+    },
+    {
+      "kind": "web",
+      "author": "Observatory on Social Media",
+      "title": "Evidence of a coordinated network amplifying inauthentic narratives in the 2020 US election",
+      "site": "Indiana University",
+      "url": "https://osome.iu.edu/research/blog/evidence-of-a-coordinated-network-amplifying-inauthentic-narratives-in-the-2020-us-election",
+      "date": "2020-09-25"
+    },
+    {
+      "kind": "paper",
+      "author": "Bennett, Charles H.; Li, Ming; Ma, Bin",
+      "year": 2003,
+      "title": "Chain Letters and Evolutionary Histories",
+      "journal": "Scientific American",
+      "volume": "288",
+      "issue": "6",
+      "pages": "76-81",
+      "doi": "10.1038/scientificamerican0603-76"
+    },
+    {
+      "kind": "web",
+      "author": "Bennett, Charles; Li, Ming; Ma, Bin",
+      "title": "Chain Letters Home Page",
+      "site": "University of Waterloo",
+      "url": "https://cs.uwaterloo.ca/~mli/chain.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Liben-Nowell, David; Kleinberg, Jon",
+      "year": 2008,
+      "title": "Tracing information flow on a global scale using Internet chain-letter data",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "105",
+      "issue": "12",
+      "pages": "4633-4638",
+      "doi": "10.1073/pnas.0708471105"
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "title": "Donald T. Campbell",
+  "type": "person",
+  "short": "American social psychologist and methodologist who coined evolutionary epistemology and the principle of blind variation and selective retention.",
+  "aliases": [
+    "Donald Campbell",
+    "Donald Thomas Campbell",
+    "D. T. Campbell"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "20 November 1916, Grass Lake, Michigan",
+    "Died": "6 May 1996, Bethlehem, Pennsylvania",
+    "Nationality": "American",
+    "Fields": "Social psychology, research methodology, philosophy of science",
+    "Known for": "Evolutionary epistemology, blind variation and selective retention, quasi-experimental design",
+    "Notable works": "\"Blind variation and selective retentions in creative thought\" (1960); Experimental and Quasi-Experimental Designs for Research (1963, with Julian Stanley); \"Evolutionary epistemology\" (1974)"
+  },
+  "lead": [
+    "**Donald Thomas Campbell** (1916 to 1996) was an American social psychologist, methodologist and philosopher of science. He is known in the social sciences for his work on research design and in philosophy for founding [[Evolutionary epistemology|evolutionary epistemology]], a term he coined in 1974.[1][2][3]",
+    "Campbell argued that all growth of knowledge and fit, from biological adaptation to scientific discovery, rests on a single process of blind variation and selective retention, and in 1965 he applied the same model to social and cultural change.[4][5] His work anticipated much of [[Memetics|memetics]] and of [[Cultural evolution|cultural evolution]]: Robert Boyd and Peter Richerson built on it, and the cybernetician Francis Heylighen framed his account of knowledge in Campbell's terms.[7][12]"
+  ],
+  "sections": [
+    {
+      "title": "Life and career",
+      "paras": [
+        "Campbell was born in Grass Lake, Michigan, on 20 November 1916.[1] After junior college in San Bernardino he moved to Berkeley, graduating at the top of his class in 1939; his doctoral work in psychology there was interrupted by wartime service in the Naval Reserve, and he completed the PhD in 1947.[16] He taught at Ohio State (1947 to 1950) and Chicago (1950 to 1953), then spent 26 years in Northwestern's psychology department, from 1953 to 1979. He moved to the Maxwell School at Syracuse in 1979 and in 1982 to Lehigh University, where he was University Professor of Social Relations, Psychology, and Education.[16] He was president of the American Psychological Association in 1975 and was elected to the US National Academy of Sciences in 1973.[1][16][9] He died in Bethlehem, Pennsylvania, on 6 May 1996.[1]"
+      ]
+    },
+    {
+      "title": "Methodology",
+      "paras": [
+        "Much of Campbell's influence was in research method. With Donald Fiske he introduced the multitrait-multimethod matrix for testing whether psychological measures capture what they claim to (1959), and with [[Julian Stanley]] he wrote Experimental and Quasi-Experimental Designs for Research (1963), a short guide to drawing causal conclusions when true experiments are impossible that became a standard text in education and policy research.[10][11] He also argued, notably in \"Reforms as Experiments\" (1969), that public policies should be treated as experiments and evaluated as such.[16][8]"
+      ]
+    },
+    {
+      "title": "Evolutionary epistemology",
+      "paras": [
+        "In a 1960 paper in Psychological Review Campbell argued that creative thought, like every other process that produces new knowledge, depends on generating variations without foresight of which will work and keeping the ones that do: blind variation and selective retention.[4] Over the following years he built this into a general theory of knowledge in which processes of variation and selection are nested in a hierarchy, from genetic evolution and trial-and-error movement through perception and thought to science, and in which knowledge already retained acts as a vicarious selector, screening new variants before the world does.[3][12]",
+        "His 1974 essay \"Evolutionary epistemology\", written for a volume on the philosophy of [[Karl Popper]], named the field and placed Popper's account of science as conjecture and refutation within this wider scheme.[3][2]"
+      ]
+    },
+    {
+      "title": "Socio-cultural evolution",
+      "paras": [
+        "In a 1965 essay Campbell applied variation and selective retention to social change, treating customs, institutions and techniques as variants that are produced, selected and retained within societies.[5] In his 1975 presidential address to the American Psychological Association he went further, arguing that moral traditions and religious teachings carry social knowledge, accumulated over generations of cultural selection, that can restrain selfish tendencies shaped by genetic evolution. The address drew many responses, to which he replied in the same journal in 1976.[13]",
+        "This argument, that cultural evolution can favour cooperation beyond what genetic evolution allows, became central to the later theory of [[Cultural group selection|cultural group selection]] developed by [[Robert Boyd]] and [[Peter Richerson]], who cite Campbell as a forerunner.[7][14]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Campbell's selectionist account of ideas predates [[Richard Dawkins]]'s meme by more than a decade and contains its central claim: that ideas, like genes, can be treated as variants subject to selection.[4][5] [[Francis Heylighen]], who wrote the memetics pages of the [[Principia Cybernetica Project]], framed that project's account of evolutionary epistemology in Campbell's terms, and the two published a joint paper on selection at the social level in 1995.[6][12][15] Campbell himself wrote in terms of variation, selection and retention rather than replicators, an approach closer to the later science of cultural evolution than to the gene-centred memetics of the 1990s.[3][7]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Evolutionary epistemology",
+    "Cultural evolution",
+    "Universal Darwinism",
+    "Cultural group selection"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Donald T. Campbell",
+      "site": "National Academy of Sciences member directory",
+      "url": "https://www.nasonline.org/directory-entry/donald-t-campbell-dnd1ty/"
+    },
+    {
+      "kind": "web",
+      "author": "Bradie, Michael; Harms, William",
+      "title": "Evolutionary Epistemology",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/epistemology-evolutionary/",
+      "date": "2020-01-21"
+    },
+    {
+      "kind": "chapter",
+      "author": "Campbell, Donald T.",
+      "year": 1974,
+      "title": "Evolutionary epistemology",
+      "book": "The Philosophy of Karl Popper",
+      "editor": "Schilpp, Paul Arthur",
+      "publisher": "Open Court",
+      "place": "La Salle, IL"
+    },
+    {
+      "kind": "paper",
+      "author": "Campbell, Donald T.",
+      "year": 1960,
+      "title": "Blind variation and selective retentions in creative thought as in other knowledge processes",
+      "journal": "Psychological Review",
+      "volume": "67",
+      "issue": "6",
+      "pages": "380-400",
+      "doi": "10.1037/h0040373"
+    },
+    {
+      "kind": "chapter",
+      "author": "Campbell, Donald T.",
+      "year": 1965,
+      "title": "Variation and selective retention in socio-cultural evolution",
+      "book": "Social Change in Developing Areas: A Reinterpretation of Evolutionary Theory",
+      "editor": "Barringer, Herbert R.; Blanksten, George I.; Mack, Raymond W.",
+      "publisher": "Schenkman",
+      "place": "Cambridge, MA"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis",
+      "title": "Memetics",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/MEMES.html",
+      "date": "2001-11-23"
+    },
+    {
+      "kind": "book",
+      "author": "Boyd, Robert; Richerson, Peter J.",
+      "year": 1985,
+      "title": "Culture and the Evolutionary Process",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago",
+      "isbn": "0-226-06931-1"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Donald T. Campbell",
+      "url": "https://en.wikipedia.org/wiki/Donald_T._Campbell"
+    },
+    {
+      "kind": "paper",
+      "author": "Campbell, Donald T.",
+      "year": 1975,
+      "title": "On the conflicts between biological and social evolution and between psychology and moral tradition",
+      "journal": "American Psychologist",
+      "volume": "30",
+      "issue": "12",
+      "pages": "1103-1126",
+      "doi": "10.1037/0003-066X.30.12.1103"
+    },
+    {
+      "kind": "paper",
+      "author": "Campbell, Donald T.; Fiske, Donald W.",
+      "year": 1959,
+      "title": "Convergent and discriminant validation by the multitrait-multimethod matrix",
+      "journal": "Psychological Bulletin",
+      "volume": "56",
+      "issue": "2",
+      "pages": "81-105",
+      "doi": "10.1037/h0046016"
+    },
+    {
+      "kind": "book",
+      "author": "Campbell, Donald T.; Stanley, Julian C.",
+      "year": 1963,
+      "title": "Experimental and Quasi-Experimental Designs for Research",
+      "publisher": "Rand McNally",
+      "place": "Chicago"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis",
+      "title": "Evolutionary Epistemology",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/EVOLEPIST.html",
+      "date": "1995-07-14"
+    },
+    {
+      "kind": "paper",
+      "author": "Campbell, Donald T.",
+      "year": 1976,
+      "title": "\"On the conflicts between biological and social evolution and between psychology and moral tradition\": reprise",
+      "journal": "American Psychologist",
+      "volume": "31",
+      "issue": "5",
+      "pages": "381-384",
+      "doi": "10.1037/0003-066X.31.5.381"
+    },
+    {
+      "kind": "book",
+      "author": "Richerson, Peter J.; Boyd, Robert",
+      "year": 2005,
+      "title": "Not by Genes Alone: How Culture Transformed Human Evolution",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago",
+      "isbn": "0-226-71284-2"
+    },
+    {
+      "kind": "paper",
+      "author": "Heylighen, Francis; Campbell, Donald T.",
+      "year": 1995,
+      "title": "Selection of organization at the social level: obstacles and facilitators of metasystem transitions",
+      "journal": "World Futures",
+      "volume": "45",
+      "issue": "1-4",
+      "pages": "181-212",
+      "doi": "10.1080/02604027.1995.9972560"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Donald T. Campbell: Social Psychologist and Scholar (1916-1996)",
+      "site": "APS Observer (Association for Psychological Science)",
+      "url": "https://www.psychologicalscience.org/observer/donald-t-campbell-social-psychologist-and-scholar-1916-1996",
+      "date": "1996-07-01"
+    }
+  ]
+}

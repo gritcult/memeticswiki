@@ -1,0 +1,219 @@
+{
+  "title": "Abstraction theory of mind",
+  "type": "concept",
+  "short": "An account of thinking as a process of abstraction, in which each mind reduces what it takes in to representations that can spread as memes; MADRU's second field.",
+  "aliases": [
+    "Abstraction theory",
+    "Abstraction Theory"
+  ],
+  "categories": [
+    "GRITCULT's concepts",
+    "MADRU",
+    "Abstraction",
+    "Cognitive science"
+  ],
+  "madru": "Abstraction",
+  "infobox": {
+    "Proposed by": "[[GRITCULT]]",
+    "First use": "14 June 2018",
+    "Field": "[[Abstraction]], [[Memetics]]",
+    "Related": "[[Memetics II]], [[Meme ladder]], [[Abstraction clash]]"
+  },
+  "lead": [
+    "The **abstraction theory of mind** is an account of thinking as a process of abstraction: a mind takes in information, reduces and reshapes it, and puts out a representation that can in turn spread as a [[Meme|meme]].[2][3] The theory was introduced by [[GRITCULT]] in 2018.[1][9][10] It became the abstraction half of [[MADRU]], the Memetics and Abstraction Decentralised Research Unit, whose manifesto described memetics and abstraction as two theories that had never been brought together.[4]",
+    "In this formulation the two fields describe one process at different scales: abstraction happens inside a single mind, and [[Memetics|memetics]] follows what passes between minds.[6] Memetics is held to be better understood together with abstraction theory, and is described as the study of how abstractions form ecologies across many minds.[5][7]"
+  ],
+  "sections": [
+    {
+      "title": "Core model",
+      "paras": [
+        "The theory starts from the claim that perception is already an abstraction of reality.[8] Because the brain abstracts whatever it sees before any deliberate thought begins, the aim of reasoning cannot be to abstract away from reality:",
+        {
+          "quote": "you dont abstract away from reality / your brain already abstracts what you see / so in order to aim for truth, you need to abstract *into* reality",
+          "cite": 2,
+          "by": "GRITCULT"
+        },
+        "The model reduces to a pipeline of input, abstraction and output, with the mind treated as a solution engine.[3][11] Cognition is itself a process of abstraction, and encoding preserves the abstract form rather than the original.[12] Brains that abstract in similar ways reach similar results, which the theory offers as an explanation of simultaneous inventions.[13] Because the mind is limited by its biological hardware, compression is a form of abstraction.[15] The theory was meant to grow into a methodology that would strengthen scientific epistemology.[14]"
+      ]
+    },
+    {
+      "title": "Abstraction and memes",
+      "paras": [
+        "Applied to memetics, the theory explains how memes change as they pass from person to person. A meme is not taken in whole: what a host absorbs is an abstracted form of the original meme or [[Memeplex|memeplex]], and a shared word can therefore mean different things to different hosts, the problem named [[Abstraction clash|abstraction clash]].[16] Communication is the exchange of memes between brains, and each act of abstraction produces a new meme.[17]",
+        "Treating every body of ideas as memes is said to place an abstraction layer between a person's identity and their ideology, a stance the MADRU manifesto described as being abstracted out of one's own beliefs over time.[18][4]"
+      ]
+    },
+    {
+      "title": "On the MADRU wiki",
+      "paras": [
+        "The preserved MADRU wiki page \"Abstraction\", last edited in March 2019, gives the fullest written version.[19][20] It defines abstraction as a metacognitive process linked to [[Process philosophy|process philosophy]], and an abstraction as a representation whose level depends on how much information it carries. The process runs through an \"abstraction node\" and its product is an abstraction, or meme; a difference in perception is a difference in abstraction, and abstraction sorts incoming information, keeping what is useful to the host and discarding the rest.[19] A separate page defines an abstraction node as anything that abstracts an information input, so that animals and machines qualify as well as people.[21]"
+      ]
+    },
+    {
+      "title": "Relation to other ideas",
+      "paras": [
+        "Abstraction was central to [[Alfred Korzybski]]'s [[General semantics|general semantics]], set out in *Science and Sanity* (1933), which holds that what people know of the world reaches them through the nervous system and language, so that [[Map and territory|the map is not the territory]].[22] The MADRU pages on abstraction quote that dictum and borrow Korzybski's distinction between higher and lower orders of abstraction.[23][26]",
+        "The claim that compression is abstraction parallels the reasoning behind the [[Hutter Prize]], launched by [[Marcus Hutter]] in 2006, whose organisers hold that compressing text well and building intelligent systems are closely related problems.[15][24] The picture of a mind recoding information into compact units also recalls [[George A. Miller|George Miller]]'s 1956 account of [[Chunking (psychology)|chunking]], in which people get round the limits of short-term memory by grouping items into larger units.[25]",
+        "Within the study of cultural evolution, the view that each host rebuilds rather than copies what it receives is shared by [[Dan Sperber]], who argued that people rarely pass on stories or skills faithfully but construct versions suited to their own abilities and interests; his [[Cultural attraction theory|cultural attraction theory]] grew from that observation.[27] The difference is one of emphasis: Sperber used reconstruction to argue that most culture is not made of memes, whereas the abstraction theory keeps the meme as the unit and treats abstraction as the way memes change.[27][16]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstraction",
+    "Memetics II",
+    "Meme ladder",
+    "Abstraction clash",
+    "Dennett's number",
+    "General semantics"
+  ],
+  "sources": [
+    {
+      "kind": "post",
+      "id": "1007139684978511872",
+      "q": "my theory of the mind ive been working on, abstraction"
+    },
+    {
+      "kind": "post",
+      "id": "1007121556999458816",
+      "q": "your brain already abstracts what you see"
+    },
+    {
+      "kind": "post",
+      "id": "1017489748129132545",
+      "q": "input => abstraction => output"
+    },
+    {
+      "kind": "madru",
+      "page": "The MADRU"
+    },
+    {
+      "kind": "post",
+      "id": "1098122006975913984",
+      "q": "Why memetics is better understood WITH Abstraction Theory."
+    },
+    {
+      "kind": "post",
+      "id": "1062549023524118528",
+      "q": "Memetics : process : macro Abstraction : process micro"
+    },
+    {
+      "kind": "post",
+      "id": "1333751147962753031",
+      "q": "memetics = ecologies of abstraction."
+    },
+    {
+      "kind": "post",
+      "id": "967310653303197696",
+      "q": "Perception is abstraction of reality."
+    },
+    {
+      "kind": "post",
+      "id": "1005115764918104064",
+      "q": "ive done alot of research in pursuit of a new theory of mind"
+    },
+    {
+      "kind": "post",
+      "id": "1000650540869652480",
+      "q": "if youve seen my essay on abstraction then"
+    },
+    {
+      "kind": "post",
+      "id": "1018817942333599744",
+      "q": "inputs => abstraction => output mind=> solution engine"
+    },
+    {
+      "kind": "post",
+      "id": "1021956145072758785",
+      "q": "they do via cognition (which is a process of abstraction)...encoding => saves the abstract"
+    },
+    {
+      "kind": "post",
+      "id": "1023181194203160577",
+      "q": "cognition via abstraction imo...also explains simultaenous innovations"
+    },
+    {
+      "kind": "post",
+      "id": "1017490595407900672",
+      "q": "if abstraction becomes a methodology...strengthen scientific epistimology"
+    },
+    {
+      "kind": "post",
+      "id": "1032960112418324481",
+      "q": "mind is limited by meatware...compression is abstraction"
+    },
+    {
+      "kind": "post",
+      "id": "1054757209760878593",
+      "q": "memes are not memes when they are \"absorbed\" but rather abstracted forms of said memes/memeplexes"
+    },
+    {
+      "kind": "post",
+      "id": "1094048026711212032",
+      "q": "Communication = brains exchanging memes. Memes = > abstracted. Abstraction => new meme."
+    },
+    {
+      "kind": "post",
+      "id": "1068850805082652672",
+      "q": "abstracting all epistemes as memes, creates a abstraction layer between your identity and ideology"
+    },
+    {
+      "kind": "madru",
+      "page": "Abstraction"
+    },
+    {
+      "kind": "archive",
+      "title": "Abstraction (MADRU Memetics Wiki, archived copy)",
+      "site": "Internet Archive",
+      "url": "https://web.archive.org/web/20240810162127/https://memetics.miraheze.org/wiki/Abstraction",
+      "date": "2024-08-10"
+    },
+    {
+      "kind": "madru",
+      "page": "Abstraction node"
+    },
+    {
+      "kind": "book",
+      "author": "Korzybski, Alfred",
+      "year": 1933,
+      "title": "Science and Sanity: An Introduction to Non-Aristotelian Systems and General Semantics",
+      "publisher": "International Non-Aristotelian Library Publishing Company",
+      "place": "Lancaster, Pennsylvania"
+    },
+    {
+      "kind": "madru",
+      "page": "Abstract"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Hutter Prize",
+      "url": "https://en.wikipedia.org/wiki/Hutter_Prize"
+    },
+    {
+      "kind": "paper",
+      "author": "Miller, George A.",
+      "year": 1956,
+      "title": "The magical number seven, plus or minus two: Some limits on our capacity for processing information",
+      "journal": "Psychological Review",
+      "volume": "63",
+      "issue": "2",
+      "pages": "81-97",
+      "doi": "10.1037/h0043158"
+    },
+    {
+      "kind": "madru",
+      "page": "Abstraction, High level"
+    },
+    {
+      "kind": "chapter",
+      "author": "Sperber, Dan",
+      "year": 2012,
+      "title": "Cultural attractors",
+      "book": "This Will Make You Smarter",
+      "editor": "Brockman, John",
+      "publisher": "Harper Perennial",
+      "place": "New York",
+      "pages": "180-183",
+      "url": "https://www.dan.sperber.fr/wp-content/uploads/2012_cultural_attractors.pdf"
+    }
+  ]
+}

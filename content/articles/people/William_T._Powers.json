@@ -1,0 +1,57 @@
+{
+  "title": "William T. Powers",
+  "type": "person",
+  "short": "American medical physicist and independent psychology scholar (1926 to 2013), originator of perceptual control theory.",
+  "aliases": [
+    "Bill Powers",
+    "William Powers (psychologist)"
+  ],
+  "categories": [
+    "People",
+    "Cybernetics",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "29 August 1926",
+    "Died": "24 May 2013",
+    "Nationality": "American",
+    "Fields": "Medical physics; psychology; control theory",
+    "Known for": "Perceptual control theory",
+    "Notable works": "Behavior: The Control of Perception (1973)"
+  },
+  "lead": [
+    "**William T. Powers** (1926 to 2013) was a medical physicist and independent scholar of experimental and theoretical psychology who developed perceptual control theory.[1] The memetic theorist [[F. T. Cloak]] dedicated a neurological model of the meme and of meme replication, built on Powers's theory, to him and the psychologist [[Donald T. Campbell]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "Perceptual control theory",
+      "paras": [
+        "Powers's theory holds that living things control their perceptual inputs and not their behavioural outputs, behaviour being the means by which they keep those inputs under control.[1] His first book on it was Behavior: The Control of Perception (1973), followed by Living Control Systems (1989), Living Control Systems II (1992), Making Sense of Behavior (1998) and Living Control Systems III (2008).[1]"
+      ]
+    },
+    {
+      "title": "Influence on memetics",
+      "paras": [
+        "Cloak's later work, published on his own website, proposed a neurological model of the meme and of meme replication based on Powers's perceptual control theory.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "F. T. Cloak",
+    "Donald T. Campbell"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "William T. Powers",
+      "url": "https://en.wikipedia.org/wiki/William_T._Powers"
+    },
+    {
+      "kind": "web",
+      "author": "Cloak, Ted",
+      "title": "A Natural Science of Culture; Or, a Neurological Model of the Meme and of Meme Replication",
+      "site": "tedcloak.com",
+      "url": "http://www.tedcloak.com/a-natural-science-of-culture-32-beta.html"
+    }
+  ]
+}

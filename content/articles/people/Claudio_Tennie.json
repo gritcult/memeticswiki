@@ -1,0 +1,52 @@
+{
+  "title": "Claudio Tennie",
+  "type": "person",
+  "short": "Researcher in archaeology and primatology who, with Josep Call and Michael Tomasello, argued that ape traditions do not ratchet.",
+  "aliases": [
+    "Tennie"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "1976",
+    "Fields": "Archaeology, primatology, psychology",
+    "Known for": "Zone of latent solutions; \"Ratcheting up the ratchet\" (2009)"
+  },
+  "lead": [
+    "**Claudio Tennie** (born 1976) is a researcher whose work spans archaeology, primatology, biology and psychology.[1] In the study of [[Cumulative culture]] he is known as the lead author, with [[Josep Call]] and [[Michael Tomasello]], of a 2009 paper that sets out the zone of latent solutions."
+  ],
+  "sections": [
+    {
+      "title": "Ratcheting up the ratchet",
+      "paras": [
+        "Tennie, Call and Tomasello argued in \"Ratcheting up the ratchet: on the evolution of cumulative culture\" (Philosophical Transactions of the Royal Society B, 2009) that the traditions of chimpanzees and other apes do not ratchet.[2] Ape behaviours, they proposed, fall within a zone of latent solutions, behaviours that individuals could reinvent for themselves.[2]",
+        "Such behaviours therefore do not show the stacking of improvements seen in human culture, which is what makes human culture cumulative.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cumulative culture"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Claudio Tennie (Q27660260)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q27660260"
+    },
+    {
+      "kind": "paper",
+      "author": "Tennie, Claudio; Call, Josep; Tomasello, Michael",
+      "year": 2009,
+      "title": "Ratcheting up the ratchet: on the evolution of cumulative culture",
+      "journal": "Philosophical Transactions of the Royal Society B",
+      "volume": "364",
+      "issue": "1528",
+      "pages": "2405-2415",
+      "doi": "10.1098/rstb.2009.0052"
+    }
+  ]
+}

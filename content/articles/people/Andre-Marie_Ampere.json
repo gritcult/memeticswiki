@@ -1,0 +1,57 @@
+{
+ "title": "André-Marie Ampère",
+ "short": "French physicist and mathematician (1775 to 1836) who used the word cybernétique in 1834 for the science of government.",
+ "aliases": [
+  "Andre-Marie Ampere",
+  "Ampère"
+ ],
+ "infobox": {
+  "Born": "20 January 1775",
+  "Died": "10 June 1836",
+  "Nationality": "French",
+  "Fields": "Physics, mathematics",
+  "Known for": "Electrodynamics; the word cybernétique (1834)"
+ },
+ "lead": [
+  "**André-Marie Ampère** (1775 to 1836) was a French physicist and mathematician, a founder of the study of electrodynamics.[1] In the history of [[Cybernetics]] he is remembered for using the French word cybernétique in 1834 for the science of government, in his classification of knowledge.[2]"
+ ],
+ "sections": [
+  {
+   "title": "The word cybernétique",
+   "paras": [
+    "Ampère's use of cybernétique predates the modern field by more than a century.[2] Norbert Wiener wrote that he and the physiologist [[Arturo Rosenblueth]] chose the word in the summer of 1947 because existing terms were biased towards either machines or living things, and they wanted one name for the theory of control and communication in both.[2][3]",
+    "Wiener's Cybernetics: Or Control and Communication in the Animal and the Machine appeared in 1948.[3]"
+   ]
+  }
+ ],
+ "see_also": [
+  "Cybernetics",
+  "Norbert Wiener"
+ ],
+ "sources": [
+  {
+   "kind": "web",
+   "title": "André-Marie Ampère (Q675)",
+   "site": "Wikidata",
+   "url": "https://www.wikidata.org/wiki/Q675"
+  },
+  {
+   "kind": "wikipedia",
+   "title": "Cybernetics",
+   "url": "https://en.wikipedia.org/wiki/Cybernetics"
+  },
+  {
+   "kind": "book",
+   "author": "Wiener, Norbert",
+   "year": 1948,
+   "title": "Cybernetics: Or Control and Communication in the Animal and the Machine",
+   "publisher": "Technology Press and John Wiley; Hermann",
+   "place": "Cambridge, Massachusetts, New York and Paris"
+  }
+ ],
+ "type": "person",
+ "categories": [
+  "People",
+  "Cybernetics"
+ ]
+}

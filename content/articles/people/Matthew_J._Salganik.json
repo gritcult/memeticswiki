@@ -1,0 +1,53 @@
+{
+  "title": "Matthew J. Salganik",
+  "type": "person",
+  "short": "American sociologist whose online music market experiment showed that social influence makes cultural success more unequal and less predictable.",
+  "aliases": [
+    "Matthew Salganik"
+  ],
+  "categories": [
+    "People",
+    "Internet culture",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "1976",
+    "Nationality": "American",
+    "Fields": "Sociology, computational social science",
+    "Known for": "The artificial online music market experiment (2006, with Peter Sheridan Dodds and Duncan Watts)"
+  },
+  "lead": [
+    "**Matthew J. Salganik** (born 1976) is an American sociologist.[1] With Peter Sheridan Dodds and Duncan Watts he built an artificial online \"music market\" in which participants chose among unknown songs, and the experiment is a standard example in studies of [[Information cascade]] and [[Virality]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "The artificial music market",
+      "paras": [
+        "In the experiment, 14,341 participants chose among previously unknown songs, either with or without seeing how often others had downloaded them.[2] Letting participants see what others had downloaded made success both more unequal and less predictable.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Information cascade",
+    "Virality"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Matthew J. Salganik (Q56273186)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q56273186"
+    },
+    {
+      "kind": "paper",
+      "author": "Salganik, Matthew J.; Dodds, Peter Sheridan; Watts, Duncan J.",
+      "year": 2006,
+      "title": "Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market",
+      "journal": "Science",
+      "volume": "311",
+      "issue": "5762",
+      "pages": "854-856",
+      "doi": "10.1126/science.1121066"
+    }
+  ]
+}

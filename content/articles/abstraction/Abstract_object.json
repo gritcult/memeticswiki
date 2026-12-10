@@ -1,0 +1,220 @@
+{
+  "title": "Abstract object",
+  "type": "concept",
+  "short": "An entity such as a number, set, proposition or word type, usually taken to be neither physical nor mental and outside space, time and causation.",
+  "aliases": [
+    "Abstract objects",
+    "Abstract entity",
+    "Abstracta",
+    "Abstract and concrete"
+  ],
+  "categories": [
+    "Abstraction",
+    "Philosophy"
+  ],
+  "madru": "Abstract object",
+  "infobox": {
+    "Also called": "abstract entity, abstractum (plural abstracta)",
+    "Opposite": "concrete object",
+    "Examples": "numbers, pure sets, propositions, word types",
+    "Field": "Metaphysics, philosophy of mathematics",
+    "Related": "[[Problem of universals]], [[Nominalism]], [[Abstraction (philosophy)]]"
+  },
+  "lead": [
+    "An **abstract object** is an entity of the kind philosophers usually describe as neither physical nor mental, not located in space and time, and unable to cause anything. Numbers and pure sets are the standard examples; rocks, trees and people are the standard examples of concrete objects.[1] Propositions, properties and word types are also commonly classed as abstract.[1][2]",
+    "There is no agreed definition of the distinction, and philosophers draw it by listing paradigm cases or by one of several rival criteria, each with awkward exceptions.[1] Whether abstract objects exist at all is among the central questions of metaphysics and the philosophy of mathematics: platonists say that at least one does, nominalists that none does.[1][3]"
+  ],
+  "sections": [
+    {
+      "title": "History of the distinction",
+      "paras": [
+        "The contrast between abstract and concrete began as a distinction between kinds of words, abstract nouns against concrete ones. [[John Locke]] carried it over to ideas, and [[George Berkeley]] and [[David Hume]] rejected his account of abstract ideas (see [[Abstract ideas]]).[1] [[Plato]]'s Forms resemble abstract objects in several ways, but Plato treated them as causes, which modern abstracta are generally held not to be.[1]",
+        "The modern notion took shape in the nineteenth century. [[Gottlob Frege]] argued that numbers are neither material nor mental, and in his essay 'The Thought' (1918) he gave the same standing to thoughts, the senses of sentences, placing them in a third domain distinct from both the outer world of the senses and the inner world of consciousness. [[Bernard Bolzano]] had made similar claims in 1837, as did [[Franz Brentano]] and his pupils [[Alexius Meinong]] and [[Edmund Husserl]].[1] Frege did not call these entities abstract; the older word was enlisted for them as the new realism was absorbed into English-speaking philosophy.[1] [[Karl Popper]]'s 'third world' of objective entities extended the idea to cultural products such as arguments, theories and works of art.[1][4]"
+      ]
+    },
+    {
+      "title": "Drawing the line",
+      "paras": [
+        "In *On the Plurality of Worlds* (1986) [[David Lewis (philosopher)|David Lewis]] sorted the available accounts into four 'ways'.[1][5]",
+        {
+          "list": [
+            "The way of example lists paradigm cases and hopes the principle will emerge. It struggles with unclear cases such as impure sets (a set whose only member is a person) and the London of the Sherlock Holmes stories.[1]",
+            "The way of conflation identifies the distinction with an existing one, such as that between universals and particulars. [[Willard Van Orman Quine]] used 'abstract' and 'universal' interchangeably in 1948, but this usage is now rare.[1][6]",
+            "The way of negation says what abstract objects lack: they are non-spatial, causally inert, or, in Frege's version, neither mental nor perceptible.[1]",
+            "The way of abstraction holds that abstract entities are reached by ignoring the distinguishing features of concrete ones, an approach linked to older theories of mind (see [[Abstraction (philosophy)]]).[1]"
+          ]
+        },
+        "Later proposals added further criteria. Following Frege's observation that terms such as 'the direction of a' are introduced by equivalences (the direction of a equals the direction of b just in case a is parallel to b), [[Crispin Wright]] and [[Bob Hale]] suggested that abstract objects are those referred to by terms governed by such abstraction principles.[1][7][8] [[Edward N. Zalta|Edward Zalta]]'s axiomatic theory, first set out in 1983, distinguishes ordinary from abstract objects by a modal criterion and lets abstract objects 'encode' properties as well as exemplify them.[1][9] Rudolf Carnap's 1950 distinction between questions asked inside a linguistic framework and questions about the framework itself, which he treated as pseudo-questions, was followed by several deflationary accounts of existence, many presented as vindications of his view.[1] The distinction may also fail to be exhaustive: holes, shadows and fictional characters fit neither side comfortably.[1]"
+      ]
+    },
+    {
+      "title": "Platonism and nominalism",
+      "paras": [
+        "The modern debate began with Quine's argument that we are committed to whatever our best scientific theories quantify over and that those theories cannot do without mathematics.[1][6] Quine had earlier joined [[Nelson Goodman]] in 'Steps Toward a Constructive Nominalism' (1947), a programme he later gave up.[1][10] [[Hartry Field]]'s *Science Without Numbers* (1980) challenged the indispensability premise by reconstructing Newtonian physics with quantification over concrete regions of space-time instead of numbers.[1][11]",
+        "The strongest argument on the other side is epistemological. [[Paul Benacerraf]] argued in 1973 that if knowledge requires some causal link to its object, it is hard to see how anyone could know about numbers, which have no causal powers.[1][12] Platonists have answered in several ways. [[Kurt Gödel]] appealed to a special kind of perception, or intuition; [[Penelope Maddy]] offered naturalistic accounts of mathematical knowledge; and Bernard Linsky, Edward Zalta and Mark Balaguer argued that a principle of plenitude for abstract objects makes knowledge of them unproblematic.[1] Some nominalists, by contrast, accepted the challenge and reconstructed mathematics without abstract objects, as [[Hilary Putnam]] and [[Geoffrey Hellman]] did separately in modal logic.[1] [[John P. Burgess|John Burgess]] and Gideon Rosen's *A Subject with No Object* (1997) surveyed the nominalist strategies and distinguished hermeneutic nominalists, who claim to say what mathematicians meant all along, from revolutionary ones, who propose to replace current theories.[3][13] See [[Nominalism]] and [[Problem of universals]]."
+      ]
+    },
+    {
+      "title": "Types and tokens",
+      "paras": [
+        "[[Charles Sanders Peirce]] introduced the distinction between types and tokens in 1906, pointing out that a page may contain some twenty instances of the word 'the', twenty tokens of a single type.[2][14] Types are usually taken to be abstract objects, although some philosophers object that word types and repeatable artworks such as songs and novels seem to come into existence at a particular time and to have properties contingently, which fits poorly with the usual picture of abstracta. Others have argued that types are a kind of universal.[2]"
+      ]
+    },
+    {
+      "title": "In memetics",
+      "paras": [
+        "The same question arises for the [[Meme|meme]]. In *The Extended Phenotype* (1982) [[Richard Dawkins]] proposed that a meme should be regarded as \"a unit of information residing in a brain\".[15] [[Derek Gatherer]] argued in the *[[Journal of Memetics]]* in 1998 that memes in this sense would have to be abstractions, and proposed instead that memetics should study observable behaviours and artefacts in the cultural environment, since beliefs held in a head cannot themselves be transmitted.[15]",
+        "The preserved MADRU wiki page on the subject defined abstract and concrete as labels for whether the thing a term describes has physical referents, and illustrated it with pairs such as tennis and a tennis match, redness and red light reflected from an apple, five and five cars, and justice and a just action.[16] It repeated the claim, common online, that Quine coined the term 'abstract object'; the historical survey in the *Stanford Encyclopedia of Philosophy* traces the distinction to much older usage and names no coiner.[1][16]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstraction (philosophy)",
+    "Problem of universals",
+    "Nominalism",
+    "Abstract ideas",
+    "Category theory",
+    "Abstraction"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Falguera, José L.; Martínez-Vidal, Concha; Rosen, Gideon",
+      "title": "Abstract Objects",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/abstract-objects/",
+      "date": "2001-07-19"
+    },
+    {
+      "kind": "web",
+      "author": "Liebesman, David",
+      "title": "Types and Tokens",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/types-tokens/",
+      "date": "2026-05-01"
+    },
+    {
+      "kind": "web",
+      "author": "Cowling, Sam; Giberman, Daniel",
+      "title": "Nominalism in Metaphysics",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/nominalism-metaphysics/",
+      "date": "2025-04-21"
+    },
+    {
+      "kind": "chapter",
+      "author": "Popper, Karl",
+      "year": 1968,
+      "title": "Epistemology Without a Knowing Subject",
+      "book": "Logic, Methodology, and Philosophy of Science III",
+      "publisher": "North-Holland",
+      "place": "Amsterdam",
+      "pages": "333-373"
+    },
+    {
+      "kind": "book",
+      "author": "Lewis, David",
+      "year": 1986,
+      "title": "On the Plurality of Worlds",
+      "publisher": "Blackwell",
+      "place": "Oxford",
+      "pages": "81-86"
+    },
+    {
+      "kind": "paper",
+      "author": "Quine, W. V. O.",
+      "year": 1948,
+      "title": "On What There Is",
+      "journal": "The Review of Metaphysics",
+      "volume": "2",
+      "issue": "5",
+      "pages": "21-38"
+    },
+    {
+      "kind": "book",
+      "author": "Wright, Crispin",
+      "year": 1983,
+      "title": "Frege's Conception of Numbers as Objects",
+      "publisher": "Aberdeen University Press",
+      "place": "Aberdeen"
+    },
+    {
+      "kind": "book",
+      "author": "Hale, Bob",
+      "year": 1987,
+      "title": "Abstract Objects",
+      "publisher": "Blackwell",
+      "place": "Oxford"
+    },
+    {
+      "kind": "book",
+      "author": "Zalta, Edward N.",
+      "year": 1983,
+      "title": "Abstract Objects: An Introduction to Axiomatic Metaphysics",
+      "publisher": "D. Reidel",
+      "place": "Dordrecht"
+    },
+    {
+      "kind": "paper",
+      "author": "Goodman, Nelson; Quine, W. V. O.",
+      "year": 1947,
+      "title": "Steps Toward a Constructive Nominalism",
+      "journal": "The Journal of Symbolic Logic",
+      "volume": "12",
+      "issue": "4",
+      "pages": "105-122",
+      "doi": "10.2307/2266485"
+    },
+    {
+      "kind": "book",
+      "author": "Field, Hartry",
+      "year": 1980,
+      "title": "Science Without Numbers",
+      "publisher": "Princeton University Press",
+      "place": "Princeton"
+    },
+    {
+      "kind": "paper",
+      "author": "Benacerraf, Paul",
+      "year": 1973,
+      "title": "Mathematical Truth",
+      "journal": "The Journal of Philosophy",
+      "volume": "70",
+      "issue": "19",
+      "pages": "661-679",
+      "doi": "10.2307/2025075"
+    },
+    {
+      "kind": "book",
+      "author": "Burgess, John P.; Rosen, Gideon",
+      "year": 1997,
+      "title": "A Subject with No Object: Strategies for Nominalistic Interpretation of Mathematics",
+      "publisher": "Oxford University Press",
+      "place": "Oxford"
+    },
+    {
+      "kind": "paper",
+      "author": "Peirce, Charles S.",
+      "year": 1906,
+      "title": "Prolegomena to an Apology for Pragmaticism",
+      "journal": "The Monist",
+      "volume": "16",
+      "issue": "4",
+      "pages": "492-546",
+      "doi": "10.5840/monist190616436"
+    },
+    {
+      "kind": "paper",
+      "author": "Gatherer, Derek",
+      "year": 1998,
+      "title": "Why the Thought Contagion Metaphor is Retarding the Progress of Memetics",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "2",
+      "url": "http://cfpm.org/jom-emit/1998/vol2/gatherer_d.html"
+    },
+    {
+      "kind": "madru",
+      "page": "Abstract object"
+    }
+  ]
+}

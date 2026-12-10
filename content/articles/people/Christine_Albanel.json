@@ -1,0 +1,54 @@
+{
+  "title": "Christine Albanel",
+  "type": "person",
+  "short": "French politician and civil servant (born 1955) who, as culture minister, classified Guy Debord's archive as a national treasure in 2009.",
+  "aliases": [
+    "Albanel"
+  ],
+  "categories": [
+    "People",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "25 June 1955",
+    "Nationality": "French",
+    "Occupation": "Politician, civil servant, writer",
+    "Role": "French Minister for Culture and Communication (2007 to 2009)"
+  },
+  "lead": [
+    "**Christine Albanel** (born 1955) is a French politician, civil servant and writer.[1] She appears in the history of the Situationist [[Guy Debord]], whose archive she classified as a national treasure while serving as French culture minister, a post she held from 2007 to 2009.[3]"
+  ],
+  "sections": [
+    {
+      "title": "Debord's archive",
+      "paras": [
+        "On 29 January 2009, after Yale University showed interest in buying the papers of Guy Debord, the French culture minister Christine Albanel classified the archive as a national treasure.[2] The decision kept the papers in France while the state raised the money to buy them.[2]",
+        "Le Monde reported the affair on 14 June 2009 under the title \"Guy Debord: National Treasure?\"[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Guy Debord"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Christine Albanel (Q441626)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q441626"
+    },
+    {
+      "kind": "web",
+      "author": "Beuve-Méry, Alain",
+      "title": "Guy Debord: National Treasure? (translated from Le Monde, 14 June 2009)",
+      "site": "libcom.org",
+      "url": "https://libcom.org/library/guy-debord-national-treasure-16062009",
+      "date": "2009-06-16"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Christine Albanel",
+      "url": "https://en.wikipedia.org/wiki/Christine_Albanel"
+    }
+  ]
+}

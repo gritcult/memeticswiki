@@ -1,0 +1,173 @@
+{
+  "title": "Mark Johnson (philosopher)",
+  "type": "person",
+  "short": "American philosopher (born 1949) who with George Lakoff founded conceptual metaphor theory and introduced image schemas as the bodily roots of abstract thought.",
+  "aliases": [
+    "Mark Johnson",
+    "Mark L. Johnson",
+    "Mark Leonard Johnson"
+  ],
+  "categories": [
+    "People",
+    "Abstraction",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "24 May 1949, Kansas City, Missouri",
+    "Nationality": "American",
+    "Fields": "Philosophy of mind, cognitive science, cognitive linguistics, ethics, aesthetics",
+    "Institutions": "Southern Illinois University; University of Oregon",
+    "Education": "University of Chicago (PhD, 1977)",
+    "Known for": "[[Conceptual metaphor]] theory (with [[George Lakoff]]); image schemas; [[Embodied cognition|embodied]] realism",
+    "Notable works": "[[Metaphors We Live By]] (1980, with Lakoff); The Body in the Mind (1987); Moral Imagination (1993); Philosophy in the Flesh (1999, with Lakoff); The Meaning of the Body (2007)"
+  },
+  "lead": [
+    "**Mark Johnson** (born 1949) is an American philosopher, Knight Professor of Liberal Arts and Sciences in the Department of Philosophy at the University of Oregon, who works on embodied meaning, metaphor, ethics and aesthetics in the tradition of American pragmatism.[1][2]",
+    "With the linguist [[George Lakoff]] he wrote [[Metaphors We Live By]] (1980), which launched [[Conceptual metaphor|conceptual metaphor]] theory, the view that people understand abstract domains through systematic mappings from concrete, bodily experience, as when argument is treated as war or time as money.[3][9] His own The Body in the Mind (1987) introduced the image schema, a recurring pattern of bodily experience such as containment or a path from source to goal that structures abstract reasoning. Both ideas place the roots of [[Abstraction|abstract]] thought in bodily experience.[6][7]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Johnson was born in Kansas City, Missouri, on 24 May 1949.[1][2] He took his doctorate at the University of Chicago in 1977 with a thesis titled An Irreducibility Theory of Metaphor, supervised by Ted Cohen and Paul Ricoeur.[2] He taught at Southern Illinois University before moving to the University of Oregon.[2] Besides metaphor, his interests include epistemology, cognitive science, ethics and the philosophy of [[John Dewey]] and Immanuel Kant.[2]"
+      ]
+    },
+    {
+      "title": "Key ideas",
+      "paras": [
+        "In Metaphors We Live By Lakoff and Johnson argued that metaphors such as ARGUMENT IS WAR, TIME IS MONEY and LOVE IS A JOURNEY are patterns of thought, and that the many ordinary expressions that reflect them are their surface traces.[3][4] Metaphor, on this view, is a basic mechanism of mind that lets people use what they know of physical and social experience to understand other subjects, and because such metaphors structure everyday understanding they can shape perception and action unnoticed.[10]",
+        "The Body in the Mind: The Bodily Basis of Meaning, Imagination, and Reason (1987) asked where the concrete source domains come from. Johnson's answer was the image schema: a structure that recurs in bodily movement and perception before language, such as CONTAINER, SOURCE-PATH-GOAL, BALANCE, CENTRE-PERIPHERY, LINK and SCALE.[6][7] Metaphor carries the logic of these schemas into non-spatial domains, so that one leaves details out of a story or comes out of a depression as one leaves a container; Johnson argued that even principles of abstract reasoning such as transitivity rest on the preconceptual experience of containment.[7] Lakoff developed the same notion in Women, Fire, and Dangerous Things the same year.[7]",
+        "Moral Imagination (1993) applied this account to ethics, arguing against the view that moral decisions consist in applying universal rules to cases and claiming that imagination has an essential role in moral deliberation.[8] With Lakoff he made the case at book length in Philosophy in the Flesh (1999) that abstract thought is built by metaphor from bodily experience.[5][9] The Meaning of the Body: Aesthetics of Human Understanding (2007) carried the argument into aesthetics.[11]"
+      ]
+    },
+    {
+      "title": "Place in the study of abstraction",
+      "paras": [
+        "Conceptual metaphor theory is one of the main accounts of how abstract concepts are grasped at all: through a small stock of bodily schemas and mappings reused across many domains.[3][7] It is a central strand of [[Embodied cognition|embodied cognition]], in which Lakoff and Johnson developed the linguistic version of the view.[5] [[Steven Pinker]] and others have objected that many conventional metaphors may be stored as fixed expressions and not processed as metaphors at all.[12]"
+      ]
+    },
+    {
+      "title": "Selected works",
+      "paras": [
+        {
+          "list": [
+            "Metaphors We Live By (1980, with George Lakoff; revised edition 2003).[3][10]",
+            "The Body in the Mind: The Bodily Basis of Meaning, Imagination, and Reason (1987).[6]",
+            "Moral Imagination: Implications of Cognitive Science for Ethics (1993).[8]",
+            "Philosophy in the Flesh: The Embodied Mind and Its Challenge to Western Thought (1999, with George Lakoff).[5]",
+            "The Meaning of the Body: Aesthetics of Human Understanding (2007).[11]",
+            "Morality for Humans (2014).[2]"
+          ]
+        }
+      ]
+    }
+  ],
+  "see_also": [
+    "Conceptual metaphor",
+    "George Lakoff",
+    "Embodied cognition",
+    "Metaphors We Live By",
+    "Abstraction"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Mark Johnson (Q6768264)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q6768264"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Mark Johnson (philosopher)",
+      "url": "https://en.wikipedia.org/wiki/Mark_Johnson_(philosopher)"
+    },
+    {
+      "kind": "book",
+      "author": "Lakoff, George; Johnson, Mark",
+      "year": 1980,
+      "title": "Metaphors We Live By",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago"
+    },
+    {
+      "kind": "chapter",
+      "author": "Lakoff, George",
+      "year": 1993,
+      "title": "The contemporary theory of metaphor",
+      "book": "Metaphor and Thought",
+      "edition": "2nd",
+      "editor": "Andrew Ortony",
+      "publisher": "Cambridge University Press",
+      "place": "Cambridge",
+      "pages": "202-251",
+      "doi": "10.1017/CBO9781139173865.013"
+    },
+    {
+      "kind": "book",
+      "author": "Lakoff, George; Johnson, Mark",
+      "year": 1999,
+      "title": "Philosophy in the Flesh: The Embodied Mind and Its Challenge to Western Thought",
+      "publisher": "Basic Books",
+      "place": "New York",
+      "isbn": "0-465-05673-3"
+    },
+    {
+      "kind": "book",
+      "author": "Johnson, Mark",
+      "year": 1987,
+      "title": "The Body in the Mind: The Bodily Basis of Meaning, Imagination, and Reason",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago",
+      "isbn": "0-226-40317-3"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Image schema",
+      "url": "https://en.wikipedia.org/wiki/Image_schema"
+    },
+    {
+      "kind": "book",
+      "author": "Johnson, Mark",
+      "year": 1993,
+      "title": "Moral Imagination: Implications of Cognitive Science for Ethics",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago",
+      "isbn": "0-226-40168-5"
+    },
+    {
+      "kind": "web",
+      "author": "Simonsen, Hanne Gram; Eiesland, Eli Anne",
+      "title": "George Lakoff",
+      "site": "Store norske leksikon",
+      "url": "https://snl.no/George_Lakoff",
+      "date": "2025-07-07"
+    },
+    {
+      "kind": "book",
+      "author": "Lakoff, George; Johnson, Mark",
+      "year": 2003,
+      "title": "Metaphors We Live By",
+      "edition": "2nd, with a new afterword",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago",
+      "isbn": "0-226-46801-1"
+    },
+    {
+      "kind": "book",
+      "author": "Johnson, Mark",
+      "year": 2007,
+      "title": "The Meaning of the Body: Aesthetics of Human Understanding",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago",
+      "isbn": "0-226-40192-8"
+    },
+    {
+      "kind": "web",
+      "author": "Pinker, Steven",
+      "title": "Block That Metaphor! Review of Whose Freedom? by George Lakoff",
+      "site": "The New Republic",
+      "url": "https://newrepublic.com/article/77730/block-metaphor-steven-pinker-whose-freedom-george-lakoff",
+      "date": "2006-10-09"
+    }
+  ]
+}

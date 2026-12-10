@@ -1,0 +1,61 @@
+{
+  "title": "Nicholas Christakis",
+  "type": "person",
+  "short": "American sociologist and physician at Yale who co-analysed the spread of obesity through social ties.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "Systems theory"
+  ],
+  "infobox": {
+    "Born": "7 May 1962",
+    "Nationality": "American",
+    "Fields": "Sociology; medicine; social network science",
+    "Known for": "The Spread of Obesity in a Large Social Network over 32 Years (2007)"
+  },
+  "lead": [
+    "**Nicholas A. Christakis** (born 1962) is an American sociologist and physician known for research on social networks and on the social, biological and evolutionary determinants of human welfare.[1][2] He is Sterling Professor of Social and Natural Science at Yale University and directs its Human Nature Lab.[2] In the study of [[Social contagion|social contagion]] he is cited for a 2007 study with [[James H. Fowler|James Fowler]] of obesity in the Framingham Heart Study.[3]"
+  ],
+  "sections": [
+    {
+      "title": "The spread of obesity",
+      "paras": [
+        "In 2007 Christakis and James Fowler analysed a network of 12,067 people followed from 1971 to 2003. They reported that a person's chance of becoming obese rose by 57 per cent if a friend became obese, by 40 per cent if a sibling did and by 37 per cent if a spouse did, and concluded that obesity appears to spread through social ties.[3] The paper appeared in the New England Journal of Medicine.[3]"
+      ]
+    },
+    {
+      "title": "Honours",
+      "paras": [
+        "Christakis was named to the Time 100 in 2009 and elected a Fellow of the National Academy of Medicine in 2006 and of the National Academy of Sciences in 2024.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Social contagion"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Nicholas Christakis (Q1094336)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1094336"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Nicholas Christakis",
+      "url": "https://en.wikipedia.org/wiki/Nicholas_Christakis"
+    },
+    {
+      "kind": "paper",
+      "author": "Christakis, Nicholas A.; Fowler, James H.",
+      "year": 2007,
+      "title": "The Spread of Obesity in a Large Social Network over 32 Years",
+      "journal": "New England Journal of Medicine",
+      "volume": "357",
+      "issue": "4",
+      "pages": "370-379",
+      "doi": "10.1056/NEJMsa066082"
+    }
+  ]
+}

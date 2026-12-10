@@ -1,0 +1,151 @@
+{
+  "title": "Richard Semon",
+  "type": "person",
+  "short": "German zoologist (1859 to 1918) who coined the terms mneme and engram for the traces that experience leaves in living matter.",
+  "aliases": [
+    "Richard Wolfgang Semon",
+    "Semon"
+  ],
+  "categories": [
+    "People",
+    "History of memetics",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "22 August 1859, Berlin",
+    "Died": "27 December 1918, Munich",
+    "Nationality": "German",
+    "Fields": "Zoology, anatomy, theory of memory and heredity",
+    "Known for": "[[Mneme]], engram, ecphory",
+    "Notable works": "Die Mneme (1904), Die mnemischen Empfindungen (1909)"
+  },
+  "lead": [
+    "**Richard Wolfgang Semon** (1859 to 1918) was a German zoologist and anatomist who proposed that memory, habit and heredity are expressions of a single capacity of living matter to retain the effects of past stimulation. He called that capacity the [[Mneme|mneme]] and the lasting trace a stimulus leaves the engram, terms set out in Die Mneme (1904).[1][2]",
+    "Semon's theory was tied to the inheritance of acquired characteristics and fell out of favour with it, but his engram is now standard in the neuroscience of memory.[1][3][4] Because the mneme was a unit of retained information passed on through living systems, and because its name is so close to [[Richard Dawkins]]'s later [[Meme|meme]], Semon is often listed among the precursors of [[Memetics|memetics]], although no direct line of influence has been shown.[5]"
+  ],
+  "sections": [
+    {
+      "title": "Life",
+      "paras": [
+        "Semon was born in Berlin on 22 August 1859 into a family of Jewish descent; his brother was the physician Sir Felix Semon.[1] He studied zoology under [[Ernst Haeckel]] at Jena from 1879, then medicine at Heidelberg, taking a doctorate in philosophy at Jena in 1883 and qualifying as a physician in the mid-1880s.[1] After a survey journey to the Niger and Benue region of West Africa in 1885 and a period at the Naples Zoological Station, he became assistant to [[Oscar Hertwig]] at the anatomical institute in Jena, qualified as a lecturer in 1887 and was made associate professor in 1891.[1]",
+        "From 1891 to 1893 Semon led a large zoological expedition to Australia and the Malay Archipelago. Its collections, including material on the Australian lungfish and the monotremes, were described in a multi-volume series published from 1893 to 1913 that named more than two hundred new species, and he wrote a popular account, Im australischen Busch (1896), translated into English as In the Australian Bush and on the Coast of the Coral Sea (1899).[1][5] He was elected to the Leopoldina academy in 1895.[1]",
+        "In 1897 Semon gave up his Jena post for private reasons and moved to Munich, where he lived as an independent scholar; in 1899 he married Maria, the former wife of the physician [[Ludolf von Krehl]].[1] There he wrote the books on memory and heredity for which he is remembered. In 1906 he was among the founders, with Haeckel, of the German Monist League.[1] Maria died in 1918, and Semon took his own life in Munich on 27 December 1918.[1] His will set up a short-lived Mneme foundation in Jena.[1]"
+      ]
+    },
+    {
+      "title": "The theory of the mneme",
+      "paras": [
+        "Semon's starting point was that heredity, habit and memory share one striking property: a response first produced by a full stimulus can later be reproduced by only a small part of the original conditions.[2] Rather than reducing any one of these to another, he treated all three as manifestations of what he called the mnemic principle.[2] He defined the mneme as the sum of an organism's mnemic potentialities, the engram as the enduring and mostly latent change a stimulus leaves in irritable substance, and ecphory as the process by which a later influence reawakens an engram.[2] See [[Mneme]] for the theory in detail.",
+        "Semon credited the physiologist [[Ewald Hering]], whose lecture of 30 May 1870 to the Vienna Academy had presented memory as a general function of organised matter, and the novelist [[Samuel Butler (novelist)|Samuel Butler]], who had developed a similar idea in Life and Habit (1878).[2] Like them he held that engrams could pass to offspring, which made the theory a form of Lamarckism; he defended the inheritance of acquired characteristics in a separate book in 1912.[1][2]"
+      ]
+    },
+    {
+      "title": "Reception",
+      "paras": [
+        "Semon's ideas attracted some notable readers. [[Bertrand Russell]] adopted his terminology in The Analysis of Mind (1921), defining mnemic phenomena as responses that can be explained only by including past events in the organism's history among their causes.[6] Louis Simon's English translation of Die Mneme, completed in 1914 with Semon's help, appeared only in 1921 after his death.[2] His speculations on hereditary memory, however, drew severe criticism because they rested on the inheritance of acquired characteristics, and for most of the twentieth century Semon was little read by memory researchers.[3][7][9]",
+        "Interest revived in the late 1970s. [[Daniel Schacter]], James Eich and [[Endel Tulving]] reassessed his theory of memory in 1978, arguing that it anticipated many later developments in memory research, notably through its two laws of engraphy (storage) and ecphory (retrieval), and Schacter later wrote a book-length study of him.[3][7] In the twenty-first century neuroscientists have tagged, silenced and reactivated engram cells in animals, and a 2020 review of that work opens with Semon's coining of the term.[4]"
+      ]
+    },
+    {
+      "title": "Place in memetics",
+      "paras": [
+        "Semon is named as a forerunner of memetics mostly because of the mneme. In a 1999 note in the [[Journal of Memetics]], [[John Laurent (historian)|John Laurent]] pointed out that the Belgian writer [[Maurice Maeterlinck]] had borrowed Semon's phrase about engrams on the individual mneme in a popular book about termites, which appeared in English in 1927, and he found it hard to believe that [[Richard Dawkins]], who knew the termite literature, had never met the word.[5] Laurent offered no direct evidence, and Dawkins's own account explains meme as a shortening of the Greek-derived mimeme, a unit of imitation.[5][8]",
+        "The two ideas also differ in substance. The mneme was a property of the individual organism, carried down the generations through the germ line in a Lamarckian way, whereas Dawkins's meme is a replicator that passes between minds by imitation, independently of biological descent.[2][8] What they share is the picture of retained information as something that can be stored, reawakened and passed on. Laurent noted that when Dawkins, in 1989, welcomed a picture of the meme as a physical structure in the brain, he was using his term in the same context in which Semon had used his.[5] See [[History of memetics]]."
+      ]
+    }
+  ],
+  "see_also": [
+    "Mneme",
+    "History of memetics",
+    "Meme",
+    "Lamarckism"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Hoßfeld, Uwe",
+      "title": "Semon, Richard",
+      "site": "Neue Deutsche Biographie 24 (2010), pp. 241 to 242, via Deutsche Biographie",
+      "url": "https://www.deutsche-biographie.de/sfz121204.html",
+      "date": "2010"
+    },
+    {
+      "kind": "book",
+      "author": "Semon, Richard",
+      "year": 1921,
+      "title": "The Mneme",
+      "publisher": "George Allen and Unwin",
+      "place": "London",
+      "pages": "9 to 14, 24, 27",
+      "url": "https://archive.org/details/cu31924100387210",
+      "note": "Translated by Louis Simon from Die Mneme als erhaltendes Prinzip im Wechsel des organischen Geschehens (1904)"
+    },
+    {
+      "kind": "paper",
+      "author": "Schacter, Daniel L.; Eich, James Eric; Tulving, Endel",
+      "year": 1978,
+      "title": "Richard Semon's theory of memory",
+      "journal": "Journal of Verbal Learning and Verbal Behavior",
+      "volume": "17",
+      "issue": "6",
+      "pages": "721 to 743",
+      "doi": "10.1016/S0022-5371(78)90443-7"
+    },
+    {
+      "kind": "paper",
+      "author": "Josselyn, Sheena A.; Tonegawa, Susumu",
+      "year": 2020,
+      "title": "Memory engrams: Recalling the past and imagining the future",
+      "journal": "Science",
+      "volume": "367",
+      "issue": "6473",
+      "pages": "eaaw4325",
+      "doi": "10.1126/science.aaw4325",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7577560/"
+    },
+    {
+      "kind": "paper",
+      "author": "Laurent, John",
+      "year": 1999,
+      "title": "A Note on the Origin of 'Memes'/'Mnemes'",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "3",
+      "pages": "20-21",
+      "url": "http://cfpm.org/jom-emit/1999/vol3/laurent_j.html"
+    },
+    {
+      "kind": "book",
+      "author": "Russell, Bertrand",
+      "year": 1921,
+      "title": "The Analysis of Mind",
+      "publisher": "George Allen and Unwin",
+      "place": "London",
+      "url": "https://www.gutenberg.org/ebooks/2529"
+    },
+    {
+      "kind": "book",
+      "author": "Schacter, Daniel L.",
+      "year": 2001,
+      "title": "Forgotten Ideas, Neglected Pioneers: Richard Semon and the Story of Memory",
+      "publisher": "Psychology Press",
+      "place": "Philadelphia",
+      "doi": "10.4324/9780203720134"
+    },
+    {
+      "kind": "chapter",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "Memes: the new replicators",
+      "book": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford"
+    },
+    {
+      "kind": "web",
+      "author": "Schacter, Daniel L.",
+      "title": "Semon, Richard (1859-1918)",
+      "site": "Learning and Memory, via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/psychology/encyclopedias-almanacs-transcripts-and-maps/semon-richard-1859-1918"
+    }
+  ]
+}

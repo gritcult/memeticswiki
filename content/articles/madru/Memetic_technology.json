@@ -1,0 +1,146 @@
+{
+  "title": "Memetic technology",
+  "type": "concept",
+  "short": "Conceptual tools such as religion, governance and language, set against corporeal technology such as hammers and software.",
+  "aliases": [
+    "Memetic technologies",
+    "Meme technology",
+    "Corporeal technology",
+    "Non-corporeal technology"
+  ],
+  "categories": [
+    "GRITCULT's concepts",
+    "Memetics"
+  ],
+  "infobox": {
+    "Proposed by": "[[GRITCULT]]",
+    "First use": "14 July 2018",
+    "Field": "[[Memetics]]",
+    "Contrasted with": "Corporeal technology",
+    "Related": "[[Social technology]], [[Cognitive technology]], [[Temes]], [[Ideological resolution]]"
+  },
+  "lead": [
+    "**Memetic technology** is a name for conceptual tools, such as religion, governance and language, as opposed to **corporeal technology**, physical tools such as a hammer, hardware or software.[1] The distinction was introduced by [[GRITCULT]] in 2018 to describe how ideas shape power, physical inventions and, over time, the human gene pool.[2][3][4] It overlaps with the older notion of [[Social technology|social technology]].[5][6]"
+  ],
+  "sections": [
+    {
+      "title": "Definition",
+      "paras": [
+        "If technology stems from [[Meme|memes]] and extends human cognition, civilisation itself can be seen as shared memetic technology.[7] The definition sets the two kinds of tool side by side:",
+        {
+          "quote": "memetic technology : technological tools that are conceptual (religion, governance, language) more abstract",
+          "cite": 1,
+          "by": "GRITCULT"
+        },
+        "Memetic technology can shape power structures; socialism, religion and the idea of rights are given as examples.[2] The two kinds are linked by a process in which memetic technology becomes corporeal technology, as an ideology becomes software, and the [[Ideological resolution|resolution]] of an ideology shows in concrete actions and in how software is designed.[3][8]"
+      ]
+    },
+    {
+      "title": "Layers and feedback",
+      "paras": [
+        "The two kinds form layers: corporeal technology stems from memetic technology, which stems in turn from biology.[4] Glasses are the example. The concept of glasses, resting on knowledge of light, is memetic technology; the glasses themselves are corporeal; and their use is held to have affected rates of myopia in the gene pool.[9] Those best able to use memetic technologies are selected for, so that genes and memes come to be linked, the idea behind the [[Meme-gene cybernetic loop|meme-gene cybernetic loop]].[10] Memes can also be stored in corporeal technology, turned into artefacts such as art and books.[11]",
+        "Mental models count as memetic technology, and people from scientific backgrounds are said to handle such abstract tools better.[12] The feedback loop by which corporeal technology reflects memetic technology is held to be speeding up.[13]"
+      ]
+    },
+    {
+      "title": "Relation to other concepts",
+      "paras": [
+        "The phrase \"social technology\" goes back at least to 1901, when the sociologist [[Charles Richmond Henderson|Charles R. Henderson]] published \"The Scope of Social Technology\".[6] Memetic technology was at first kept apart from that phrase, as a matter of memetics rather than social technology, although the phrase social technology was later adopted for the ability to communicate information and memes.[5][14]",
+        "The split between conceptual and physical tools also resembles [[Susan Blackmore]]'s later proposal, made in a 2008 talk, that technology forms a third replicator after genes and memes, which she called [[Temes|temes]].[15] A web search for this article found no fixed earlier definition of \"memetic technology\"."
+      ]
+    }
+  ],
+  "see_also": [
+    "Ideological resolution",
+    "Meme-gene cybernetic loop",
+    "Social technology",
+    "Temes",
+    "Cognitive technology"
+  ],
+  "sources": [
+    {
+      "kind": "post",
+      "id": "1020380067170607110",
+      "q": "corporeal technology : technology tools that are physical (hammer, hardware, software) more concrete memetic technology : technological tools that are conceptual (religion, governance, language) more abstract"
+    },
+    {
+      "kind": "post",
+      "id": "1020387230676914176",
+      "q": "memetic technology => can shape \"power structures\" see socialism, religion, philosophical notions such as \"rights\""
+    },
+    {
+      "kind": "post",
+      "id": "1020394670902398976",
+      "q": "*process* of: memetic technology => corporeal technology ideology => software"
+    },
+    {
+      "kind": "post",
+      "id": "1022999055587270661",
+      "q": "corporeal technology stemming from memetic technology stemming from biology (genetics)"
+    },
+    {
+      "kind": "post",
+      "id": "1051351472565362688",
+      "q": "well i wouldnt call em social tech but memetics"
+    },
+    {
+      "kind": "paper",
+      "author": "Henderson, C. R.",
+      "year": 1901,
+      "title": "The Scope of Social Technology",
+      "journal": "American Journal of Sociology",
+      "volume": "6",
+      "issue": "4",
+      "pages": "465-486",
+      "doi": "10.1086/210992"
+    },
+    {
+      "kind": "post",
+      "id": "1018120054569914368",
+      "q": "if technology(stems from memes) is an appendage of human cognition one can then think of civilisation as shared memetic technology"
+    },
+    {
+      "kind": "post",
+      "id": "1028619501900845056",
+      "q": "scaling ideological resolution as reflected in concrete actions taken and imbued into corporeal technology such as software"
+    },
+    {
+      "kind": "post",
+      "id": "1023795857043451904",
+      "q": "how corporeal technologies : glasses have affected the gene pool increased myopia the concept of glasses (memetic technology => use of physics and knowledge of light)"
+    },
+    {
+      "kind": "post",
+      "id": "1022617541057896448",
+      "q": "those who are best able to utilise these meme technologies are thus selected, increasing genepool affiliation to certain memes"
+    },
+    {
+      "kind": "post",
+      "id": "1026833626506428416",
+      "q": "memetics can be stored in corporeal tech, transmuting ideas/memes into artifacts such as art and books"
+    },
+    {
+      "kind": "post",
+      "id": "1081176930190266368",
+      "q": "Stem background people use \"tools\" or memetic technology if you will will have a better grasp"
+    },
+    {
+      "kind": "post",
+      "id": "1097960657469825025",
+      "q": "From the start of corporeal technology to reflect Memetic technology this position cybernetic feedback loop is increasing. ... a singularity gains self awareness via twitter on blockchain"
+    },
+    {
+      "kind": "post",
+      "id": "1214720319417651200",
+      "q": "social technology, the ability to communicate information, memes, memetics."
+    },
+    {
+      "kind": "web",
+      "author": "Blackmore, Susan",
+      "title": "Memes and \"temes\"",
+      "site": "TED",
+      "url": "https://www.ted.com/talks/susan_blackmore_memes_and_temes",
+      "date": "2008-02-29"
+    }
+  ]
+}

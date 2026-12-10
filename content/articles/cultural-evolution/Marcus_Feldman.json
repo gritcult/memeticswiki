@@ -1,0 +1,193 @@
+{
+  "title": "Marcus Feldman",
+  "type": "person",
+  "short": "Australian-born Stanford population geneticist who, with Luigi Luca Cavalli-Sforza, developed the quantitative theory of cultural evolution.",
+  "aliases": [
+    "Marcus W. Feldman",
+    "Marc Feldman",
+    "Feldman"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "1942, Perth, Australia",
+    "Nationality": "Australian-born American",
+    "Fields": "Population genetics, mathematical biology, cultural evolution",
+    "Known for": "Cultural transmission theory, gene-culture coevolution, niche construction",
+    "Notable works": "Cultural Transmission and Evolution (1981, with L. L. Cavalli-Sforza); Niche Construction (2003, with F. J. Odling-Smee and K. N. Laland)"
+  },
+  "lead": [
+    "**Marcus W. Feldman** (born 1942) is an Australian-born mathematical biologist and professor of biology at Stanford University, where he holds the Burnet C. and Mildred Finley Wohlford chair and directs Stanford's Morrison Institute for Population Biology and Resource Studies.[1][2] With [[Luigi Luca Cavalli-Sforza]] he developed the quantitative theory of cultural transmission and evolution, set out in [[Cultural Transmission and Evolution]] (1981).[1][3]",
+    "Feldman's models of [[Gene-culture coevolution|gene-culture coevolution]] and, later, niche construction are among the formal foundations of [[Cultural evolution|cultural evolution]]. Like other population-genetic approaches, they treat culture as traits passed between people rather than as self-copying [[Meme|memes]], and so offer a mathematical alternative to [[Memetics|memetics]].[3][4]"
+  ],
+  "sections": [
+    {
+      "title": "Life and career",
+      "paras": [
+        "Feldman was born in Perth, Western Australia, in 1942. He took degrees in mathematics at the University of Western Australia and Monash University, and a PhD at Stanford in 1969.[14][1] After a year as an acting assistant professor at Stanford and a year lecturing at La Trobe University in Melbourne, he joined the Stanford faculty as an assistant professor in 1971.[14] He was managing editor of Theoretical Population Biology for more than forty years, from 1971 to 2012, and between 1984 and 1990 he also edited The American Naturalist.[14]",
+        "He has directed the Morrison Institute since 1986 and has co-directed its Center for Computational, Evolutionary and Human Genomics since 2012.[2] He was a Dan David Prize laureate in 2011, and the National Academy of Sciences elected him a member in 2013.[14][1]"
+      ]
+    },
+    {
+      "title": "Cultural transmission and coevolution",
+      "paras": [
+        "From 1973 Feldman and Cavalli-Sforza published a series of models of cultural inheritance in Theoretical Population Biology and elsewhere.[5] In 1976 they modelled a trait passed on by both genetic and cultural routes and showed how selection on such a trait differs from purely genetic selection, one of the first dynamic models of gene-culture coevolution.[6] Their 1981 book generalised the approach and introduced the vocabulary of vertical, oblique and horizontal [[Cultural transmission|cultural transmission]].[3] Together with colleagues they tested the theory on data from American families.[7]",
+        "In the 1990s Feldman and [[Kevin Laland]] tested and reviewed gene-culture coevolutionary theory.[8][9] With Laland and the ecologist John Odling-Smee he then developed the theory of niche construction, in which organisms, humans included, change the environments that select them, so that culture becomes a source of selection on genes.[10][11]"
+      ]
+    },
+    {
+      "title": "Human genetic diversity",
+      "paras": [
+        "Feldman has also worked on human population genetics, including a widely cited 2002 study, with [[Noah Rosenberg]] and others, of the genetic structure of human populations, and on the demography of China, including the imbalance in the sex ratio at birth.[12][2]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Feldman's work belongs to the population-genetic tradition that most researchers in cultural evolution followed instead of memetics. His models describe how the frequency of a cultural trait changes under different patterns of transmission, without treating the trait as a replicator with interests of its own.[3][4] The niche construction view that he developed with Laland and Odling-Smee holds that culture changes the selective environment of genes.[10] Memetic writers made a similar point in verbal form, for instance [[Susan Blackmore]]'s idea that memes drove the evolution of the human brain, a version of [[Meme-gene coevolution|meme-gene coevolution]].[13]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Luigi Luca Cavalli-Sforza",
+    "Cultural Transmission and Evolution",
+    "Gene-culture coevolution",
+    "Cultural transmission"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Marcus W. Feldman",
+      "site": "National Academy of Sciences member directory",
+      "url": "https://www.nasonline.org/directory-entry/marcus-w-feldman-vy6its/"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Marcus Feldman",
+      "site": "Stanford Profiles",
+      "url": "https://profiles.stanford.edu/marcus-feldman"
+    },
+    {
+      "kind": "book",
+      "author": "Cavalli-Sforza, L. L.; Feldman, M. W.",
+      "year": 1981,
+      "title": "Cultural Transmission and Evolution: A Quantitative Approach",
+      "publisher": "Princeton University Press",
+      "place": "Princeton",
+      "isbn": "0-691-08283-9"
+    },
+    {
+      "kind": "web",
+      "author": "Lewens, Tim; Buskell, Andrew",
+      "title": "Cultural Evolution",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/evolution-cultural/",
+      "date": "2023-05-22"
+    },
+    {
+      "kind": "paper",
+      "author": "Cavalli-Sforza, L. L.; Feldman, Marcus W.",
+      "year": 1973,
+      "title": "Models for cultural inheritance I. Group mean and within group variation",
+      "journal": "Theoretical Population Biology",
+      "volume": "4",
+      "issue": "1",
+      "pages": "42-55",
+      "doi": "10.1016/0040-5809(73)90005-1"
+    },
+    {
+      "kind": "paper",
+      "author": "Feldman, Marcus W.; Cavalli-Sforza, L. L.",
+      "year": 1976,
+      "title": "Cultural and biological evolutionary processes, selection for a trait under complex transmission",
+      "journal": "Theoretical Population Biology",
+      "volume": "9",
+      "issue": "2",
+      "pages": "238-259",
+      "doi": "10.1016/0040-5809(76)90047-2"
+    },
+    {
+      "kind": "paper",
+      "author": "Cavalli-Sforza, L. L.; Feldman, M. W.; Chen, K. H.; Dornbusch, S. M.",
+      "year": 1982,
+      "title": "Theory and observation in cultural transmission",
+      "journal": "Science",
+      "volume": "218",
+      "issue": "4567",
+      "pages": "19-27",
+      "doi": "10.1126/science.7123211"
+    },
+    {
+      "kind": "paper",
+      "author": "Laland, Kevin N.; Kumm, Jochen; Feldman, Marcus W.",
+      "year": 1995,
+      "title": "Gene-culture coevolutionary theory: a test case",
+      "journal": "Current Anthropology",
+      "volume": "36",
+      "issue": "1",
+      "pages": "131-156",
+      "doi": "10.1086/204346"
+    },
+    {
+      "kind": "paper",
+      "author": "Feldman, Marcus W.; Laland, Kevin N.",
+      "year": 1996,
+      "title": "Gene-culture coevolutionary theory",
+      "journal": "Trends in Ecology and Evolution",
+      "volume": "11",
+      "issue": "11",
+      "pages": "453-457",
+      "doi": "10.1016/0169-5347(96)10052-5"
+    },
+    {
+      "kind": "paper",
+      "author": "Laland, Kevin N.; Odling-Smee, John; Feldman, Marcus W.",
+      "year": 2000,
+      "title": "Niche construction, biological evolution, and cultural change",
+      "journal": "Behavioral and Brain Sciences",
+      "volume": "23",
+      "issue": "1",
+      "pages": "131-146",
+      "doi": "10.1017/S0140525X00002417"
+    },
+    {
+      "kind": "book",
+      "author": "Odling-Smee, F. John; Laland, Kevin N.; Feldman, Marcus W.",
+      "year": 2003,
+      "title": "Niche Construction: The Neglected Process in Evolution",
+      "publisher": "Princeton University Press",
+      "place": "Princeton"
+    },
+    {
+      "kind": "paper",
+      "author": "Rosenberg, Noah A.; Pritchard, Jonathan K.; Weber, James L.; Cann, Howard M.; Kidd, Kenneth K.; Zhivotovsky, Lev A.; Feldman, Marcus W.",
+      "year": 2002,
+      "title": "Genetic structure of human populations",
+      "journal": "Science",
+      "volume": "298",
+      "issue": "5602",
+      "pages": "2381-2385",
+      "doi": "10.1126/science.1078311"
+    },
+    {
+      "kind": "book",
+      "author": "Blackmore, Susan",
+      "year": 1999,
+      "title": "The Meme Machine",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "isbn": "978-0-19-286212-0"
+    },
+    {
+      "kind": "web",
+      "author": "Feldman, Marcus W.",
+      "title": "Curriculum Vitae",
+      "site": "Stanford Profiles",
+      "url": "https://cap.stanford.edu/profiles/viewCV?facultyId=6220&name=Marcus_Feldman"
+    }
+  ]
+}

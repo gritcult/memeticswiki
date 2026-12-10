@@ -1,0 +1,57 @@
+{
+  "title": "Tim Draper",
+  "type": "person",
+  "short": "American venture capitalist (born 1958) who, with Steve Jurvetson, named viral marketing in a late 1990s essay for their firm.",
+  "aliases": [
+    "Timothy Draper"
+  ],
+  "categories": [
+    "People",
+    "Memes and markets",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "11 June 1958",
+    "Nationality": "American",
+    "Fields": "Venture capital",
+    "Known for": "Draper Fisher Jurvetson; early backing of Hotmail; the term viral marketing"
+  },
+  "lead": [
+    "**Tim Draper** (born 1958) is an American venture capitalist and founder of the firm Draper Fisher Jurvetson (DFJ).[1] With his partner [[Steve Jurvetson]] he is credited as an early writer on [[Viral marketing]], the practice of spreading a product through word-of-mouth networks.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Draper left the investment bank Alex. Brown and Sons in 1985 to start his own venture capital firm.[1] John H. N. Fisher became a partner in 1991 and Steve Jurvetson in 1994, giving the firm its later name.[1] He also founded Draper University, Draper Venture Network and Draper Associates.[1]"
+      ]
+    },
+    {
+      "title": "Viral marketing",
+      "paras": [
+        "Draper invested in Hotmail's founders, Jack Smith and [[Sabeer Bhatia]], and is associated with the idea of automatically adding a short advertising message to the foot of outgoing Hotmail emails.[1]",
+        "In an essay on the firm's website, dated 1 January 1997 but in a version that quotes sources from as late as December 1998, Jurvetson and Draper said they called the pattern viral marketing \"not because any traditional viruses are involved, but because of the pattern of rapid adoption through word-of-mouth networks\".[2] The phrase itself had appeared earlier, in a 1989 issue of PC User.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Viral marketing",
+    "Steve Jurvetson",
+    "Seth Godin"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Tim Draper",
+      "url": "https://en.wikipedia.org/wiki/Tim_Draper"
+    },
+    {
+      "kind": "archive",
+      "author": "Jurvetson, Steve; Draper, Tim",
+      "title": "Viral Marketing: Viral Marketing phenomenon explained",
+      "site": "Draper Fisher Jurvetson",
+      "url": "http://web.archive.org/web/20160927102420/http://dfj.com/news/article_26.shtml",
+      "date": "1997-01-01"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "title": "Meme-gene coevolution",
+  "type": "concept",
+  "short": "The two-way influence of memes and genes on each other's evolution, and Susan Blackmore's theory that memes drove the growth of the human brain and language.",
+  "aliases": [
+    "Meme-gene co-evolution",
+    "Gene-meme coevolution",
+    "Gene-meme co-evolution",
+    "Memetic drive",
+    "Memetic driving"
+  ],
+  "categories": [
+    "Memetics",
+    "Core concepts"
+  ],
+  "madru": "Evolutionary memetics",
+  "infobox": {
+    "Main proponent": "[[Susan Blackmore]], [[The Meme Machine]] (1999)",
+    "Key idea": "Memetic drive: memes steer the selection of genes for imitation",
+    "Models": "Bull, Holland and Blackmore (2000); Kendal and Laland (2000)",
+    "Related": "[[Gene-culture coevolution]], [[Dual inheritance theory]]"
+  },
+  "lead": [
+    "**Meme-gene coevolution** is the interaction between the evolution of [[Meme|memes]] and the evolution of genes, in which each changes the conditions under which the other is selected. The phrase is associated with [[Susan Blackmore]], who argued that once human ancestors began to imitate, memes started to drive the selection of genes, producing the large human brain and the capacity for language.[1][2] She called this process memetic drive.[1]",
+    "The idea overlaps with [[Gene-culture coevolution|gene-culture coevolution]], studied with population genetics models since the 1970s. [[Kevin Lala|Kevin Laland]] and Jeremy Kendal argued in 2000 that the two approaches do not differ in any meaningful way, while Blackmore held that her version is somewhat different partly because most theorists of gene-culture coevolution treat culture as an adaptation.[3][2]"
+  ],
+  "sections": [
+    {
+      "title": "Background",
+      "paras": [
+        "[[Richard Dawkins]] noted in 1976 that memes and genes may often reinforce each other but sometimes come into opposition. A gene for celibacy is doomed in the gene pool, but a meme for celibacy can succeed in the meme pool if, for example, marriage would take up a priest's time and weaken his influence over his flock.[4]",
+        "In The Extended Phenotype (1982) he accepted the point that memes depend on genes while genes can exist and change without memes, but denied that gene survival is the ultimate test of a meme's success. A meme's fate depends on a social and biological climate that genes help shape, but also on the memes already common in the meme pool.[5]"
+      ]
+    },
+    {
+      "title": "Memetic drive",
+      "paras": [
+        "Blackmore set out her theory in [[The Meme Machine]] (1999) and summarised it in Scientific American in 2000. She placed the critical transition at the start of true imitation, perhaps two and a half million years ago, before stone tools and the expansion of the brain. As early memes for skills such as making fire and preparing food spread, the ability to acquire them became important for survival, so better imitators thrived and the genes for the larger brains that imitation needs spread, in a kind of cerebral arms race.[1]",
+        "Once imitation was widespread, she argued, the memes began to take control. Memes evolve faster than genes, and genes must respond by improving selective imitation, enlarging the brain along the way. She called this process memetic drive and described it as memes taking hold of the leash. Sexual selection could add to it if people chose the best imitators as mates.[1]",
+        "She applied the same reasoning to language. Sounds are more fecund than gestures, since everyone within earshot hears a shout, and words built from discrete units of sound copy with higher [[Fidelity, fecundity and longevity|fidelity]]. As the best spoken memes crowded out the rest, the most articulate people would gain status and mates, and genes for copying those sounds would spread. Language, on this account, \"was designed by memetic competition and meme-gene coevolution\".[1] She presented memetic drive as a case of replicators evolving together with their own copying machinery.[1]"
+      ]
+    },
+    {
+      "title": "Models",
+      "paras": [
+        "In 2000 Larry Bull, [[Owen Holland (roboticist)|Owen Holland]] and Blackmore modelled the effect of a new replicator on an existing one using a version of the NKCS model of coevolution. They found that as the rate of meme evolution rose relative to gene evolution, a transition like a phase change occurred in which memes became significantly detrimental to the evolution of genes, while the memes themselves benefited sharply. When genes were allowed to select among memes, they still suffered unless they could do so effectively a high percentage of the time; otherwise it was almost as if they had no selective capability at all.[6]",
+        "In the same year Jeremy Kendal and Kevin Laland used the [[Journal of Memetics]] to test part of Blackmore's hypothesis with the methods of gene-culture coevolutionary theory. They asked whether genes for selective imitation, copying only other selective imitators, could spread in a population of generalist imitators, and found that they could under some conditions, though not if the fidelity of meme transmission was too low. \"In our judgement the analysis suggests that there are realistic circumstances under which Blackmore's hypothesis may be operational,\" they concluded.[3]"
+      ]
+    },
+    {
+      "title": "Relation to gene-culture coevolution",
+      "paras": [
+        "Kendal and Laland observed that memetics had developed almost entirely in isolation from cultural evolution and gene-culture coevolution, a branch of theoretical population genetics founded in the early 1970s. As an example of the older field's methods they described a model by Feldman and Cavalli-Sforza in which individuals either do or do not carry a meme for drinking milk, used to study how dairy farming and genes for lactose absorption might coevolve.[3]",
+        "The same example was raised at the 1999 Cambridge conference \"Do memes account for culture?\", where it was argued that memes can influence genetic evolution, as in the lactose case discussed by Laland, and that genes may in turn influence meme frequencies through psychological biases against some beliefs or values. The consensus, according to the conference report, was that the two replicators coevolve in potentially complex ways.[7] The Stanford Encyclopedia of Philosophy cites the spread of lactose tolerance after the invention of dairy farming as evidence of the causal impact of culture on genes.[8] A 2010 review by Laland, John Odling-Smee and Sean Myles reported that hundreds of human genes show signs of recent positive selection, often in response to human activities.[9]",
+        "Blackmore distinguished her view from this tradition. Writing in 2010, she said she saw her process as somewhat different from gene-culture coevolution, partly because most theorists in that field treat culture as an adaptation and agree with [[E. O. Wilson]] that genes keep culture on a leash. She preferred a simple host-parasite analogy, in which memes competed to use human brains for their own propagation.[2] See [[Dual inheritance theory]]."
+      ]
+    },
+    {
+      "title": "In the MADRU wiki",
+      "paras": [
+        "The preserved MADRU wiki's page on evolutionary memetics opened with the statement that genetics and memetics coevolve, and extended the idea to technology: tools have evolved alongside humans in a feedback loop that shapes language, so that the evolution of technology is also the evolution of memetic transference.[10] MADRU's [[Meme-gene cybernetic loop|meme-gene cybernetic loop]] names the same feedback between memes and genes."
+      ]
+    }
+  ],
+  "see_also": [
+    "Gene-culture coevolution",
+    "Dual inheritance theory",
+    "Meme-gene cybernetic loop",
+    "Imitation (memetics)",
+    "The Meme Machine",
+    "Universal Darwinism"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Blackmore, Susan",
+      "year": 2000,
+      "title": "The Power of Memes",
+      "journal": "Scientific American",
+      "volume": "283",
+      "issue": "4",
+      "pages": "64-73",
+      "doi": "10.1038/scientificamerican1000-64",
+      "url": "https://www.susanblackmore.uk/articles/the-power-of-memes/"
+    },
+    {
+      "kind": "web",
+      "author": "Blackmore, Susan",
+      "title": "The Third Replicator",
+      "site": "The New York Times (Opinionator)",
+      "url": "https://opinionator.blogs.nytimes.com/2010/08/22/the-third-replicator/",
+      "date": "2010-08-22"
+    },
+    {
+      "kind": "paper",
+      "author": "Kendal, Jeremy R.; Laland, Kevin N.",
+      "year": 2000,
+      "title": "Mathematical Models for Memetics",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "4",
+      "url": "http://cfpm.org/jom-emit/2000/vol4/kendal_jr&laland_kn.html"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "chapter": "11, Memes: the new replicators"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1999,
+      "title": "The Extended Phenotype: The Long Reach of the Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "edition": "revised edition (first published 1982)",
+      "chapter": "6, Organisms, groups and memes: replicators or vehicles?"
+    },
+    {
+      "kind": "paper",
+      "author": "Bull, Larry; Holland, Owen; Blackmore, Susan",
+      "year": 2000,
+      "title": "On Meme-Gene Coevolution",
+      "journal": "Artificial Life",
+      "volume": "6",
+      "issue": "3",
+      "pages": "227-235",
+      "doi": "10.1162/106454600568852"
+    },
+    {
+      "kind": "paper",
+      "author": "Aunger, Robert",
+      "year": 1999,
+      "title": "A report on the conference \"Do memes account for culture?\" held at King's College, Cambridge",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "3",
+      "pages": "123-131",
+      "url": "http://cfpm.org/jom-emit/1999/vol3/cambridge_conference.html"
+    },
+    {
+      "kind": "web",
+      "author": "Lewens, Tim; Buskell, Andrew",
+      "title": "Cultural Evolution",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/evolution-cultural/",
+      "date": "2023-05-22"
+    },
+    {
+      "kind": "paper",
+      "author": "Laland, Kevin N.; Odling-Smee, John; Myles, Sean",
+      "year": 2010,
+      "title": "How culture shaped the human genome: bringing genetics and the human sciences together",
+      "journal": "Nature Reviews Genetics",
+      "volume": "11",
+      "issue": "2",
+      "pages": "137-148",
+      "doi": "10.1038/nrg2734"
+    },
+    {
+      "kind": "madru",
+      "page": "Evolutionary memetics"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "title": "Paul Benacerraf",
+  "type": "person",
+  "short": "American philosopher (1931 to 2025) whose 1965 and 1973 papers shaped the arguments about numbers and abstract objects.",
+  "aliases": [
+    "Benacerraf"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "26 March 1930",
+    "Died": "13 January 2025",
+    "Nationality": "French-born American",
+    "Fields": "Philosophy of mathematics",
+    "Notable works": "\"Mathematical Truth\" (1973)"
+  },
+  "lead": [
+    "**Paul Benacerraf** (1930 to 2025) was a French-born American philosopher of mathematics who taught at Princeton University from 1960 until 2007.[1][5] His 1973 paper 'Mathematical Truth' is a standard source for the epistemological case against [[Abstract object|abstract objects]] and so for [[Nominalism]].[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Arguments about numbers",
+      "paras": [
+        "Benacerraf argued in 1973 that if knowledge requires some causal link to its object, it is hard to see how anyone could know about numbers, which have no causal powers.[2][4] Nominalists press the same worry against knowledge of any entity that causes nothing.[3] He also observed in 1965 that numbers can be identified with different sets equally well, which suggests that no set is the number.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstract object",
+    "Nominalism"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Paul Benacerraf (Q1396649)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1396649"
+    },
+    {
+      "kind": "web",
+      "author": "Falguera, José L.; Martínez-Vidal, Concha; Rosen, Gideon",
+      "title": "Abstract Objects",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/abstract-objects/",
+      "date": "2001-07-19"
+    },
+    {
+      "kind": "web",
+      "author": "Cowling, Sam; Giberman, Daniel",
+      "title": "Nominalism in Metaphysics",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/nominalism-metaphysics/",
+      "date": "2025-04-21"
+    },
+    {
+      "kind": "paper",
+      "author": "Benacerraf, Paul",
+      "year": 1973,
+      "title": "Mathematical Truth",
+      "journal": "The Journal of Philosophy",
+      "volume": "70",
+      "issue": "19",
+      "pages": "661-679",
+      "doi": "10.2307/2025075"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Paul Benacerraf",
+      "url": "https://en.wikipedia.org/wiki/Paul_Benacerraf"
+    }
+  ]
+}

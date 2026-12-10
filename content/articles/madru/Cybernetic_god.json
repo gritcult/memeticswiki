@@ -1,0 +1,133 @@
+{
+  "title": "Cybernetic god",
+  "type": "concept",
+  "short": "The idea that God is cybernetic: an amoral system of feedback whose working is evolution, in which genes and memes compete.",
+  "aliases": [
+    "GOD is cybernetic",
+    "God is cybernetic",
+    "Religious cybernetic matrix"
+  ],
+  "categories": [
+    "GRITCULT's concepts",
+    "Cybernetics",
+    "Philosophy",
+    "Occult and esoteric"
+  ],
+  "infobox": {
+    "Proposed by": "[[GRITCULT]]",
+    "First use": "September 2019",
+    "Field": "[[Cybernetics]], theology",
+    "Influences": "[[Cybernetic manifesto]], [[Principia Cybernetica Project]]",
+    "Related": "[[Meme-gene cybernetic loop]], [[Egregore]], [[Norbert Wiener]]"
+  },
+  "lead": [
+    "The **cybernetic god** is the idea that God works as a self-regulating system of feedback, that evolution is the form this takes, and that such a God is therefore amoral.[1][2][3] It was set out by [[GRITCULT]] in September 2019 and tied to an account of genes and [[Meme|memes]] competing in a [[Meme-gene cybernetic loop|cybernetic loop]].[7][4]",
+    "The idea closely matches the pantheist definition of God in the 1989 [[Cybernetic manifesto]] of the [[Principia Cybernetica Project]], of which the [[Memetics Wiki]] kept a copy.[5][6]"
+  ],
+  "sections": [
+    {
+      "title": "Statement",
+      "paras": [
+        "The thesis holds that God acts through evolution, a cybernetic mechanism, and that because evolution is amoral, so is God.[2][3][8] Its shortest statement is:",
+        {
+          "quote": "GOD is cybernetic. thus amoral. evolution is amoral, everything is hell baked.",
+          "cite": 1,
+          "by": "GRITCULT"
+        },
+        "Pain, death and hate are treated as the transactional metaphysics of existence, all of which lead towards awe.[1] The idea grew out of questions of free will and predestination.[7]"
+      ]
+    },
+    {
+      "title": "Genes, memes and conflict",
+      "paras": [
+        "The link to [[Memetics|memetics]] runs through Cardinal Manning's dictum that \"All human conflict is ultimately theological\". Since genes and memes both compete, humanity is held to live inside a cybernetic loop through which God is manifested as constant evolution.[4] The cybernetic god is thus the theological side of the meme-gene cybernetic loop.[4]",
+        "The idea was extended to theocracies and to systems in general, under the heading of a metaphysics of cybernetics, with borrowings from [[A Thousand Plateaus]] such as the nomad and the war machine.[9] Existence as a whole is pictured as a religious cybernetic matrix, a view presented as distinct from atheism.[10] By 2020 the same picture was recast in occult terms, with existence described as God's [[Egregore|egregore]].[11]"
+      ]
+    },
+    {
+      "title": "Relation to cybernetics",
+      "paras": [
+        "The Cybernetic Manifesto, written by Valentin Turchin and [[Cliff Joslyn]] in 1989 for the Principia Cybernetica Project, stated: \"We understand God in the spirit of pantheism. God is the highest level of control in the Universe.\"[5] It named natural laws and \"the evolution of the Universe\" as manifestations of God's will.[5] The Memetics Wiki carried a copy of the manifesto, last edited on 1 January 2019, and MADRU's own manifesto adapted Principia Cybernetica material.[6][12] The cybernetic god keeps the manifesto's link between God and evolution but stresses amorality and conflict rather than integration.",
+        "An earlier meeting of the two fields is [[Norbert Wiener]]'s *God and Golem, Inc.* (1964), which asked how cybernetics bore on religious ideas of creation and power.[13] The phrase \"cybernetic god\" has appeared in theology and science fiction, but no earlier use of the thesis that God is cybernetic in this sense was found in a web search for this article."
+      ]
+    }
+  ],
+  "see_also": [
+    "Meme-gene cybernetic loop",
+    "Cybernetic manifesto",
+    "Principia Cybernetica Project",
+    "Egregore",
+    "Cybernetics"
+  ],
+  "sources": [
+    {
+      "kind": "post",
+      "id": "1174679095059369987",
+      "q": "GOD is cybernetic. thus amoral. evolution is amoral, everything is hell baked. pain, death, hate are the transactionary metaphysics of existence. all lead to the path of awe."
+    },
+    {
+      "kind": "post",
+      "id": "1175211753799651333",
+      "q": "The process of evolution is bestowed upon us from GOD. It’s a cybernetic mechanism."
+    },
+    {
+      "kind": "post",
+      "id": "1176306433501085696",
+      "q": "GOD is cybernetic."
+    },
+    {
+      "kind": "post",
+      "id": "1177053279328620544",
+      "q": "\"All human conflict is ultimately theological\" - Cardinal Manning’s dictum ... both genes and memes compete, we are in the cybernetic loop of GODs manifestation, constant evolution."
+    },
+    {
+      "kind": "web",
+      "author": "Turchin, Valentin; Joslyn, Cliff",
+      "title": "The Cybernetic Manifesto",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/MANIFESTO.html",
+      "date": "1989-10"
+    },
+    {
+      "kind": "madru",
+      "page": "Cybernetic manifesto"
+    },
+    {
+      "kind": "post",
+      "id": "1173666851781533699",
+      "q": "got embroiled in a discussion of free will and predestination and the metaphysics of the cybernetic god"
+    },
+    {
+      "kind": "post",
+      "id": "1176593875605102593",
+      "q": "god is cybernetic."
+    },
+    {
+      "kind": "post",
+      "id": "1179520741919924224",
+      "q": "54. theocracies and systems the metaphysics of cybernetics ... maybe the mediums i use influences my thought, like a memetic nomad. a war machine"
+    },
+    {
+      "kind": "post",
+      "id": "1199318931917418496",
+      "q": "I meditate. I pray. I'm not atheist. I see existence as a religious cybernetic matrix."
+    },
+    {
+      "kind": "post",
+      "id": "1240195224972013569",
+      "q": "existence is God's egregore.... we're just living in it"
+    },
+    {
+      "kind": "madru",
+      "page": "The MADRU"
+    },
+    {
+      "kind": "book",
+      "author": "Wiener, Norbert",
+      "year": 1964,
+      "title": "God and Golem, Inc.: A Comment on Certain Points where Cybernetics Impinges on Religion",
+      "publisher": "MIT Press",
+      "place": "Cambridge, MA"
+    }
+  ]
+}

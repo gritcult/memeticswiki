@@ -1,0 +1,74 @@
+{
+  "title": "Charles H. Bennett",
+  "type": "person",
+  "short": "American physicist and IBM Fellow, co-author of the 2003 study of chain letters as an evolving population.",
+  "categories": [
+    "People",
+    "Internet culture",
+    "Computing"
+  ],
+  "infobox": {
+    "Born": "1943",
+    "Nationality": "American",
+    "Fields": "Physics of information, quantum computation",
+    "Known for": "BB84 quantum cryptography; quantum teleportation; chain letter phylogeny (with Ming Li and Bin Ma)"
+  },
+  "lead": [
+    "**Charles H. Bennett** (born 1943) is an American physicist and information theorist at IBM Research.[1][2][3] He was first author of \"Chain Letters and Evolutionary Histories\" (2003), a study that applied methods from evolutionary biology to a text that copies itself.[3]"
+  ],
+  "sections": [
+    {
+      "title": "Contribution to memetics",
+      "paras": [
+        "With Ming Li and Bin Ma, Bennett collected 33 versions of a chain letter that circulated between 1980 and 1995 and reconstructed their family tree computationally, publishing an account in Scientific American in 2003.[3][4] The result showed how a text mutates as it is retyped, which makes the chain letter a well-documented early case of a replicating message, in the same line as [[Copypasta]] and the [[Internet meme]].[5]",
+        "The authors set out their data and method on a University of Waterloo page.[4] Bennett is better known for other work: he co-developed the BB84 quantum cryptography protocol with Gilles Brassard and co-discovered quantum teleportation in 1993.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Copypasta",
+    "Internet meme"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Charles H. Bennett (physicist)",
+      "url": "https://en.wikipedia.org/wiki/Charles_H._Bennett_(physicist)"
+    },
+    {
+      "kind": "web",
+      "title": "Charles H. Bennett (Q92931)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q92931"
+    },
+    {
+      "kind": "paper",
+      "author": "Bennett, Charles H.; Li, Ming; Ma, Bin",
+      "year": 2003,
+      "title": "Chain Letters and Evolutionary Histories",
+      "journal": "Scientific American",
+      "volume": "288",
+      "issue": "6",
+      "pages": "76-81",
+      "doi": "10.1038/scientificamerican0603-76"
+    },
+    {
+      "kind": "web",
+      "author": "Bennett, Charles; Li, Ming; Ma, Bin",
+      "title": "Chain Letters Home Page",
+      "site": "University of Waterloo",
+      "url": "https://cs.uwaterloo.ca/~mli/chain.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Goodenough, Oliver R.; Dawkins, Richard",
+      "year": 1994,
+      "title": "The 'St Jude' mind virus",
+      "journal": "Nature",
+      "volume": "371",
+      "issue": "6492",
+      "pages": "23-24",
+      "doi": "10.1038/371023a0"
+    }
+  ]
+}

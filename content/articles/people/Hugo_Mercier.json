@@ -1,0 +1,165 @@
+{
+  "title": "Hugo Mercier",
+  "type": "person",
+  "short": "French cognitive scientist at the CNRS, co-author of the argumentative theory of reasoning and critic of the idea that people are gullible.",
+  "aliases": [
+    "Mercier"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "1980",
+    "Nationality": "French",
+    "Fields": "Cognitive science, psychology of reasoning, cultural evolution",
+    "Institutions": "CNRS; Institut Jean Nicod, Paris",
+    "Doctoral advisor": "[[Dan Sperber]]",
+    "Known for": "Argumentative theory of reasoning; epistemic vigilance; \"open vigilance\" and the limits of mass persuasion",
+    "Notable works": "The Enigma of Reason (2017, with Dan Sperber); Not Born Yesterday (2020)"
+  },
+  "lead": [
+    "**Hugo Mercier** (born 1980) is a French cognitive scientist, a research director at the CNRS based at the Institut Jean Nicod in Paris, who studies reasoning, communication and cultural evolution.[1][2][3] With [[Dan Sperber]] he proposed that human reasoning evolved mainly to produce and evaluate arguments, and in Not Born Yesterday (2020) he argued that people are far less gullible than is commonly supposed.[4][5][6]",
+    "His work belongs to the cognitive approach to culture associated with Sperber and [[Cultural attraction theory|cultural attraction theory]], which treats the transmission of ideas as reconstruction rather than faithful copying, and it bears directly on claims about the power of propaganda and [[Memetic warfare|memetic warfare]]: on his account most attempts at mass persuasion fail.[7][8][6]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Mercier completed his doctorate under Sperber.[1] He is a CNRS research director at the Institut Jean Nicod, where he works with the Evolution and Social Cognition team, and describes his research as the function and workings of reasoning and how people evaluate communication and why they produce it.[3][2] He has also studied cultural practices such as bloodletting and trial by ordeal and done applied work on vaccination and the environment.[3]"
+      ]
+    },
+    {
+      "title": "The argumentative theory of reasoning",
+      "paras": [
+        "In a 2011 target article in Behavioral and Brain Sciences, \"Why do humans reason? Arguments for an argumentative theory\", Mercier and Sperber argued that the function of reasoning is not to improve an individual's knowledge and decisions but to devise and evaluate arguments meant to persuade others.[4] The hypothesis explains why people do badly on abstract reasoning tasks but well when the same problems are set in an argument, and why reasoning shows a strong confirmation bias: a skilled arguer looks for arguments that support a conclusion already held.[4] They developed the theory at book length in The Enigma of Reason (2017).[5][9]"
+      ]
+    },
+    {
+      "title": "Epistemic vigilance and gullibility",
+      "paras": [
+        "Mercier was a co-author, with Sperber and others, of a 2010 paper proposing that humans have a suite of cognitive mechanisms for epistemic vigilance, which protect them against the risk of being misinformed by the communication on which they depend.[10] In a 2017 review he examined evidence from religion, demagoguery, propaganda, political campaigns, advertising, erroneous medical beliefs and rumours, and concluded that communication is much less influential than often believed and that proselytising, propaganda and advertising are generally not very effective at changing minds.[11] When people do accept misguided information, he argued, it is usually because it fits what they already believe, not because they defer to its source.[11]",
+        "Not Born Yesterday: The Science of Who We Trust and What We Believe (2020) presented these arguments to a general readership. Mercier describes the relevant mechanisms as open vigilance: they weigh cues such as the plausibility of a message and the competence and goodwill of its source, guarding against harmful beliefs while leaving people open to good evidence.[6][11] He treats false confessions, rumours and quack medicine as faults in otherwise well-functioning mechanisms, not as signs of general credulity.[6]"
+      ]
+    },
+    {
+      "title": "Cultural success of practices",
+      "paras": [
+        "With Helena Miton and Nicolas Claidière, Mercier argued in 2015 that bloodletting became a popular medical practice in many unrelated cultures because it fits universal intuitions about the body, and that its success cannot be explained only by its medical effects or by the prestige of Western physicians.[7] The study applies cultural attraction theory, in which the spread and stability of a cultural item depend on how human minds reconstruct it in transmission, and the selection of faithfully copied units is only one of the forms cultural evolution can take.[7][8]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Mercier's work challenges a long tradition, running from ancient Greece through Marxism to parts of social psychology, that portrays people as strongly gullible and ready to accept harmful messages from those they defer to.[11] On his account the audience is an active filter: a message spreads when it fits the beliefs of those who hear it and comes from a source they have reason to trust, which is why mass persuasion usually fails.[11][6] The point complements the attraction theorists' argument against [[Memetics|memetics]], that transmission is constructive and that the faithful copying of replicators is only a special case of cultural evolution.[8]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Dan Sperber",
+    "Cultural attraction theory",
+    "Memetic warfare",
+    "Propaganda",
+    "Thought Contagion"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Hugo Mercier (Q57410912)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q57410912"
+    },
+    {
+      "kind": "web",
+      "title": "Hugo Mercier",
+      "site": "Polytechnique Insights",
+      "url": "https://www.polytechnique-insights.com/en/contributors/hugo-mercier/"
+    },
+    {
+      "kind": "web",
+      "author": "Mercier, Hugo",
+      "title": "Hugo Mercier",
+      "site": "Personal website",
+      "url": "https://sites.google.com/site/hugomercier/"
+    },
+    {
+      "kind": "paper",
+      "author": "Mercier, Hugo; Sperber, Dan",
+      "year": 2011,
+      "title": "Why do humans reason? Arguments for an argumentative theory",
+      "journal": "Behavioral and Brain Sciences",
+      "volume": "34",
+      "issue": "2",
+      "pages": "57-74",
+      "doi": "10.1017/S0140525X10000968"
+    },
+    {
+      "kind": "book",
+      "author": "Mercier, Hugo; Sperber, Dan",
+      "year": 2017,
+      "title": "The Enigma of Reason",
+      "publisher": "Harvard University Press",
+      "place": "Cambridge, Massachusetts",
+      "isbn": "978-0-674-36830-9",
+      "doi": "10.4159/9780674977860"
+    },
+    {
+      "kind": "web",
+      "title": "Not Born Yesterday: The Science of Who We Trust and What We Believe",
+      "site": "Princeton University Press",
+      "url": "https://press.princeton.edu/books/hardcover/9780691178707/not-born-yesterday"
+    },
+    {
+      "kind": "paper",
+      "author": "Miton, Helena; Claidière, Nicolas; Mercier, Hugo",
+      "year": 2015,
+      "title": "Universal cognitive mechanisms explain the cultural success of bloodletting",
+      "journal": "Evolution and Human Behavior",
+      "volume": "36",
+      "issue": "4",
+      "pages": "303-312",
+      "doi": "10.1016/j.evolhumbehav.2015.01.003"
+    },
+    {
+      "kind": "paper",
+      "author": "Claidière, Nicolas; Scott-Phillips, Thomas C.; Sperber, Dan",
+      "year": 2014,
+      "title": "How Darwinian is cultural evolution?",
+      "journal": "Philosophical Transactions of the Royal Society B",
+      "volume": "369",
+      "issue": "1642",
+      "pages": "20130368",
+      "doi": "10.1098/rstb.2013.0368"
+    },
+    {
+      "kind": "web",
+      "author": "Sperber, Dan",
+      "title": "Dan Sperber: biography and books",
+      "site": "dan.sperber.fr",
+      "url": "https://www.dan.sperber.fr/?page_id=2"
+    },
+    {
+      "kind": "paper",
+      "author": "Sperber, Dan; Clément, Fabrice; Heintz, Christophe; Mascaro, Olivier; Mercier, Hugo; Origgi, Gloria; Wilson, Deirdre",
+      "year": 2010,
+      "title": "Epistemic vigilance",
+      "journal": "Mind & Language",
+      "volume": "25",
+      "issue": "4",
+      "pages": "359-393",
+      "doi": "10.1111/j.1468-0017.2010.01394.x"
+    },
+    {
+      "kind": "paper",
+      "author": "Mercier, Hugo",
+      "year": 2017,
+      "title": "How gullible are we? A review of the evidence from psychology and social science",
+      "journal": "Review of General Psychology",
+      "volume": "21",
+      "issue": "2",
+      "pages": "103-122",
+      "doi": "10.1037/gpr0000111"
+    }
+  ]
+}

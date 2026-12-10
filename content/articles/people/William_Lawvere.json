@@ -1,0 +1,57 @@
+{
+  "title": "William Lawvere",
+  "type": "person",
+  "short": "American mathematician (1937 to 2023) who proposed the category of categories and the elementary theory of toposes as foundations for mathematics.",
+  "aliases": [
+    "F. William Lawvere",
+    "Francis William Lawvere",
+    "Lawvere"
+  ],
+  "categories": [
+    "People",
+    "Abstraction",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "9 February 1937",
+    "Died": "23 January 2023",
+    "Nationality": "American",
+    "Fields": "Mathematics; category theory; logic",
+    "Known for": "Elementary theory of the category of sets; elementary toposes; Lawvere theories"
+  },
+  "lead": [
+    "**William Lawvere** (F. William Lawvere, 1937 to 2023) was an American mathematician and philosopher who worked in [[Category theory]].[1] He proposed the category of categories, and later an elementary theory of the category of sets, as foundations for mathematics in place of set theory, and with [[Myles Tierney]] gave an elementary axiomatisation of toposes, categories that behave like universes of sets.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Life",
+      "paras": [
+        "Lawvere was born in Muncie, Indiana, and took his PhD at Columbia University in 1963 under [[Samuel Eilenberg]].[1] He held posts at Reed College, ETH Zurich, the University of Chicago, CUNY, Dalhousie University and Perugia, and taught at the University at Buffalo from 1974 until he retired in 2000.[1] He died in Chapel Hill, North Carolina.[1]"
+      ]
+    },
+    {
+      "title": "Contribution to category theory",
+      "paras": [
+        "His 1963 dissertation treated algebraic theories as categories and their models as functors, now called Lawvere theories.[1] At Reed College he developed axioms for composing mappings that became the Elementary Theory of the Category of Sets (1964), an alternative foundation for mathematics.[1] In Zurich in 1968 and 1969 he proposed first-order axioms for a topos, working with Myles Tierney, who simplified the description of Grothendieck topologies.[1] He also showed that the existential and universal quantifiers of logic can be characterised as adjoint functors to the substitution functor, linking logic and geometry.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Category theory"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "William Lawvere",
+      "url": "https://en.wikipedia.org/wiki/William_Lawvere"
+    },
+    {
+      "kind": "web",
+      "author": "Marquis, Jean-Pierre",
+      "title": "Category Theory",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/category-theory/",
+      "date": "2019-08-29"
+    }
+  ]
+}

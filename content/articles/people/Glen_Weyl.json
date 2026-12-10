@@ -1,0 +1,51 @@
+{
+  "title": "Glen Weyl",
+  "type": "person",
+  "short": "American economist (born 1985), co-author of Radical Markets (2018) and of the quadratic voting proposal discussed alongside proof-of-weight mechanisms.",
+  "aliases": [
+    "E. Glen Weyl",
+    "Weyl"
+  ],
+  "categories": [
+    "People",
+    "Memes and markets"
+  ],
+  "infobox": {
+    "Born": "1985",
+    "Nationality": "American",
+    "Fields": "Economics; mechanism design",
+    "Notable works": "Radical Markets (2018); Plurality (2024)"
+  },
+  "lead": [
+    "**Glen Weyl** (born 1985), who publishes as E. Glen Weyl, is an American economist at Microsoft Research who also teaches at Yale University.[1] He works across economics, computer science and voting theory.[1] He is a co-originator of quadratic voting, which lets people buy votes at a cost that rises with the square of the number bought, so that strength of preference can be expressed.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Work",
+      "paras": [
+        "With Eric Posner he wrote *Radical Markets: Uprooting Capitalism and Democracy for a Just Society* (2018), and with Audrey Tang and the ⿻ Community he wrote *Plurality: The Future of Collaborative Technology and Democracy* (2024).[1] He also helped develop quadratic funding, a method of distributing resources democratically.[1]",
+        "Quadratic voting is the voting method set out by [[Steven Lalley]] and Weyl in a 2018 article in the AEA Papers and Proceedings, titled \"Quadratic Voting: How Mechanism Design Can Radicalize Democracy\".[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Proof of weight"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Glen Weyl",
+      "url": "https://en.wikipedia.org/wiki/Glen_Weyl"
+    },
+    {
+      "kind": "paper",
+      "author": "Lalley, Steven P.; Weyl, E. Glen",
+      "year": 2018,
+      "title": "Quadratic Voting: How Mechanism Design Can Radicalize Democracy",
+      "journal": "AEA Papers and Proceedings",
+      "volume": "108",
+      "pages": "33-37",
+      "doi": "10.1257/pandp.20181002"
+    }
+  ]
+}

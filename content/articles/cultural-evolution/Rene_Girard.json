@@ -1,0 +1,135 @@
+{
+  "title": "René Girard",
+  "type": "person",
+  "short": "French-American literary critic and anthropologist of religion who created mimetic theory: desire by imitation, rivalry and the scapegoat.",
+  "aliases": [
+    "Rene Girard",
+    "Girard"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "25 December 1923, Avignon, France",
+    "Died": "4 November 2015, Stanford, California",
+    "Nationality": "French",
+    "Fields": "Literary criticism, anthropology of religion, philosophy",
+    "Known for": "Mimetic theory: mimetic desire, mimetic rivalry, the scapegoat mechanism",
+    "Notable works": "Deceit, Desire and the Novel (1961); Violence and the Sacred (1972); Things Hidden since the Foundation of the World (1978)"
+  },
+  "lead": [
+    "**René Girard** (1923 to 2015) was a French literary critic, historian and thinker who spent his career at American universities, chiefly Johns Hopkins and Stanford. He is known for [[Mimetic theory|mimetic theory]], which holds that human desire is imitative, that imitation of desire produces rivalry and violence, and that archaic religion arose from the collective killing of scapegoats.[1][2] In 2005 the Académie française elected him to its thirty-seventh seat.[1]",
+    "Girard's mimesis is frequently confused with the [[Meme|meme]] of [[Memetics|memetics]], because both concern imitation and share a Greek root. His theory is about the imitation of desire between persons, not the replication and selection of cultural units, and it was developed independently of evolutionary theories of culture.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Life",
+      "paras": [
+        "Girard was born on Christmas Day 1923 in Avignon, where his father was curator of the Calvet library and museum.[1] He trained as an archivist and palaeographer at the École des chartes in Paris, specialising in medieval studies.[1][2] In 1947 he emigrated to the United States, where Indiana University gave him a doctorate for a thesis on American opinion of France.[2][4]",
+        "His teaching posts included Indiana, Duke, Bryn Mawr, Johns Hopkins and SUNY Buffalo, and he ended his career at Stanford, retiring in 1995.[2] At Johns Hopkins he helped organise the 1966 conference \"The Languages of Criticism and the Sciences of Man\", at which [[Jacques Derrida]] presented a paper.[4] The Académie française voted him in on 17 March 2005.[1] He received the Modern Language Association's award for lifetime scholarly achievement in 2008, and he died at Stanford on 4 November 2015.[4][1]"
+      ]
+    },
+    {
+      "title": "Work",
+      "paras": [
+        "In Mensonge romantique et vérité romanesque (1961), his first book, known in English as Deceit, Desire and the Novel, Girard argued that the great European novelists had grasped that desire is copied from a model, in contrast to the romantic belief in spontaneous desire.[1][5] Violence and the Sacred (1972) turned this into a theory of culture: imitative rivalry spreads until a community discharges its violence on a single victim, and the peace that follows is attributed to the victim, who becomes sacred.[1][6]",
+        "He went on to argue, in Things Hidden since the Foundation of the World (1978), The Scapegoat (1982), I See Satan Fall Like Lightning (1999) and other books, that the Bible, and especially the Gospels, reveal the innocence of the victim and so undo the scapegoat mechanism that myth conceals.[1][2][7] His later work applied the theory to Shakespeare, to the origins of culture and, in Achever Clausewitz (2007), to modern war.[1]",
+        "The main ideas are set out under [[Mimetic theory|mimetic theory]]."
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Girard and the founders of memetics wrote about imitation in the same decades but from different starting points. [[Richard Dawkins]] took imitation as the copying mechanism for cultural replicators, borrowing the logic of natural selection.[3] Girard took the imitation of desire as the key to the self, to rivalry and to religion, drawing on novels, myths and scripture rather than biology.[2] Later scholars have linked his ideas to experimental work on imitation in infants and on mirror neurons, but not to memetics as such.[8]",
+        "Both projects attract readers interested in how imitation spreads through social networks. [[GRITCULT]] coined the phrase \"mimesis trap\" in 2020 for a state in which people become stuck in mimetic rivalry, and applied it to social media.[9][10] The preserved MADRU wiki's page on mimesis named Girard as the thinker who most recently developed the idea and noted that mimesis and memetics are often confused.[11]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Mimetic theory",
+    "Imitation (memetics)",
+    "Memetics",
+    "Social learning"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "",
+      "title": "René Girard",
+      "site": "Académie française",
+      "url": "https://www.academie-francaise.fr/les-immortels/rene-girard"
+    },
+    {
+      "kind": "web",
+      "author": "Andrade, Gabriel",
+      "title": "René Girard (1923-2015)",
+      "site": "Internet Encyclopedia of Philosophy",
+      "url": "https://iep.utm.edu/girard/"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "chapter": "11, Memes: the new replicators"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "René Girard",
+      "url": "https://en.wikipedia.org/wiki/Ren%C3%A9_Girard"
+    },
+    {
+      "kind": "book",
+      "author": "Girard, René",
+      "year": 1961,
+      "title": "Mensonge romantique et vérité romanesque",
+      "publisher": "Grasset",
+      "place": "Paris"
+    },
+    {
+      "kind": "book",
+      "author": "Girard, René",
+      "year": 1977,
+      "title": "Violence and the Sacred",
+      "publisher": "Johns Hopkins University Press",
+      "place": "Baltimore",
+      "isbn": "0-8018-1963-6"
+    },
+    {
+      "kind": "book",
+      "author": "Girard, René",
+      "year": 1987,
+      "title": "Things Hidden since the Foundation of the World",
+      "publisher": "Stanford University Press",
+      "place": "Stanford",
+      "isbn": "0-8047-1403-7"
+    },
+    {
+      "kind": "book",
+      "author": "Garrels, Scott R. (ed.)",
+      "year": 2011,
+      "title": "Mimesis and Science: Empirical Research on Imitation and the Mimetic Theory of Culture and Religion",
+      "publisher": "Michigan State University Press",
+      "place": "East Lansing",
+      "doi": "10.14321/j.ctt7zt5kb"
+    },
+    {
+      "kind": "post",
+      "id": "1304365899529551872",
+      "q": "a mimesis trap is where people get trapped in mimetic rivalry"
+    },
+    {
+      "kind": "post",
+      "id": "1304360867300073472",
+      "q": "Social media is a \"mimesis trap\""
+    },
+    {
+      "kind": "madru",
+      "page": "Mimesis"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "title": "Simon Reynolds",
+  "type": "person",
+  "short": "English music critic whose 1999 feature is a main account of the origins of the Cybernetic Culture Research Unit.",
+  "aliases": [
+    "Reynolds"
+  ],
+  "categories": [
+    "People",
+    "Internet culture",
+    "Occult and esoteric"
+  ],
+  "infobox": {
+    "Born": "19 June 1963",
+    "Nationality": "English",
+    "Fields": "Music criticism",
+    "Known for": "Account of the Cybernetic Culture Research Unit"
+  },
+  "lead": [
+    "**Simon Reynolds** (born 1963) is an English music critic and author, born in London and educated at Brasenose College, Oxford.[1] He is cited for his account of the [[Cybernetic Culture Research Unit]] (CCRU), the Warwick group around [[Sadie Plant]] and Nick Land.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Account of the CCRU",
+      "paras": [
+        "Reynolds wrote a 1999 feature on the group for Lingua Franca, which was not published there; a short version appeared in Springerin in 2000, and he posted the director's cut in 2009.[2] According to his account, the unit was set up around Sadie Plant, a research fellow recruited to Warwick from the University of Birmingham in 1995, who brought several postgraduate students with her.[2] He also reported that Plant quit unexpectedly in March 1997, after which Nick Land led the unit, while other accounts place her departure at the end of 1996.[3][4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cybernetic Culture Research Unit",
+    "Sadie Plant"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Simon Reynolds (Q202676)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q202676"
+    },
+    {
+      "kind": "web",
+      "author": "Reynolds, Simon",
+      "title": "Renegade Academia: The Cybernetic Culture Research Unit",
+      "site": "Energy Flash (director's cut of an unpublished 1999 feature for Lingua Franca)",
+      "url": "https://energyflashbysimonreynolds.blogspot.com/2009/11/renegade-academia-cybernetic-culture.html",
+      "date": "2009-11-03"
+    },
+    {
+      "kind": "web",
+      "author": "Reynolds, Simon",
+      "title": "Renegade Academia: The Cybernetic Culture Research Unit",
+      "site": "Energy Flash (director's cut of a 1999 feature for Lingua Franca)",
+      "url": "https://energyflashbysimonreynolds.blogspot.com/2009/11/renegade-academia-cybernetic-culture.html",
+      "date": "2009-11-03"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Sadie Plant",
+      "url": "https://en.wikipedia.org/wiki/Sadie_Plant"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "title": "Oliver Wendell Holmes Sr.",
+  "type": "person",
+  "short": "American physician, poet and essayist (1809 to 1894), author of The Autocrat of the Breakfast-Table and subject of S. I. Hayakawa's doctoral dissertation.",
+  "aliases": [
+    "Oliver Wendell Holmes",
+    "Oliver Wendell Holmes (poet)"
+  ],
+  "categories": [
+    "People",
+    "Linguistics"
+  ],
+  "infobox": {
+    "Born": "29 August 1809, Cambridge, Massachusetts",
+    "Died": "7 October 1894",
+    "Nationality": "American",
+    "Occupation": "Physician, poet, essayist",
+    "Notable works": "The Autocrat of the Breakfast-Table (1858); \"The Contagiousness of Puerperal Fever\" (1843)"
+  },
+  "lead": [
+    "**Oliver Wendell Holmes Sr.** (1809 to 1894) was an American physician, poet and essayist based in Boston, one of the group known as the fireside poets and best known in prose for the Breakfast-Table series that began with The Autocrat of the Breakfast-Table (1858).[1] He was the subject of the 1935 doctoral dissertation of the semanticist [[S. I. Hayakawa]], \"Oliver Wendell Holmes: Physician, poet, essayist\", at the University of Wisconsin.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Life and work",
+      "paras": [
+        "Born in Cambridge, Massachusetts, Holmes graduated from Harvard College in 1829, trained in medicine in Paris and took his Doctor of Medicine at Harvard Medical School in 1836.[1] He taught at Dartmouth Medical School and then at Harvard, where he served for a time as dean, and his 1843 essay \"The Contagiousness of Puerperal Fever\" argued the then disputed idea that doctors could carry the fever from one patient to another.[1] His poem \"Old Ironsides\" (1830) helped to save the warship USS Constitution, and he gave The Atlantic Monthly its name and wrote much for it.[1] He popularised several terms, including \"Boston Brahmin\" and anesthesia.[1] He was the father of the Supreme Court justice Oliver Wendell Holmes Jr.[1]"
+      ]
+    },
+    {
+      "title": "Hayakawa's study",
+      "paras": [
+        "Hayakawa took his PhD in English at Wisconsin in 1935 with the dissertation on Holmes.[2][3] With Howard Mumford Jones he then edited Oliver Wendell Holmes: Representative Selections (1939) for the American Book Company's American Writers Series, with an introduction, bibliography and notes.[4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "S. I. Hayakawa"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Oliver Wendell Holmes Sr.",
+      "url": "https://en.wikipedia.org/wiki/Oliver_Wendell_Holmes_Sr."
+    },
+    {
+      "kind": "wikipedia",
+      "title": "S. I. Hayakawa",
+      "url": "https://en.wikipedia.org/wiki/S._I._Hayakawa"
+    },
+    {
+      "kind": "thesis",
+      "author": "Hayakawa, Samuel I.",
+      "year": 1935,
+      "title": "Oliver Wendell Holmes: Physician, poet, essayist",
+      "publisher": "University of Wisconsin-Madison",
+      "note": "PhD dissertation; ProQuest 301811415"
+    },
+    {
+      "kind": "web",
+      "title": "Oliver Wendell Holmes: representative selections (American Book Co., 1939)",
+      "site": "Open Library",
+      "url": "https://openlibrary.org/works/OL1109010W"
+    }
+  ]
+}

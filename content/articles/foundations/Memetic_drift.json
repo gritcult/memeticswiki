@@ -1,0 +1,137 @@
+{
+  "title": "Memetic drift",
+  "type": "term",
+  "short": "Change in memes that is not driven by selection: either the build-up of copying errors, or random change in how common a meme is, by analogy with genetic drift.",
+  "aliases": [
+    "Cultural drift",
+    "Random copying (culture)",
+    "Neutral cultural evolution"
+  ],
+  "categories": [
+    "Memetics",
+    "Core concepts",
+    "Cultural evolution"
+  ],
+  "madru": "Memetic Drift",
+  "infobox": {
+    "Modelled on": "Genetic drift and mutation",
+    "Early definition": "Glenn Grant, Memetic Lexicon (1990)",
+    "Empirical tests": "Baby names, pottery decoration, patents, English verbs",
+    "Related": "[[Memetic selection]], [[Fidelity, fecundity and longevity]]"
+  },
+  "lead": [
+    "**Memetic drift** is change in [[Meme|memes]] that is not caused by selection. The term has been used in two senses. In early [[Memetics|memetics]] it meant the slow build-up of copying errors, so that a meme gradually changes as it passes from person to person; Glenn Grant's [[Memetic Lexicon]] (1990) defined it as \"accumulated mis-replications\".[1] In cultural evolution research, the analogous idea of cultural drift means random change in how common a cultural variant is, as in genetic drift, where the frequency of a gene changes by chance rather than because it confers an advantage.[2][3]",
+    "The second sense has been tested. Studies of baby names, pottery decoration, patents and English grammar have found that random copying explains some cultural change well, and that it is a useful null model against which claims of selection can be checked.[2][3][4]"
+  ],
+  "sections": [
+    {
+      "title": "Copying error",
+      "paras": [
+        "Grant's lexicon defined memetic drift as accumulated mis-replications, or the rate of memetic mutation or evolution, and added a remark it credited to [[Keith Henson]]: \"Written texts tend to slow the memetic drift of dogmas\".[1] On this reading drift is the counterpart of mutation: the loss of [[Fidelity, fecundity and longevity|copying-fidelity]] over many rounds of transmission.",
+        "[[Richard Dawkins]] gave an early example in The Selfish Gene (1976). The biologist P. F. Jenkins, studying saddleback birds off New Zealand, found a fixed set of songs that young males learned from their neighbours, and occasionally saw a new song arise through a mistake in the imitation of an old one. The new form was often stable for years and was passed on accurately to younger birds; Jenkins called such origins \"cultural mutations\".[5] Dawkins also admitted that ideas are usually altered as they are passed on, so that meme transmission looks subject to continuous mutation and blending, though he suggested this appearance might be partly illusory.[5]"
+      ]
+    },
+    {
+      "title": "Drift as a null model",
+      "paras": [
+        "In population genetics, drift is random change in gene frequencies that happens even in the absence of natural selection.[4] Cultural evolution researchers borrowed the idea to describe variants that spread or vanish by chance because people copy one another at random, not because some variants are better.[3][4]",
+        "Fraser Neiman argued in 1995 that some of what archaeologists call stylistic variation results from selectively neutral variation and sampling error in cultural transmission, and used simple drift models to study decoration on Woodland pottery from Illinois.[6] Matthew Hahn and R. Alexander Bentley showed in 2003 that the popularity of baby names in the United States over the twentieth century follows a power law that can be explained by people copying names from each other at random, a process like the infinite-alleles model of genetic drift. They proposed this as a null hypothesis for cultural change, explaining why a few names become very popular without being better than the rest.[2] Bentley, Hahn and [[Stephen Shennan]] extended the model in 2004 to archaeological pottery and technology patents, and concluded that many cultural and economic choices reflect value-neutral decisions.[3]"
+      ]
+    },
+    {
+      "title": "Drift and selection in language",
+      "paras": [
+        "Language offers long records for testing drift. [[Erez Lieberman Aiden|Erez Lieberman]] and colleagues tracked 177 Old English irregular verbs and found that their half-life scales with the square root of how often they are used: a verb used 100 times less often regularises ten times as fast.[7] Mitchell Newberry and colleagues used corpora from the twelfth to the twenty-first centuries in 2017 to measure selection against drift in three changes in English grammar. They rejected drift in favour of selection in some cases but not others, inferred selection towards irregular forms of some verbs, and found that drift is stronger for rare words, which may explain why rare forms are replaced more often.[4]"
+      ]
+    },
+    {
+      "title": "In the MADRU wiki",
+      "paras": [
+        "The preserved MADRU wiki's page on memetic drift began with Grant's definition and then applied it to language. Drift in words, meanings and definitions, it argued, means that to understand another person one must understand where they are coming from; groups that share abstractions reach similar conclusions, while outsiders face an abstraction distance, which the page linked to groupthink. It claimed that social media, as a new substrate for memes, had raised [[Memetic velocity|memetic velocity]], so that language and definitions were changing faster and crowd dynamics had become more non-linear.[8]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetic selection",
+    "Fidelity, fecundity and longevity",
+    "Meme pool",
+    "Cultural evolution"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Grant, Glenn",
+      "title": "Memetic Lexicon",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/MEMLEX.html",
+      "date": "1990"
+    },
+    {
+      "kind": "paper",
+      "author": "Hahn, Matthew W.; Bentley, R. Alexander",
+      "year": 2003,
+      "title": "Drift as a mechanism for cultural change: an example from baby names",
+      "journal": "Proceedings of the Royal Society of London. Series B: Biological Sciences",
+      "volume": "270",
+      "issue": "suppl. 1",
+      "doi": "10.1098/rsbl.2003.0045"
+    },
+    {
+      "kind": "paper",
+      "author": "Bentley, R. Alexander; Hahn, Matthew W.; Shennan, Stephen J.",
+      "year": 2004,
+      "title": "Random drift and culture change",
+      "journal": "Proceedings of the Royal Society of London. Series B: Biological Sciences",
+      "volume": "271",
+      "issue": "1547",
+      "pages": "1443-1450",
+      "doi": "10.1098/rspb.2004.2746"
+    },
+    {
+      "kind": "paper",
+      "author": "Newberry, Mitchell G.; Ahern, Christopher A.; Clark, Robin; Plotkin, Joshua B.",
+      "year": 2017,
+      "title": "Detecting evolutionary forces in language change",
+      "journal": "Nature",
+      "volume": "551",
+      "issue": "7679",
+      "pages": "223-226",
+      "doi": "10.1038/nature24455"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "chapter": "11, Memes: the new replicators"
+    },
+    {
+      "kind": "paper",
+      "author": "Neiman, Fraser D.",
+      "year": 1995,
+      "title": "Stylistic Variation in Evolutionary Perspective: Inferences from Decorative Diversity and Interassemblage Distance in Illinois Woodland Ceramic Assemblages",
+      "journal": "American Antiquity",
+      "volume": "60",
+      "issue": "1",
+      "pages": "7-36",
+      "doi": "10.2307/282074"
+    },
+    {
+      "kind": "paper",
+      "author": "Lieberman, Erez; Michel, Jean-Baptiste; Jackson, Joe; Tang, Tina; Nowak, Martin A.",
+      "year": 2007,
+      "title": "Quantifying the evolutionary dynamics of language",
+      "journal": "Nature",
+      "volume": "449",
+      "issue": "7163",
+      "pages": "713-716",
+      "doi": "10.1038/nature06137"
+    },
+    {
+      "kind": "madru",
+      "page": "Memetic Drift"
+    }
+  ]
+}

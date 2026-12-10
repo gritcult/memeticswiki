@@ -1,0 +1,60 @@
+{
+  "title": "Keith Campbell (philosopher)",
+  "type": "person",
+  "short": "Australian philosopher (1938 to 2024) who developed a version of trope theory, in which properties are real but particular.",
+  "aliases": [
+    "Keith Campbell"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "1938",
+    "Died": "12 October 2024",
+    "Nationality": "Australian",
+    "Fields": "Metaphysics",
+    "Known for": "Trope theory; Abstract Particulars",
+    "Notable works": "Abstract Particulars (1990)"
+  },
+  "lead": [
+    "**Keith Campbell** (1938 to 2024) was an Australian philosopher who worked in metaphysics at the University of Sydney.[1] He is cited in discussions of the [[Problem of universals]] for trope theory, which he developed in 1990 following Donald Williams (1953).[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Trope theory",
+      "paras": [
+        "Trope theory holds that properties are real but particular. On this view the redness of one tomato is a different entity from the redness of another, and the similarity between the two is explained by resemblance between the tropes.[2][3] The theory is discussed alongside [[Nominalism]] in the Stanford Encyclopedia of Philosophy.[3]",
+        "Campbell also helped, with D. M. Armstrong, to found Australian materialism, and his other books include Body and Mind (1970), Metaphysics: An Introduction (1976) and A Stoic Philosophy of Life (1986).[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Problem of universals",
+    "Nominalism"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Keith Campbell (philosopher)",
+      "url": "https://en.wikipedia.org/wiki/Keith_Campbell_(philosopher)"
+    },
+    {
+      "kind": "web",
+      "author": "Orilia, Francesco; Paolini Paoletti, Michele",
+      "title": "Properties",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/properties/",
+      "date": "1999-09-23"
+    },
+    {
+      "kind": "web",
+      "author": "Cowling, Sam; Giberman, Daniel",
+      "title": "Nominalism in Metaphysics",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/nominalism-metaphysics/",
+      "date": "2025-04-21"
+    }
+  ]
+}

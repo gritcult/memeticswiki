@@ -1,0 +1,58 @@
+{
+  "title": "Anne E. Russon",
+  "short": "Canadian psychologist who, with Richard Byrne, proposed in 1998 that imitation in great apes works at two levels.",
+  "aliases": [
+    "Anne Russon"
+  ],
+  "infobox": {
+    "Nationality": "Canadian",
+    "Fields": "Psychology",
+    "Known for": "Byrne and Russon (1998) on hierarchical imitation in apes"
+  },
+  "lead": [
+    "**Anne E. Russon** is a Canadian psychologist and professor of psychology at Glendon College, York University, Toronto.[3] She is known in the study of imitation for a 1998 paper with [[Richard W. Byrne|Richard Byrne]] on learning by imitation in great apes, a standard reference for [[Imitation (memetics)]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "Hierarchical imitation",
+      "paras": [
+        "In \"Learning by imitation: A hierarchical approach\" (Behavioral and Brain Sciences, 1998), Byrne and Russon proposed that imitation in great apes can work at two levels: copying the detailed sequence of actions, or copying the broader structure of a behavioural programme.[2]",
+        "The distinction matters for memetics because imitation is the process by which memes are usually said to be copied, and the level at which an animal copies determines what information passes between individuals.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Imitation (memetics)",
+    "Social learning"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Anne E. Russon (Q4768296)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4768296"
+    },
+    {
+      "kind": "paper",
+      "author": "Byrne, Richard W.; Russon, Anne E.",
+      "year": 1998,
+      "title": "Learning by imitation: A hierarchical approach",
+      "journal": "Behavioral and Brain Sciences",
+      "volume": "21",
+      "issue": "5",
+      "pages": "667-684",
+      "doi": "10.1017/S0140525X98001745"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Anne E. Russon",
+      "url": "https://en.wikipedia.org/wiki/Anne_E._Russon"
+    }
+  ],
+  "type": "person",
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Memetics"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "title": "Rage comics",
+  "type": "meme",
+  "short": "Crudely drawn web comics assembled from stock 'rage faces' such as Trollface and Me Gusta; born on 4chan in 2008, they peaked on Reddit around 2010 to 2012.",
+  "aliases": [
+    "Rage comic",
+    "Rage faces",
+    "F7U12",
+    "Baozou manhua",
+    "Trollface"
+  ],
+  "categories": [
+    "Internet memes",
+    "Internet culture"
+  ],
+  "infobox": {
+    "First use": "2008, 4chan",
+    "Peak": "about 2010 to 2012",
+    "Format": "Multi-panel comics built from reusable faces",
+    "Related": "[[Image macro]], [[Lolcats]], [[Wojak]]"
+  },
+  "lead": [
+    "**Rage comics** are short web comics, usually crudely drawn in a basic paint program, that tell an everyday story using a stock set of exaggerated faces known as rage faces. The form began on [[4chan]] in 2008, spread to [[Reddit]], 9GAG and other sites, and by the early 2010s had become a widely understood visual shorthand online.[1][2] It declined from about 2012 but left behind characters, above all Trollface, that outlived the comics themselves.[2][3]",
+    "Rage comics are a clear example of a meme built from reusable parts. Each face is a fixed unit with a conventional meaning, and users recombined the faces to tell new stories; a 2013 Daily Dot article described the faces as \"essentially emoticons\".[2]"
+  ],
+  "sections": [
+    {
+      "title": "Origin",
+      "paras": [
+        "The first rage comic is usually traced to 4chan's /b/ board in 2008: a four-panel strip about a small bathroom mishap whose last panel showed a huge, screaming face, which became known as Rage Guy, with a caption of the form \"FFFFUUUU\".[1] Other users copied the strip, changed the situation and drew new characters with fixed expressions.[1][2]",
+        "Trollface, the grinning face that became the genre's best-known character, was drawn by [[Carlos Ramirez]] in Microsoft Paint in 2008, in a comic posted to 4chan's video game board that mocked people who used trolling as an excuse after making fools of themselves.[3] The face was soon used by trolls themselves, the opposite of its original point.[3]"
+      ]
+    },
+    {
+      "title": "Spread and peak",
+      "paras": [
+        "Reddit became the main home of the form after a subreddit for it, named r/fffffffuuuuuuuuuuuu and known as F7U12, was created in 2009.[2] Free online tools let users drag ready-made faces into panels, so making a comic required almost no drawing skill.[2] Dozens of faces gained stable meanings, among them Me Gusta, Forever Alone and Y U NO, and the faces were also cut out and used on their own as reaction images and [[Image macro|image macros]].[1]",
+        "The genre crossed borders. In China, rage comics are known as baozou manhua; the website baozoumanhua.com was launched in 2008 by a creator using the pseudonym Wang Nima after he saw the comics' popularity in the United States. In a 2014 study, Shih-Wen Chen describes how Chinese internet users adapted the American faces to vent about the frustrations of daily life, turning readers into producers of their own comics.[4]",
+        "Ramirez registered Trollface with the US Copyright Office in 2010. By 2015 he estimated that licensing fees, settlements and other payouts had brought him a little over $100,000, and a Wii U game that used the face without permission was withdrawn from Nintendo's online shop after he raised the matter.[3]"
+      ]
+    },
+    {
+      "title": "Decline",
+      "paras": [
+        "In January 2013 the Daily Dot reported figures released by a moderator of F7U12 showing that monthly visits to the subreddit had fallen from 2.2 million to 1 million, and page views from 37 million to 8 million, between February and December 2012.[2] The article suggested that readers had tired of falling quality or moved on to other cheap, easy formats such as animated GIFs.[2]"
+      ]
+    },
+    {
+      "title": "Significance",
+      "paras": [
+        "For the study of memes, rage comics show a format whose units are characters rather than captions. Each face works like a word in a small visual language and a comic is a sentence built from them, which is why individual faces such as Trollface could outlive the decline of the comics.[2][3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Image macro",
+    "Wojak",
+    "Lolcats",
+    "Internet meme",
+    "History of internet memes",
+    "4chan"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Rage comic",
+      "url": "https://en.wikipedia.org/wiki/Rage_comic"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Rejoice, Internet: Rage comics are dying a slow, painful death",
+      "site": "The Daily Dot",
+      "url": "https://www.dailydot.com/culture/rage-comics-dying-reddit-f7u12/",
+      "date": "2013-01-07"
+    },
+    {
+      "kind": "web",
+      "author": "Klepek, Patrick",
+      "title": "The Maker Of The Trollface Meme Is Counting His Money",
+      "site": "Kotaku",
+      "url": "https://kotaku.com/the-maker-of-the-trollface-meme-is-counting-his-money-1696228810",
+      "date": "2015-04-08"
+    },
+    {
+      "kind": "paper",
+      "author": "Chen, Shih-Wen",
+      "year": 2014,
+      "title": "Baozou manhua (rage comics), Internet humour and everyday life",
+      "journal": "Continuum: Journal of Media and Cultural Studies",
+      "volume": "28",
+      "issue": "5",
+      "pages": "690-708",
+      "doi": "10.1080/10304312.2014.941334"
+    }
+  ]
+}

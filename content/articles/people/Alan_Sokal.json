@@ -1,0 +1,50 @@
+{
+  "title": "Alan Sokal",
+  "short": "American physicist and mathematician, author of the 1996 Social Text hoax and, with Jean Bricmont, of a 1997 critique of postmodern writers' use of science.",
+  "aliases": [],
+  "infobox": {
+    "Born": "24 January 1955",
+    "Nationality": "American",
+    "Fields": "Physics, mathematics",
+    "Known for": "The Sokal affair (1996); Fashionable Nonsense (with Jean Bricmont)"
+  },
+  "lead": [
+    "**Alan Sokal** (born 1955) is an American physicist and mathematician and a professor of mathematics at University College London.[1][2] He is best known outside physics for the Sokal affair of 1996, when he published a deliberately nonsensical article in the cultural studies journal Social Text, and for a 1997 book with [[Jean Bricmont]] criticising the scientific references of French theorists.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Critique of French theory",
+      "paras": [
+        "The book, published in French in 1997 as Impostures intellectuelles and later in English as Fashionable Nonsense, charged a number of French thinkers with misusing scientific vocabulary.[2] It included a chapter on [[Gilles Deleuze]] and [[Félix Guattari|Felix Guattari]], the authors of [[A Thousand Plateaus]]. Their defenders, among them Daniel Smith and [[John Protevi]], argued that much of the chapter consisted of exasperated exclamations of incomprehension.[3]",
+        "The dispute bears on the study of abstraction because it concerns when a concept borrowed from one field illuminates another and when it only decorates it."
+      ]
+    }
+  ],
+  "see_also": [
+    "A Thousand Plateaus"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Alan Sokal (Q370022)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q370022"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Alan Sokal",
+      "url": "https://en.wikipedia.org/wiki/Alan_Sokal"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "A Thousand Plateaus",
+      "url": "https://en.wikipedia.org/wiki/A_Thousand_Plateaus"
+    }
+  ],
+  "type": "person",
+  "categories": [
+    "People",
+    "Philosophy",
+    "Criticism"
+  ]
+}

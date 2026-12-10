@@ -1,0 +1,53 @@
+{
+  "title": "Thomas Kuhn",
+  "type": "person",
+  "short": "American historian and philosopher of science (1922 to 1996), author of The Structure of Scientific Revolutions and populariser of the term paradigm shift.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Philosophy",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "18 July 1922",
+    "Died": "17 June 1996",
+    "Nationality": "American",
+    "Fields": "History and philosophy of science",
+    "Known for": "The Structure of Scientific Revolutions (1962); paradigm shift"
+  },
+  "lead": [
+    "**Thomas Kuhn** (1922 to 1996) was an American historian and philosopher of science who worked at Harvard, the University of California, Berkeley, and MIT.[1] His book The Structure of Scientific Revolutions (1962) was influential in academic and popular circles, and he popularised the term paradigm shift.[1] Writers on [[Evolutionary epistemology]] set his revolutionary model of scientific change against evolutionary accounts such as that of [[Stephen Toulmin]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "Revolutions and evolution",
+      "paras": [
+        "Toulmin's Human Understanding (1972) described conceptual change as an evolutionary process of innovation and selection, in contrast to Kuhn's revolutionary model.[2] In later work Kuhn himself compared scientific revolutions to speciation, writing that the biological parallel to revolutionary change is not mutation.[1] A 1996 overview of memetics by Bruce Edmonds for the Journal of Memetics counted Kuhn's work, with [[Karl Popper]]'s, among the philosophy of science that takes an evolutionary view.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Evolutionary epistemology",
+    "Stephen Toulmin"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Thomas Kuhn",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Kuhn"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Stephen Toulmin",
+      "url": "https://en.wikipedia.org/wiki/Stephen_Toulmin"
+    },
+    {
+      "kind": "web",
+      "author": "Edmonds, Bruce",
+      "title": "A Brief Overview and History of Memetics",
+      "site": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "url": "http://cfpm.org/jom-emit/overview.html",
+      "date": "1996-11-12"
+    }
+  ]
+}

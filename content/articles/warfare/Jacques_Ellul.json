@@ -1,0 +1,108 @@
+{
+  "title": "Jacques Ellul",
+  "type": "person",
+  "short": "French sociologist, historian of law and Protestant thinker (1912 to 1994) whose Propagandes (1962) treated propaganda as a necessity of technological society.",
+  "aliases": [
+    "Ellul"
+  ],
+  "categories": [
+    "Meme warfare and propaganda",
+    "People",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "6 January 1912, Bordeaux, France",
+    "Died": "19 May 1994, Pessac, France",
+    "Nationality": "French",
+    "Fields": "History of institutions, sociology, theology",
+    "Known for": "Critique of technique; sociological and integration propaganda",
+    "Notable works": "*La Technique ou l'enjeu du siècle* (1954), *Propagandes* (1962), *L'Illusion politique* (1965)"
+  },
+  "lead": [
+    "**Jacques Ellul** (6 January 1912 to 19 May 1994) was a French historian of law, sociologist and Protestant lay theologian who taught for most of his career at Bordeaux.[1] He wrote about fifty books, best known in English for *The Technological Society* (1964) and *Propaganda: The Formation of Men's Attitudes* (1965).[1][2][3]",
+    "Ellul argued that modern societies are organised around \"technique\", the pursuit of the most efficient method in every field, and that [[Propaganda|propaganda]] belongs to that order: a set of methods that a mass society needs in order to be governed and that its members need in order to feel informed.[2][3][4] He distinguished political from sociological propaganda, and propaganda of agitation from propaganda of integration.[3][4]"
+  ],
+  "sections": [
+    {
+      "title": "Life",
+      "paras": [
+        "Ellul was born in Bordeaux and studied law at its university, taking his doctorate in 1936 with a thesis on the *mancipium*, a Roman legal institution.[1] After posts at Montpellier, Strasbourg and Clermont-Ferrand he was dismissed by the Vichy regime in 1940 because his father was considered a foreigner, and he spent the war in the countryside of the Entre-deux-Mers, where he took part in the Resistance.[1] In 2001 Yad Vashem recognised him as one of the Righteous Among the Nations for helping Jews during the occupation.[5]",
+        "After the Liberation he served briefly in the Bordeaux city administration, from October 1944 to April 1945, and stood as a candidate in the elections of October 1945.[1] He passed the *agrégation* in Roman law in 1943 and spent almost all of his academic career in Bordeaux, teaching at the Institute of Political Studies until he retired in 1980.[1] A committed member of the Reformed Church of France, he held national office in it until 1970.[1] He described himself as a Christian anarchist.[5] He died at his home in Pessac in 1994.[1]"
+      ]
+    },
+    {
+      "title": "Technique",
+      "paras": [
+        "Ellul's first major sociological work, *La Technique ou l'enjeu du siècle* (1954), argued that technique, which he defined as the whole body of rationally developed methods aiming at maximum efficiency in every field of human activity, had become the defining force of modern society.[2][5] The novelist [[Aldous Huxley]] promoted the book, and after John Wilkinson's English translation appeared from Knopf in 1964 as *The Technological Society*, with an introduction by the sociologist [[Robert K. Merton]], it made Ellul known in American universities.[1][2]"
+      ]
+    },
+    {
+      "title": "Propaganda",
+      "paras": [
+        "*Propagandes* (1962) applies this analysis to persuasion. It was translated by [[Konrad Kellen]] and Jean Lerner and published by Knopf in 1965 as *Propaganda: The Formation of Men's Attitudes*, with an introduction by Kellen.[3] The book covers the characteristics and categories of propaganda, the conditions it needs, the reasons the state and the individual both need it, its psychological effects, its relation to democracy, the limits of its effectiveness, and, in an appendix, Mao Zedong's propaganda and brainwashing.[3]",
+        "Ellul's central claim is that the aim of modern propaganda is to provoke action and form durable attitudes rather than to modify ideas, and that it must be total, drawing the individual in through every available medium.[4][3] He set out several pairs of categories:[4]",
+        {
+          "list": [
+            "**Political and sociological propaganda.** Political propaganda is run by a government, party, administration or pressure group to change behaviour and make political acts acceptable. Sociological propaganda works through the social context and everyday culture, often without anyone intending it.[4][3]",
+            "**Agitation and integration propaganda.** Agitation mobilises people against the established order, often by provoking a crisis. Integration propaganda reinforces shared norms and social stability; it is more lasting and less noticed.[4][3]",
+            "**Vertical and horizontal propaganda.** Vertical propaganda comes from a leader above the mass and must be constantly renewed; horizontal propaganda arises inside a group, whose members are brought to adhere through discussion among themselves.[4][3]",
+            "**Rational and irrational propaganda.** Propaganda appeals to feelings and passions but supports them with facts and reasoning, so that the response it seeks is irrational even when its materials are rational.[4][3]"
+          ]
+        },
+        "Ellul insisted that propaganda meets a demand from below as well as above. The state needs it to integrate citizens and involve them in public life, and the individual in a mass society needs it to feel informed and to have an opinion on problems he cannot master.[4][3] Since democracy depends on public opinion, propaganda is bound up with it.[4][3] He treated information as a precondition of propaganda rather than a defence against it, and held that the undecided, whose opinions are vague, are the most open to it.[4]"
+      ]
+    },
+    {
+      "title": "Reception and influence",
+      "paras": [
+        "Ellul was active in the ecology movement and in work with young offenders, and wrote close to a thousand articles alongside his books.[1] His account of sociological propaganda, persuasion carried by a whole way of life without a single author, is close to later descriptions of how ideas spread through networks, the concern of [[Memetics|memetics]] and of studies of [[Computational propaganda|computational propaganda]] and [[Disinformation|disinformation]].[4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Propaganda",
+    "Edward Bernays",
+    "Walter Lippmann",
+    "Psychological operations",
+    "Computational propaganda",
+    "Disinformation"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Chastenet, Patrick (trans. Lesley Graham)",
+      "title": "Life",
+      "site": "International Jacques Ellul Society",
+      "url": "https://ellul.org/life/"
+    },
+    {
+      "kind": "book",
+      "author": "Ellul, Jacques",
+      "year": 1964,
+      "title": "The Technological Society",
+      "publisher": "Alfred A. Knopf",
+      "place": "New York",
+      "url": "https://archive.org/details/technologicalsoc0000ellu"
+    },
+    {
+      "kind": "book",
+      "author": "Ellul, Jacques",
+      "year": 1965,
+      "title": "Propaganda: The Formation of Men's Attitudes",
+      "publisher": "Alfred A. Knopf",
+      "place": "New York",
+      "pages": "xxii, 320",
+      "url": "https://archive.org/details/propagandaformat0000ellu"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Propaganda: The Formation of Men's Attitudes",
+      "url": "https://en.wikipedia.org/wiki/Propaganda:_The_Formation_of_Men%27s_Attitudes"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Jacques Ellul",
+      "url": "https://en.wikipedia.org/wiki/Jacques_Ellul"
+    }
+  ]
+}

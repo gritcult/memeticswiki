@@ -1,0 +1,219 @@
+{
+  "title": "Joseph Henrich",
+  "type": "person",
+  "short": "American evolutionary anthropologist at Harvard, known for work on cultural learning, prestige, cooperation and the WEIRD critique of psychology.",
+  "aliases": [
+    "Joe Henrich",
+    "Joseph Patrick Henrich"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "1968",
+    "Nationality": "American",
+    "Fields": "Evolutionary anthropology, cultural evolution, psychology, economics",
+    "Institutions": "Emory University; University of British Columbia; Harvard University",
+    "Known for": "[[Prestige bias]], [[Conformist transmission]], cultural evolution of cooperation, WEIRD psychology",
+    "Notable works": "The Secret of Our Success (2016); The WEIRDest People in the World (2020)"
+  },
+  "lead": [
+    "**Joseph Henrich** (born 1968) is an American evolutionary anthropologist and one of the leading researchers in [[Cultural evolution|cultural evolution]]. Since 2015 he has taught at Harvard, in its Department of Human Evolutionary Biology.[1] His work combines mathematical models of cultural learning with fieldwork and experiments in small-scale societies, and he is known for theories of [[Prestige bias|prestige]] and [[Conformist transmission|conformity]] in learning, for cross-cultural experiments on fairness and cooperation, and for the claim that much of psychology rests on unrepresentative WEIRD samples.[1][2][3]",
+    "Henrich has been one of the clearest critics, from inside cultural evolution, of the assumption that culture must consist of faithfully copied replicators, the assumption at the centre of [[Memetics|memetics]]. With [[Robert Boyd]] he argued that cultural evolution does not require the replication of representations, and with Boyd and [[Peter Richerson]] he listed the belief in cultural replicators as one of five misunderstandings of the field.[4][5]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Henrich graduated from the University of Notre Dame in 1991 with degrees in both anthropology and aerospace engineering, and spent two years as a test and evaluation systems engineer with General Electric Aerospace (later Martin Marietta) before turning to anthropology at the University of California, Los Angeles, where he took his doctorate in 1999.[15] Boyd was then at UCLA, and Henrich's early papers with him developed the theory of conformist transmission.[6][7] After teaching anthropology at Emory University from 2002 to 2007, he moved to the University of British Columbia, where he held a Canada Research Chair and professorships in psychology and economics; in 2015 Harvard appointed him professor of human evolutionary biology and chair of that department.[15][1] He received a Presidential Early Career Award for Scientists and Engineers in 2004.[15]"
+      ]
+    },
+    {
+      "title": "Cultural learning",
+      "paras": [
+        "Henrich's models with Boyd showed that a bias towards adopting the commonest behaviour is favoured by natural selection across a wide range of conditions and keeps groups culturally distinct.[6] With Francisco Gil-White he proposed in 2001 that prestige evolved as freely given deference that learners offer skilled people in exchange for access to their know-how, which makes prestige a cue for whom to copy.[7] His 2004 paper on Tasmania argued that a population's size and connectedness affect whether complex skills are kept or lost, an idea central to later work on [[Cumulative culture|cumulative culture]].[8]"
+      ]
+    },
+    {
+      "title": "Fairness and WEIRD psychology",
+      "paras": [
+        "In 2000 Henrich reported that the Machiguenga of the Peruvian Amazon played the ultimatum game, a standard economic test of fairness, very differently from the university students on whom it had been developed.[9] This led to a project with economists and anthropologists that ran the same experiments in fifteen small-scale societies and found that behaviour varied widely between them, in ways related to how far each society's economic life involved cooperation and market exchange.[10]",
+        "In a 2010 article with [[Steven Heine]] and Ara Norenzayan, Henrich argued that behavioural scientists routinely generalise about humanity from people in Western, educated, industrialised, rich and democratic (WEIRD) societies, and that these people are often outliers on measures from visual perception to fairness and moral reasoning.[3] The WEIRDest People in the World (2020) offered a historical explanation: the Western Church's restrictions on marriage between kin broke up extended family networks in Europe, which fostered more individualistic and less conformist psychology. A 2019 study by Jonathan Schulz, Henrich and colleagues reported evidence for this link across countries, regions and individuals.[11][12]"
+      ]
+    },
+    {
+      "title": "Culture and human evolution",
+      "paras": [
+        "In The Secret of Our Success (2016) Henrich argued that humans owe their success less to individual intelligence than to accumulated cultural know-how, and that culture has driven genetic evolution, shaping human bodies and minds to depend on learning from others.[2] He has also developed the theory of [[Cultural group selection|cultural group selection]], arguing that competition between groups with different norms helps explain large-scale cooperation, and with Norenzayan and colleagues applied it to the spread of religions with moralising gods.[13][14]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Henrich works in the same tradition as memetics, the application of Darwinian ideas to culture, but rejects its central unit. In 2002 he and Boyd answered critics who argued that culture is reconstructed rather than copied: they showed with formal models that even when individuals copy very inaccurately, transmission at the population level can be accurate enough for stable traditions and cumulative adaptation, so that replicators in the memetic sense are not required.[4] In 2008 Henrich, Boyd and Richerson listed the claim that cultural evolution needs replicators among five common misunderstandings of their field.[5] His own work studies learning rules, such as copying the prestigious and copying the majority, rather than the fitness of memes.[6][7]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Prestige bias",
+    "Conformist transmission",
+    "Cultural group selection",
+    "Cumulative culture",
+    "Robert Boyd"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Joseph Henrich",
+      "url": "https://en.wikipedia.org/wiki/Joseph_Henrich"
+    },
+    {
+      "kind": "book",
+      "author": "Henrich, Joseph",
+      "year": 2016,
+      "title": "The Secret of Our Success: How Culture Is Driving Human Evolution, Domesticating Our Species, and Making Us Smarter",
+      "publisher": "Princeton University Press",
+      "place": "Princeton",
+      "isbn": "978-0-691-16685-8"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph; Heine, Steven J.; Norenzayan, Ara",
+      "year": 2010,
+      "title": "The weirdest people in the world?",
+      "journal": "Behavioral and Brain Sciences",
+      "volume": "33",
+      "issue": "2-3",
+      "pages": "61-83",
+      "doi": "10.1017/S0140525X0999152X"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph; Boyd, Robert",
+      "year": 2002,
+      "title": "On modeling cognition and culture: why cultural evolution does not require replication of representations",
+      "journal": "Journal of Cognition and Culture",
+      "volume": "2",
+      "issue": "2",
+      "pages": "87-112",
+      "doi": "10.1163/156853702320281836"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph; Boyd, Robert; Richerson, Peter J.",
+      "year": 2008,
+      "title": "Five misunderstandings about cultural evolution",
+      "journal": "Human Nature",
+      "volume": "19",
+      "issue": "2",
+      "pages": "119-137",
+      "doi": "10.1007/s12110-008-9037-1"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph; Boyd, Robert",
+      "year": 1998,
+      "title": "The evolution of conformist transmission and the emergence of between-group differences",
+      "journal": "Evolution and Human Behavior",
+      "volume": "19",
+      "issue": "4",
+      "pages": "215-241",
+      "doi": "10.1016/S1090-5138(98)00018-X",
+      "url": "https://henrich.fas.harvard.edu/files/henrich/files/henrich_boyd_1998.pdf"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph; Gil-White, Francisco J.",
+      "year": 2001,
+      "title": "The evolution of prestige: freely conferred deference as a mechanism for enhancing the benefits of cultural transmission",
+      "journal": "Evolution and Human Behavior",
+      "volume": "22",
+      "issue": "3",
+      "pages": "165-196",
+      "doi": "10.1016/S1090-5138(00)00071-4"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph",
+      "year": 2004,
+      "title": "Demography and cultural evolution: how adaptive cultural processes can produce maladaptive losses: the Tasmanian case",
+      "journal": "American Antiquity",
+      "volume": "69",
+      "issue": "2",
+      "pages": "197-214",
+      "doi": "10.2307/4128416"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph",
+      "year": 2000,
+      "title": "Does culture matter in economic behavior? Ultimatum game bargaining among the Machiguenga of the Peruvian Amazon",
+      "journal": "American Economic Review",
+      "volume": "90",
+      "issue": "4",
+      "pages": "973-979",
+      "doi": "10.1257/aer.90.4.973"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph; Boyd, Robert; Bowles, Samuel; Camerer, Colin; Fehr, Ernst; Gintis, Herbert; McElreath, Richard",
+      "year": 2001,
+      "title": "In search of Homo economicus: behavioral experiments in 15 small-scale societies",
+      "journal": "American Economic Review",
+      "volume": "91",
+      "issue": "2",
+      "pages": "73-78",
+      "doi": "10.1257/aer.91.2.73"
+    },
+    {
+      "kind": "book",
+      "author": "Henrich, Joseph",
+      "year": 2020,
+      "title": "The WEIRDest People in the World: How the West Became Psychologically Peculiar and Particularly Prosperous",
+      "publisher": "Farrar, Straus and Giroux",
+      "place": "New York",
+      "isbn": "978-0-374-17322-7"
+    },
+    {
+      "kind": "paper",
+      "author": "Schulz, Jonathan F.; Bahrami-Rad, Duman; Beauchamp, Jonathan P.; Henrich, Joseph",
+      "year": 2019,
+      "title": "The Church, intensive kinship, and global psychological variation",
+      "journal": "Science",
+      "volume": "366",
+      "issue": "6466",
+      "pages": "eaau5141",
+      "doi": "10.1126/science.aau5141"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph",
+      "year": 2004,
+      "title": "Cultural group selection, coevolutionary processes and large-scale cooperation",
+      "journal": "Journal of Economic Behavior and Organization",
+      "volume": "53",
+      "issue": "1",
+      "pages": "3-35",
+      "doi": "10.1016/S0167-2681(03)00094-5"
+    },
+    {
+      "kind": "paper",
+      "author": "Norenzayan, Ara; Shariff, Azim F.; Gervais, Will M.; Willard, Aiyana K.; McNamara, Rita A.; Slingerland, Edward; Henrich, Joseph",
+      "year": 2016,
+      "title": "The cultural evolution of prosocial religions",
+      "journal": "Behavioral and Brain Sciences",
+      "volume": "39",
+      "pages": "e1",
+      "doi": "10.1017/S0140525X14001356"
+    },
+    {
+      "kind": "web",
+      "author": "Henrich, Joseph",
+      "title": "Curriculum vitae (January 2012)",
+      "site": "University of British Columbia, Department of Psychology",
+      "url": "https://www2.psych.ubc.ca/~henrich/pdfs/HenrichCV2012_Jan.pdf",
+      "date": "2012-01"
+    }
+  ]
+}

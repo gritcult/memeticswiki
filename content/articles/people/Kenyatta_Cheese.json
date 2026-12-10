@@ -1,0 +1,53 @@
+{
+  "title": "Kenyatta Cheese",
+  "type": "person",
+  "short": "American internet culture researcher and co-founder of Know Your Meme.",
+  "aliases": [
+    "Kenyatta Cheese (Know Your Meme)"
+  ],
+  "categories": [
+    "People",
+    "Internet culture",
+    "Internet memes"
+  ],
+  "infobox": {
+    "Nationality": "American",
+    "Occupation": "Internet culture researcher; software engineer; businessman",
+    "Known for": "Co-founding [[Know Your Meme]]"
+  },
+  "lead": [
+    "**Kenyatta Cheese** is an American internet culture researcher, activist and software engineer, and co-founder and chief executive of the digital consultancy Everybody at Once.[1] He co-founded the website [[Know Your Meme]] with Elspeth Rountree, [[Jamie Wilkinson]] and [[Andrew Baron]].[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Cheese is from the South Bronx and took a degree in communications studies at The College of New Jersey in 1996.[1] He created some of the first video blogs through the sites Durban Diaries and BrowseTV, and worked at Rocketboom, a daily video blog founded by Andrew Baron, where he developed the site's operations and infrastructure.[1] He has also helped organise communities through initiatives such as Unmediated and the Eyebeam Center for Art and Technology, and has taught in the interactive division of the USC School of Cinematic Arts.[1]"
+      ]
+    },
+    {
+      "title": "Know Your Meme",
+      "paras": [
+        "Know Your Meme was created by Rocketboom staff Cheese, Rountree and Wilkinson together with Baron, and Cheese and his colleagues built it in their spare time while working at Rocketboom.[1][2] It became the most-used reference site for the origins and spread of internet memes."
+      ]
+    }
+  ],
+  "see_also": [
+    "Know Your Meme",
+    "Internet meme"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Kenyatta Cheese",
+      "url": "https://en.wikipedia.org/wiki/Kenyatta_Cheese"
+    },
+    {
+      "kind": "web",
+      "author": "Wilkinson, Jamie",
+      "title": "Know Your Meme",
+      "site": "jamiedubs.com",
+      "url": "https://jamiedubs.com/know-your-meme"
+    }
+  ]
+}

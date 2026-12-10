@@ -1,0 +1,65 @@
+{
+  "title": "Micah White",
+  "type": "person",
+  "short": "American activist and writer (born 1982) who, as senior editor of Adbusters, is credited as a co-creator of the call that became Occupy Wall Street.",
+  "aliases": [
+    "Micah M. White"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Born": "1982",
+    "Nationality": "American",
+    "Fields": "Activism, writing, editing",
+    "Known for": "Co-creator of the Occupy Wall Street call"
+  },
+  "lead": [
+    "**Micah White** (born 1982) is an American writer, editor and activist.[1] While senior editor of the Vancouver magazine [[Adbusters]] he and [[Kalle Lasn]] were credited as co-creators of the idea of occupying Wall Street.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Occupy Wall Street",
+      "paras": [
+        "News coverage at the time credited the Adbusters magazine with the original call, and the occupation that began in New York became the Occupy Wall Street movement.[3][4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Adbusters",
+    "Kalle Lasn"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Micah White (Q6827890)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q6827890"
+    },
+    {
+      "kind": "web",
+      "author": "White, Micah",
+      "title": "Occupy Wall Street",
+      "site": "micahmwhite.com",
+      "url": "https://micahmwhite.com/occupywallstreet"
+    },
+    {
+      "kind": "web",
+      "author": "Piven, Ben",
+      "title": "Occupy Wall Street: All day, all week",
+      "site": "Al Jazeera",
+      "url": "https://www.aljazeera.com/features/2011/10/7/occupy-wall-street-all-day-all-week",
+      "date": "2011-10-07"
+    },
+    {
+      "kind": "web",
+      "author": "Thielman, Sam",
+      "title": "Adbusters and the roots of the contemporary left",
+      "site": "Columbia Journalism Review",
+      "url": "https://www.cjr.org/special_report/adbusters-occupy-great-magazines.php",
+      "date": "2021-03-15"
+    }
+  ]
+}

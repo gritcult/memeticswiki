@@ -1,0 +1,152 @@
+{
+  "title": "Chunking (psychology)",
+  "type": "concept",
+  "short": "The grouping of pieces of information into larger familiar units, which lets limited memory hold and handle far more than it otherwise could.",
+  "aliases": [
+    "Chunking",
+    "Chunk (psychology)",
+    "Chunks"
+  ],
+  "categories": [
+    "Abstraction",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Coined by": "[[George A. Miller]] (in this sense)",
+    "First use": "1956",
+    "Field": "Cognitive psychology",
+    "Related": "[[Concept formation]], [[Abstraction]], [[Hutter Prize]]"
+  },
+  "lead": [
+    "**Chunking** is the process by which the mind groups separate pieces of information into larger units, called **chunks**, that can be stored and recalled as wholes. The idea was introduced by the psychologist [[George A. Miller]] in 1956, who argued that the limit on short-term memory is set by the number of chunks held, not by the amount of information in them, so that recoding information into bigger chunks raises what a person can remember.[1]",
+    "Studies of chess masters in the 1970s made chunking a central explanation of expertise: experts see a board, a page or a problem in large meaningful patterns that novices must take in piece by piece.[2] Because a chunk stands for many lower-level items under one handle, chunking is a basic form of [[Abstraction|abstraction]] and of compression in human cognition.[3]"
+  ],
+  "sections": [
+    {
+      "title": "Miller and the magical number seven",
+      "paras": [
+        "In \"The magical number seven, plus or minus two\", published in Psychological Review in 1956, Miller reviewed experiments on absolute judgment and on the span of immediate memory, the number of items a person can repeat back after one hearing.[1] The span was roughly seven items whether the items were binary digits, decimal digits, letters or words, even though these carry very different amounts of information in the technical sense of [[Information theory|information theory]].[1] Miller concluded that memory span is limited in chunks rather than in bits, and that people get round the limit by recoding: grouping items into larger units. His main example was a demonstration by [[Sidney Smith (researcher)|Sidney Smith]], who recoded binary digits in groups of four or five, gave each group a name, and after practice could repeat about forty binary digits in a row.[1] He called this recoding \"the very lifeblood of the thought processes\".[1]"
+      ]
+    },
+    {
+      "title": "Chunking and expertise",
+      "paras": [
+        "The Dutch psychologist [[Adriaan de Groot]] had found in the 1940s that chess masters could reproduce a game position almost perfectly after seeing it for a few seconds, while weaker players could not.[4] [[William G. Chase|William Chase]] and [[Herbert A. Simon]] repeated and extended the experiment in \"Perception in chess\" (1973). Masters far outperformed beginners in recalling positions from real games, but the advantage disappeared when the pieces were placed at random, showing that the masters did not have better memories in general.[2] By timing how players placed pieces, Chase and Simon found that recall came in bursts separated by pauses, and they identified the bursts with chunks: familiar groups such as a castled king's position or a pawn chain, which an expert stores by the thousand from long experience.[2]",
+        "The same mechanism was later used to explain skilled memory in other fields. In a 1980 study, [[K. Anders Ericsson]], William Chase and Steve Faloon trained an undergraduate over many months of practice until his digit span rose from about seven to nearly eighty digits; he did it by recoding groups of digits as running times and other familiar numbers, while his span for letters stayed normal.[5]",
+        "[[Fernand Gobet]] and Simon later extended chunking with the idea of templates, larger structures with open slots that can be filled quickly, to explain why masters can recall several boards at once and why some recall is faster than simple chunk theory predicts.[6] Gobet and colleagues distinguished deliberate chunking, a conscious strategy, from perceptual chunking, which happens automatically as a learner meets recurring patterns.[3]"
+      ]
+    },
+    {
+      "title": "How many chunks",
+      "paras": [
+        "Later research lowered Miller's estimate. Reviewing tasks that prevent people from rehearsing or grouping items, [[Nelson Cowan]] argued in 2001 that the true capacity of short-term memory is about four chunks, with a range of roughly three to five, and that Miller's seven reflected chunking and rehearsal at work.[7] The exact number remains debated, but the principle that capacity is counted in chunks is widely accepted.[7]"
+      ]
+    },
+    {
+      "title": "In computing",
+      "paras": [
+        "Chunking was built into cognitive architectures as a learning mechanism. In the Soar architecture, developed by [[John E. Laird|John Laird]], Paul Rosenbloom and [[Allen Newell]], chunking is the single general method by which the system learns: whenever it solves a sub-problem, it stores the result as a new rule, a chunk, that can be applied directly next time.[8] The idea links chunking to wider views of intelligence as compression, discussed under the [[Hutter Prize]] and the [[Abstraction and Reasoning Corpus]]."
+      ]
+    },
+    {
+      "title": "Chunking and abstraction",
+      "paras": [
+        "A chunk is an abstraction in a precise sense: it replaces many specific elements with one unit that can be manipulated without attention to its parts, and it can itself become part of a higher-level chunk.[3] This hierarchy of chunks resembles the [[Ladder of abstraction|ladder of abstraction]] in language and the layering of [[Abstraction layer|abstraction layers]] in software. It also bears on [[Memetics|memetics]], since ideas that are already chunked, such as slogans, catchphrases and familiar formats, take up less memory and are easier to remember and repeat than unstructured information."
+      ]
+    }
+  ],
+  "see_also": [
+    "Concept formation",
+    "Abstraction",
+    "Ladder of abstraction",
+    "Abstract and concrete concepts",
+    "Hutter Prize"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Miller, George A.",
+      "year": 1956,
+      "title": "The magical number seven, plus or minus two: Some limits on our capacity for processing information",
+      "journal": "Psychological Review",
+      "volume": "63",
+      "issue": "2",
+      "pages": "81-97",
+      "doi": "10.1037/h0043158"
+    },
+    {
+      "kind": "paper",
+      "author": "Chase, William G.; Simon, Herbert A.",
+      "year": 1973,
+      "title": "Perception in chess",
+      "journal": "Cognitive Psychology",
+      "volume": "4",
+      "issue": "1",
+      "pages": "55-81",
+      "doi": "10.1016/0010-0285(73)90004-2"
+    },
+    {
+      "kind": "paper",
+      "author": "Gobet, Fernand; Lane, Peter C. R.; Croker, Steve; Cheng, Peter C.-H.; Jones, Gary; Oliver, Iain; Pine, Julian M.",
+      "year": 2001,
+      "title": "Chunking mechanisms in human learning",
+      "journal": "Trends in Cognitive Sciences",
+      "volume": "5",
+      "issue": "6",
+      "pages": "236-243",
+      "doi": "10.1016/S1364-6613(00)01662-4"
+    },
+    {
+      "kind": "book",
+      "author": "de Groot, Adriaan D.",
+      "year": 1965,
+      "title": "Thought and Choice in Chess",
+      "publisher": "Mouton",
+      "place": "The Hague"
+    },
+    {
+      "kind": "paper",
+      "author": "Ericsson, K. Anders; Chase, William G.; Faloon, Steve",
+      "year": 1980,
+      "title": "Acquisition of a memory skill",
+      "journal": "Science",
+      "volume": "208",
+      "issue": "4448",
+      "pages": "1181-1182",
+      "doi": "10.1126/science.7375930"
+    },
+    {
+      "kind": "paper",
+      "author": "Gobet, Fernand; Simon, Herbert A.",
+      "year": 1996,
+      "title": "Templates in chess memory: A mechanism for recalling several boards",
+      "journal": "Cognitive Psychology",
+      "volume": "31",
+      "issue": "1",
+      "pages": "1-40",
+      "doi": "10.1006/cogp.1996.0011"
+    },
+    {
+      "kind": "paper",
+      "author": "Cowan, Nelson",
+      "year": 2001,
+      "title": "The magical number 4 in short-term memory: A reconsideration of mental storage capacity",
+      "journal": "Behavioral and Brain Sciences",
+      "volume": "24",
+      "issue": "1",
+      "pages": "87-114",
+      "doi": "10.1017/S0140525X01003922"
+    },
+    {
+      "kind": "paper",
+      "author": "Laird, John E.; Rosenbloom, Paul S.; Newell, Allen",
+      "year": 1986,
+      "title": "Chunking in Soar: The anatomy of a general learning mechanism",
+      "journal": "Machine Learning",
+      "volume": "1",
+      "issue": "1",
+      "pages": "11-46",
+      "doi": "10.1007/BF00116249"
+    }
+  ]
+}

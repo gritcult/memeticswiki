@@ -1,0 +1,74 @@
+{
+  "title": "Michael J. O'Brien (archaeologist)",
+  "type": "person",
+  "short": "American archaeologist and evolutionary anthropologist who applies evolutionary theory to cultural transmission, lead author of \"Cultural traits as units of analysis\" (2010).",
+  "aliases": [
+    "Michael O'Brien",
+    "Michael J. O'Brien"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Fields": "Archaeology; evolutionary anthropology",
+    "Known for": "Evolutionary archaeology; cultural evolution",
+    "Notable works": "\"Cultural traits as units of analysis\" (2010); The Acceleration of Cultural Change (2017, with R. Alexander Bentley)"
+  },
+  "lead": [
+    "**Michael J. O'Brien** is an archaeologist and evolutionary anthropologist who works on integrating evolutionary theory into archaeology and anthropology, including the use of phylogenetic methods and social learning models.[1] He was a professor at the University of Missouri, and became provost and professor at Texas A&M University San Antonio in 2015.[1] He was lead author of a 2010 paper that answered the claim that culture is not made of units.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Cultural traits as units of analysis",
+      "paras": [
+        "In 2010 O'Brien, R. Lee Lyman, Alex Mesoudi and Todd VanPool argued that a more mature view of genes restores the parallel between genes and cultural traits: genes too must be studied alongside other genes and their developmental settings, and a DNA sequence can have different effects in different organisms.[2][3] The paper appeared in Philosophical Transactions of the Royal Society B.[3]"
+      ]
+    },
+    {
+      "title": "Other work",
+      "paras": [
+        "With R. Alexander Bentley he wrote \"Cultural evolutionary tipping points in the storage and transmission of information\" (2012), which argues that human culture has passed through three tipping points: spoken language, storage of information outside the brain, and technology that stores and processes information outside humans.[4] They also published *The Acceleration of Cultural Change* with MIT Press.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Criticism of memetics",
+    "Cultural evolution"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Michael J. O'Brien (biography)",
+      "site": "Archaeological Cladistics, University of Missouri",
+      "url": "https://cladistics.coas.missouri.edu/bio.html"
+    },
+    {
+      "kind": "web",
+      "author": "Lewens, Tim; Buskell, Andrew",
+      "title": "Cultural Evolution",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/evolution-cultural/",
+      "date": "2023-05-22"
+    },
+    {
+      "kind": "paper",
+      "author": "O'Brien, Michael J.; Lyman, R. Lee; Mesoudi, Alex; VanPool, Todd L.",
+      "year": 2010,
+      "title": "Cultural traits as units of analysis",
+      "journal": "Philosophical Transactions of the Royal Society B: Biological Sciences",
+      "volume": "365",
+      "issue": "1559",
+      "pages": "3797-3806",
+      "doi": "10.1098/rstb.2010.0012"
+    },
+    {
+      "kind": "web",
+      "author": "Bentley, R. Alexander; O'Brien, Michael J.",
+      "title": "Cultural Evolutionary Tipping Points in the Storage and Transmission of Information",
+      "site": "Frontiers in Psychology",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3525879",
+      "date": "2012-12-19"
+    }
+  ]
+}

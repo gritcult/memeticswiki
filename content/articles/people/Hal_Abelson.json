@@ -1,0 +1,54 @@
+{
+  "title": "Hal Abelson",
+  "type": "person",
+  "short": "American computer scientist at MIT (born 1947), co-author of Structure and Interpretation of Computer Programs.",
+  "aliases": [
+    "Harold Abelson",
+    "Abelson"
+  ],
+  "categories": [
+    "People",
+    "Computing",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "26 April 1947",
+    "Nationality": "American",
+    "Fields": "Computer science education; amorphous computing",
+    "Known for": "Structure and Interpretation of Computer Programs; MIT App Inventor",
+    "Notable works": "Structure and Interpretation of Computer Programs (with Gerald Jay Sussman)"
+  },
+  "lead": [
+    "**Hal Abelson** (Harold Abelson, born 1947) is an American computer scientist who teaches in the Department of Electrical Engineering and Computer Science at the Massachusetts Institute of Technology.[1] With Gerald Jay Sussman he wrote the textbook *Structure and Interpretation of Computer Programs*, which organised a whole introductory course around [[Abstraction (computer science)|abstraction]].[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Abelson took a BA in mathematics at Princeton in 1969 and a PhD in mathematics at MIT in 1973.[1] With Sussman he developed MIT's introductory computer science course and the textbook, known as the wizard book, whose second edition appeared in 1996.[1][2] The book's chapter titles name the main kinds of abstraction it teaches.[2]",
+        "He directed the first Apple II implementation of the Logo language, released in 1981, wrote *Turtle Geometry* with Andrea diSessa (1981), and created the MIT App Inventor platform.[1] He was a founding director of Creative Commons and of the Free Software Foundation, and helped lead the MIT OpenCourseWare project.[1] Among his awards are the ACM Karl V. Karlstrom Outstanding Educator Award (2011) and the SIGCSE Award for Outstanding Contribution to Computer Science Education (2012).[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstraction (computer science)",
+    "Abstraction layer"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Hal Abelson",
+      "url": "https://en.wikipedia.org/wiki/Hal_Abelson"
+    },
+    {
+      "kind": "book",
+      "author": "Abelson, Harold; Sussman, Gerald Jay; Sussman, Julie",
+      "year": 1996,
+      "title": "Structure and Interpretation of Computer Programs",
+      "edition": "2nd",
+      "publisher": "MIT Press",
+      "place": "Cambridge, Massachusetts",
+      "isbn": "0-262-51087-1"
+    }
+  ]
+}

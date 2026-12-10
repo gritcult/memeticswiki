@@ -1,0 +1,46 @@
+{
+  "title": "Christopher Hitchens",
+  "type": "person",
+  "short": "English American author and journalist (1949 to 2011), grouped with Dawkins, Dennett and Sam Harris as one of the four horsemen of the New Atheism.",
+  "aliases": [
+    "Hitchens"
+  ],
+  "categories": [
+    "People",
+    "Criticism"
+  ],
+  "infobox": {
+    "Born": "13 April 1949",
+    "Died": "15 December 2011",
+    "Nationality": "British and American",
+    "Occupation": "Journalist, writer, essayist, literary critic"
+  },
+  "lead": [
+    "**Christopher Hitchens** (1949 to 2011) was an English American author, journalist, essayist and literary critic.[1] He enters the history of memetics through the New Atheism, the group of writers who made critical arguments against religion in the 2000s, two of whom, [[Richard Dawkins]] and [[Daniel Dennett]], worked extensively with memetic ideas.[2]"
+  ],
+  "sections": [
+    {
+      "title": "The four horsemen",
+      "paras": [
+        "In the 2000s Daniel Dennett was grouped with Richard Dawkins, [[Sam Harris]] and Hitchens as one of the four horsemen of the New Atheism.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Daniel Dennett",
+    "Richard Dawkins"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Christopher Hitchens (Q49081)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q49081"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Daniel Dennett",
+      "url": "https://en.wikipedia.org/wiki/Daniel_Dennett"
+    }
+  ]
+}

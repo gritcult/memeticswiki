@@ -1,0 +1,50 @@
+{
+  "title": "Edward Alsworth Ross",
+  "type": "person",
+  "short": "American sociologist (1866 to 1951) who drew heavily on Gabriel Tarde's theory of imitation in his Social Psychology.",
+  "aliases": [
+    "Edward A. Ross"
+  ],
+  "categories": [
+    "People",
+    "History of memetics",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "12 December 1866",
+    "Died": "22 July 1951",
+    "Nationality": "American",
+    "Fields": "Sociology; social psychology",
+    "Known for": "Importing Tarde's ideas on imitation into American sociology"
+  },
+  "lead": [
+    "**Edward Alsworth Ross** (1866 to 1951) was an American sociologist.[1] In the history of memetics he is named as an American who drew heavily on [[Gabriel Tarde]]'s account of imitation.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Tarde's American reception",
+      "paras": [
+        "Tarde's ideas travelled more easily in the United States than in France. Ross drew heavily on him in his *Social Psychology*, and the Chicago sociologists, among them [[Robert Park]] and [[Ernest Burgess]], used his accounts of interaction and diffusion.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Gabriel Tarde",
+    "The Laws of Imitation"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Edward Alsworth Ross (Q444906)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q444906"
+    },
+    {
+      "kind": "web",
+      "author": "Clark, Terry N.",
+      "title": "Tarde, Gabriel",
+      "site": "International Encyclopedia of the Social Sciences, via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/tarde-gabriel"
+    }
+  ]
+}

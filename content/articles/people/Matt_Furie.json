@@ -1,0 +1,79 @@
+{
+  "title": "Matt Furie",
+  "type": "person",
+  "short": "American comic artist who created Pepe the Frog, later one of the most widely copied internet memes.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Internet memes",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Born": "14 August 1979",
+    "Nationality": "American",
+    "Fields": "Comics; illustration",
+    "Known for": "[[Pepe the Frog]]; Boy's Club",
+    "Notable works": "Boy's Club; The Night Riders (2012)"
+  },
+  "lead": [
+    "**Matt Furie** (born 1979) is an American comic artist and illustrator from Columbus, Ohio, who created the character [[Pepe the Frog]].[1][2] The frog first appeared in his comic Boy's Club in 2005 and became one of the most widely shared [[Internet meme|internet memes]], a case study in how a creator loses control of a character once users adopt and alter it.[3][5]"
+  ],
+  "sections": [
+    {
+      "title": "Pepe the Frog",
+      "paras": [
+        "Furie studied art at Ohio Wesleyan University and moved to San Francisco after graduating.[2] He drew Pepe around 2004 as a laid-back frog with three animal housemates, posted the strips online in 2005 and published Boy's Club #1 in 2006.[2] From 2008 users of [[4chan]] adopted a panel of Pepe saying \"feels good man\" as a reaction image, and variants expressing many moods followed.[5]",
+        "By 2014 Pepe memes were common on image boards. Some were adopted by the alt-right and white nationalists, and in September 2016 the Anti-Defamation League listed the frog as a hate symbol.[2][4] Furie objected to that use, started a campaign to reclaim the character and, in 2017, ended the comic's story with Pepe's funeral.[2][3] With a law firm he also brought copyright claims against commercial uses of the image.[2]"
+      ]
+    },
+    {
+      "title": "Other work",
+      "paras": [
+        "Furie published the wordless children's book The Night Riders (2012) and later the books Mindviscosity (2020) and Trigore Labyrinth (2023).[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Pepe the Frog",
+    "Internet meme",
+    "4chan"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Matt Furie (Q61052520)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q61052520"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Matt Furie",
+      "url": "https://en.wikipedia.org/wiki/Matt_Furie"
+    },
+    {
+      "kind": "web",
+      "author": "Furie, Matt",
+      "title": "Pepe the Frog's Creator: I'm Reclaiming Him. He Was Never About Hate",
+      "site": "Time",
+      "url": "https://time.com/4530128/pepe-the-frog-creator-hate-symbol/",
+      "date": "2016-10-13"
+    },
+    {
+      "kind": "web",
+      "author": "Anti-Defamation League",
+      "title": "Pepe the Frog",
+      "site": "ADL Hate Symbols Database",
+      "url": "https://www.adl.org/resources/hate-symbol/pepe-frog"
+    },
+    {
+      "kind": "thesis",
+      "author": "Peck, Andrew",
+      "year": 2017,
+      "title": "The Memetic Vernacular: Everyday Argument in the Digital Age",
+      "publisher": "University of Wisconsin-Madison",
+      "degree": "PhD dissertation",
+      "pages": "178-183",
+      "url": "https://asset.library.wisc.edu/1711.dl/ZPZFB6YGYWVDS8I/R/file-5655b.pdf"
+    }
+  ]
+}

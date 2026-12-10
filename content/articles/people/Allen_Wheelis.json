@@ -1,0 +1,112 @@
+{
+  "title": "Allen Wheelis",
+  "type": "person",
+  "short": "American psychoanalyst and writer (1915 to 2007), author of How People Change, whose account of successful belief systems Hofstadter borrowed for the meme complex.",
+  "aliases": [
+    "Wheelis"
+  ],
+  "categories": [
+    "People",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "23 October 1915, Marion, Louisiana",
+    "Died": "14 June 2007, San Francisco",
+    "Nationality": "American",
+    "Fields": "Psychiatry, psychoanalysis, fiction",
+    "Education": "Columbia University College of Physicians and Surgeons (MD, 1943)",
+    "Known for": "Essays on identity, freedom and change; source for Hofstadter's \"scheme\"",
+    "Notable works": "The Quest for Identity (1959); The Illusionless Man (1966); How People Change (1973); The Scheme of Things (1980); The Listener (1999)"
+  },
+  "lead": [
+    "**Allen Wheelis** (1915 to 2007) was an American psychiatrist, psychoanalyst and writer who practised in San Francisco for more than fifty years and wrote essays, novels and memoirs about identity, freedom and how people change.[1][2]",
+    "He entered memetics at second hand. In his January 1983 Scientific American column on self-replicating ideas, [[Douglas Hofstadter]] proposed the word \"scheme\" for what [[Richard Dawkins]] called a meme complex and drew on Wheelis for an account of what makes a scheme succeed. Glenn Grant's [[Memetic Lexicon]] (1990) later quoted two of these Wheelis passages as given by Hofstadter.[3][4]"
+  ],
+  "sections": [
+    {
+      "title": "Life",
+      "paras": [
+        "Wheelis was born in Marion, Louisiana, on 23 October 1915, attended the University of Texas and graduated from the College of Physicians and Surgeons at Columbia University in 1943.[2][1] He served as a medical officer in the United States Navy in the South Pacific from 1943 to 1946, then trained at the Menninger Foundation in Topeka, worked at the Austen Riggs Center in Stockbridge, Massachusetts, and trained further at the New York Psychoanalytic Institute.[2] In 1954 he moved to San Francisco, where he remained in private practice until his death on 14 June 2007, aged 91.[2] His wife, Ilse Wheelis, was also a psychoanalyst.[2]"
+      ]
+    },
+    {
+      "title": "Writing",
+      "paras": [
+        "His books include The Quest for Identity (1959), the novel The Seeker (1960), The Illusionless Man (1966), How People Change (1973), On Not Knowing How to Live (1975), The Scheme of Things (1980) and the memoir The Listener: A Psychoanalyst Examines His Life (1999).[2] A story from The Illusionless Man was the basis of John Korty's film The Crazy-Quilt, and his essay \"Spirit\" was reprinted in The Mind's I (1981), the anthology Hofstadter edited with [[Daniel Dennett]].[2]",
+        "How People Change, a 115-page essay published by Harper & Row in 1973, argued that insight may promote change but does not produce it; change follows a sequence of suffering, insight, will and action, and cannot simply be conditioned, a point aimed at behaviourism.[5] Wheelis defined freedom as \"the awareness of alternatives and of the ability to choose\", and held that people become what they repeatedly do.[6][5] The Kirkus reviewer found him \"an agreeable if not seductive writer\".[5]"
+      ]
+    },
+    {
+      "title": "Place in memetics",
+      "paras": [
+        "Hofstadter's column \"Virus-like sentences and self-replicating structures\", collected as \"On Viral Sentences and Self-Replicating Structures\" in [[Metamagical Themas]] (1985), set out an anatomy of self-replicating ideas, with terms such as scheme, hook and threat, and preferred \"scheme\" to Dawkins's longer phrase meme complex.[3][7][4] For the qualities that let a scheme spread, he turned to Wheelis.[3][4]",
+        "Grant's Memetic Lexicon, which credits each entry to its source, gives two Wheelis passages \"quoted by Hofstadter\".[4] One, under meme, holds that an idea is not a meme until it causes someone to repeat it to someone else, and that all transmitted knowledge is memetic.[4] The other, under meme-complex, lists the attributes of a successful scheme: wide scope, opportunities for its carriers to take part and contribute, a conviction of self-evident truth, and an offer of order and a sense of place that holds off the dread of meaninglessness.[4] See [[Memeplex]] and [[Viral sentence]]."
+      ]
+    }
+  ],
+  "see_also": [
+    "Douglas Hofstadter",
+    "Memeplex",
+    "Memetic Lexicon",
+    "Viral sentence",
+    "Metamagical Themas"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Allen Wheelis (Q16744912)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q16744912"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Allen Wheelis",
+      "url": "https://en.wikipedia.org/wiki/Allen_Wheelis"
+    },
+    {
+      "kind": "chapter",
+      "author": "Hofstadter, Douglas R.",
+      "year": 1985,
+      "title": "On Viral Sentences and Self-Replicating Structures",
+      "book": "Metamagical Themas: Questing for the Essence of Mind and Pattern",
+      "publisher": "Basic Books",
+      "place": "New York",
+      "chapter": "3"
+    },
+    {
+      "kind": "web",
+      "author": "Grant, Glenn",
+      "title": "Memetic Lexicon",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/MEMLEX.html",
+      "date": "1990"
+    },
+    {
+      "kind": "web",
+      "title": "How People Change by Allen Wheelis",
+      "site": "Kirkus Reviews",
+      "url": "https://www.kirkusreviews.com/book-reviews/allen-wheelis-3/how-people-change/",
+      "date": "1973-08-01"
+    },
+    {
+      "kind": "web",
+      "author": "Popova, Maria",
+      "title": "How People Change: Psychoanalyst Allen Wheelis on the Essence of Freedom and the Two Elements of Self-Transcendence",
+      "site": "The Marginalian",
+      "url": "https://www.themarginalian.org/2023/07/04/allen-wheelis-how-people-change/",
+      "date": "2023-07-04"
+    },
+    {
+      "kind": "paper",
+      "author": "Hofstadter, Douglas R.",
+      "title": "Metamagical Themas: Virus-like sentences and self-replicating structures",
+      "url": "https://www.scientificamerican.com/article/metamagical-themas-1983-01/",
+      "year": 1983,
+      "journal": "Scientific American",
+      "volume": "248",
+      "issue": "1",
+      "pages": "14-22",
+      "doi": "10.1038/scientificamerican0183-14"
+    }
+  ]
+}

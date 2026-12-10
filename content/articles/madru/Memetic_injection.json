@@ -1,0 +1,144 @@
+{
+ "title": "Memetic injection",
+ "type": "concept",
+ "short": "The deliberate placing of a meme into a chosen group so that it takes hold there and then spreads on its own.",
+ "aliases": [
+  "Meme injection",
+  "Memetic injections"
+ ],
+ "categories": [
+  "GRITCULT's concepts",
+  "Memetics",
+  "Meme warfare and propaganda"
+ ],
+ "infobox": {
+  "Introduced by": "[[GRITCULT]]",
+  "First use": "23 August 2018",
+  "Field": "[[Memetics]]",
+  "Related": "[[Memetic transference]], [[Memetic gravity]], [[Dennett's number]], [[Memetic engineering]]"
+ },
+ "lead": [
+  "**Memetic injection** is the deliberate placing of a [[Meme|meme]] into a chosen person or group so that it takes hold there and then spreads without further help.[1][2] The term was introduced by [[GRITCULT]] in 2018, for the first, planted step of [[Memetic transference|memetic transference]].[1][2] The idea is close to what Glenn Grant's 1990 memetic lexicon called the work of a \"memetic engineer\"; see [[Memetic engineering]].[4]"
+ ],
+ "sections": [
+  {
+   "title": "Meaning",
+   "paras": [
+    "An injection is aimed, not broadcast. Because people care more for confirmation bias than for truth or facts, there is a limit on whom a given meme can influence, so the injection has to be fitted to a receptive group:[3]",
+    {
+     "quote": "you have to tailor your memetic injection in order to target a small subset and then allow for the memes to take hold",
+     "cite": 2,
+     "by": "GRITCULT"
+    },
+    "Once the meme has taken hold, the seed sprouts and spreads through the group; the whole sequence is a simplified model of transference.[2] The limit on receptive minds ties the method to [[Robin Dunbar]]'s limit on social connections and to [[Dennett's number]], the proposed limit on how many memes a mind can hold, which the [[Memetics Wiki]] presented as a case study of memetic injections.[5][6]"
+   ]
+  },
+  {
+   "title": "Vectors and examples",
+   "paras": [
+    "The first effect described was injection into sub-niche internet groups.[1] The route of an injection is a [[Vector (memetics)|memetic vector]], likened to a Trojan horse, through which a mind can be hacked.[7] After injection, the next step is to build centres of [[Memetic gravity|memetic gravity]], which spread through artefacts or agents.[8]",
+    "The word also covers less hidden methods, such as reposting another writer's posts to grow an audience, and flooding a space with noise injections, a tactic covered under [[Memetic clouding|memetic clouding]].[9][10] The idea of microchimerism is offered as a case of an injected meme that became self-sufficient; see [[Memetic chimerism]].[11]"
+   ]
+  },
+  {
+   "title": "Extensions",
+   "paras": [
+    "Later extensions ask whether injected memes could override feedback loops in the mind, describe a cycle of injecting new ideas, judging how they are packaged and repeating, and treat a question as a direct meme injection into a person's mind.[12][13][14]"
+   ]
+  },
+  {
+   "title": "Relation to other uses",
+   "paras": [
+    "Grant's 1990 lexicon defined a vector as any \"medium, method, or vehicle for the transmission of memes\" and a memetic engineer as one who devises memes \"with the intent of altering the behavior of others\".[4] Memetic injection adds the targeting of a small, receptive subset first. No use of \"memetic injection\" earlier than August 2018 was found in a web search for this article. The Substack writer CognitiveCarbon later used the phrase in a different sense, defining it in April 2022 as \"the first, original introduction into the public consciousness\" of a new idea or word, and wrote that he had made the phrase up himself.[15]"
+   ]
+  }
+ ],
+ "see_also": [
+  "Memetic transference",
+  "Memetic engineering",
+  "Dennett's number",
+  "Memetic clouding",
+  "Memetic chimerism"
+ ],
+ "sources": [
+  {
+   "kind": "post",
+   "id": "1032611141976043520",
+   "q": "memetic injection into sub niche internet groups is amazing to see"
+  },
+  {
+   "kind": "post",
+   "id": "1036647246727655426",
+   "q": "you have to tailor your memetic injection in order to target a small subset and then allow for the memes to take hold the seed to sprout ... this is a simplified explanation of transference"
+  },
+  {
+   "kind": "post",
+   "id": "1036646369027661825",
+   "q": "people care more for confirmation bias than they do truth or facts. ... in terms of memetic injection there will be a limit on who you can influence"
+  },
+  {
+   "kind": "web",
+   "author": "Grant, Glenn",
+   "title": "Memetic Lexicon",
+   "site": "Principia Cybernetica Web",
+   "url": "http://pespmc1.vub.ac.be/MEMLEX.html",
+   "date": "1990"
+  },
+  {
+   "kind": "post",
+   "id": "1036650168479821826",
+   "q": "with dunbars number: size of brain and cortex is related to amount of human connections one Is able to hold ... a case study of memetic injections"
+  },
+  {
+   "kind": "madru",
+   "page": "Dennets number"
+  },
+  {
+   "kind": "post",
+   "id": "1033494247607951360",
+   "q": "Concept: Mindware hack. Via memetic vector (Trojan/injection)"
+  },
+  {
+   "kind": "post",
+   "id": "1033809786280783872",
+   "q": "next step would be to create memetic gravity centers ... via memetic injection through artifacts or agents."
+  },
+  {
+   "kind": "post",
+   "id": "1035285713040887809",
+   "q": "reposting @naval tweets is a twitter growth hack ... Memetic injections in there"
+  },
+  {
+   "kind": "post",
+   "id": "1032947588876705792",
+   "q": "noise injections ... enter memesphere ... => cloud out market with noise"
+  },
+  {
+   "kind": "post",
+   "id": "1034178736969666562",
+   "q": "Wow memetic injections of microchimerism have reverberated out into wider memetic eco system. Is now a self sufficient meme."
+  },
+  {
+   "kind": "post",
+   "id": "1086142345312120833",
+   "q": "Meme injections to over ride meta aspects of feedback cyber loops ?"
+  },
+  {
+   "kind": "post",
+   "id": "1281674520781303809",
+   "q": "To inject new ideas, to evaluate their packaging and repeat once again."
+  },
+  {
+   "kind": "post",
+   "id": "1293208488613679104",
+   "q": "A question is a direct meme injection into a persons mind."
+  },
+  {
+   "kind": "web",
+   "title": "Memetic Injection",
+   "site": "CognitiveCarbon (Substack)",
+   "url": "https://cognitivecarbon.substack.com/p/memetic-injection",
+   "date": "2022-04-18"
+  }
+ ]
+}

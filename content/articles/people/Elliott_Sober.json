@@ -1,0 +1,47 @@
+{
+  "title": "Elliott Sober",
+  "type": "person",
+  "short": "American philosopher of biology, cited in criticism of memetics for an early version of the objection that fitness explanations of ideas add little.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Criticism"
+  ],
+  "infobox": {
+    "Born": "6 June 1948",
+    "Nationality": "American",
+    "Fields": "Philosophy of biology",
+    "Known for": "Work on evolutionary theory and units of selection"
+  },
+  "lead": [
+    "**Elliott Sober** (born 1948) is an American philosopher of biology.[1] A worry about [[Criticism of memetics|memetics]] has been traced to him, in a 1991 work.[2]"
+  ],
+  "sections": [
+    {
+      "title": "The fitness worry",
+      "paras": [
+        "The worry is that being told some ideas spread more successfully than others explains nothing until one says what makes them fitter, and the answer is likely to come from ordinary psychology, such as consumer psychology in the case of clothes fashions.[2] Versions of this worry have been traced to Sober (1991) and to Joseph Fracchia and [[Richard Lewontin]] (1999).[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Criticism of memetics"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Elliott Sober (Q329031)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q329031"
+    },
+    {
+      "kind": "web",
+      "author": "Lewens, Tim; Buskell, Andrew",
+      "title": "Cultural Evolution",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/evolution-cultural/",
+      "date": "2023-05-22"
+    }
+  ]
+}

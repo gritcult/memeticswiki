@@ -1,0 +1,164 @@
+{
+  "title": "Noam Chomsky",
+  "type": "person",
+  "short": "American linguist and political writer (born 1928), founder of generative grammar and co-author of the propaganda model of the news media.",
+  "aliases": [
+    "Avram Noam Chomsky",
+    "Chomsky"
+  ],
+  "categories": [
+    "People",
+    "Linguistics",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "7 December 1928, Philadelphia, Pennsylvania",
+    "Nationality": "American",
+    "Fields": "Linguistics, philosophy of language, cognitive science, political criticism",
+    "Institutions": "Massachusetts Institute of Technology; University of Arizona",
+    "Education": "University of Pennsylvania (PhD, 1955)",
+    "Known for": "Generative grammar; universal grammar; critique of behaviourism; the propaganda model (with [[Edward S. Herman]])",
+    "Notable works": "Syntactic Structures (1957); review of Skinner's Verbal Behavior (1959); Manufacturing Consent (1988, with Herman)"
+  },
+  "lead": [
+    "**Noam Chomsky** (born 1928) is an American linguist, philosopher and political writer, Institute Professor emeritus at the Massachusetts Institute of Technology, whose theory of generative grammar transformed linguistics and helped start the cognitive revolution in the human sciences.[1][2]",
+    "He touches memetics from two sides. As a linguist he held that the principles of language are biologically preset in the human mind, a view that [[Daniel Dennett]] attacked in [[Darwin's Dangerous Idea]] (1995) as resistance to an evolutionary account of language.[2][6] As a political writer he and [[Edward S. Herman]] proposed in Manufacturing Consent (1988) a propaganda model of the news media, which holds that news is shaped by systematic filters even where there is no official censorship.[7][8][2] See [[Propaganda]]."
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Chomsky was born in the East Oak Lane district of Philadelphia on 7 December 1928. He studied at the University of Pennsylvania, where his doctoral adviser was Zellig Harris, and was a junior fellow of the Harvard Society of Fellows from 1951 to 1955.[2][1] He joined MIT as an assistant professor in 1955, became a full professor in 1961, and retired from active teaching in 2002; from 2017 he also taught at the University of Arizona.[2]"
+      ]
+    },
+    {
+      "title": "Linguistics",
+      "paras": [
+        "His doctoral thesis set out the ideas of transformational grammar, and Syntactic Structures (1957), which opposed the then dominant approach of Harris and Leonard Bloomfield, was later said by the linguist John Lyons to have \"revolutionized the scientific study of language\".[2][3] He went on to argue that language is a unique development of the human species whose principles are biologically preset in the mind, and he is credited with the ideas of generative grammar, universal grammar and the Chomsky hierarchy.[2] His long review of B. F. Skinner's Verbal Behavior in the journal Language (1959) argued that behaviourism underplayed human creativity in learning language, and is credited with helping to end behaviourism's dominance in linguistics.[4][2] [[George Lakoff]] began his career within generative grammar before developing generative semantics in the late 1960s, an approach that abandoned Chomsky's level of deep structure; he later founded [[Conceptual metaphor|conceptual metaphor]] theory.[9]",
+        "On the evolution of language, Chomsky co-wrote with Marc Hauser and W. Tecumseh Fitch a 2002 paper in Science distinguishing the faculty of language in a broad sense, shared in part with other animals, from a narrow faculty that they hypothesised consists only of recursion, the capacity to generate an unlimited range of expressions from a finite set of elements, and is the only uniquely human component.[5]"
+      ]
+    },
+    {
+      "title": "Dennett's critique",
+      "paras": [
+        "Darwin's Dangerous Idea, which championed the [[Meme|meme]] as a tool for understanding cultural change, carries Darwinian thinking into language, meaning and morality in its third part, and its thirteenth chapter has a section headed \"Chomsky Contra Darwin: Four Episodes\".[6][10] There Dennett criticised what he saw as Chomsky's resistance to an evolutionary account of language.[10]"
+      ]
+    },
+    {
+      "title": "The propaganda model",
+      "paras": [
+        "Manufacturing Consent: The Political Economy of the Mass Media (1988), written with Edward S. Herman, echoes in its title a phrase of [[Walter Lippmann]]'s.[7][11] Its propaganda model holds that the raw material of news passes through five filters before publication: the size, concentrated ownership and profit orientation of the main media firms; dependence on advertising; reliance on official and business sources; \"flak\", organised attacks on media that step out of line; and anticommunism as a control mechanism.[7][8] In the authors' words, what survives is \"the cleansed residue fit to print\".[8]",
+        "Like Lippmann and [[Jacques Ellul]] before them, Herman and Chomsky treated propaganda as a permanent feature of mass society, and since the 2010s researchers have studied its automated forms as [[Computational propaganda|computational propaganda]].[11][13][8][12]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Propaganda",
+    "Edward S. Herman",
+    "Walter Lippmann",
+    "Darwin's Dangerous Idea",
+    "George Lakoff"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Noam Chomsky (Q9049)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q9049"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Noam Chomsky",
+      "url": "https://en.wikipedia.org/wiki/Noam_Chomsky"
+    },
+    {
+      "kind": "book",
+      "author": "Chomsky, Noam",
+      "year": 1957,
+      "title": "Syntactic Structures",
+      "publisher": "De Gruyter Mouton",
+      "doi": "10.1515/9783112316009"
+    },
+    {
+      "kind": "paper",
+      "author": "Chomsky, Noam",
+      "year": 1959,
+      "title": "Review of Verbal Behavior, by B. F. Skinner",
+      "journal": "Language",
+      "volume": "35",
+      "issue": "1",
+      "pages": "26-58",
+      "doi": "10.2307/411334"
+    },
+    {
+      "kind": "paper",
+      "author": "Hauser, Marc D.; Chomsky, Noam; Fitch, W. Tecumseh",
+      "year": 2002,
+      "title": "The Faculty of Language: What Is It, Who Has It, and How Did It Evolve?",
+      "journal": "Science",
+      "volume": "298",
+      "issue": "5598",
+      "pages": "1569-1579",
+      "doi": "10.1126/science.298.5598.1569"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Darwin's dangerous idea (Simon and Schuster, 1995), table of contents",
+      "site": "Open Library",
+      "url": "https://openlibrary.org/books/OL1122267M"
+    },
+    {
+      "kind": "book",
+      "author": "Herman, Edward S.; Chomsky, Noam",
+      "year": 1988,
+      "title": "Manufacturing Consent: The Political Economy of the Mass Media",
+      "publisher": "Pantheon Books",
+      "place": "New York"
+    },
+    {
+      "kind": "web",
+      "author": "Herman, Edward S.; Chomsky, Noam",
+      "title": "A Propaganda Model (excerpt from Manufacturing Consent)",
+      "site": "chomsky.info",
+      "url": "https://chomsky.info/consent01/"
+    },
+    {
+      "kind": "web",
+      "author": "Simonsen, Hanne Gram; Eiesland, Eli Anne",
+      "title": "George Lakoff",
+      "site": "Store norske leksikon",
+      "url": "https://snl.no/George_Lakoff",
+      "date": "2025-07-07"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Darwin's Dangerous Idea",
+      "url": "https://en.wikipedia.org/wiki/Darwin%27s_Dangerous_Idea"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Lippmann, Walter",
+      "site": "Encyclopedia.com (The Scribner Encyclopedia of American Lives; International Encyclopedia of the Social Sciences; Encyclopedia of World Biography; Encyclopaedia Judaica)",
+      "url": "https://www.encyclopedia.com/people/literature-and-arts/journalism-and-publishing-biographies/walter-lippmann"
+    },
+    {
+      "kind": "web",
+      "author": "Woolley, Samuel C.; Howard, Philip N.",
+      "title": "Computational Propaganda Worldwide: Executive Summary (Working Paper 2017.11)",
+      "site": "Computational Propaganda Research Project, Oxford Internet Institute",
+      "url": "https://demtech.oii.ox.ac.uk/research/posts/computational-propaganda-worldwide-executive-summary/",
+      "date": "2017-07-11"
+    },
+    {
+      "kind": "book",
+      "author": "Ellul, Jacques",
+      "year": 1965,
+      "title": "Propaganda: The Formation of Men's Attitudes",
+      "publisher": "Alfred A. Knopf",
+      "place": "New York",
+      "url": "https://archive.org/details/propagandaformat0000ellu"
+    }
+  ]
+}

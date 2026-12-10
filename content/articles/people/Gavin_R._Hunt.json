@@ -1,0 +1,53 @@
+{
+  "title": "Gavin R. Hunt",
+  "type": "person",
+  "short": "Researcher at the University of Auckland who first described tool making and use by New Caledonian crows.",
+  "aliases": [
+    "Gavin Hunt",
+    "Gavin R. Hunt"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Known for": "Research on New Caledonian crow tool manufacture",
+    "Notable works": "Diversification and cumulative evolution in New Caledonian crow tool manufacture (2003, with Russell Gray)"
+  },
+  "lead": [
+    "**Gavin R. Hunt** is a senior research fellow at the University of Auckland whose fieldwork gave the first detailed accounts of tool manufacture and use by New Caledonian crows.[1] He is cited in the debate over [[Cumulative culture]] in animals for a 2003 paper with [[Russell Gray]] arguing that crow tool designs show diversification and cumulative change.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Work on crows",
+      "paras": [
+        "Hunt took his PhD at Massey University in 1997, on the ecology of the endangered kagu of New Caledonia, with fieldwork from 1991 to 1995, and has been a research fellow at Auckland since 2000.[1] His 1996 discovery of hook-shaped tools made by crows is listed in the book *Defining Moments in Science* among important discoveries of the twentieth century.[1]",
+        "In \"Diversification and cumulative evolution in New Caledonian crow tool manufacture\" (*Proceedings of the Royal Society B*, 2003) he and Gray described several distinct designs of tool that crows make from pandanus leaves.[2] He collaborates with Gray on the idea that the crows may be a non-human model for cumulative technological evolution.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cumulative culture",
+    "Russell Gray"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Gavin Hunt",
+      "site": "The Conversation",
+      "url": "https://theconversation.com/profiles/gavin-hunt-106409"
+    },
+    {
+      "kind": "paper",
+      "author": "Hunt, Gavin R.; Gray, Russell D.",
+      "year": 2003,
+      "title": "Diversification and cumulative evolution in New Caledonian crow tool manufacture",
+      "journal": "Proceedings of the Royal Society B",
+      "volume": "270",
+      "issue": "1517",
+      "pages": "867-874",
+      "doi": "10.1098/rspb.2002.2302"
+    }
+  ]
+}

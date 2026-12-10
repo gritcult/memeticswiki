@@ -1,0 +1,123 @@
+{
+  "title": "Emmanuel Sander",
+  "type": "person",
+  "short": "French psychologist at the University of Geneva who studies analogy in learning, co-author with Douglas Hofstadter of Surfaces and Essences (2013).",
+  "aliases": [
+    "Sander"
+  ],
+  "categories": [
+    "People",
+    "Abstraction",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Nationality": "French",
+    "Fields": "Developmental and educational psychology, cognitive psychology",
+    "Institutions": "Paris 8 University; University of Geneva",
+    "Education": "ENSAE; master's degree in pure mathematics; PhD in psychology",
+    "Known for": "An analogy-based theory of how knowledge is built; [[Surfaces and Essences]] (2013, with [[Douglas Hofstadter]])",
+    "Notable works": "L'Analogie, du naïf au créatif (2000); Surfaces and Essences: Analogy as the Fuel and Fire of Thinking (2013)"
+  },
+  "lead": [
+    "**Emmanuel Sander** is a French psychologist, a professor at the University of Geneva, whose research treats analogy as the general process by which people understand new things through what they already know.[1][2] With [[Douglas Hofstadter]] he wrote [[Surfaces and Essences]] (2013), published in French as L'Analogie, cœur de la pensée, which argues that analogy is the core of thought: every act of categorisation links something new to concepts already held, and concepts themselves grow by chains of analogies.[2][3][4]",
+    "His experimental work on how adults and children solve arithmetic word problems has shown how everyday knowledge about the things a problem mentions can block its abstract reading, even in expert mathematicians.[5]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Sander graduated from ENSAE, the French national school of statistics and economic administration, took a master's degree in pure mathematics and then a doctorate in psychology, turning to the psychology of learning in the early 1990s.[1] At Paris 8 University he was first a maître de conférences and then professor of developmental and educational psychology, and in 2006 he founded the CRAC team (Comprehension, Reasoning and Knowledge Acquisition) in the university's Paragraphe laboratory.[1] He later became a full professor at the University of Geneva, where he leads the IDEA team (Instruction, Development, Education, Learning).[1]",
+        "His research concerns how school learning relates to the intuitive knowledge that people build outside school, how that knowledge can be used to support learning, and the mental representations and interpretations that people form, particularly at school.[1] He also teaches a French-language online course on exercising critical thinking in the information age.[1]"
+      ]
+    },
+    {
+      "title": "Analogy and abstraction",
+      "paras": [
+        "Sander's own book L'Analogie, du naïf au créatif (L'Harmattan, 2000) set out his view of analogy as a general mechanism of understanding.[1] Surfaces and Essences, written with Hofstadter and published simultaneously in 2013 by Odile Jacob and Basic Books, extended the argument at book length.[1][3] Its authors hold that the meanings of everyday words keep spreading as people apply them to new cases that strike them as similar, that open-ended concepts such as \"chair\" grow at their edges by analogy, and that thinking moves from the surface features of a situation towards what is taken to be its essence.[4][3] On this account an abstraction is what remains when many analogous cases are treated as the same.[3][4]",
+        "The book was nominated for the PEN/E. O. Wilson Literary Science Writing Award and has been translated into five languages.[1] Reviewing it in Times Higher Education, [[Martin Cohen]] found it original and insightful but too long and repetitive, and thought it answered fewer philosophical questions than its authors supposed; Keith Holyoak reviewed it in Science.[4][6]"
+      ]
+    },
+    {
+      "title": "Word problems and the limits of abstraction",
+      "paras": [
+        "With Hippolyte Gros and Jean-Pierre Thibaut, Sander studied why simple arithmetic word problems defeat people who know the mathematics. In a 2019 study they gave adults problems that could each be solved by a single small subtraction, but whose wording evoked everyday knowledge either consistent or inconsistent with that solution. When the evoked knowledge was inconsistent, many more university-educated adults wrongly judged the problems unsolvable and correct answers came more slowly, and expert mathematicians showed the same bias.[5] The authors concluded that irrelevant everyday knowledge interferes with the abstract structure of a problem even in people supposed to have mastered context-free reasoning.[5]",
+        "The study's title presents the result as a limit on [[Abstraction|abstraction]]: even experts read the abstract structure of a problem through the concrete situation it describes.[5]"
+      ]
+    },
+    {
+      "title": "Selected works",
+      "paras": [
+        {
+          "list": [
+            "L'Analogie, du naïf au créatif (L'Harmattan, 2000).[1]",
+            "Hofstadter, D. and Sander, E. (2013). Surfaces and Essences: Analogy as the Fuel and Fire of Thinking. Basic Books. French edition: L'Analogie, cœur de la pensée (Odile Jacob, 2013).[3][2]",
+            "Gros, H., Sander, E. and Thibaut, J.-P. (2019). \"When masters of abstraction run into a concrete wall: Experts failing arithmetic word problems\". Psychonomic Bulletin & Review 26 (5): 1738 to 1746.[5]"
+          ]
+        }
+      ]
+    }
+  ],
+  "see_also": [
+    "Surfaces and Essences",
+    "Douglas Hofstadter",
+    "Abstraction",
+    "Concept formation",
+    "Conceptual metaphor"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Emmanuel Sander (instructor profile)",
+      "site": "Coursera",
+      "url": "https://www.coursera.org/instructor/emmanuel-sander"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "« A moi aussi, cela m'est arrivé... »",
+      "site": "Slate.fr",
+      "url": "https://www.slate.fr/life/69271/moi-aussi-cela-m-est-arrive",
+      "date": "2013"
+    },
+    {
+      "kind": "book",
+      "author": "Hofstadter, Douglas; Sander, Emmanuel",
+      "year": 2013,
+      "title": "Surfaces and Essences: Analogy as the Fuel and Fire of Thinking",
+      "publisher": "Basic Books",
+      "place": "New York",
+      "isbn": "978-0-465-01847-5",
+      "url": "https://www.hachettebookgroup.com/titles/douglas-r-hofstadter/surfaces-and-essences/9780465018475/?lens=basic-books"
+    },
+    {
+      "kind": "web",
+      "author": "Cohen, Martin",
+      "title": "Surfaces and Essences: Analogy As the Fuel and Fire of Thinking, by Douglas R. Hofstadter and Emmanuel Sander",
+      "site": "Times Higher Education",
+      "url": "https://www.timeshighereducation.com/node/114457",
+      "date": "2013-07-18"
+    },
+    {
+      "kind": "paper",
+      "author": "Gros, Hippolyte; Sander, Emmanuel; Thibaut, Jean-Pierre",
+      "year": 2019,
+      "title": "When masters of abstraction run into a concrete wall: Experts failing arithmetic word problems",
+      "journal": "Psychonomic Bulletin & Review",
+      "volume": "26",
+      "issue": "5",
+      "pages": "1738-1746",
+      "doi": "10.3758/s13423-019-01628-3"
+    },
+    {
+      "kind": "paper",
+      "author": "Holyoak, Keith J.",
+      "year": 2013,
+      "title": "Thinking, Broad and Deep (review of Surfaces and Essences by Douglas Hofstadter and Emmanuel Sander)",
+      "journal": "Science",
+      "volume": "340",
+      "issue": "6132",
+      "pages": "550-551",
+      "doi": "10.1126/science.1236643"
+    }
+  ]
+}

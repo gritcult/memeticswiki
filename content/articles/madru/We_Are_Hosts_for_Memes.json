@@ -1,0 +1,133 @@
+{
+  "title": "We Are Hosts for Memes",
+  "type": "work",
+  "short": "A 2019 introduction to memetics by the pseudonymous writer loopuleasa, published as the website wearehostsformemes.com and a Kialo debate, and listed by MADRU.",
+  "aliases": [
+    "wearehostsformemes.com",
+    "The Meta-meme (website)",
+    "Principia Memetica"
+  ],
+  "categories": [
+    "MADRU",
+    "Memetics",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Author": "loopuleasa (pseudonym)",
+    "Published": "May 2019",
+    "Format": "Website and Kialo debate",
+    "Website": "wearehostsformemes.com",
+    "Related": "[[MADRU]], [[Memetics Wiki]]"
+  },
+  "lead": [
+    "**We Are Hosts for Memes** is a short introduction to [[Memetics|memetics]] written for a general audience and published in May 2019 in two forms: the website wearehostsformemes.com and a debate of the same name on the argument-mapping platform Kialo.[1][3][4] Both were the work of a writer using the name loopuleasa, who is named in the site's page metadata and as the author of the Kialo debate.[1][4] The site calls its text \"The Meta-meme\": a meme about memes that tells its readers they have been exposed to it and asks them to pass it on.[1]",
+    "[[MADRU]], the memetics research group founded by [[GRITCULT]], listed both on its onboarding page, describing the website as an introduction to the Meta-meme and the debate as its core discussion of the founding principles of memetics.[5] The texts are a collaborator's work rather than MADRU's own, and this article describes them from archived copies.[1][4][5]"
+  ],
+  "sections": [
+    {
+      "title": "Authorship and history",
+      "paras": [
+        "The text was kept in a public GitHub repository, created on 9 May 2019 with the description \"memetics and the meta-meme\"; its first commit is labelled \"First version, May 9\", and its README invites readers to contribute to the meme by sending changes to the text files.[3] The Kialo debate had been opened two days earlier, on 7 May 2019, under the author name loopuleasa.[4]",
+        "The Internet Archive first saved the website at the end of May 2019, and its August 2019 copy carries the same name in the page's metadata and links to the author's social media account.[1] The site kept changing after launch: by June 2021 the text had grown, linked to a subreddit for feedback, and ended with the line \"These words wrote themselves.\"[2] The repository was last pushed to in June 2024.[3]"
+      ]
+    },
+    {
+      "title": "Content",
+      "paras": [
+        "The site opens with the aphorism \"People don't have ideas. Ideas have people.\" and then sets out the basic claims of the [[Meme's-eye view|meme's-eye view]] in a series of short statements.[1] A meme is any information that others can copy; memes live in [[Host (memetics)|hosts]], human or machine, and can be parasitic, symbiotic or harmless to them; memes that damage their hosts are called toxic memes; and memes spread because they are good at spreading, not because they are true or useful.[1] It treats the ego as a meme, divides memes into rational and anti-rational kinds, and argues that awareness of memes can give a person a degree of [[Memetic immunity|memetic immunity]] to harmful ones.[1]",
+        "Several passages restate standard memetics. The site names three traits of a successful replicator, copying fidelity, rate of copying and longevity, which are the three properties [[Richard Dawkins]] gave in 1976 (see [[Fidelity, fecundity and longevity]]).[1][10] It also offers a fitness formula multiplying retention, assimilation, transmission and expression, the four stages of the memetic life cycle described by [[Francis Heylighen]] on the [[Principia Cybernetica Project|Principia Cybernetica]] website.[1][8]",
+        "The site closes with a \"Principia Memetica\" of seven rules, beginning \"If a meme can spread, it will spread\" and ending \"Evolution is war. War is evolution.\"[1][3] Below it sits a glossary of memetic terms such as host, memeoid, membot, meme-allergy and [[Vaccime|vaccime]].[1] Most of these definitions follow the [[Memetic Lexicon]] compiled by Glenn Grant in 1990, which the site links, including Grant's sense of \"the Meta-meme\" as the concept of memes considered as a meme itself.[1][7]"
+      ]
+    },
+    {
+      "title": "The Kialo debate",
+      "paras": [
+        "The Kialo debate puts \"We are hosts for memes\" as its main claim and describes itself as a debate ground based on the theory of memetics, inviting readers to attack the meme in order to make it stronger.[4] Its keywords include Dawkins, Darwin, replicators, vaccime and MADRU.[4] The archived copy from October 2021 shows nine theses beneath the main claim, among them that culture evolves by Darwinian selection, that memes and genes co-evolved, that memes compete for limited attention, that some memes harm their hosts, and that awareness of memetics can help a person resist toxic memes.[4]"
+      ]
+    },
+    {
+      "title": "Connection with MADRU",
+      "paras": [
+        "The MADRU onboarding page on the [[Memetics Wiki]] lists the Kialo debate under its accounts and the website under related sites, and loopuleasa is one of the members whose reasons for studying memes it records: that awareness of memes can give the hosts better health and the meme ecosystem stronger memes.[5][6] The 2019 website in turn linked to madru.org and to the MADRU wiki on Miraheze.[1]",
+        "MADRU's [[Abstraction theory of mind|abstraction theory]] qualified the site's picture of memes acting on their hosts: memes are confronted by an abstraction layer in each mind.[9]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetic Lexicon",
+    "Meme's-eye view",
+    "Memetic immunity",
+    "MADRU",
+    "Memetics Wiki"
+  ],
+  "sources": [
+    {
+      "kind": "archive",
+      "title": "we are hosts for memes (wearehostsformemes.com, archived 21 August 2019)",
+      "site": "Internet Archive",
+      "url": "https://web.archive.org/web/20190821074607/https://wearehostsformemes.com/",
+      "date": "2019-08-21"
+    },
+    {
+      "kind": "archive",
+      "title": "we are hosts for memes (wearehostsformemes.com, archived 25 June 2021)",
+      "site": "Internet Archive",
+      "url": "https://web.archive.org/web/20210625072248/https://wearehostsformemes.com/",
+      "date": "2021-06-25"
+    },
+    {
+      "kind": "web",
+      "author": "lupuleasa-core",
+      "title": "wearehostsformemes: memetics and the meta-meme",
+      "site": "GitHub",
+      "url": "https://github.com/lupuleasa-core/wearehostsformemes",
+      "date": "2019-05-09"
+    },
+    {
+      "kind": "archive",
+      "title": "We are hosts for memes (Kialo debate, archived 21 October 2021)",
+      "site": "Internet Archive",
+      "url": "https://web.archive.org/web/20211021203345/https://www.kialo.com/we-are-hosts-for-memes-28690",
+      "date": "2021-10-21"
+    },
+    {
+      "kind": "madru",
+      "page": "The MADRU"
+    },
+    {
+      "kind": "archive",
+      "title": "The MADRU (MADRU Memetics Wiki, archived copy)",
+      "site": "Internet Archive",
+      "url": "https://web.archive.org/web/20240625075634/https://memetics.miraheze.org/wiki/The_MADRU"
+    },
+    {
+      "kind": "web",
+      "author": "Grant, Glenn",
+      "title": "Memetic Lexicon",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/MEMLEX.html",
+      "date": "1990"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis",
+      "title": "Meme replication: the memetic life-cycle",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/MEMEREP.html",
+      "date": "2001-11-23"
+    },
+    {
+      "kind": "post",
+      "id": "1123690886486007809",
+      "q": "Memes are confronted by an abstraction layer"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford"
+    }
+  ]
+}

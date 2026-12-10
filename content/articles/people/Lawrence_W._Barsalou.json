@@ -1,0 +1,70 @@
+{
+  "title": "Lawrence W. Barsalou",
+  "type": "person",
+  "short": "American psychologist (born 1951) whose perceptual symbol systems theory holds that concepts are simulations of perceptual, motor and emotional experience.",
+  "aliases": [
+    "Lawrence Barsalou"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "3 November 1951",
+    "Nationality": "American",
+    "Fields": "Psychology, cognitive science",
+    "Known for": "Perceptual symbol systems (1999); grounded cognition",
+    "Notable works": "\"Perceptual symbol systems\" (1999)"
+  },
+  "lead": [
+    "**Lawrence W. Barsalou** (born 1951) is an American psychologist.[1] He is a leading figure in [[Embodied cognition]], known for the theory that concepts are not amodal symbols but partial simulations of the perceptual, motor and emotional states active when a category was experienced.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Perceptual symbol systems",
+      "paras": [
+        "In \"Perceptual symbol systems\" (Behavioral and Brain Sciences, 1999), Barsalou proposed that concepts are partial re-enactments, or simulations, of the perceptual, motor and emotional states active when a category was experienced. He argued that such simulations can be combined to support abstract thought.[2]"
+      ]
+    },
+    {
+      "title": "Abstract concepts",
+      "paras": [
+        "With Katja Wiemer-Hastings, Barsalou argued in \"Situating abstract concepts\" (2005) that abstract concepts are grounded in simulations of whole situations, including events, social relations and introspective states, rather than in single objects.[3] The proposal is one of several accounts of how [[Abstract and concrete concepts]] differ."
+      ]
+    }
+  ],
+  "see_also": [
+    "Embodied cognition",
+    "Abstract and concrete concepts"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Lawrence W. Barsalou (Q6504697)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q6504697"
+    },
+    {
+      "kind": "paper",
+      "author": "Barsalou, Lawrence W.",
+      "year": 1999,
+      "title": "Perceptual symbol systems",
+      "journal": "Behavioral and Brain Sciences",
+      "volume": "22",
+      "issue": "4",
+      "pages": "577-660",
+      "doi": "10.1017/S0140525X99002149"
+    },
+    {
+      "kind": "chapter",
+      "author": "Barsalou, Lawrence W.; Wiemer-Hastings, Katja",
+      "year": 2005,
+      "title": "Situating abstract concepts",
+      "book": "Grounding Cognition: The Role of Perception and Action in Memory, Language, and Thinking",
+      "editor": "Diane Pecher and Rolf A. Zwaan",
+      "publisher": "Cambridge University Press",
+      "place": "Cambridge"
+    }
+  ]
+}

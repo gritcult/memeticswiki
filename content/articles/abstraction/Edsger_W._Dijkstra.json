@@ -1,0 +1,151 @@
+{
+  "title": "Edsger W. Dijkstra",
+  "type": "person",
+  "short": "Dutch computer scientist (1930 to 2002) whose work on structured programming and layered systems made abstraction a central discipline of programming.",
+  "aliases": [
+    "Edsger Dijkstra",
+    "Edsger Wybe Dijkstra",
+    "E. W. Dijkstra",
+    "Dijkstra"
+  ],
+  "categories": [
+    "People",
+    "Abstraction",
+    "Computing"
+  ],
+  "infobox": {
+    "Born": "11 May 1930, Rotterdam, Netherlands",
+    "Died": "6 August 2002, Nuenen, Netherlands",
+    "Nationality": "Dutch",
+    "Fields": "Computer science, programming methodology",
+    "Known for": "Shortest path algorithm, semaphores, THE multiprogramming system, structured programming, the EWD manuscripts",
+    "Notable works": "\"Go To Statement Considered Harmful\" (1968), \"The Humble Programmer\" (1972), A Discipline of Programming (1976)",
+    "Awards": "Turing Award (1972)"
+  },
+  "lead": [
+    "**Edsger Wybe Dijkstra** (11 May 1930 to 6 August 2002) was a computer scientist from the Netherlands who helped turn programming from a craft of clever tricks into a discipline based on mathematical reasoning.[1][2] He is known for the shortest path algorithm that bears his name, for the semaphore and other ideas in concurrent programming, for the layered THE operating system and for his campaign for structured programming. He received the Turing Award in 1972.[2]",
+    "Abstraction runs through all of his work. His Turing Award lecture, \"The Humble Programmer\", called abstraction the programmer's most vital mental tool and gave the field one of its most quoted lines about it.[3] His layered design of the THE system made levels of abstraction part of the ordinary vocabulary of programmers, and the idea is covered in [[Abstraction (computer science)]] and [[Abstraction layer]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "Early life and Amsterdam",
+      "paras": [
+        "Dijkstra was born in Rotterdam, the son of a chemist father and a mathematician mother, and took degrees in mathematics and theoretical physics at Leiden.[1][2] In 1951 his father pointed him to a three-week programming course for the EDSAC computer at Cambridge. Adriaan van Wijngaarden, head of the computation department of the Mathematisch Centrum in Amsterdam, wrote his recommendation and then offered him a job, and in March 1952 he became, in the memorial resolution's phrase, the Netherlands' first official programmer.[2] He finished his physics degree in 1956 and took a PhD at the University of Amsterdam in 1959 with a thesis on communication with an automatic computer, which dealt with interrupts and the problems of devices running at different speeds.[2]",
+        "In 1956 he devised his shortest path algorithm for a public demonstration of the ARMAC computer, and published it in 1959 in a short paper that also gave a method for the minimum spanning tree.[2][4] With J. A. Zonneveld he completed one of the first compilers for ALGOL 60 by August 1960, and he was probably the first to describe the use of a stack to run recursive programs.[2]"
+      ]
+    },
+    {
+      "title": "Eindhoven and the THE system",
+      "paras": [
+        "In 1962 Dijkstra became professor of mathematics at the Eindhoven University of Technology.[1] There he led the design of the THE multiprogramming system, named after the university's Dutch initials, which he described in 1968.[5] The system was built as a hierarchy of levels, each using only the services of the levels beneath it, and was organised as a set of co-operating sequential processes synchronised by semaphores. The memorial resolution written by his Texas colleagues credits it with introducing levels of abstraction, programming in layers, the semaphore and co-operating sequential processes into the working vocabulary of programmers.[2]",
+        "In March 1968 Communications of the ACM published his letter \"Go To Statement Considered Harmful\", which argued that unrestricted jumps made programs hard to reason about and provoked a long and heated debate.[6][2] His \"Notes on Structured Programming\" circulated in the same period, and appeared in the 1972 book Structured Programming with [[Ole-Johan Dahl]] and [[Tony Hoare]].[2] The principles he argued for became standard: build large systems from smaller components, define each component by its interface rather than its implementation, separate concerns and treat them one at a time, and ground design in mathematical logic.[2]"
+      ]
+    },
+    {
+      "title": "The Humble Programmer",
+      "paras": [
+        "Dijkstra received the 1972 Turing Award and delivered \"The Humble Programmer\" as his lecture.[2][3] In it he argued that the competent programmer knows the limited size of his own skull and so avoids clever tricks. He described abstraction as the only tool by which a finite piece of reasoning can cover a vast number of cases, and wrote that \"the purpose of abstracting is not to be vague, but to create a new semantic level in which one can be absolutely precise.\"[3] A related epigram collected by his colleagues puts the same point more briefly: being abstract is something profoundly different from being vague.[2]",
+        "The line travelled well beyond computer science. The MADRU wiki, the founding project of [[MADRU]], opened its page \"Abstract\" with it, in a slightly reworded form that speaks of abstraction rather than abstracting, alongside [[Alfred Korzybski]]'s maxim that the map is not the territory.[7] The small change in wording as the quotation was copied is the kind of variation that [[Memetics|memetics]] studies in the transmission of [[Meme|memes]]."
+      ]
+    },
+    {
+      "title": "Burroughs and Austin",
+      "paras": [
+        "From August 1973 Dijkstra was a research fellow of the Burroughs Corporation, a post that let him work mostly from his study in Nuenen.[2] In this period he wrote on self-stabilising systems (1974), introduced guarded commands and predicate transformers as a basis for deriving programs (1975), and set out his method in A Discipline of Programming (1976).[2][8] He was proud of a principle he formulated for asynchronous systems, that each component may be assumed to make progress at some finite speed while no assumption is made about the exact speed. His colleagues describe it as an abstraction that keeps the relevant properties and discards the irrelevant ones.[2]",
+        "In 1984 he took up the Schlumberger Centennial Chair in Computer Sciences at the University of Texas at Austin, which he held until he retired in 1999.[1] He died of cancer at his home in Nuenen on 6 August 2002.[1]"
+      ]
+    },
+    {
+      "title": "Writing and style",
+      "paras": [
+        "Much of Dijkstra's work circulated as numbered manuscripts known as EWDs, sent to a small group of correspondents who copied them on to others. The series had reached number 1318 by his death, and almost every EWD written after 1972 is handwritten. The University of Texas has scanned and published the archive.[2] His essays were often sharp. He attacked a well-known paper by [[Richard DeMillo]], [[Richard Lipton]] and [[Alan Perlis]] on program verification as \"a political pamphlet from the Middle Ages\", criticised industry and universities for treating programming as vocational training, and consigned artificial intelligence, as an attempt to mimic the human mind, to the rearguard of computing rather than its front line.[2] Even admirers described him as a gadfly, and some of his opinions, for example on artificial intelligence, were disputed in his lifetime and since.[2]"
+      ]
+    },
+    {
+      "title": "Honours and legacy",
+      "paras": [
+        "Besides the Turing Award, Dijkstra's honours included election to the Dutch royal academy of sciences (KNAW) in 1971, the IEEE Computer Society's Computer Pioneer Award (1982) and fellowship of the ACM (1994). In 2002 his 1974 paper on self-stabilisation received an ACM Influential Paper Award, and the Japanese C&C Foundation honoured him shortly before his death.[1][2] Tony Hoare, speaking at his funeral, said that Dijkstra had set out to make computing a rigorous scientific discipline and had never deviated from that aim.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstraction (computer science)",
+    "Abstraction layer",
+    "Leaky abstraction",
+    "Abstraction"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Department of Computer Sciences, University of Texas at Austin",
+      "title": "Edsger Wybe Dijkstra, 11 May 1930 to 6 August 2002 (UT Computer Sciences Department's obituary)",
+      "site": "E. W. Dijkstra Archive",
+      "url": "https://www.cs.utexas.edu/~EWD/CSobit.html"
+    },
+    {
+      "kind": "web",
+      "author": "Misra, Jayadev; Richards, Hamilton",
+      "title": "In Memoriam: Edsger Wybe Dijkstra (1930-2002), Memorial Resolution",
+      "site": "The University of Texas at Austin",
+      "url": "https://www.cs.utexas.edu/~EWD/MemRes(USLtr).pdf",
+      "date": "2003-08-25"
+    },
+    {
+      "kind": "paper",
+      "author": "Dijkstra, Edsger W.",
+      "year": 1972,
+      "title": "The humble programmer",
+      "journal": "Communications of the ACM",
+      "volume": "15",
+      "issue": "10",
+      "pages": "859-866",
+      "doi": "10.1145/355604.361591",
+      "url": "https://www.cs.utexas.edu/users/EWD/transcriptions/EWD03xx/EWD340.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Dijkstra, E. W.",
+      "year": 1959,
+      "title": "A note on two problems in connexion with graphs",
+      "journal": "Numerische Mathematik",
+      "volume": "1",
+      "issue": "1",
+      "pages": "269-271",
+      "doi": "10.1007/BF01386390"
+    },
+    {
+      "kind": "paper",
+      "author": "Dijkstra, Edsger W.",
+      "year": 1968,
+      "title": "The structure of the \"THE\"-multiprogramming system",
+      "journal": "Communications of the ACM",
+      "volume": "11",
+      "issue": "5",
+      "pages": "341-346",
+      "doi": "10.1145/363095.363143"
+    },
+    {
+      "kind": "paper",
+      "author": "Dijkstra, Edsger W.",
+      "year": 1968,
+      "title": "Go To Statement Considered Harmful (letter to the editor)",
+      "journal": "Communications of the ACM",
+      "volume": "11",
+      "issue": "3",
+      "pages": "147-148",
+      "doi": "10.1145/362929.362947"
+    },
+    {
+      "kind": "madru",
+      "page": "Abstract"
+    },
+    {
+      "kind": "book",
+      "author": "Dijkstra, Edsger W.",
+      "year": 1976,
+      "title": "A Discipline of Programming",
+      "publisher": "Prentice-Hall",
+      "place": "Englewood Cliffs, New Jersey"
+    }
+  ]
+}

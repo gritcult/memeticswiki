@@ -1,0 +1,59 @@
+{
+  "title": "Ernst von Glasersfeld",
+  "type": "person",
+  "short": "German-born philosopher and psychologist (1917 to 2010) who developed radical constructivism.",
+  "aliases": [
+    "Ernst von Glasersfeld"
+  ],
+  "categories": [
+    "People",
+    "Cybernetics",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "8 March 1917, Munich",
+    "Died": "12 November 2010",
+    "Nationality": "German",
+    "Fields": "Psychology, philosophy, cybernetics",
+    "Known for": "Radical constructivism"
+  },
+  "lead": [
+    "**Ernst von Glasersfeld** (1917 to 2010) was a German-born philosopher and psychologist, emeritus professor of psychology at the University of Georgia, who developed radical constructivism.[1] The view, which belongs to the tradition of [[Second-order cybernetics]], holds that knowledge is built by the knower to fit experience, not copied from an independent reality.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Radical constructivism",
+      "paras": [
+        "Glasersfeld was born in Munich and held posts as research associate at the Scientific Reasoning Research Institute and adjunct professor at the University of Massachusetts Amherst.[1] His model draws on Giambattista Vico, Jean Piaget's genetic epistemology and [[George Berkeley]]'s theory of perception.[1] His papers include \"Cognition, Construction of Knowledge and Teaching\" (*Synthese*, 1989), \"Questions and Answers About Radical Constructivism\" (1992) and \"The radical constructivist view of science\" (*Foundations of Science*, 2001).[1]",
+        "He sat on the board of trustees of the American Society for Cybernetics, which gave him its Warren McCulloch Memorial Award in 1991 and its Wiener Gold Medal in 2005.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Second-order cybernetics",
+    "Heinz von Foerster",
+    "Humberto Maturana"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Ernst von Glasersfeld",
+      "url": "https://en.wikipedia.org/wiki/Ernst_von_Glasersfeld"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Second-order cybernetics",
+      "url": "https://en.wikipedia.org/wiki/Second-order_cybernetics"
+    },
+    {
+      "kind": "chapter",
+      "author": "Heylighen, Francis; Joslyn, Cliff",
+      "year": 2003,
+      "title": "Cybernetics and Second-Order Cybernetics",
+      "journal": "Encyclopedia of Physical Science and Technology (3rd edition)",
+      "publisher": "Academic Press",
+      "pages": "155-169",
+      "doi": "10.1016/B0-12-227410-5/00161-7"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "title": "Randy Bush (computer scientist)",
+  "type": "person",
+  "short": "American internet engineer who co-wrote RFC 3439 (2002), which includes the section 'Layering Considered Harmful'.",
+  "aliases": [
+    "Randy Bush"
+  ],
+  "categories": [
+    "People",
+    "Computing"
+  ],
+  "infobox": {
+    "Nationality": "American",
+    "Fields": "Internet engineering; routing",
+    "Known for": "Internet Hall of Fame inductee (2012)",
+    "Notable works": "RFC 3439 (2002, with David Meyer)"
+  },
+  "lead": [
+    "**Randy Bush** is a computer industry engineer, a fellow at Arrcus and a research fellow at Internet Initiative Japan, and one of the inaugural inductees of the Internet Hall of Fame in 2012.[1] He has worked in the computer industry since 1966, beginning with programming languages and compilers.[1]",
+    "With David Meyer he wrote the informational RFC 3439 (2002), which includes a section titled Layering Considered Harmful. It argued that because each layer must finish its work before passing data on, layers have to be optimised separately, and that multiplexing and segmentation can hide information that lower layers need.[2] The argument bears on how an [[Abstraction layer|abstraction layer]] hides detail from the layers around it.[2]"
+  ],
+  "sections": [],
+  "see_also": [
+    "Abstraction layer"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Randy Bush (scientist)",
+      "url": "https://en.wikipedia.org/wiki/Randy_Bush_(scientist)"
+    },
+    {
+      "kind": "web",
+      "author": "Bush, R.; Meyer, D.",
+      "title": "RFC 3439: Some Internet Architectural Guidelines and Philosophy",
+      "site": "RFC Editor",
+      "url": "https://www.rfc-editor.org/rfc/rfc3439",
+      "date": "2002-12"
+    }
+  ]
+}

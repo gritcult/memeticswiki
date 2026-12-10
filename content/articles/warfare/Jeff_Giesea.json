@@ -1,0 +1,113 @@
+{
+  "title": "Jeff Giesea",
+  "type": "person",
+  "short": "American entrepreneur and writer whose 2015 essay in a NATO journal urged Western militaries to take up memetic warfare.",
+  "aliases": [
+    "Giesea"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Nationality": "American",
+    "Education": "Stanford University",
+    "Known for": "\"It's Time to Embrace Memetic Warfare\" (2015)",
+    "Notable works": "\"It's Time to Embrace Memetic Warfare\" (2015); \"The Terrain of Discourse\" (2021)"
+  },
+  "lead": [
+    "**Jeff Giesea** is an American entrepreneur and writer on strategic communications, best known for \"It's Time to Embrace Memetic Warfare\", an essay published in the first volume of *Defence Strategic Communications*, the journal of the [[NATO Strategic Communications Centre of Excellence]], dated winter 2015.[1] The essay argued that NATO countries should develop [[Memetic warfare|memetic warfare]] into a mainstream military discipline and was later discussed by journalists as an early statement of the idea.[1][2]",
+    "Giesea, a former employee of [[Peter Thiel]]'s hedge fund, was also active in online support for [[Donald Trump]] in 2016 and helped organise the DeploraBall, an unofficial inaugural party held in January 2017.[3][2] He later broke publicly with Trump.[4]"
+  ],
+  "sections": [
+    {
+      "title": "Background",
+      "paras": [
+        "Giesea is a Stanford graduate and worked for Thiel Capital Management, Peter Thiel's hedge fund.[3] *Vice*'s Motherboard described him in 2017 as a former Thiel employee and an influential organiser on the alt-right.[2]"
+      ]
+    },
+    {
+      "title": "\"It's Time to Embrace Memetic Warfare\"",
+      "paras": [
+        "The essay opens with a conversation over drinks with an internet troll about ways of mocking and disrupting the online recruitment of the Islamic State (ISIS). Giesea argued that the United States and its allies were losing the contest for attention on social media to ISIS and the Russian state, and that trolling and memes were a cheap and underused way to weaken an enemy's appeal and morale.[1] He noted that the term had been in use on the fringes of foreign policy thinking for about five years, citing a 2010 article by Brian J. Hancock in the US Army's *Military Intelligence Professional Bulletin* as the earliest use he had found.[1]",
+        "He defined memetic warfare as competition over narrative, ideas and social control on a social media battlefield. He placed it as a branch of information operations suited to social media, and as a digital form of psychological warfare: if [[Propaganda|propaganda]] and public diplomacy were its conventional forms, trolling and [[Psychological operations|PSYOPs]] were its guerrilla forms. Where cyber warfare aimed at control of data, memetic warfare aimed at control of dialogue, narrative and psychological space.[1]",
+        "The essay's examples included Russian [[Disinformation|disinformation]] about Ukraine and fake stories spread in the United States in 2014 under hashtags such as #ColumbianChemicals, the United States embassy in Moscow's mocking reply in 2015 to a doctored photograph of the American ambassador, and Japanese users' parody images of an ISIS hostage video in early 2015.[1] Giesea recommended that NATO develop the concept, fund it, adopt what he called a memetic mindset, and make legal and bureaucratic room for it, and he proposed that the Riga centre host a cross-disciplinary summit. He also set out the ethical problems, asking whether offensive or juvenile memes could be justified against a violent enemy and noting the risk of unintended consequences.[1]"
+      ]
+    },
+    {
+      "title": "Later writing",
+      "paras": [
+        "In 2017 NATO Allied Command Transformation's OPEN Publications series published a follow-up paper by Giesea, \"Hacking Hearts and Minds\", on memetic warfare as a form of cyber conflict.[5] In 2021 he wrote \"The Terrain of Discourse\" for *American Affairs*, proposing that the contest of ideas is shaped by an environment of technologies, laws, platform rules, institutions, norms and psychology, and that shaping this terrain had become a central form of power.[6]"
+      ]
+    },
+    {
+      "title": "Political activity",
+      "paras": [
+        "In 2016 Giesea supported Trump's campaign. With the blogger [[Mike Cernovich]] he helped organise the DeploraBall in Washington in January 2017.[3] Motherboard's 2017 article on meme warfare connected his NATO essay with the pro-Trump online meme campaigns of the 2016 election, which supporters called the [[Great Meme War]].[2]",
+        "Giesea later turned against Trump. In a 2024 essay he wrote that his break was rooted in a refusal to accept authoritarian rule, that he had come to see the attack on the Capitol on 6 January 2021 as a coup attempt, and that he had voted for [[Kamala Harris]].[4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetic warfare",
+    "NATO Strategic Communications Centre of Excellence",
+    "Great Meme War",
+    "Psychological operations",
+    "Information warfare"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Giesea, Jeff",
+      "year": 2015,
+      "title": "It's Time to Embrace Memetic Warfare",
+      "journal": "Defence Strategic Communications",
+      "volume": "1",
+      "pages": "67 to 75",
+      "doi": "10.30966/2018.RIGA.1.4",
+      "url": "https://stratcomcoe.org/publications/download/jeff_gisea.pdf"
+    },
+    {
+      "kind": "web",
+      "author": "Siegel, Jacob",
+      "title": "Is America Prepared for Meme Warfare?",
+      "site": "Vice (Motherboard)",
+      "url": "https://www.vice.com/en/article/meme-warfare/",
+      "date": "2017-01-31"
+    },
+    {
+      "kind": "web",
+      "author": "Gray, Rosie; Mac, Ryan",
+      "title": "Peter Thiel Met With The Racist Fringe As He Went All In On Trump",
+      "site": "BuzzFeed News",
+      "url": "https://www.buzzfeednews.com/article/rosiegray/peter-thiel-donald-trump-white-nationalist-support",
+      "date": "2020-09-11"
+    },
+    {
+      "kind": "web",
+      "author": "Giesea, Jeff",
+      "title": "Why I rejected Caesarism on the American right",
+      "site": "Substack",
+      "url": "https://jeffgiesea.substack.com/p/break-from-insurrectionism",
+      "date": "2024-11-04"
+    },
+    {
+      "kind": "web",
+      "author": "Giesea, Jeff",
+      "title": "Hacking Hearts and Minds",
+      "site": "OPEN Publications (NATO Allied Command Transformation), on Medium",
+      "url": "https://medium.com/@OPENpubs/hacking-hearts-and-minds-55a09692634",
+      "date": "2017"
+    },
+    {
+      "kind": "paper",
+      "author": "Giesea, Jeff",
+      "year": 2021,
+      "title": "The Terrain of Discourse",
+      "journal": "American Affairs",
+      "volume": "5",
+      "issue": "2",
+      "url": "https://americanaffairsjournal.org/2021/05/the-terrain-of-discourse/"
+    }
+  ]
+}

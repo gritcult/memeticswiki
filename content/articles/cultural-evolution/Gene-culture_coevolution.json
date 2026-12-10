@@ -1,0 +1,234 @@
+{
+  "title": "Gene-culture coevolution",
+  "type": "theory",
+  "short": "The study of how genetic and cultural evolution interact, with culture creating new selection pressures on genes and genes shaping what culture can be learned.",
+  "aliases": [
+    "Culture-gene coevolution",
+    "Gene-culture coevolutionary theory",
+    "GCC"
+  ],
+  "categories": [
+    "Cultural evolution",
+    "Core concepts"
+  ],
+  "infobox": {
+    "Developed by": "[[Luigi Luca Cavalli-Sforza]] and [[Marcus Feldman]]; [[Robert Boyd]] and [[Peter Richerson]]; Charles Lumsden and E. O. Wilson; William Durham",
+    "First models": "1970s",
+    "Field": "Population genetics, evolutionary anthropology, cultural evolution",
+    "Related": "[[Dual inheritance theory]], [[Meme-gene coevolution]], [[Sociobiology]]"
+  },
+  "lead": [
+    "**Gene-culture coevolution** is the branch of evolutionary theory that studies how genetic and cultural evolution affect each other. Cultural practices change the environment in which genes are selected, as when dairy farming favoured genes for digesting milk in adulthood, and genetically evolved capacities and preferences in turn affect which cultural traits are learned and kept.[1][2] It is a core part of [[Dual inheritance theory|dual inheritance theory]] and has been modelled mathematically since the 1970s.[3][4]",
+    "The meme-centred version of the idea is [[Meme-gene coevolution|meme-gene coevolution]]: [[Susan Blackmore]] argued that memes, once they began to spread, drove the genetic evolution of the human brain.[5] Most gene-culture coevolution research uses population genetic models of traits rather than memes, but the two share the claim that culture is an evolutionary force in its own right and not only a product of genes.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Origins",
+      "paras": [
+        "The first formal models came from [[Luigi Luca Cavalli-Sforza]] and [[Marcus Feldman]], who in 1976 analysed how natural selection acts on a trait whose transmission is partly genetic and partly cultural.[4] [[Robert Boyd]] and [[Peter Richerson]] built gene-culture interaction into their dual inheritance models from the same period, culminating in Culture and the Evolutionary Process (1985).[3][6]",
+        "The biologist [[E. O. Wilson]], founder of [[Sociobiology|sociobiology]], and the physicist [[Charles J. Lumsden|Charles Lumsden]] proposed their own theory in Genes, Mind, and Culture (1981), built around units they called culturgens and the idea that genetically based learning rules bias which culturgens people adopt.[7] The anthropologist [[William H. Durham|William Durham]]'s Coevolution (1991) surveyed case studies, arguing that genes and culture are two linked but separate systems of inheritance, each with its own processes of change.[8]"
+      ]
+    },
+    {
+      "title": "Case studies",
+      "paras": [
+        {
+          "list": [
+            "Lactase persistence. In most people the ability to digest lactose fades after infancy. Clare Holden and [[Ruth Mace]] used comparative methods that control for shared ancestry and found that adult lactose digestion is best explained as an adaptation to dairying.[9] [[Sarah Tishkoff]] and colleagues showed that East African pastoralists carry different genetic variants for lactase persistence from Europeans, a case of convergent evolution driven by the shared cultural practice of milking animals, with selection over roughly the past 7,000 years.[10]",
+            "Starch digestion. [[George H. Perry|George Perry]] and colleagues found that people from populations with traditionally high-starch diets carry on average more copies of the salivary amylase gene AMY1 than people from populations with low-starch diets.[11]",
+            "Sickle cell and agriculture. [[Frank Livingstone]] argued in 1958 that the clearing of West African forest for yam farming created conditions for malaria-carrying mosquitoes, which in turn favoured the sickle cell allele that gives some protection against malaria. Durham later showed that Kwa-speaking yam farmers carry the allele at higher frequencies than neighbouring Kwa speakers who farm differently, and treated this as a classic case of culture changing genetic selection.[12][8][16]"
+          ]
+        },
+        "[[Kevin Lala|Kevin Laland]], John Odling-Smee and Sean Myles reviewed this evidence in 2010, noting that scans of human genetic variation show hundreds of genes subject to recent positive selection, often in response to human activities.[1] Richerson, Boyd and Henrich argued the same year that culture usually changes faster than genes and so takes the leading role, creating new environments to which genes then adapt.[2]"
+      ]
+    },
+    {
+      "title": "Deeper history",
+      "paras": [
+        "Some researchers argue that gene-culture coevolution shaped the human species long before agriculture. [[Joseph Henrich]] argued in The Secret of Our Success (2016) that cultural know-how such as cooking, tool use and shared norms created selection pressures that changed human bodies and minds, so that humans became a species dependent on culture.[13] Laland, Odling-Smee and Feldman linked this to niche construction, in which organisms, and humans especially, modify their own environments and so alter the selection they face.[14] How far such effects reach back into the deeper history of the human lineage is still uncertain.[2]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Memetics and gene-culture coevolution agree that cultural evolution can act back on genes. Blackmore's version, meme-gene coevolution, argued that once people could imitate, memes created a selection pressure for brains better at copying them, which she proposed as an explanation for the unusual size of the human brain and for language.[5] Gene-culture coevolution theorists rarely use the word meme, and model cultural traits that may blend, be learned with errors or be inferred rather than copied, but their basic picture, two inheritance systems interacting over time, is close to hers.[2][3][15]",
+        "The two also differ on direction. Lumsden and Wilson held that genetically based learning rules keep culture in check, while Blackmore and the dual inheritance theorists stressed that cultural variants can spread whether or not they benefit the genes of their carriers.[7][5][3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Dual inheritance theory",
+    "Meme-gene coevolution",
+    "Sociobiology",
+    "Cultural evolution",
+    "Marcus Feldman"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Laland, Kevin N.; Odling-Smee, John; Myles, Sean",
+      "year": 2010,
+      "title": "How culture shaped the human genome: bringing genetics and the human sciences together",
+      "journal": "Nature Reviews Genetics",
+      "volume": "11",
+      "issue": "2",
+      "pages": "137-148",
+      "doi": "10.1038/nrg2734"
+    },
+    {
+      "kind": "paper",
+      "author": "Richerson, Peter J.; Boyd, Robert; Henrich, Joseph",
+      "year": 2010,
+      "title": "Gene-culture coevolution in the age of genomics",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "107",
+      "issue": "Supplement 2",
+      "pages": "8985-8992",
+      "doi": "10.1073/pnas.0914631107"
+    },
+    {
+      "kind": "book",
+      "author": "Boyd, Robert; Richerson, Peter J.",
+      "year": 1985,
+      "title": "Culture and the Evolutionary Process",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago",
+      "isbn": "0-226-06931-1"
+    },
+    {
+      "kind": "paper",
+      "author": "Feldman, Marcus W.; Cavalli-Sforza, L. L.",
+      "year": 1976,
+      "title": "Cultural and biological evolutionary processes, selection for a trait under complex transmission",
+      "journal": "Theoretical Population Biology",
+      "volume": "9",
+      "issue": "2",
+      "pages": "238-259",
+      "doi": "10.1016/0040-5809(76)90047-2"
+    },
+    {
+      "kind": "book",
+      "author": "Blackmore, Susan",
+      "year": 1999,
+      "title": "The Meme Machine",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "isbn": "978-0-19-286212-0"
+    },
+    {
+      "kind": "paper",
+      "author": "Richerson, Peter J.; Boyd, Robert",
+      "year": 1978,
+      "title": "A dual inheritance model of the human evolutionary process I: basic postulates and a simple model",
+      "journal": "Journal of Social and Biological Structures",
+      "volume": "1",
+      "issue": "2",
+      "pages": "127-154",
+      "doi": "10.1016/S0140-1750(78)80002-5"
+    },
+    {
+      "kind": "book",
+      "author": "Lumsden, Charles J.; Wilson, Edward O.",
+      "year": 1981,
+      "title": "Genes, Mind, and Culture: The Coevolutionary Process",
+      "publisher": "Harvard University Press",
+      "place": "Cambridge, MA",
+      "isbn": "0-674-34475-8"
+    },
+    {
+      "kind": "book",
+      "author": "Durham, William H.",
+      "year": 1991,
+      "title": "Coevolution: Genes, Culture, and Human Diversity",
+      "publisher": "Stanford University Press",
+      "place": "Stanford",
+      "isbn": "0-8047-1537-8"
+    },
+    {
+      "kind": "paper",
+      "author": "Holden, Clare; Mace, Ruth",
+      "year": 1997,
+      "title": "Phylogenetic analysis of the evolution of lactose digestion in adults",
+      "journal": "Human Biology",
+      "volume": "69",
+      "issue": "5",
+      "pages": "605-628",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9299882/"
+    },
+    {
+      "kind": "paper",
+      "author": "Tishkoff, Sarah A.; Reed, Floyd A.; Ranciaro, Alessia; Voight, Benjamin F.; Babbitt, Courtney C.; et al.",
+      "year": 2007,
+      "title": "Convergent adaptation of human lactase persistence in Africa and Europe",
+      "journal": "Nature Genetics",
+      "volume": "39",
+      "issue": "1",
+      "pages": "31-40",
+      "doi": "10.1038/ng1946"
+    },
+    {
+      "kind": "paper",
+      "author": "Perry, George H.; Dominy, Nathaniel J.; Claw, Katrina G.; Lee, Arthur S.; Fiegler, Heike; et al.",
+      "year": 2007,
+      "title": "Diet and the evolution of human amylase gene copy number variation",
+      "journal": "Nature Genetics",
+      "volume": "39",
+      "issue": "10",
+      "pages": "1256-1260",
+      "doi": "10.1038/ng2123"
+    },
+    {
+      "kind": "paper",
+      "author": "Livingstone, Frank B.",
+      "year": 1958,
+      "title": "Anthropological implications of sickle cell gene distribution in West Africa",
+      "journal": "American Anthropologist",
+      "volume": "60",
+      "issue": "3",
+      "pages": "533-562",
+      "doi": "10.1525/aa.1958.60.3.02a00110"
+    },
+    {
+      "kind": "book",
+      "author": "Henrich, Joseph",
+      "year": 2016,
+      "title": "The Secret of Our Success: How Culture Is Driving Human Evolution, Domesticating Our Species, and Making Us Smarter",
+      "publisher": "Princeton University Press",
+      "place": "Princeton",
+      "isbn": "978-0-691-16685-8"
+    },
+    {
+      "kind": "paper",
+      "author": "Laland, Kevin N.; Odling-Smee, John; Feldman, Marcus W.",
+      "year": 2000,
+      "title": "Niche construction, biological evolution, and cultural change",
+      "journal": "Behavioral and Brain Sciences",
+      "volume": "23",
+      "issue": "1",
+      "pages": "131-146",
+      "doi": "10.1017/S0140525X00002417"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph; Boyd, Robert; Richerson, Peter J.",
+      "year": 2008,
+      "title": "Five misunderstandings about cultural evolution",
+      "journal": "Human Nature",
+      "volume": "19",
+      "issue": "2",
+      "pages": "119-137",
+      "doi": "10.1007/s12110-008-9037-1"
+    },
+    {
+      "kind": "paper",
+      "author": "O'Brien, Michael J.; Laland, Kevin N.",
+      "year": 2012,
+      "title": "Genes, culture, and agriculture: an example of human niche construction",
+      "journal": "Current Anthropology",
+      "volume": "53",
+      "issue": "4",
+      "pages": "434-470",
+      "doi": "10.1086/666585"
+    }
+  ]
+}

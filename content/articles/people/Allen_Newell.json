@@ -1,0 +1,52 @@
+{
+  "title": "Allen Newell",
+  "short": "American cognitive scientist (1927 to 1992), co-developer of the Soar architecture, whose learning mechanism is chunking.",
+  "aliases": [],
+  "infobox": {
+    "Born": "19 March 1927",
+    "Died": "19 July 1992",
+    "Nationality": "American",
+    "Fields": "Cognitive science, computer science, artificial intelligence",
+    "Known for": "Soar cognitive architecture; chunking in Soar"
+  },
+  "lead": [
+    "**Allen Newell** (1927 to 1992) was an American computer scientist and cognitive psychologist and a founder of artificial intelligence.[1] He appears in the study of abstraction as a co-developer of the Soar architecture, whose single learning mechanism is [[Chunking (psychology)|chunking]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "Chunking in Soar",
+      "paras": [
+        "In the Soar architecture, developed by [[John E. Laird|John Laird]], Paul Rosenbloom and Newell, chunking is the single general method by which the system learns.[2] Whenever the system solves a sub-problem, it stores the result as a new rule, a chunk, that can be applied directly the next time the same situation arises.[2]",
+        "The paper that described the mechanism, \"Chunking in Soar: The anatomy of a general learning mechanism\" (1986), is a standard reference for the idea that learning builds larger units out of smaller ones, a process closely related to abstraction.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Chunking (psychology)"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Allen Newell (Q439245)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q439245"
+    },
+    {
+      "kind": "paper",
+      "author": "Laird, John E.; Rosenbloom, Paul S.; Newell, Allen",
+      "year": 1986,
+      "title": "Chunking in Soar: The anatomy of a general learning mechanism",
+      "journal": "Machine Learning",
+      "volume": "1",
+      "issue": "1",
+      "pages": "11-46",
+      "doi": "10.1007/BF00116249"
+    }
+  ],
+  "type": "person",
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Artificial intelligence"
+  ]
+}

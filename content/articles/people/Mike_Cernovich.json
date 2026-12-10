@@ -1,0 +1,64 @@
+{
+  "title": "Mike Cernovich",
+  "type": "person",
+  "short": "American right-wing social media personality and blogger who co-organised the DeploraBall with Jeff Giesea in January 2017.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Born": "17 November 1977",
+    "Nationality": "American",
+    "Fields": "Blogging; political commentary",
+    "Known for": "Danger and Play blog; DeploraBall (2017)"
+  },
+  "lead": [
+    "**Mike Cernovich** (born 1977) is an American right-wing social media personality, blogger and political commentator.[1][2] He appears in the history of [[Meme warfare|meme warfare]] through his association with [[Jeff Giesea]], with whom he helped organise the DeploraBall in Washington in January 2017.[3]"
+  ],
+  "sections": [
+    {
+      "title": "Public role",
+      "paras": [
+        "Cernovich began blogging in the 2000s and launched the site Danger and Play in 2011. During the 2016 presidential campaign he turned it into a political blog and became an early supporter of [[Donald Trump]].[2]",
+        "Giesea's essay on memetic warfare for the [[NATO Strategic Communications Centre of Excellence]] was linked by Motherboard in 2017 to the pro-Trump online meme campaigns of the 2016 election, which supporters called the [[Great Meme War]].[4] Giesea and Cernovich organised the DeploraBall, an event held in Washington in January 2017.[3]",
+        "Cernovich has described himself as part of the new right, and some commentators place him in the alt-lite.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Jeff Giesea",
+    "Great Meme War",
+    "Meme warfare"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Mike Cernovich (Q19877764)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q19877764"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Mike Cernovich",
+      "url": "https://en.wikipedia.org/wiki/Mike_Cernovich"
+    },
+    {
+      "kind": "web",
+      "author": "Gray, Rosie; Mac, Ryan",
+      "title": "Peter Thiel Met With The Racist Fringe As He Went All In On Trump",
+      "site": "BuzzFeed News",
+      "url": "https://www.buzzfeednews.com/article/rosiegray/peter-thiel-donald-trump-white-nationalist-support",
+      "date": "2020-09-11"
+    },
+    {
+      "kind": "web",
+      "author": "Siegel, Jacob",
+      "title": "Is America Prepared for Meme Warfare?",
+      "site": "Vice (Motherboard)",
+      "url": "https://www.vice.com/en/article/meme-warfare/",
+      "date": "2017-01-31"
+    }
+  ]
+}

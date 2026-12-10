@@ -1,0 +1,64 @@
+{
+  "title": "Ruth Mace",
+  "type": "person",
+  "short": "British evolutionary anthropologist at University College London who used phylogenetic methods to study cultural and gene-culture evolution.",
+  "aliases": [
+    "Mace"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "9 October 1961",
+    "Nationality": "British",
+    "Fields": "Evolutionary anthropology",
+    "Known for": "Phylogenetic approaches to cultural evolution"
+  },
+  "lead": [
+    "**Ruth Mace** (born 1961) is a British evolutionary biologist and anthropologist, born in London and educated at Wadham College, Oxford, who has worked at the University of East Anglia and at University College London.[1] She is cited in [[Cultural evolution]] and [[Gene-culture coevolution]] for work with Clare Holden using comparative methods on cultural data.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Comparative methods",
+      "paras": [
+        "In 1997 Holden and Mace used comparative methods that control for shared ancestry and found that adult lactose digestion is best explained as an adaptation to dairying, a standard example of gene-culture coevolution.[3]",
+        "In 2005 Mace and Holden argued in Trends in Ecology and Evolution that basic vocabulary fits a tree model of evolution well and that language trees can be used to test hypotheses about cultural history and adaptation.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cultural evolution",
+    "Gene-culture coevolution"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Ruth Mace (Q28382536)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q28382536"
+    },
+    {
+      "kind": "paper",
+      "author": "Mace, Ruth; Holden, Clare J.",
+      "year": 2005,
+      "title": "A phylogenetic approach to cultural evolution",
+      "journal": "Trends in Ecology and Evolution",
+      "volume": "20",
+      "issue": "3",
+      "pages": "116-121",
+      "doi": "10.1016/j.tree.2004.12.002"
+    },
+    {
+      "kind": "paper",
+      "author": "Holden, Clare; Mace, Ruth",
+      "year": 1997,
+      "title": "Phylogenetic analysis of the evolution of lactose digestion in adults",
+      "journal": "Human Biology",
+      "volume": "69",
+      "issue": "5",
+      "pages": "605-628",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9299882/"
+    }
+  ]
+}

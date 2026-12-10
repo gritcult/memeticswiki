@@ -1,0 +1,53 @@
+{
+  "title": "Ruslan Salakhutdinov",
+  "type": "person",
+  "short": "Computer scientist at Carnegie Mellon University and co-author of a 2015 model that learned new handwritten characters from a single example.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Artificial intelligence",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Fields": "Machine learning",
+    "Notable works": "\"Human-level concept learning through probabilistic program induction\" (2015, with Brenden Lake and Joshua Tenenbaum)"
+  },
+  "lead": [
+    "**Ruslan Salakhutdinov** is a computer scientist and professor of computer science at Carnegie Mellon University.[1] He appears in the literature on [[Concept formation]] as a co-author, with Brenden Lake and [[Joshua Tenenbaum]], of a 2015 paper in Science on learning concepts from very few examples.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Salakhutdinov took his PhD at the University of Toronto in 2009 under Geoffrey Hinton, whom he met in 2004.[1] He was Apple's director of AI research from 2016 to 2020.[1]"
+      ]
+    },
+    {
+      "title": "Concept learning",
+      "paras": [
+        "Lake, Salakhutdinov and Tenenbaum reported in 2015 a model that learned new handwritten characters from a single example by representing them as simple programs for drawing strokes.[2] It matched human performance on some tasks.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Concept formation"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Ruslan Salakhutdinov",
+      "url": "https://en.wikipedia.org/wiki/Ruslan_Salakhutdinov"
+    },
+    {
+      "kind": "paper",
+      "author": "Lake, Brenden M.; Salakhutdinov, Ruslan; Tenenbaum, Joshua B.",
+      "year": 2015,
+      "title": "Human-level concept learning through probabilistic program induction",
+      "journal": "Science",
+      "volume": "350",
+      "issue": "6266",
+      "pages": "1332-1338",
+      "doi": "10.1126/science.aab3050"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Robin Dunbar",
+  "type": "person",
+  "short": "British evolutionary psychologist at University College London, known for Dunbar's number and for co-authoring a study of gossip and cultural transmission.",
+  "aliases": [
+    "Dunbar"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "28 June 1947",
+    "Nationality": "British",
+    "Fields": "Evolutionary psychology, anthropology",
+    "Known for": "Dunbar's number; the social brain hypothesis",
+    "Notable works": "\"A bias for social information in human cultural transmission\" (2006, with Mesoudi and Whiten)"
+  },
+  "lead": [
+    "**Robin Dunbar** (born 1947) is a British evolutionary psychologist and anthropologist, born in Liverpool and educated at Magdalen College, Oxford, who worked at University College London.[1] He is known for Dunbar's number, and he appears in cultural evolution research as the supervisor of [[Alex Mesoudi]] and a co-author of an experiment on social information.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Cultural transmission",
+      "paras": [
+        "Mesoudi took an MSc in evolutionary psychology at the University of Liverpool under Dunbar's supervision.[2] In 2006 Mesoudi, [[Andrew Whiten]] and Dunbar passed information along chains of participants and found that gossip about intense third-party relationships was transmitted more accurately and in greater quantity than equivalent non-social information.[3] The study is discussed under [[Memetic selection]].[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Alex Mesoudi",
+    "Memetic selection"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Robin Dunbar (Q1935522)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1935522"
+    },
+    {
+      "kind": "web",
+      "author": "Mesoudi, Alex",
+      "title": "Curriculum Vitae",
+      "site": "alexmesoudi.com",
+      "url": "https://alexmesoudi.com/uploads/alex_mesoudi_cv.pdf"
+    },
+    {
+      "kind": "paper",
+      "author": "Mesoudi, Alex; Whiten, Andrew; Dunbar, Robin",
+      "year": 2006,
+      "title": "A bias for social information in human cultural transmission",
+      "journal": "British Journal of Psychology",
+      "volume": "97",
+      "issue": "3",
+      "pages": "405-423",
+      "doi": "10.1348/000712605X85871"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "title": "Steven Heine",
+  "type": "person",
+  "short": "Canadian cultural psychologist at the University of British Columbia and co-author of the 2010 WEIRD paper with Joseph Henrich and Ara Norenzayan.",
+  "aliases": [
+    "Steven J. Heine"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Nationality": "Canadian",
+    "Fields": "Cultural psychology",
+    "Notable works": "\"The weirdest people in the world?\" (2010, with Joseph Henrich and Ara Norenzayan)"
+  },
+  "lead": [
+    "**Steven Heine** is a Canadian psychologist, a professor in the Department of Psychology at the University of British Columbia, who studies cultural psychology, especially differences between Western and East Asian cultures.[1] With [[Joseph Henrich]] and Ara Norenzayan he wrote \"The weirdest people in the world?\", published in Behavioral and Brain Sciences in 2010.[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "The WEIRD argument",
+      "paras": [
+        "The paper argued that behavioural scientists routinely generalise about humanity from people in Western, educated, industrialised, rich and democratic societies, and that these people are often outliers on measures from visual perception to fairness and moral reasoning.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Joseph Henrich"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Steven J. Heine",
+      "url": "https://en.wikipedia.org/wiki/Steven_Heine_(psychologist)"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph; Heine, Steven J.; Norenzayan, Ara",
+      "year": 2010,
+      "title": "The weirdest people in the world?",
+      "journal": "Behavioral and Brain Sciences",
+      "volume": "33",
+      "issue": "2-3",
+      "pages": "61-83",
+      "doi": "10.1017/S0140525X0999152X"
+    }
+  ]
+}

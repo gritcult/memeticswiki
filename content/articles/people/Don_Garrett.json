@@ -1,0 +1,46 @@
+{
+  "title": "Don Garrett",
+  "type": "person",
+  "short": "American philosopher and Hume scholar whose term 'revival set' is used for the ideas a word can call up.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "1953",
+    "Nationality": "American",
+    "Known for": "The 'revival set' term in readings of Hume on abstract ideas",
+    "Notable works": "Cognition and Commitment in Hume's Philosophy (1997)"
+  },
+  "lead": [
+    "**Don Garrett** (born 1953) is an American philosopher and the author of *Cognition and Commitment in Hume's Philosophy* (1997).[1][2] In the study of [[Abstract ideas]] he is cited for the term 'revival set', the group of ideas that a general term can call up.[2]"
+  ],
+  "sections": [
+    {
+      "title": "The revival set",
+      "paras": [
+        "Later commentators, following Garrett, call the group of ideas that a term can call up its 'revival set'.[2] His book appeared from Oxford University Press in 1997 and is an interpretive study of [[David Hume]]'s philosophy.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstract ideas"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Don Garrett (Q112390623)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q112390623"
+    },
+    {
+      "kind": "book",
+      "author": "Garrett, Don",
+      "year": 1997,
+      "title": "Cognition and Commitment in Hume's Philosophy",
+      "publisher": "Oxford University Press"
+    }
+  ]
+}

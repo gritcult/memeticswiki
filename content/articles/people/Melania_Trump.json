@@ -1,0 +1,58 @@
+{
+  "title": "Melania Trump",
+  "type": "person",
+  "short": "Slovenian-born American first lady whose name was attached to the $MELANIA memecoin launched in January 2025.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Memes and markets"
+  ],
+  "infobox": {
+    "Born": "26 April 1970",
+    "Nationality": "Slovenian and American",
+    "Fields": "Modelling; public life",
+    "Known for": "First lady of the United States (2017 to 2021; since 2025)"
+  },
+  "lead": [
+    "**Melania Trump** (born 1970) is a Slovenian-born American former model and the wife of [[Donald Trump]], first lady of the United States from 2017 to 2021 and again since 2025.[1][2] She is mentioned in the history of [[Memecoin|memecoins]] because a $MELANIA coin that she promoted launched in January 2025.[3]"
+  ],
+  "sections": [
+    {
+      "title": "The $MELANIA coin",
+      "paras": [
+        "In January 2025, about three days before her husband's second inauguration, an official $TRUMP memecoin was launched. Reuters reported that it peaked above $70 within two days and then fell to about $17, and that the $MELANIA coin promoted by Melania Trump fell from $13.05 to about $3.49 within hours.[3] Reuters reported the fall in an article on politician-linked meme coins that had backfired after the Libra scandal.[3]"
+      ]
+    },
+    {
+      "title": "Background",
+      "paras": [
+        "Born in Yugoslavia, she worked as a fashion model and started a jewellery brand in 2009.[2] She moved to the United States in 1996 and married Donald Trump in 2005.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Memecoin",
+    "Donald Trump"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Melania Trump (Q432473)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q432473"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Melania Trump",
+      "url": "https://en.wikipedia.org/wiki/Melania_Trump"
+    },
+    {
+      "kind": "web",
+      "author": "Howcroft, Elizabeth; Elliott, Lucinda; Lang, Hannah (Reuters)",
+      "title": "Politician-linked meme coins backfire after Libra scandal",
+      "site": "Irish Examiner",
+      "url": "https://www.irishexaminer.com/business/companies/arid-41578990.html",
+      "date": "2025-02-21"
+    }
+  ]
+}

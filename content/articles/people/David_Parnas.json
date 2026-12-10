@@ -1,0 +1,64 @@
+{
+  "title": "David Parnas",
+  "type": "person",
+  "short": "Canadian software engineer (born 1941) who proposed information hiding as a basis for dividing software into modules.",
+  "categories": [
+    "People",
+    "Computing",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "10 February 1941",
+    "Nationality": "Canadian",
+    "Fields": "Software engineering",
+    "Known for": "Information hiding",
+    "Notable works": "\"On the criteria to be used in decomposing systems into modules\" (1972)"
+  },
+  "lead": [
+    "**David Parnas** (born 1941) is a Canadian software engineer and computer scientist.[1] He is known in this field for his 1972 paper on modular design, which proposed dividing software according to the design decisions each module hides, the principle of information hiding.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Contribution to the study of abstraction",
+      "paras": [
+        "The paper \"On the criteria to be used in decomposing systems into modules\" appeared in Communications of the ACM in 1972.[2] It proposed that modules should be drawn around design decisions likely to change, with each module hiding its decision from the others.[2] That is one of the two senses of abstraction in programming: Timothy Colburn and Gary Shute later contrasted the mathematician's abstraction, which neglects information, with the programmer's, which hides information that still runs underneath.[3]",
+        "Information hiding is one form of [[Abstraction (computer science)]]."
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstraction",
+    "Abstraction (computer science)",
+    "Leaky abstraction"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "David Parnas (Q92876)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q92876"
+    },
+    {
+      "kind": "paper",
+      "author": "Parnas, D. L.",
+      "year": 1972,
+      "title": "On the criteria to be used in decomposing systems into modules",
+      "journal": "Communications of the ACM",
+      "volume": "15",
+      "issue": "12",
+      "pages": "1053-1058",
+      "doi": "10.1145/361598.361623"
+    },
+    {
+      "kind": "paper",
+      "author": "Colburn, Timothy; Shute, Gary",
+      "year": 2007,
+      "title": "Abstraction in Computer Science",
+      "journal": "Minds and Machines",
+      "volume": "17",
+      "issue": "2",
+      "pages": "169-184",
+      "doi": "10.1007/s11023-007-9061-7"
+    }
+  ]
+}

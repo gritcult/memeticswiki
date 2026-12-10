@@ -1,0 +1,174 @@
+{
+  "title": "Fidelity, fecundity and longevity",
+  "type": "concept",
+  "short": "The three qualities that Richard Dawkins said make a replicator successful: accurate copying, many copies, and long-lasting copies. Memetics applied them to memes.",
+  "aliases": [
+    "Copying-fidelity",
+    "Copying fidelity",
+    "Fidelity (memetics)",
+    "Fecundity (memetics)",
+    "Longevity (memetics)",
+    "Memetic fidelity",
+    "Fecundity",
+    "Longevity, fecundity and copying-fidelity"
+  ],
+  "categories": [
+    "Memetics",
+    "Core concepts"
+  ],
+  "madru": "Fidelity, memetic",
+  "infobox": {
+    "Proposed by": "[[Richard Dawkins]], The Selfish Gene (1976)",
+    "Applies to": "Any [[Replicator|replicator]], including genes and [[Meme|memes]]",
+    "Field": "[[Memetics]], evolutionary biology"
+  },
+  "lead": [
+    "**Fidelity, fecundity and longevity** are the three qualities that, according to [[Richard Dawkins]], make a [[Replicator|replicator]] successful. Copying-fidelity is how accurately it is copied, fecundity how many copies it makes and how fast, and longevity how long each copy lasts. Dawkins set them out for genes in [[The Selfish Gene]] (1976) and then applied them to [[Meme|memes]], writing that the qualities that make for high survival value among memes must in general be the same: \"longevity, fecundity, and copying-fidelity\".[1][2]",
+    "The triad became a standard part of [[Memetics|memetics]], and copying-fidelity became the focus of its sharpest criticism, since cultural items seem to change every time they are passed on.[1][3]"
+  ],
+  "sections": [
+    {
+      "title": "In The Selfish Gene",
+      "paras": [
+        "Dawkins introduced the three qualities in the second chapter of The Selfish Gene, on the first replicators in the primordial soup.[1][2] The Stanford Encyclopedia of Philosophy notes that in The Extended Phenotype the longevity that matters is that of the gene type, in the form of copies through descent, although the 1976 definition also included the stability of individual copies; no gene as a physical object lasts very long.[2]",
+        "In the meme chapter he applied the same reasoning to culture.[1]",
+        {
+          "list": [
+            "Longevity: the longevity of any one copy of a meme is probably unimportant. Dawkins's copy of the tune \"Auld Lang Syne\" would last only for the rest of his life, and his printed copy not much longer, but he expected copies of the tune on paper and in people's brains for centuries.",
+            "Fecundity: \"As in the case of genes, fecundity is much more important than longevity of particular copies.\" A scientific idea's spread might be measured by counting citations in successive years, a popular tune's by the number of people heard whistling it, a shoe style's by sales figures. Some memes, such as popular songs and stiletto heels, spread fast but do not last; others, such as Jewish religious laws, have lasted thousands of years, usually because written records can be so permanent.",
+            "Copying-fidelity: here, Dawkins admitted, \"I am on shaky ground\". Every time a scientist passes on an idea he is likely to change it, so meme transmission seems subject to continuous mutation and blending. Dawkins suggested the appearance might be illusory, as the apparent blending of genetic traits such as height is, and defined an idea-meme as the essential basis of an idea held in common by all brains that understand it, so that individual differences of interpretation are not part of the meme."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "In memetics",
+      "paras": [
+        "[[Francis Heylighen]]'s entry on memetics for the Principia Cybernetica Web gave plain examples of each quality. Fidelity: photocopies of photocopies of a painting soon make it unrecognisable. Fecundity: an industrial printing press makes far more copies of a text than an office copier. Longevity: a drawing etched in sand is likely to be wiped out before anyone can copy it. He argued that memes can be passed between any two people in minutes and so have potentially much higher fecundity than genes, but much lower copying-fidelity, and that this variability makes memes hard to delimit.[3]",
+        "[[Susan Blackmore]] used the triad to explain the evolution of language. Sounds are more fecund than gestures, since everyone within earshot hears a shout; speech built from discrete phonemes and words is copied with higher fidelity, a kind of digitisation that reduces errors. Later, writing gave a great leap in longevity and fidelity, and the printing press raised fecundity, followed by ever better copying machinery from the telegraph to the internet.[4]"
+      ]
+    },
+    {
+      "title": "The fidelity problem",
+      "paras": [
+        "Copying-fidelity became the main battleground over memetics. Dawkins himself listed less precise copying among the ways memes differ from genes in The Extended Phenotype (1982).[5] In his foreword to Blackmore's [[The Meme Machine]] (1999) he argued that high fidelity can come from copying instructions rather than products: people shown how to fold an origami junk pass on instructions that correct themselves as they are followed, so that individual errors are not inherited.[6][7]",
+        "[[Dan Sperber]] replied that this assumes what needs explaining, and that most cultural recurrence comes from people reconstructing items from knowledge they already have rather than from faithful copying.[7] [[Scott Atran]] argued that in culture, unlike genetics, high-fidelity transmission is the exception, not the rule.[8] [[Bruce Edmonds]] made faithful replication with low error, over long unbroken lineages, one condition of the conclusive case study he demanded of memetics in 2002.[9] The wider debate is covered in [[Criticism of memetics]]."
+      ]
+    },
+    {
+      "title": "In the MADRU wiki",
+      "paras": [
+        "The preserved MADRU wiki called the three \"the big three meme properties\", with separate pages on memetic fidelity and fecundity that reused Heylighen's definitions; its page on the replicator glossed them as copying-fidelity (\"fuzziness\"), fecundity (\"rate of copy\") and longevity (\"stickiness\").[10][11][12]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Replicator",
+    "Meme",
+    "Memetic selection",
+    "Memetic drift",
+    "Criticism of memetics"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "chapter": "11, Memes: the new replicators"
+    },
+    {
+      "kind": "web",
+      "author": "Wilkins, John S.; Bourrat, Pierrick",
+      "title": "Replication and Reproduction",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/replication/",
+      "date": "2022-10-27"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis",
+      "title": "Memetics",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/MEMES.html",
+      "date": "2001-11-23"
+    },
+    {
+      "kind": "paper",
+      "author": "Blackmore, Susan",
+      "year": 2000,
+      "title": "The Power of Memes",
+      "journal": "Scientific American",
+      "volume": "283",
+      "issue": "4",
+      "pages": "64-73",
+      "doi": "10.1038/scientificamerican1000-64",
+      "url": "https://www.susanblackmore.uk/articles/the-power-of-memes/"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1999,
+      "title": "The Extended Phenotype: The Long Reach of the Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "edition": "revised edition (first published 1982)",
+      "chapter": "6, Organisms, groups and memes: replicators or vehicles?"
+    },
+    {
+      "kind": "chapter",
+      "author": "Dawkins, Richard",
+      "year": 1999,
+      "title": "Foreword",
+      "book": "The Meme Machine, by Susan Blackmore",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "pages": "xii"
+    },
+    {
+      "kind": "chapter",
+      "author": "Sperber, Dan",
+      "year": 2000,
+      "title": "An Objection to the Memetic Approach to Culture",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "editor": "Robert Aunger",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "pages": "163-173"
+    },
+    {
+      "kind": "paper",
+      "author": "Atran, Scott",
+      "year": 2001,
+      "title": "The trouble with memes: Inference versus imitation in cultural creation",
+      "journal": "Human Nature",
+      "volume": "12",
+      "issue": "4",
+      "pages": "351-381",
+      "doi": "10.1007/s12110-001-1003-0"
+    },
+    {
+      "kind": "paper",
+      "author": "Edmonds, Bruce",
+      "year": 2002,
+      "title": "Three Challenges for the Survival of Memetics",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "6",
+      "url": "http://cfpm.org/jom-emit/2002/vol6/edmonds_b_letter.html"
+    },
+    {
+      "kind": "madru",
+      "page": "Fidelity, memetic"
+    },
+    {
+      "kind": "madru",
+      "page": "Fecundity"
+    },
+    {
+      "kind": "madru",
+      "page": "Replicator"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "title": "Richard Brodie",
+  "type": "person",
+  "short": "American programmer (born 1959), original author of Microsoft Word, who wrote the 1996 popular memetics book Virus of the Mind.",
+  "aliases": [
+    "Richard Reeves Brodie",
+    "Brodie"
+  ],
+  "categories": [
+    "People",
+    "Memetics",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "1959",
+    "Nationality": "American",
+    "Occupation": "Software developer, writer, speaker, poker player",
+    "Known for": "Original author of Microsoft Word; [[Virus of the Mind]]",
+    "Notable works": "Getting Past OK (1993); Virus of the Mind: The New Science of the Meme (1996)",
+    "Website": "Meme Central (memecentral.com)"
+  },
+  "lead": [
+    "**Richard Brodie** (born 1959) is an American software developer, writer and poker player. He was the original programmer of Microsoft Word and later served as Bill Gates's technical assistant.[1][2][3] After leaving Microsoft he wrote two self-help books, the second of which, [[Virus of the Mind]] (1996), was one of the first popular books on [[Meme|memes]].[3][4]",
+    "Through the book and his website, Meme Central, Brodie spread the idea of the [[Mind virus|mind virus]] to a general readership in the second half of the 1990s.[4][5] Wikipedia's history of memetics names him with [[Aaron Lynch]] as a leading internalist, one of those who treated memes as information held in the mind.[6]"
+  ],
+  "sections": [
+    {
+      "title": "Software career",
+      "paras": [
+        "Brodie studied at Harvard but left without a degree; the Computer History Museum records that [[Charles Simonyi]] first hired him at Xerox PARC in 1979, where Simonyi had led work on the Bravo editor for the Alto computer.[1][2] When Simonyi moved to Microsoft in 1981 to build its application programs, he hired Brodie again.[1][2]",
+        "From the summer of 1982 Brodie worked on a word processor controlled by a mouse, finished in October 1983 and released as Microsoft Word for MS-DOS.[1] It formatted text on screen as the user typed and supported style sheets, multiple windows, footnotes and mail merge.[1] Brodie describes himself as the original author of Microsoft Word and as having served as Gates's technical assistant.[3] Wikipedia's biography adds that he later returned to Microsoft in the early 1990s as lead developer on the project that became Microsoft Access, leaving again in 1994.[2]"
+      ]
+    },
+    {
+      "title": "Writing and memetics",
+      "paras": [
+        "Brodie's first book, Getting Past OK: The Self-Help Book for People Who Don't Need Help, was published in 1993.[2] His second, [[Virus of the Mind]], published by Integral Press in Seattle in 1996, presented memes as the programming of the mind and argued that the most successful of them spread by pressing evolved psychological buttons such as danger, food and sex.[4][7][5] Brodie promoted it through Meme Central, which carried a memetics FAQ, the book's introduction and a newsletter called Meme Update, and through television and radio appearances.[5][4]",
+        "He approached memetics from a practical, self-help angle: the remedy he offered was living at what he called Level 3, consciously choosing which memes to allow into one's life.[5] Academic memeticists cited him mainly for his very broad definition of the meme; [[Susan Blackmore]] noted in 1998 that he counted all conditioning as memetic.[8] Hay House later bought the rights to both of his books and reissued them.[2][9]"
+      ]
+    },
+    {
+      "title": "Poker",
+      "paras": [
+        "Brodie took up tournament poker professionally in 2003.[2] Card Player credits him with 25 recorded tournament cashes, including finishes at the World Series of Poker and on the World Poker Tour, and with recorded earnings of about $240,000.[10] His best World Series result listed there is eighth place in the $10,000 Limit Hold'em Championship in 2011.[10]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Virus of the Mind",
+    "Mind virus",
+    "Aaron Lynch",
+    "Thought Contagion"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Shustek, Leonard J.",
+      "title": "Microsoft Word for Windows Version 1.1a Source Code",
+      "site": "Computer History Museum",
+      "url": "https://computerhistory.org/blog/microsoft-word-for-windows-1-1a-source-code/",
+      "date": "2014-03-25"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Richard Brodie (programmer)",
+      "url": "https://en.wikipedia.org/wiki/Richard_Brodie_(programmer)"
+    },
+    {
+      "kind": "archive",
+      "author": "Brodie, Richard",
+      "year": 2001,
+      "title": "Richard Brodie's Home Page",
+      "site": "Meme Central, Wayback Machine capture of 3 February 2001",
+      "url": "https://web.archive.org/web/20010203065100/http://www.memecentral.com/rbrodie.htm"
+    },
+    {
+      "kind": "archive",
+      "author": "Brodie, Richard",
+      "year": 2001,
+      "title": "Virus of the Mind (book page)",
+      "site": "Meme Central, Wayback Machine capture of 6 April 2001",
+      "url": "https://web.archive.org/web/20010406135528/http://www.memecentral.com/votm.htm"
+    },
+    {
+      "kind": "archive",
+      "author": "Brodie, Richard",
+      "year": 2000,
+      "title": "Meme Central: Memes, Memetics, and Mind Virus Resource",
+      "site": "Meme Central, Wayback Machine capture of 11 May 2000",
+      "url": "https://web.archive.org/web/20000511114057/http://www.memecentral.com/"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Memetics",
+      "url": "https://en.wikipedia.org/wiki/Memetics"
+    },
+    {
+      "kind": "web",
+      "title": "Virus of the mind: the new science of the meme (editions)",
+      "site": "Open Library",
+      "url": "https://openlibrary.org/works/OL3006433W"
+    },
+    {
+      "kind": "paper",
+      "author": "Blackmore, Susan",
+      "year": 1998,
+      "title": "Imitation and the Definition of a Meme",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "2",
+      "pages": "159-170",
+      "url": "http://cfpm.org/jom-emit/1998/vol2/blackmore_s.html"
+    },
+    {
+      "kind": "web",
+      "title": "Virus of the mind: the new science of the meme (Hay House, 2009, ISBN 9781401924683)",
+      "site": "Open Library",
+      "url": "https://openlibrary.org/isbn/9781401924683"
+    },
+    {
+      "kind": "web",
+      "title": "Richard Brodie: poker player profile",
+      "site": "Card Player",
+      "url": "https://www.cardplayer.com/poker-players/783-richard-brodie"
+    }
+  ]
+}

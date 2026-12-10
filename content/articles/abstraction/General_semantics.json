@@ -1,0 +1,228 @@
+{
+  "title": "General semantics",
+  "type": "field",
+  "short": "Korzybski's discipline for training awareness of abstraction, so that words and beliefs are not mistaken for the things they describe.",
+  "aliases": [
+    "General Semantics",
+    "Non-Aristotelian system",
+    "Null-A"
+  ],
+  "categories": [
+    "Abstraction",
+    "Linguistics",
+    "Philosophy",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Founded by": "[[Alfred Korzybski]]",
+    "First use": "1933 ([[Science and Sanity]])",
+    "Key ideas": "[[Map and territory]], consciousness of abstracting, extensional devices",
+    "Related": "[[Ladder of abstraction]], [[S. I. Hayakawa]], [[Abstraction]]"
+  },
+  "lead": [
+    "**General semantics** is a discipline founded by [[Alfred Korzybski]] in the early 1930s that aims to make people aware of how they abstract: how the nervous system and language select a few features from events, and how people then react to the words and labels as if they were the events.[1][2] Its best-known principle is that \"the map is not the territory\".[1] Korzybski set out the system in [[Science and Sanity]] (1933) and taught it through the Institute of General Semantics, founded in Chicago in 1938.[2]",
+    "General semantics had its widest influence between the 1940s and 1970s, through popular books such as [[S. I. Hayakawa]]'s Language in Action and Stuart Chase's The Tyranny of Words, and through later offshoots including E-Prime and [[Neuro-linguistic programming|neuro-linguistic programming]].[3][4][5][6] Academic linguists and philosophers mostly kept it at a distance.[7] Its concern with labels, slogans and the spread of loaded words overlaps with the later study of [[Meme|memes]].[3][8]"
+  ],
+  "sections": [
+    {
+      "title": "Name and origins",
+      "paras": [
+        "Korzybski's first book, Manhood of Humanity (1921), defined humans as a \"time-binding\" class of life able to pass knowledge from one generation to the next.[2][9] His second asked why that ability so often produced confusion and conflict instead of progress. He called his answer general semantics, though it was less a theory of meaning than a theory of evaluation: of how organisms react to signs.[1]",
+        "The full title of Science and Sanity, An Introduction to Non-Aristotelian Systems and General Semantics, announced the programme: Korzybski compared his break with [[Aristotle|Aristotelian]] habits of language to the break of non-Euclidean geometry with Euclid.[1] His admirers in science fiction shortened \"non-Aristotelian\" to \"Null-A\", as in A. E. van Vogt's novel The World of Null-A (1948).[10]"
+      ]
+    },
+    {
+      "title": "Core ideas",
+      "paras": [
+        "Abstracting. Korzybski held that every stage of knowing selects and leaves out. The nervous system abstracts an object of perception from an event, naming abstracts a label from the perception, and description and inference abstract further.[1] He called these orders of abstraction and illustrated them with a physical model, the structural differential, which Hayakawa later redrew as the [[Ladder of abstraction|ladder of abstraction]].[1][3]",
+        "Identification. The basic error, in Korzybski's account, is to identify different orders of abstraction: for example, to react to a name or a label as if it were the thing named, or to treat a label for a person as if it captured the whole person. He linked this to the \"is\" of identity, the grammatical form that presents a classification as if it were a fact about the thing classified.[1]",
+        "Premises. Later teachers summed up the system in three premises: non-identity (the map is not the territory), non-allness (no map covers all of its territory) and self-reflexiveness (a map can be about maps, as language can be about language).[11] See [[Map and territory]].",
+        "Extensional devices. To build what he called an extensional orientation, attending to facts before words, Korzybski proposed simple habits of speech: indexing (chair 1 is not chair 2), dating (Smith 1950 is not Smith 1990), adding \"etc.\" to remind the speaker that something has been left out, quotation marks around suspect terms, and hyphens to join terms such as \"space-time\" that language wrongly splits.[12] He first grouped these under the name \"extensional devices\" in papers read in St Louis in 1935 and 1936.[12]",
+        "Consciousness of abstracting. The aim of training was a habit Korzybski called consciousness of abstracting: an awareness, at the moment of reacting, that one is responding to an abstraction and could pause before acting on it.[1][11]"
+      ]
+    },
+    {
+      "title": "Institutions",
+      "paras": [
+        "Korzybski founded the Institute of General Semantics in Chicago in 1938 with private funding, and moved it to Lakeville, Connecticut, in 1946.[2] In 1942 students in Chicago formed the society that became the International Society for General Semantics, whose journal ETC: A Review of General Semantics was edited by Hayakawa from 1943.[2][4] The two organisations merged in 2004.[2] The Institute's annual Alfred Korzybski Memorial Lecture was given in 1970 by [[Gregory Bateson]], who used it to restate the map and territory premise in terms of information.[13]"
+      ]
+    },
+    {
+      "title": "Popularisation and offshoots",
+      "paras": [
+        "The ideas reached a mass readership through popular books. The journalist Stuart Chase's The Tyranny of Words (1938) applied them to economics and politics.[5] Hayakawa's Language in Action (1939; Harcourt, Brace edition 1941), a Book-of-the-Month Club selection, became a long-lived textbook, later revised as [[Language in Thought and Action]].[3][4] The speech pathologist Wendell Johnson's People in Quandaries (1946) applied general semantics to personal adjustment.[14]",
+        "Several later movements borrowed from it. D. David Bourland Jr., a student of Korzybski, proposed in 1965 a form of English called E-Prime that drops the verb \"to be\" altogether, to avoid the \"is\" of identity; the idea was debated in a 1991 anthology published by the International Society for General Semantics.[15] [[Richard Bandler]] and [[John Grinder]] took the principle that the map is not the territory from Korzybski, crediting Science and Sanity, in The Structure of Magic (1975), the founding text of [[Neuro-linguistic programming|neuro-linguistic programming]].[6][18] [[Robert Anton Wilson]] built E-Prime and Korzybski's ideas into popular books such as Quantum Psychology (1990).[16]"
+      ]
+    },
+    {
+      "title": "Labels, propaganda and memes",
+      "paras": [
+        "General semantics grew up in the 1930s alongside public alarm about [[Propaganda|propaganda]], and its popular texts were partly manuals of defence against loaded language. Hayakawa described political denunciations of groups such as \"Reds\" or \"Wall Street\" as \"snarl-words\" and terms of approval as \"purr-words\": noises that report the speaker's feelings while looking like statements about the world.[3] Because such words are short, emotional and easy to repeat, they travel further than the descriptions they replace, a point later taken up in [[Memetics|memetics]] to explain why some labels spread widely.",
+        "The old MADRU wiki used general semantics as one of its sources for the abstraction side of its project. Its page on abstraction cited the Korzybski Institute on consciousness of abstraction and used Korzybski's term \"multi-ordinal\" for words such as \"abstract\" that carry different meanings at different levels.[8]"
+      ]
+    },
+    {
+      "title": "Criticism",
+      "paras": [
+        "Critics charged general semantics with overstated claims and a thin evidential base. The philosopher [[Max Black]] gave a critical examination of Korzybski's system in Language and Philosophy (1949).[7] [[Martin Gardner]] placed general semantics among the pseudoscientific movements in Fads and Fallacies in the Name of Science (1957).[17]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Alfred Korzybski",
+    "Science and Sanity",
+    "Map and territory",
+    "Ladder of abstraction",
+    "S. I. Hayakawa",
+    "Language in Thought and Action",
+    "Conceptual metaphor",
+    "Propaganda"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Korzybski, Alfred",
+      "year": 1994,
+      "title": "Science and Sanity: An Introduction to Non-Aristotelian Systems and General Semantics",
+      "edition": "5th",
+      "publisher": "Institute of General Semantics",
+      "place": "Englewood, New Jersey",
+      "isbn": "0-937298-01-8"
+    },
+    {
+      "kind": "web",
+      "author": "Institute of General Semantics",
+      "title": "Alfred Korzybski",
+      "site": "Institute of General Semantics",
+      "url": "https://generalsemantics.org/Alfred-Korzybski"
+    },
+    {
+      "kind": "book",
+      "author": "Hayakawa, S. I.",
+      "year": 1941,
+      "title": "Language in Action: A Guide to Accurate Thinking, Reading and Writing",
+      "publisher": "Harcourt, Brace and Company",
+      "place": "New York",
+      "pages": "58-59, 94-97",
+      "url": "https://archive.org/details/languageinaction00inhaya"
+    },
+    {
+      "kind": "web",
+      "author": "Heron, David W.",
+      "title": "Hayakawa, S(amuel) I(chiye)",
+      "site": "The Scribner Encyclopedia of American Lives, via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hayakawa-samuel-ichiye"
+    },
+    {
+      "kind": "book",
+      "author": "Chase, Stuart",
+      "year": 1938,
+      "title": "The Tyranny of Words",
+      "publisher": "Harcourt, Brace",
+      "place": "New York",
+      "url": "https://archive.org/details/tyrannyofwords00chas"
+    },
+    {
+      "kind": "book",
+      "author": "Bandler, Richard; Grinder, John",
+      "year": 1975,
+      "title": "The Structure of Magic I: A Book about Language and Therapy",
+      "publisher": "Science and Behavior Books",
+      "place": "Palo Alto, California"
+    },
+    {
+      "kind": "book",
+      "author": "Black, Max",
+      "year": 1949,
+      "title": "Language and Philosophy: Studies in Method",
+      "publisher": "Cornell University Press",
+      "place": "Ithaca, New York"
+    },
+    {
+      "kind": "madru",
+      "page": "Abstraction"
+    },
+    {
+      "kind": "book",
+      "author": "Korzybski, Alfred",
+      "year": 1921,
+      "title": "Manhood of Humanity: The Science and Art of Human Engineering",
+      "publisher": "E. P. Dutton",
+      "place": "New York",
+      "url": "https://archive.org/details/manhoodofhumanit00korzuoft"
+    },
+    {
+      "kind": "book",
+      "author": "van Vogt, A. E.",
+      "year": 1948,
+      "title": "The World of Null-A",
+      "publisher": "Simon and Schuster",
+      "place": "New York"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "About general semantics",
+      "site": "New York Society for General Semantics",
+      "url": "https://nysgs.org/About"
+    },
+    {
+      "kind": "web",
+      "author": "Kodish, Bruce I.",
+      "title": "Korzybski: A Biography (Free Online Edition), Chapter 45: Seminars, Part 3",
+      "site": "Korzybski Files",
+      "url": "https://korzybskifiles.blogspot.com/2015/02/chapter-45-seminars-part-3.html"
+    },
+    {
+      "kind": "chapter",
+      "author": "Bateson, Gregory",
+      "year": 1972,
+      "title": "Form, Substance, and Difference",
+      "book": "Steps to an Ecology of Mind",
+      "publisher": "Chandler Publishing Company",
+      "place": "San Francisco",
+      "url": "https://faculty.washington.edu/jernel/521/Form.htm"
+    },
+    {
+      "kind": "book",
+      "author": "Johnson, Wendell",
+      "year": 1946,
+      "title": "People in Quandaries: The Semantics of Personal Adjustment",
+      "publisher": "Harper and Brothers",
+      "place": "New York",
+      "url": "https://archive.org/details/peopleinquandari0000john"
+    },
+    {
+      "kind": "book",
+      "author": "Johnston, Paul Dennithorne; Bourland, D. David, Jr. (eds.)",
+      "year": 1991,
+      "title": "To Be or Not: An E-Prime Anthology",
+      "publisher": "International Society for General Semantics",
+      "place": "San Francisco"
+    },
+    {
+      "kind": "book",
+      "author": "Wilson, Robert Anton",
+      "year": 1990,
+      "title": "Quantum Psychology: How Brain Software Programs You and Your World",
+      "publisher": "New Falcon Publications",
+      "place": "Phoenix, Arizona"
+    },
+    {
+      "kind": "book",
+      "author": "Gardner, Martin",
+      "year": 1957,
+      "title": "Fads and Fallacies in the Name of Science",
+      "publisher": "Dover",
+      "place": "New York"
+    },
+    {
+      "kind": "web",
+      "author": "Suciu, Gabriel R.",
+      "title": "The Map Is Not the Territory. The Cartographers, the Humans' Territories, and the Dragons' Territories",
+      "site": "Humanising Language Teaching",
+      "url": "https://hltmag.co.uk/apr18/page/?pid=49",
+      "date": "2018-04"
+    }
+  ]
+}

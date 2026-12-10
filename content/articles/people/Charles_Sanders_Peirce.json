@@ -1,0 +1,64 @@
+{
+  "title": "Charles Sanders Peirce",
+  "type": "person",
+  "short": "American philosopher, logician and scientist (1839 to 1914) who introduced the distinction between types and tokens in 1906.",
+  "aliases": [
+    "Peirce",
+    "C. S. Peirce"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "10 September 1839",
+    "Died": "19 April 1914",
+    "Nationality": "American",
+    "Fields": "Philosophy, logic, mathematics, statistics",
+    "Known for": "The type and token distinction; pragmatism",
+    "Notable works": "\"Prolegomena to an Apology for Pragmaticism\" (1906)"
+  },
+  "lead": [
+    "**Charles Sanders Peirce** (1839 to 1914) was an American philosopher, logician, mathematician and scientist.[1] In the philosophy of [[Abstract object|abstract objects]], and so in memetics, he is cited for the distinction between types and tokens."
+  ],
+  "sections": [
+    {
+      "title": "Types and tokens",
+      "paras": [
+        "Peirce introduced the distinction between types and tokens in 1906, pointing out that a page may contain some twenty instances of the word \"the\", twenty tokens of a single type.[2][3] The word as a type is a general kind, while each printed or spoken occurrence is a particular token of it.[2]",
+        "He drew the distinction in \"Prolegomena to an Apology for Pragmaticism\", published in The Monist in 1906.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstract object"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Charles Sanders Peirce (Q187520)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q187520"
+    },
+    {
+      "kind": "web",
+      "author": "Liebesman, David",
+      "title": "Types and Tokens",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/types-tokens/",
+      "date": "2026-05-01"
+    },
+    {
+      "kind": "paper",
+      "author": "Peirce, Charles S.",
+      "year": 1906,
+      "title": "Prolegomena to an Apology for Pragmaticism",
+      "journal": "The Monist",
+      "volume": "16",
+      "issue": "4",
+      "pages": "492-546",
+      "doi": "10.5840/monist190616436"
+    }
+  ]
+}

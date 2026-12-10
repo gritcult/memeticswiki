@@ -1,0 +1,68 @@
+{
+  "title": "Heinz von Foerster",
+  "type": "person",
+  "short": "Austrian-American physicist and cybernetician (1911 to 2002) who founded second-order cybernetics, the cybernetics of observing systems.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Cybernetics",
+    "Systems theory"
+  ],
+  "infobox": {
+    "Born": "13 November 1911",
+    "Died": "2 October 2002",
+    "Nationality": "Austrian-American",
+    "Fields": "Physics, cybernetics",
+    "Known for": "Second-order cybernetics; Biological Computer Laboratory"
+  },
+  "lead": [
+    "**Heinz von Foerster** (1911 to 2002) was an Austrian-American physicist and cybernetician.[1] He edited the published transactions of the Macy conferences and, with his circle at the Biological Computer Laboratory of the University of Illinois, developed [[Second-order cybernetics]].[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Role in cybernetics",
+      "paras": [
+        "The Macy conferences brought together Norbert Wiener, [[John von Neumann]], [[Claude Shannon]] and the anthropologists [[Gregory Bateson]] and [[Margaret Mead]]; von Foerster, then a physicist, edited their transactions.[2][4] This tied him to the founding generation of [[Cybernetics]].[2]",
+        "From the late 1960s he and others turned cybernetics on itself to study observing systems, a movement called second-order cybernetics, which in turn produced theories such as [[Autopoiesis]].[2][5] The movement was developed between the late 1960s and the mid 1970s by von Foerster and his circle at the Biological Computer Laboratory, with an early push from Margaret Mead.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cybernetics",
+    "Second-order cybernetics",
+    "Autopoiesis"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Heinz von Foerster (Q78688)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q78688"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Cybernetics",
+      "url": "https://en.wikipedia.org/wiki/Cybernetics"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Second-order cybernetics",
+      "url": "https://en.wikipedia.org/wiki/Second-order_cybernetics"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Macy conferences",
+      "url": "https://en.wikipedia.org/wiki/Macy_conferences"
+    },
+    {
+      "kind": "chapter",
+      "author": "Heylighen, Francis; Joslyn, Cliff",
+      "year": 2003,
+      "title": "Cybernetics and Second-Order Cybernetics",
+      "journal": "Encyclopedia of Physical Science and Technology (3rd edition)",
+      "publisher": "Academic Press",
+      "pages": "155-169",
+      "doi": "10.1016/B0-12-227410-5/00161-7"
+    }
+  ]
+}

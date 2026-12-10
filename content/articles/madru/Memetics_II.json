@@ -1,0 +1,145 @@
+{
+ "title": "Memetics II",
+ "type": "concept",
+ "short": "A name for post-internet memetics: the study of how new media give memes new environments and change the way they spread.",
+ "aliases": [
+  "Memetics 2",
+  "Post internet memetics",
+  "Post-internet memetics"
+ ],
+ "categories": [
+  "GRITCULT's concepts",
+  "Memetics",
+  "Internet culture"
+ ],
+ "infobox": {
+  "Introduced by": "[[GRITCULT]]",
+  "First use": "13 December 2018",
+  "Field": "[[Memetics]]",
+  "Related": "[[Mimetic theory]], [[Internet meme]], [[Abstraction theory of mind]]"
+ },
+ "lead": [
+  "**Memetics II**, or **post-internet memetics**, is a body of [[Memetics|memetics]] concerned with how new modes of communication change the way [[Meme|memes]] spread. The name was introduced by [[GRITCULT]] in 2018 and was said to fit with theories of abstraction.[1] Its starting point is that each new medium gives memes a new environment with new selection pressures.[2]",
+  "The name was used only once, but related ideas about the post-internet age run through MADRU's memetics from 2018 to 2021.[3][4]"
+ ],
+ "sections": [
+  {
+   "title": "The name",
+   "paras": [
+    "The name arose from reading on mimesis and memetics, and the overlap between them:",
+    {
+     "quote": "Started off creating my own corpus of memetics. Ill refer to it as : memetics II. Post internet memetics.",
+     "cite": 1,
+     "by": "GRITCULT"
+    },
+    "The same statement placed the new corpus under the heading of memetic mimicry.[1] The [[Memetics Wiki]] has no page under the name.[5]"
+   ]
+  },
+  {
+   "title": "Mimesis and memetics",
+   "paras": [
+    "The overlap in question is with mimesis, the old idea of imitation that [[René Girard]] developed into [[Mimetic theory|mimetic theory]], in which people learn what to want by copying the desires of others.[5][6] Memetics II keeps the two apart while linking them: memetics is not the same as mimesis, but mimesis leads, through the ideas a person takes in from their surroundings, to memetic mimicry.[7][8] The MADRU wiki's page on mimesis, edited in February 2019, drew the line between them this way: \"mimesis is more behaviour and action and based, and memetics deals with memes abstracted concepts.\"[5]"
+   ]
+  },
+  {
+   "title": "Post-internet memetics",
+   "paras": [
+    "Each new medium is a new environment for memes, with new selection pressures; the way Twitter forces users to abbreviate words is one example.[2] The rise of [[Pepe the Frog]] is compared to the Cambrian explosion: post-internet communication is a new substrate that opened a new niche within memespace.[9] The thirtieth birthday of the web, in March 2019, is taken as the threshold of a post-internet age.[3]",
+    "The central thesis is that communication technology shapes culture, since the limits of a technology shape the culture that forms around it.[4] On this view, calling something online is a pre-internet habit, much like calling a car a horseless carriage.[10] The fractal Lindy effect described under [[Lindy paradox]] applies the same frame to internet slang, holding that \"lol\" is more durable than newer abbreviations because it began near the start of post-internet culture.[11]"
+   ]
+  },
+  {
+   "title": "Relation to other work",
+   "paras": [
+    "A search of the post archive and a web search in December 2026 found no earlier use of \"memetics II\" as a name. The closest academic parallel is the study of [[Internet meme|internet memes]] by [[Limor Shifman]], who argued in 2013 that the meme concept needed reworking for digital culture, where memes are visible, measurable and shared as groups of content rather than single units.[12][13] Shifman's work came from communication studies, while memetics II grew out of evolutionary memetics, and its sources do not cite her.[1][2]"
+   ]
+  }
+ ],
+ "see_also": [
+  "Memetics",
+  "Mimetic theory",
+  "Internet meme",
+  "Abstraction theory of mind",
+  "MADRU",
+  "GRITCULT"
+ ],
+ "sources": [
+  {
+   "kind": "post",
+   "id": "1073181954697256960",
+   "q": "Started off creating my own corpus of memetics. Ill refer to it as : memetics II. Post internet memetics. This also fits in with theories of abstraction. MEMETIC mimicry."
+  },
+  {
+   "kind": "post",
+   "id": "1004370176043896832",
+   "q": "new modes of communication = new environment for memes ... and new selection pressures ... just how twitter forces you to abbreviate words"
+  },
+  {
+   "kind": "post",
+   "id": "1105459841760481281",
+   "q": "WELCOME TO THE POST INTERNET AGE : the internet turns 30."
+  },
+  {
+   "kind": "post",
+   "id": "1311021684544200704",
+   "q": "this is the main backbone of my thesis on how communication technology shapes culture in the post internet age... the limits of the technology limit and thus shape the culture"
+  },
+  {
+   "kind": "madru",
+   "page": "Mimesis"
+  },
+  {
+   "kind": "book",
+   "author": "Girard, René",
+   "year": 1965,
+   "title": "Deceit, Desire, and the Novel: Self and Other in Literary Structure",
+   "publisher": "Johns Hopkins Press",
+   "place": "Baltimore"
+  },
+  {
+   "kind": "post",
+   "id": "1007897527658610689",
+   "q": "memetic =/= mimesis"
+  },
+  {
+   "kind": "post",
+   "id": "1008809027760017412",
+   "q": "looking at mimesis ... umwelt => idea diet => memetic mimicry"
+  },
+  {
+   "kind": "post",
+   "id": "1094789956814409730",
+   "q": "Pepe burst : new substrate (post internet communication) created a similar burst. A new niche within memespace."
+  },
+  {
+   "kind": "post",
+   "id": "1352702225584443393",
+   "q": "\"on-line\" is a pre-internet age term. we are now living in a post internet age. calling something online is redundant much like calling a car a horseless carriage."
+  },
+  {
+   "kind": "post",
+   "id": "1082852510660988929",
+   "q": "abbreviation of \"lol\" => more Lindy as it started near eve of post-internet culture"
+  },
+  {
+   "kind": "paper",
+   "author": "Shifman, Limor",
+   "year": 2013,
+   "title": "Memes in a Digital World: Reconciling with a Conceptual Troublemaker",
+   "journal": "Journal of Computer-Mediated Communication",
+   "volume": "18",
+   "issue": "3",
+   "pages": "362-377",
+   "doi": "10.1111/jcc4.12013"
+  },
+  {
+   "kind": "book",
+   "author": "Shifman, Limor",
+   "year": 2014,
+   "title": "Memes in Digital Culture",
+   "publisher": "MIT Press",
+   "place": "Cambridge, MA",
+   "doi": "10.7551/mitpress/9429.001.0001"
+  }
+ ]
+}

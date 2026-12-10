@@ -1,0 +1,134 @@
+{
+  "title": "Lars Backstrom",
+  "type": "person",
+  "short": "Computer scientist, a co-creator of the Memetracker study of how quoted phrases spread through news and blogs, later a vice president of engineering at Meta.",
+  "aliases": [
+    "Backstrom",
+    "L. Backstrom"
+  ],
+  "categories": [
+    "People",
+    "Computing",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Fields": "Computer science, data mining, social network analysis",
+    "Education": "Cornell University (PhD 2009)",
+    "Doctoral advisor": "[[Jon Kleinberg]]",
+    "Employer": "Facebook (Meta Platforms)",
+    "Known for": "[[Memetracker]]; studies of group formation and social contagion on large online networks",
+    "Notable works": "\"Meme-tracking and the dynamics of the news cycle\" (2009, with Leskovec and Kleinberg); \"Structural diversity in social contagion\" (2012)"
+  },
+  "lead": [
+    "**Lars Backstrom** is a computer scientist who studied at Cornell University under [[Jon Kleinberg]] and then joined Facebook, where he became a vice president of engineering.[1][2][3] His doctoral research applied data mining to very large records of online behaviour, including blogs, photo sites and social networks.[1]",
+    "In [[Memetics|memetics]] he is known as one of the three authors, with [[Jure Leskovec]] and Kleinberg, of the [[Memetracker]] project, which treated short quoted phrases as [[Meme|memes]] and followed them through 90 million news and blog articles in 2008.[4] His later work on how membership and adoption spread through networks bears on [[Social contagion|social contagion]], the process by which behaviours pass from person to person.[5][6]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Backstrom was a graduate student in computer science at Cornell, advised by Kleinberg, with research interests in data mining and machine learning on Web information, social computing and online social networks, and he completed his doctorate in 2009.[1][2] His student papers were published at the main data mining and Web conferences and covered group formation, the anonymity of social network data, geographic variation in search queries and the mapping of photographs.[1]",
+        "He then moved to Facebook. With Kleinberg he began a study of Facebook friendship networks in June 2011 that grew out of an effort to make users' news feeds more relevant.[2] Meta's engineering blog later listed him as vice president of engineering.[3]"
+      ]
+    },
+    {
+      "title": "Contribution to the study of memes",
+      "paras": [
+        "**Memetracker.** In \"Meme-tracking and the dynamics of the news cycle\", presented at the 2009 ACM SIGKDD conference, Leskovec, Backstrom and Kleinberg built a framework for tracking short, distinctive phrases that travel more or less intact through online text, with algorithms that grouped the textual variants of each phrase.[4] They followed 1.6 million mainstream news sites and blogs for three months and found a typical lag of about 2.5 hours between the peak of attention to a phrase in the news media and its peak in blogs, together with a \"heartbeat\" pattern in the handoff between them.[4] A model that combined imitation of other sources with a preference for recent stories reproduced the way new phrases constantly displaced old ones in the competition for a limited supply of [[Attention economy|attention]].[4]",
+        "**Group formation.** An earlier paper with Daniel Huttenlocher, Kleinberg and Xiangyang Lan (2006) used friendship links and community membership on LiveJournal, and co-authorship in computer science conferences, to ask why people join groups and why some groups grow fast. The chance that a person joined a community depended on the number of friends already in it and also on how those friends were connected to one another.[5]",
+        "**Structural diversity.** With Johan Ugander, Cameron Marlow and Kleinberg he studied the spread of Facebook itself in 2012. Standard models of social contagion, borrowed from the epidemiology of disease, assume that the chance of adoption rises with the number of contacts who have already adopted. They found instead that it depended mainly on the number of separate social groups those contacts came from, and that once this structural diversity was taken into account, a larger number of contacts actually predicted a lower chance of adoption.[6] The study put to a direct test the analogy with disease on which such models, and much talk of [[Virality|virality]], rest.[6]",
+        "Other work used the Facebook network to measure distances between people. A 2012 study with Paolo Boldi, Marco Rosa, Ugander and Sebastiano Vigna computed distances across about 721 million active users and found an average distance of 4.74 links, which gave the paper its title, \"Four degrees of separation\".[7] With Kleinberg he showed that a person's romantic partner can usually be picked out from the structure of their friendships alone, using a new measure of tie strength they called dispersion.[8]"
+      ]
+    },
+    {
+      "title": "Selected works",
+      "paras": [
+        {
+          "list": [
+            "With D. Huttenlocher, J. Kleinberg and X. Lan, \"Group formation in large social networks: membership, growth, and evolution\", KDD 2006, pp. 44 to 54.[5]",
+            "With J. Leskovec and J. Kleinberg, \"Meme-tracking and the dynamics of the news cycle\", KDD 2009, pp. 497 to 506.[4]",
+            "With J. Ugander, C. Marlow and J. Kleinberg, \"Structural diversity in social contagion\", Proceedings of the National Academy of Sciences 109, no. 16 (2012), pp. 5962 to 5966.[6]",
+            "With P. Boldi, M. Rosa, J. Ugander and S. Vigna, \"Four degrees of separation\", WebSci 2012, pp. 33 to 42.[7]",
+            "With J. Kleinberg, \"Romantic partnerships and the dispersion of social ties\", CSCW 2014, pp. 831 to 841.[8]"
+          ]
+        }
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetracker",
+    "Jure Leskovec",
+    "Jon Kleinberg",
+    "Social contagion"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Backstrom, Lars",
+      "title": "Lars Backstrom",
+      "site": "Department of Computer Science, Cornell University",
+      "url": "https://www.cs.cornell.edu/~lars/"
+    },
+    {
+      "kind": "web",
+      "author": "Grinspoon, Sloane",
+      "title": "Cornell Study: Facebook Predicts If Couples Will Break Up",
+      "site": "The Cornell Daily Sun",
+      "url": "https://cornellsun.com/2013/11/03/cornell-study%E2%80%88facebook-predicts-if-couples-will-break-up/",
+      "date": "2013-11-03"
+    },
+    {
+      "kind": "web",
+      "title": "Lars Backstrom (author page)",
+      "site": "Engineering at Meta",
+      "url": "https://engineering.fb.com/author/lars-backstrom/"
+    },
+    {
+      "kind": "paper",
+      "author": "Leskovec, Jure; Backstrom, Lars; Kleinberg, Jon",
+      "year": 2009,
+      "title": "Meme-tracking and the dynamics of the news cycle",
+      "journal": "Proceedings of the 15th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+      "pages": "497-506",
+      "doi": "10.1145/1557019.1557077"
+    },
+    {
+      "kind": "paper",
+      "author": "Backstrom, Lars; Huttenlocher, Dan; Kleinberg, Jon; Lan, Xiangyang",
+      "year": 2006,
+      "title": "Group formation in large social networks: membership, growth, and evolution",
+      "journal": "Proceedings of the 12th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+      "pages": "44-54",
+      "doi": "10.1145/1150402.1150412"
+    },
+    {
+      "kind": "paper",
+      "author": "Ugander, Johan; Backstrom, Lars; Marlow, Cameron; Kleinberg, Jon",
+      "year": 2012,
+      "title": "Structural diversity in social contagion",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "109",
+      "issue": "16",
+      "pages": "5962-5966",
+      "doi": "10.1073/pnas.1116502109"
+    },
+    {
+      "kind": "paper",
+      "author": "Backstrom, Lars; Boldi, Paolo; Rosa, Marco; Ugander, Johan; Vigna, Sebastiano",
+      "year": 2012,
+      "title": "Four degrees of separation",
+      "journal": "Proceedings of the 4th Annual ACM Web Science Conference",
+      "pages": "33-42",
+      "doi": "10.1145/2380718.2380723"
+    },
+    {
+      "kind": "paper",
+      "author": "Backstrom, Lars; Kleinberg, Jon",
+      "year": 2014,
+      "title": "Romantic partnerships and the dispersion of social ties: a network analysis of relationship status on Facebook",
+      "journal": "Proceedings of the 17th ACM Conference on Computer Supported Cooperative Work and Social Computing",
+      "pages": "831-841",
+      "doi": "10.1145/2531602.2531642"
+    }
+  ]
+}

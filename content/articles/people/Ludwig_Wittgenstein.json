@@ -1,0 +1,58 @@
+{
+  "title": "Ludwig Wittgenstein",
+  "type": "person",
+  "short": "Austrian philosopher (1889 to 1951) whose idea of family resemblance undermined the view that every concept has a definition.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction",
+    "Linguistics"
+  ],
+  "infobox": {
+    "Born": "26 April 1889",
+    "Died": "29 April 1951",
+    "Nationality": "Austrian, later British",
+    "Fields": "Philosophy of language, logic",
+    "Known for": "Family resemblance; Philosophical Investigations (1953)"
+  },
+  "lead": [
+    "**Ludwig Wittgenstein** (1889 to 1951) was an Austrian philosopher of language and logic.[1] In the study of abstraction he is cited for the notion of family resemblance, which challenged the classical view of [[Concept formation|concepts]] as definitions and offered a different response to the [[Problem of universals]].[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Family resemblance",
+      "paras": [
+        "In the Philosophical Investigations (1953), Wittgenstein looked for what all games have in common and found no single shared feature, only \"a complicated network of similarities overlapping and criss-crossing\". He called this family resemblance and took the craving for a common essence behind each general word to be a philosophical mistake.[3]",
+        "His argument that the members of categories such as \"game\" share only overlapping family resemblances, together with the difficulty of finding definitions for most everyday words, undermined the classical view that a concept is a set of individually necessary and jointly sufficient features.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Concept formation",
+    "Problem of universals"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Ludwig Wittgenstein (Q9391)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q9391"
+    },
+    {
+      "kind": "web",
+      "author": "Margolis, Eric; Laurence, Stephen",
+      "title": "Concepts",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/concepts/"
+    },
+    {
+      "kind": "web",
+      "author": "Biletzki, Anat; Matar, Anat",
+      "title": "Ludwig Wittgenstein",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/wittgenstein/",
+      "date": "2002-11-08"
+    }
+  ]
+}

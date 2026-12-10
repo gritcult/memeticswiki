@@ -1,0 +1,101 @@
+{
+  "title": "Herbert Spencer",
+  "type": "person",
+  "short": "English philosopher and sociologist (1820 to 1903) who coined \"survival of the fittest\" and built a progressive, Lamarckian theory of social evolution.",
+  "aliases": [
+    "Spencer"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "27 April 1820, Derby, England",
+    "Died": "8 December 1903, Brighton, England",
+    "Nationality": "English",
+    "Fields": "Philosophy, sociology, biology, psychology, ethics",
+    "Known for": "\"Survival of the fittest\"; the law of evolution as a change from homogeneity to heterogeneity; the social organism; the System of Synthetic Philosophy",
+    "Notable works": "Social Statics (1851); The Principles of Psychology (1855); First Principles (1862); The Principles of Biology (1864 to 1867); The Principles of Sociology (1876 to 1896)"
+  },
+  "lead": [
+    "**Herbert Spencer** (1820 to 1903) was an English philosopher, biologist, psychologist and sociologist who coined the phrase \"survival of the fittest\" and tried to show that a single law of evolution governs the physical world, living things, the human mind and human society.[1][2][3] In the closing decades of the nineteenth century he was among the most famous intellectuals in Europe, but his reputation fell sharply after 1900.[2]",
+    "Spencer applied evolution to culture, but his version was a ladder of fixed stages driven largely by the inheritance of acquired characteristics, not a branching process of variation and selection, and modern [[Cultural evolution|cultural evolution]] research, the field to which [[Memetics|memetics]] belongs, defines itself partly against that picture.[4][2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Life",
+      "paras": [
+        "Spencer was born in Derby, the son of a dissenting schoolteacher who was secretary of the Derby Philosophical Society, founded by Erasmus Darwin; through its members the young Spencer met the pre-Darwinian evolutionary ideas of Erasmus Darwin and Jean-Baptiste Lamarck.[2] He had little formal schooling and was largely self-taught.[2] He worked as a railway engineer in the late 1830s and from 1848 to 1853 as sub-editor of The Economist, during which time he published his first book, Social Statics (1851).[2][1]",
+        "In 1858 he outlined the System of Synthetic Philosophy, a series meant to show that the principle of evolution applies in biology, psychology, sociology and ethics; he expected it to take twenty years and it took about forty.[2][3] By the 1870s he lived from the sales of his books, which were translated into many languages, and he moved in the scientific circle of the X Club with his friend Thomas Henry Huxley.[2] He died in Brighton in 1903, and his ashes are interred in Highgate Cemetery in London.[1][2]"
+      ]
+    },
+    {
+      "title": "The law of evolution",
+      "paras": [
+        "Spencer set out his theory of evolution in the essay \"Progress: Its Law and Cause\" (1857), two years before [[Charles Darwin]]'s On the Origin of Species, and developed it in First Principles (1862).[2] He held that all structures in the universe, from galaxies to organisms, minds and societies, develop from a simple, undifferentiated homogeneity to a complex, differentiated heterogeneity, with increasing integration of the parts.[2][3] He defined evolution as a change from an incoherent homogeneity to a coherent heterogeneity.[3]",
+        "After reading Darwin he coined \"survival of the fittest\" in The Principles of Biology (1864) as his own term for natural selection, but he incorporated selection only grudgingly.[2][3] His main mechanism of change was Lamarckian use-inheritance, the passing on of changes acquired through the use or disuse of organs, which he thought also drove the moral and social progress of humanity; unlike Darwin, he held that evolution has a direction and an end-point.[2][3] He applied the same mechanism to the mind, arguing that associations of ideas repeated over many generations become fixed in the brain and inherited as instinct.[2]"
+      ]
+    },
+    {
+      "title": "Society as an organism",
+      "paras": [
+        "Spencer's sociology treated society as a \"social organism\" that grows from simple to complex forms according to the law of evolution, and he contrasted militant societies, built on hierarchy and obedience, with industrial societies, built on voluntary contract.[2] He described the social organism as needing its own nervous system, an early form of the comparison later developed in ideas of a [[Global brain|global brain]].[5] He is also generally credited with first using the term social structure.[2]",
+        "His name became closely linked with social Darwinism, the application of the survival of the fittest to human societies, and Social Statics contains passages that welcomed the extermination of peoples who stood in the way of progress.[2] Historians of philosophy have argued that the label fits his sociological writings poorly, and that his political views, built on a principle of equal freedom in which each person's liberty is limited only by the like liberty of others, changed over his career.[3][2]"
+      ]
+    },
+    {
+      "title": "Relation to cultural evolution and memetics",
+      "paras": [
+        "Spencer's view of evolution as progress along fixed stages shaped the nineteenth-century anthropology of [[Edward Burnett Tylor|Edward Tylor]] and [[Lewis H. Morgan|Lewis Henry Morgan]], who ranked human societies on a ladder from savagery through barbarism to civilisation, with Western societies at the top.[4] [[Franz Boas]] rejected these schemes as racist and as contradicted by the evidence that customs and technologies spread between societies, and evolutionary theories of culture fell out of favour in the social sciences until the later twentieth century.[4]",
+        "Darwin's picture, in which forms diversify like a branching tree rather than climbing a ladder, is the one taken up by the Darwinian theories that later revived the study of cultural evolution.[4] Spencer is also counted among the first thinkers to compare the growth of knowledge with Darwinian evolution, alongside [[William James]], an analogy later developed as [[Evolutionary epistemology|evolutionary epistemology]].[6]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cultural evolution",
+    "Evolutionary epistemology",
+    "Global brain",
+    "Charles Darwin",
+    "Edward Burnett Tylor"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Herbert Spencer (Q144535)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q144535"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Herbert Spencer",
+      "url": "https://en.wikipedia.org/wiki/Herbert_Spencer"
+    },
+    {
+      "kind": "web",
+      "author": "Weinstein, David",
+      "title": "Herbert Spencer",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/spencer/"
+    },
+    {
+      "kind": "web",
+      "title": "History of cultural evolution",
+      "site": "Cultural Evolution Society",
+      "url": "https://culturalevolutionsociety.org/about-cultural-evolution/history-of-cultural-evolution/"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Global brain",
+      "url": "https://en.wikipedia.org/wiki/Global_brain"
+    },
+    {
+      "kind": "web",
+      "author": "Bradie, Michael; Harms, William",
+      "title": "Evolutionary Epistemology",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/epistemology-evolutionary/",
+      "date": "2020-01-21"
+    }
+  ]
+}

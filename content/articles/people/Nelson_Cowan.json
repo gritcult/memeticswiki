@@ -1,0 +1,60 @@
+{
+  "title": "Nelson Cowan",
+  "type": "person",
+  "short": "American psychologist whose 2001 review argued that short-term memory holds about four chunks, not seven.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "7 March 1951",
+    "Nationality": "American",
+    "Fields": "Working memory; cognitive psychology",
+    "Known for": "The magical number 4 in short-term memory (2001)"
+  },
+  "lead": [
+    "**Nelson Cowan** (born 1951) is an American psychologist, Curators' Distinguished Professor Emeritus of Psychological Sciences at the University of Missouri, who specialises in working memory.[1][2] In the study of [[Chunking (psychology)|chunking]] he is cited for his 2001 argument that the true capacity of short-term memory is about four chunks, not the seven of [[George A. Miller|George Miller]]'s famous estimate.[3]"
+  ],
+  "sections": [
+    {
+      "title": "The magical number 4",
+      "paras": [
+        "Reviewing tasks that prevent people from rehearsing or grouping items, Cowan argued in Behavioral and Brain Sciences in 2001 that short-term memory capacity is about four chunks, with a range of roughly three to five, and that Miller's seven reflected chunking and rehearsal at work.[3]"
+      ]
+    },
+    {
+      "title": "Embedded processes model",
+      "paras": [
+        "Cowan proposed an embedded processes model of working memory in which the representations held in working memory are an activated subset of those in long-term memory, with a smaller subset in the current focus of attention.[2] His work has been funded by the National Institutes of Health since 1984 and has produced more than 250 peer-reviewed articles.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Chunking (psychology)"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Nelson Cowan (Q1470520)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1470520"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Nelson Cowan",
+      "url": "https://en.wikipedia.org/wiki/Nelson_Cowan"
+    },
+    {
+      "kind": "paper",
+      "author": "Cowan, Nelson",
+      "year": 2001,
+      "title": "The magical number 4 in short-term memory: A reconsideration of mental storage capacity",
+      "journal": "Behavioral and Brain Sciences",
+      "volume": "24",
+      "issue": "1",
+      "pages": "87-114",
+      "doi": "10.1017/S0140525X01003922"
+    }
+  ]
+}

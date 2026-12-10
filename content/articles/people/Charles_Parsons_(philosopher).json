@@ -1,0 +1,52 @@
+{
+  "title": "Charles Parsons (philosopher)",
+  "type": "person",
+  "short": "American philosopher (1933 to 2024) of mathematics, who in 1965 noticed that Frege's logic yields arithmetic.",
+  "aliases": [
+    "Charles Parsons",
+    "Charles Dacre Parsons"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "1933",
+    "Died": "2024",
+    "Nationality": "American",
+    "Fields": "Philosophy of mathematics, Kant",
+    "Known for": "Work on the philosophy of mathematics and on Kant"
+  },
+  "lead": [
+    "**Charles Parsons** (1933 to 2024) was an American philosopher, best known for his work on the philosophy of mathematics and on Immanuel Kant, and professor emeritus at Harvard University.[1] In the philosophy of [[Abstraction (philosophy)|abstraction]] he is cited for an early observation about Frege's logic."
+  ],
+  "sections": [
+    {
+      "title": "Frege's theorem",
+      "paras": [
+        "Frege's system for arithmetic rested on Basic Law V, which led to contradiction. Parsons noted in 1965 that arithmetic can be derived without that law, from what is now called Hume's Principle, a principle of abstraction about numbers.[2] [[Crispin Wright]] carried out most of the derivation in 1983, and [[Richard Kimberly Heck|Richard Heck]] showed in 1993 that Frege's own proofs did not depend essentially on Basic Law V.[2]",
+        "The result, known as Frege's theorem, is the basis of neo-Fregean accounts of how abstract objects such as numbers can be introduced by abstraction principles."
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstraction (philosophy)",
+    "Crispin Wright"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Charles Parsons (philosopher)",
+      "url": "https://en.wikipedia.org/wiki/Charles_Parsons_(philosopher)"
+    },
+    {
+      "kind": "web",
+      "author": "Zalta, Edward N.",
+      "title": "Frege's Theorem and Foundations for Arithmetic",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/frege-theorem/",
+      "date": "1998-06-10"
+    }
+  ]
+}

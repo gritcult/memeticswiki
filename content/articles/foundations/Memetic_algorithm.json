@@ -1,0 +1,175 @@
+{
+  "title": "Memetic algorithm",
+  "type": "concept",
+  "short": "An optimisation method that pairs an evolutionary algorithm with local improvement of each solution, named after the meme by Pablo Moscato in 1989.",
+  "aliases": [
+    "Memetic algorithms",
+    "MA",
+    "Hybrid genetic algorithm",
+    "Genetic local search",
+    "Memetic computing",
+    "Memetic computation"
+  ],
+  "categories": [
+    "Computing",
+    "Memetics"
+  ],
+  "infobox": {
+    "Coined by": "[[Pablo Moscato]]",
+    "First use": "1989",
+    "Field": "Evolutionary computation, optimisation",
+    "Related": "[[Genetic algorithm]], local search, [[Baldwin effect]]"
+  },
+  "lead": [
+    "A **memetic algorithm** (MA) is a search and optimisation method that combines a population-based [[Evolutionary algorithm|evolutionary algorithm]], usually a [[Genetic algorithm|genetic algorithm]], with a separate step in which individual candidate solutions are improved by local search. The term was introduced by [[Pablo Moscato]] in a 1989 technical report for the California Institute of Technology, and it borrows the word [[Meme|meme]] from [[Richard Dawkins]]: the population-level search stands for Darwinian evolution, and the problem-specific improvement routines stand for memes.[1][2]",
+    "Memetic algorithms are a branch of computer science, not of the study of culture. So many papers use the adjective \"memetic\" in this sense that counts of the [[Memetics|memetics]] literature have had to leave them out; Bruce Edmonds did so in 2005, on the ground that memetic algorithms are not about memes in any meaningful sense.[3] The wider research area, which treats memes as units of problem-solving knowledge inside a program, is called memetic computing or memetic computation.[4]"
+  ],
+  "sections": [
+    {
+      "title": "Origin",
+      "paras": [
+        "Moscato's report, \"On Evolution, Search, Optimization, Genetic Algorithms and Martial Arts: Towards Memetic Algorithms\", appeared in 1989 as report 826 of the Caltech Concurrent Computation Program. The memetic algorithm is usually described as close to a population-based hybrid genetic algorithm in which each individual also runs a learning procedure that makes local refinements.[2][5]",
+        "The name set up two parallels at once. The population, with its selection, recombination and mutation, plays the part of Darwinian evolution and supplies broad exploration of the search space; the local refinement heuristics, which encode knowledge about the specific problem, play the part of memes and supply directed improvement, for example by hill-climbing. The combination was meant to balance generality against problem-specific knowledge.[2]"
+      ]
+    },
+    {
+      "title": "Method",
+      "paras": [
+        "A basic memetic algorithm creates an initial population of candidate solutions, evaluates them, and then repeats a cycle of selection, recombination and mutation. After variation, some or all offspring are handed to a local search procedure that tries to improve them before they compete for a place in the next generation.[2][5]",
+        "Designers have to decide which individuals to improve, how often, how much computing time each local search may use, and which local search to apply. Natalio Krasnogor and [[Jim Smith (computer scientist)|Jim Smith]] set out a formal model and taxonomy of these choices in a 2005 tutorial in IEEE Transactions on Evolutionary Computation.[5]",
+        "A recurring question is what to do with the improved solution. In Lamarckian learning the improved solution is written back into the individual's encoding, so that the improvement is inherited. In Baldwinian learning the encoding is left unchanged and only the improved fitness is kept, so that learning guides selection without being copied, as in the [[Baldwin effect]] of evolutionary biology.[2][5]"
+      ]
+    },
+    {
+      "title": "Generations of memetic algorithms",
+      "paras": [
+        "Reviewers of the field describe three broad generations.[4][6] The first consists of simple hybrids in which a single fixed local search is attached to a genetic algorithm. The second uses several local search procedures, each treated as a meme, and lets the algorithm choose among them. In meta-Lamarckian learning, introduced by Yew-Soon Ong and Andy Keane in 2004, candidate memes compete on their past success at producing improvements, and the more successful ones are used more often.[7] In multi-meme algorithms the choice of meme is encoded in each individual and inherited along with the solution.[2] The third generation lets the memes themselves change and evolve during the run.[4][6]",
+        "The rationale is often linked to the no free lunch theorems of [[David Wolpert]] and [[William Macready]] (1997), which show that no search method beats all others when performance is averaged over every possible problem. A method that does well on a given class of problems must therefore build in knowledge about that class, which is what problem-specific local search adds.[2][8]"
+      ]
+    },
+    {
+      "title": "Applications and literature",
+      "paras": [
+        "Memetic algorithms have been applied to many hard combinatorial problems, including the travelling salesman problem, graph partitioning, the multidimensional knapsack problem, quadratic assignment and scheduling, and to engineering design.[2][9] The shuffled frog-leaping algorithm of Muzaffar Eusuff and Kevin Lansey (2003), devised for designing water distribution networks, divides its population into groups it calls memeplexes, which evolve separately and are then shuffled together, borrowing a second term from memetics.[10]",
+        "Springer publishes a dedicated journal, Memetic Computing, whose first volume is dated 2009.[11][2] A Handbook of Memetic Algorithms, edited by Ferrante Neri, Carlos Cotta and Moscato, appeared in 2012.[9]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Apart from the name, memetic algorithms share little with the theory of cultural memes. Their \"memes\" are improvement procedures inside a program rather than units of culture copied between people. Bruce Edmonds, when he counted the papers that used the word memetics in order to measure the decline of the field, excluded memetic algorithm papers on the grounds that they were genetic algorithms with added hill-climbing and involved no spread of solutions between individuals.[3] The term is nonetheless one of the clearest cases of the meme vocabulary travelling into another discipline and settling there."
+      ]
+    }
+  ],
+  "see_also": [
+    "Meme",
+    "Memetics",
+    "Memeplex",
+    "Universal Darwinism"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Moscato, Pablo",
+      "year": 1989,
+      "title": "On Evolution, Search, Optimization, Genetic Algorithms and Martial Arts: Towards Memetic Algorithms",
+      "journal": "Caltech Concurrent Computation Program, Report 826, California Institute of Technology, Pasadena"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Memetic algorithm",
+      "url": "https://en.wikipedia.org/wiki/Memetic_algorithm"
+    },
+    {
+      "kind": "paper",
+      "author": "Edmonds, Bruce",
+      "year": 2005,
+      "title": "The revealed poverty of the gene-meme analogy: why memetics per se has failed to produce substantive results",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "9",
+      "url": "http://cfpm.org/jom-emit/2005/vol9/edmonds_b.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Chen, Xianshun; Ong, Yew-Soon; Lim, Meng-Hiot; Tan, Kay Chen",
+      "year": 2011,
+      "title": "A Multi-Facet Survey on Memetic Computation",
+      "journal": "IEEE Transactions on Evolutionary Computation",
+      "volume": "15",
+      "issue": "5",
+      "pages": "591-607",
+      "doi": "10.1109/TEVC.2011.2132725"
+    },
+    {
+      "kind": "paper",
+      "author": "Krasnogor, Natalio; Smith, Jim",
+      "year": 2005,
+      "title": "A Tutorial for Competent Memetic Algorithms: Model, Taxonomy, and Design Issues",
+      "journal": "IEEE Transactions on Evolutionary Computation",
+      "volume": "9",
+      "issue": "5",
+      "pages": "474-488",
+      "doi": "10.1109/TEVC.2005.850260"
+    },
+    {
+      "kind": "paper",
+      "author": "Ong, Yew-Soon; Lim, Meng-Hiot; Chen, Xianshun",
+      "year": 2010,
+      "title": "Memetic Computation: Past, Present and Future",
+      "journal": "IEEE Computational Intelligence Magazine",
+      "volume": "5",
+      "issue": "2",
+      "pages": "24-31",
+      "doi": "10.1109/MCI.2010.936309"
+    },
+    {
+      "kind": "paper",
+      "author": "Ong, Yew-Soon; Keane, Andy J.",
+      "year": 2004,
+      "title": "Meta-Lamarckian Learning in Memetic Algorithms",
+      "journal": "IEEE Transactions on Evolutionary Computation",
+      "volume": "8",
+      "issue": "2",
+      "pages": "99-110",
+      "doi": "10.1109/TEVC.2003.819944"
+    },
+    {
+      "kind": "paper",
+      "author": "Wolpert, David H.; Macready, William G.",
+      "year": 1997,
+      "title": "No free lunch theorems for optimization",
+      "journal": "IEEE Transactions on Evolutionary Computation",
+      "volume": "1",
+      "issue": "1",
+      "pages": "67-82",
+      "doi": "10.1109/4235.585893"
+    },
+    {
+      "kind": "book",
+      "author": "Neri, Ferrante; Cotta, Carlos; Moscato, Pablo (eds)",
+      "year": 2012,
+      "title": "Handbook of Memetic Algorithms",
+      "publisher": "Springer",
+      "place": "Berlin and Heidelberg",
+      "doi": "10.1007/978-3-642-23247-3"
+    },
+    {
+      "kind": "paper",
+      "author": "Eusuff, Muzaffar M.; Lansey, Kevin E.",
+      "year": 2003,
+      "title": "Optimization of Water Distribution Network Design Using the Shuffled Frog Leaping Algorithm",
+      "journal": "Journal of Water Resources Planning and Management",
+      "volume": "129",
+      "issue": "3",
+      "pages": "210-225",
+      "doi": "10.1061/(ASCE)0733-9496(2003)129:3(210)"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Memetic Computing",
+      "site": "Springer",
+      "url": "https://link.springer.com/journal/12293"
+    }
+  ]
+}

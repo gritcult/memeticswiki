@@ -1,0 +1,234 @@
+{
+  "title": "The Meme Machine",
+  "type": "work",
+  "short": "Susan Blackmore's 1999 book arguing that imitation makes humans unique and that memes, a second replicator, shaped the brain, language and the self.",
+  "aliases": [
+    "Meme Machine"
+  ],
+  "categories": [
+    "Books",
+    "Memetics",
+    "History of memetics"
+  ],
+  "madru": "The Meme Machine",
+  "infobox": {
+    "Author": "[[Susan Blackmore]]",
+    "Foreword": "[[Richard Dawkins]]",
+    "Published": "1999 (paperback 2000)",
+    "Publisher": "Oxford University Press",
+    "Pages": "264 (hardback)",
+    "ISBN": "0-19-850365-2 (hardback); 0-19-286212-X (paperback)"
+  },
+  "lead": [
+    "**The Meme Machine** is a book by the British psychologist [[Susan Blackmore]], published by Oxford University Press in 1999 with a foreword by [[Richard Dawkins]].[1][2][3] It is the most systematic attempt of the 1990s to turn the [[Meme|meme]] into the basis of a science. Its central claim, stated on page 3, is that \"what makes us different is our ability to imitate\": humans alone copy one another widely, and the things they copy, memes, form a second replicator that evolves in its own interest.[4]",
+    "From that starting point Blackmore offers memetic accounts of the large human brain, the origin of language, altruism, sexual behaviour, religion, the internet and the self, which she treats as a complex of memes. The book was widely reviewed. Supporters praised its clarity and ambition; critics, including the biologist [[Jerry Coyne]] and the sociologist [[Garry Runciman, 3rd Viscount Runciman of Doxford|W. G. Runciman]], judged that it claimed far more than the evidence allowed.[5][6][4]"
+  ],
+  "sections": [
+    {
+      "title": "Publication",
+      "paras": [
+        "Oxford University Press published the hardback in the spring of 1999; Blackmore's own site gives March 1999.[1] A paperback followed in 2000.[2] Dawkins, who coined the word meme in [[The Selfish Gene]] (1976), contributed the foreword.[2][3] Blackmore was then at the University of the West of England in Bristol, and she had set out the core of the argument in a 1998 paper in the [[Journal of Memetics]], \"Imitation and the Definition of a Meme\".[7]"
+      ]
+    },
+    {
+      "title": "Argument",
+      "paras": [
+        "Blackmore defines memes as whatever is passed from person to person by imitation, taken in a broad sense that includes learning by reading or instruction but excludes learning one works out alone.[4][7] In her 1998 paper she separated true imitation from contagion such as yawning, from individual learning and from simpler forms of social learning such as stimulus enhancement, and argued that true imitation is very rare outside humans apart from birdsong and dolphin vocalisation, so that other animals have few or no memes.[7]",
+        "The book's eighteen chapters move from theory to applications.[1]",
+        {
+          "list": [
+            "Theory (chapters 1 to 5): humans as imitators; [[Universal Darwinism|universal Darwinism]], the idea that copying, variation and selection produce design wherever they occur; culture seen from the [[Meme's-eye view|meme's-eye view]]; and three open problems for memetics: what the unit of a meme is, how memes are copied and stored, and whether memetic change is \"Lamarckian\".[1]",
+            "Brain and language (chapters 6 to 9): a proposal that once our ancestors began to imitate, selection favoured people who copied the best imitators, so that memes drove the growth of the human brain; language as the product of [[Meme-gene coevolution|meme-gene coevolution]] that improved the fidelity, fecundity and longevity of copying; and the claim that memes now partly drive genetic evolution rather than serving it.[1][8]",
+            "Behaviour (chapters 10 to 15): sex, celibacy and birth control explained as serving memes rather than genes; an \"altruism trick\" in which kind and generous people are copied more and so spread their memes; New Age beliefs and religions treated as [[Memeplex|memeplexes]] that spread under strong emotion and protect themselves from scrutiny.[1]",
+            "Technology and self (chapters 16 to 18): writing, printing and the internet as stages in meme evolution, with a contrast between copying a product and copying the instructions for making it; the self as \"the ultimate memeplex\", a construction of memes inside one brain; and the conclusion that people are meme machines without free will in the usual sense.[1]"
+          ]
+        },
+        "Blackmore follows Dawkins in listing fidelity, fecundity and longevity as the properties that make a replicator successful, and argues that memes have them to a sufficient degree to count as true replicators, though to a lesser degree than genes.[9]"
+      ]
+    },
+    {
+      "title": "Reception",
+      "paras": [
+        "Reviews were divided. In the [[Journal of Memetics]], [[Gary Boyd (educational technologist)|Gary Boyd]] called it the book to give anyone who asks what memetics is about, readable, well grounded and controversial enough to spur further work.[10] [[Geoffrey Miller (psychologist)|Geoffrey Miller]] reviewed it in The Quarterly Review of Biology, and Matthew Elton in Minds and Machines.[11][12]",
+        "Critics concentrated on the scope of its claims. In Nature, Jerry Coyne's review was titled \"The self-centred meme\".[5] In the London Review of Books, W. G. Runciman accepted that culture evolves through heritable variation and selection, but said the book's chapters on language, altruism, religion and consciousness were speculative and that memetics needed detailed evidence of particular memes being copied and selected before it could count as a science; the trouble, he wrote, was that \"she attempts too much too soon.\"[6]",
+        "[[Liane Gabora]], reviewing it for the Journal of Artificial Societies and Social Simulation, attacked the imitation thesis itself. She pointed out that opinion among animal researchers was moving towards the view that many animals can imitate, and argued that the archaeological record of a sudden rise in tool variety around the origin of Homo sat awkwardly with the claim that imitation was the bottleneck for culture.[4] She also criticised Blackmore's narrow definition, under which a skill learned from a television cartoon or from watching nature would not count as a meme.[4] [[Hiram Caton]] reviewed the book together with Aaron Lynch's [[Thought Contagion]] in Politics and the Life Sciences.[13]"
+      ]
+    },
+    {
+      "title": "Legacy",
+      "paras": [
+        "The book became the standard popular statement of memetics and was translated into many languages, nine others by 2001.[18] It shaped the discussion at the 1999 Cambridge conference that produced [[Darwinizing Culture]], where participants debated Blackmore's restriction of memes to imitation, and Blackmore extended its argument in a 2000 article in Scientific American, \"The Power of Memes\".[14][15] She later proposed a further kind of replicator spread by technology, which she called the teme.[16]",
+        "The [[MADRU]] wiki kept a page on the book, and MADRU's [[Blackmore's law]] is named after its author.[9][17]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Susan Blackmore",
+    "Imitation (memetics)",
+    "Memeplex",
+    "Meme-gene coevolution",
+    "Thought Contagion",
+    "Virus of the Mind"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Blackmore, Susan",
+      "title": "The Meme Machine: synopsis",
+      "site": "susanblackmore.uk",
+      "url": "https://www.susanblackmore.uk/the-meme-machine/synopsis/"
+    },
+    {
+      "kind": "book",
+      "author": "Blackmore, Susan",
+      "year": 1999,
+      "title": "The Meme Machine",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "isbn": "0-19-850365-2"
+    },
+    {
+      "kind": "web",
+      "title": "The Meme Machine",
+      "site": "Publishers Weekly",
+      "url": "https://www.publishersweekly.com/9780198503651"
+    },
+    {
+      "kind": "paper",
+      "author": "Gabora, Liane",
+      "year": 1999,
+      "title": "Review of The Meme Machine by Susan Blackmore",
+      "journal": "Journal of Artificial Societies and Social Simulation",
+      "volume": "2",
+      "issue": "2",
+      "url": "https://jasss.soc.surrey.ac.uk/2/2/review2.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Coyne, Jerry A.",
+      "year": 1999,
+      "title": "The self-centred meme",
+      "journal": "Nature",
+      "volume": "398",
+      "issue": "6730",
+      "pages": "767-768",
+      "doi": "10.1038/19677"
+    },
+    {
+      "kind": "web",
+      "author": "Runciman, W. G.",
+      "title": "Darwinian Soup",
+      "site": "London Review of Books, vol. 21 no. 12",
+      "url": "https://www.lrb.co.uk/the-paper/v21/n12/w.g.-runciman/darwinian-soup",
+      "date": "1999-06-10"
+    },
+    {
+      "kind": "paper",
+      "author": "Blackmore, Susan",
+      "year": 1998,
+      "title": "Imitation and the Definition of a Meme",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "2",
+      "pages": "159-170",
+      "url": "http://cfpm.org/jom-emit/1998/vol2/blackmore_s.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Blackmore, Susan",
+      "year": 2001,
+      "title": "Evolution and memes: the human brain as a selective imitation device",
+      "journal": "Cybernetics and Systems",
+      "volume": "32",
+      "issue": "1-2",
+      "pages": "225-255",
+      "doi": "10.1080/019697201300001867"
+    },
+    {
+      "kind": "madru",
+      "page": "The Meme Machine"
+    },
+    {
+      "kind": "paper",
+      "author": "Boyd, Gary",
+      "year": 2001,
+      "title": "The Human Agency of Meme Machines: an extended review of The Meme Machine",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "5",
+      "url": "http://cfpm.org/jom-emit/2001/vol5/boyd_g.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Miller, Geoffrey F.",
+      "year": 2000,
+      "title": "Memetic Evolution and Human Culture (review of The Meme Machine)",
+      "journal": "The Quarterly Review of Biology",
+      "volume": "75",
+      "issue": "4",
+      "pages": "434-436",
+      "doi": "10.1086/393623"
+    },
+    {
+      "kind": "paper",
+      "author": "Elton, Matthew",
+      "year": 2001,
+      "title": "Susan Blackmore, The Meme Machine (review)",
+      "journal": "Minds and Machines",
+      "volume": "11",
+      "issue": "3",
+      "pages": "437-442",
+      "doi": "10.1023/A:1017539015001"
+    },
+    {
+      "kind": "paper",
+      "author": "Caton, Hiram",
+      "year": 2000,
+      "title": "Review of The Meme Machine (Blackmore) and Thought Contagion (Lynch)",
+      "journal": "Politics and the Life Sciences",
+      "volume": "19",
+      "issue": "2",
+      "pages": "272-275",
+      "doi": "10.1017/S0730938400014891"
+    },
+    {
+      "kind": "paper",
+      "author": "Aunger, Robert",
+      "year": 1999,
+      "title": "A Report on the Conference \"Do Memes Account for Culture?\" Held at King's College, Cambridge",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "3",
+      "pages": "123-131",
+      "url": "http://cfpm.org/jom-emit/1999/vol3/cambridge_conference.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Blackmore, Susan",
+      "year": 2000,
+      "title": "The Power of Memes",
+      "journal": "Scientific American",
+      "volume": "283",
+      "issue": "4",
+      "pages": "64-73",
+      "doi": "10.1038/scientificamerican1000-64"
+    },
+    {
+      "kind": "web",
+      "author": "Blackmore, Susan",
+      "title": "Memes and \"temes\" (TED2008 talk)",
+      "site": "TED",
+      "url": "https://www.ted.com/talks/susan_blackmore_memes_and_temes",
+      "date": "2008-02"
+    },
+    {
+      "kind": "post",
+      "id": "1095492489513967616",
+      "q": "\"blackmores law\" after susan blackmore"
+    },
+    {
+      "kind": "web",
+      "title": "WWW10 Keynote Speaker: Susan Blackmore",
+      "site": "Tenth International World Wide Web Conference (IW3C2 archives)",
+      "url": "https://archives.iw3c2.org/www10/keynoters/susan.html",
+      "date": "2001"
+    }
+  ]
+}

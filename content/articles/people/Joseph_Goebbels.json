@@ -1,0 +1,78 @@
+{
+  "title": "Joseph Goebbels",
+  "type": "person",
+  "short": "German Nazi politician (1897 to 1945) and Propaganda Minister, whose ministry became a standard case in the study of state propaganda.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "29 October 1897",
+    "Died": "1 May 1945",
+    "Nationality": "German",
+    "Fields": "Politics, propaganda",
+    "Known for": "Head of the Reich Ministry of Public Enlightenment and Propaganda"
+  },
+  "lead": [
+    "**Joseph Goebbels** (1897 to 1945) was a German Nazi politician and the head of the Nazi state's propaganda apparatus.[1][2] His ministry is a central case in the history of [[Propaganda]]."
+  ],
+  "sections": [
+    {
+      "title": "Ministry of Propaganda",
+      "paras": [
+        "After taking power in 1933 the Nazi government created a Reich Ministry of Public Enlightenment and Propaganda under Goebbels. It sought to carry the party's message through art, music, theatre, film, books, radio, schools and the press.[2]"
+      ]
+    },
+    {
+      "title": "Link to Edward Bernays",
+      "paras": [
+        "A widely circulated story says that Goebbels drew on the books of the American public relations pioneer [[Edward Bernays]]. Bernays told it himself in his memoirs, Biography of an Idea (1965), and the historian [[Stuart Ewen]] describes it as something that public relations folklore records, which marks it as a claim to treat with caution.[3][4][5]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Propaganda",
+    "Edward Bernays"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Joseph Goebbels (Q41749)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q41749"
+    },
+    {
+      "kind": "web",
+      "author": "United States Holocaust Memorial Museum",
+      "title": "Ministry of Propaganda and Public Enlightenment",
+      "site": "Holocaust Encyclopedia",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/ministry-of-propaganda-and-public-enlightenment"
+    },
+    {
+      "kind": "chapter",
+      "author": "Ewen, Stuart",
+      "year": 1996,
+      "title": "Visiting Edward Bernays",
+      "book": "PR! A Social History of Spin",
+      "publisher": "Basic Books",
+      "place": "New York",
+      "url": "https://web.archive.org/web/2005/http://www.bway.net/~drstu/chapter.html"
+    },
+    {
+      "kind": "book",
+      "author": "Bernays, Edward L.",
+      "year": 1965,
+      "title": "Biography of an Idea: Memoirs of Public Relations Counsel Edward L. Bernays",
+      "publisher": "Simon and Schuster",
+      "place": "New York",
+      "url": "https://archive.org/details/biographyofideam00bern"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Edward Bernays",
+      "url": "https://en.wikipedia.org/wiki/Edward_Bernays"
+    }
+  ]
+}

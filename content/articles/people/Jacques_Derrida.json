@@ -1,0 +1,53 @@
+{
+  "title": "Jacques Derrida",
+  "type": "person",
+  "short": "French philosopher (1930 to 2004), best known for deconstruction, who presented a paper at the 1966 Johns Hopkins conference that René Girard helped organise.",
+  "aliases": [
+    "Derrida"
+  ],
+  "categories": [
+    "People",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "15 July 1930, El Biar, Algiers",
+    "Died": "9 October 2004, Paris",
+    "Nationality": "French",
+    "Fields": "Philosophy",
+    "Known for": "Deconstruction",
+    "Notable works": "Of Grammatology (1967); Writing and Difference (1967)"
+  },
+  "lead": [
+    "**Jacques Derrida** (1930 to 2004) was a French philosopher, best known for deconstruction.[1] He appears in the story of French theory in the United States through the 1966 conference \"The Languages of Criticism and the Sciences of Man\" at Johns Hopkins University, which [[René Girard]] helped organise and at which Derrida presented a paper.[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Derrida studied at the École Normale Supérieure and taught there from 1964 to 1984, then was a professor at the École des Hautes Études en Sciences Sociales from 1984.[1] He co-founded the Collège international de philosophie in 1983 and was its first president, and from 1986 he held a professorship of humanities at the University of California, Irvine.[1]"
+      ]
+    },
+    {
+      "title": "Deconstruction",
+      "paras": [
+        "Deconstruction is a method of reading texts that exposes the metaphysics of presence and the hierarchies built into pairs of opposed terms in Western philosophy.[1] The Johns Hopkins lecture \"Structure, Sign, and Play in the Discourse of the Human Sciences\" first brought his work international attention.[1]",
+        "His major works include *Of Grammatology*, *Writing and Difference* and *Speech and Phenomena* (all 1967), *Margins of Philosophy* (1972), *Glas* (1974), *The Post Card* (1980) and *Specters of Marx* (1994).[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "René Girard"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Jacques Derrida",
+      "url": "https://en.wikipedia.org/wiki/Jacques_Derrida"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "René Girard",
+      "url": "https://en.wikipedia.org/wiki/Ren%C3%A9_Girard"
+    }
+  ]
+}

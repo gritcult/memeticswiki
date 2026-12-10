@@ -1,0 +1,79 @@
+{
+  "title": "Robert Trivers",
+  "type": "person",
+  "short": "American evolutionary biologist (1943 to 2026) who showed how reciprocity could evolve and wrote the foreword to The Selfish Gene.",
+  "aliases": [
+    "Trivers"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "19 February 1943",
+    "Died": "12 March 2026",
+    "Nationality": "American",
+    "Fields": "Evolutionary biology, sociobiology",
+    "Known for": "Reciprocal altruism",
+    "Notable works": "\"The evolution of reciprocal altruism\" (1971)"
+  },
+  "lead": [
+    "**Robert Trivers** (1943 to 2026) was an American evolutionary biologist and sociobiologist who worked at Harvard, Rutgers and the University of California, Santa Cruz.[1] He belongs to the background of memetics as a founder of the theory behind [[Sociobiology]] and as the author of the foreword to the first edition of [[The Selfish Gene]].[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Reciprocal altruism",
+      "paras": [
+        "In 'The evolution of reciprocal altruism' (Quarterly Review of Biology, 1971) Trivers showed how cooperation between unrelated individuals could evolve through reciprocity, complementing [[W. D. Hamilton]]'s account of how genes for helping relatives could spread by kin selection.[2][4] These ideas became part of the theoretical basis of [[Sociobiology]], which [[E. O. Wilson]] later developed.[2][4]"
+      ]
+    },
+    {
+      "title": "The Selfish Gene",
+      "paras": [
+        "The first edition of Richard Dawkins's book, which introduced the term meme, carried a foreword by Trivers.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Sociobiology",
+    "The Selfish Gene",
+    "W. D. Hamilton",
+    "E. O. Wilson"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Robert Trivers (Q918334)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q918334"
+    },
+    {
+      "kind": "paper",
+      "author": "Trivers, Robert L.",
+      "year": 1971,
+      "title": "The evolution of reciprocal altruism",
+      "journal": "Quarterly Review of Biology",
+      "volume": "46",
+      "issue": "1",
+      "pages": "35-57",
+      "doi": "10.1086/406755"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "The Selfish Gene",
+      "url": "https://en.wikipedia.org/wiki/The_Selfish_Gene"
+    },
+    {
+      "kind": "paper",
+      "author": "Hamilton, W. D.",
+      "year": 1964,
+      "title": "The genetical evolution of social behaviour. I",
+      "journal": "Journal of Theoretical Biology",
+      "volume": "7",
+      "issue": "1",
+      "pages": "1-16",
+      "doi": "10.1016/0022-5193(64)90038-4"
+    }
+  ]
+}

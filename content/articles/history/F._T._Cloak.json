@@ -1,0 +1,153 @@
+{
+  "title": "F. T. Cloak",
+  "type": "person",
+  "short": "American anthropologist who from 1966 described culture as units of instruction that replicate like parasites; Dawkins credited him in The Selfish Gene.",
+  "aliases": [
+    "F. T. Cloak, Jr.",
+    "Ted Cloak",
+    "Cloak"
+  ],
+  "categories": [
+    "People",
+    "History of memetics",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Fields": "Anthropology, cultural evolution",
+    "Known for": "Cultural instructions, i-culture and m-culture",
+    "Notable works": "\"Cultural Microevolution\" (1966), \"Is a Cultural Ethology Possible?\" (1975)"
+  },
+  "lead": [
+    "**F. T. Cloak, Jr.**, known as Ted Cloak, is an anthropologist who argued from the mid-1960s that culture should be studied as a population of discrete instructions, stored in the nervous system and copied from person to person, which evolve by natural selection.[1][2] In \"Is a Cultural Ethology Possible?\" (1975) he distinguished the instructions people carry, which he called i-culture, from the behaviour and artefacts those instructions produce, which he called m-culture.[2]",
+    "Cloak also argued that cultural instructions spread for their own sake rather than for the benefit of the people who carry them, comparing them to parasites.[2] [[Richard Dawkins]] named him, with [[Luigi Luca Cavalli-Sforza|L. L. Cavalli-Sforza]] and J. M. Cullen, as a predecessor when he introduced the [[Meme|meme]] in [[The Selfish Gene]] (1976), and Cloak's i-culture became a reference point in later debate about whether memes are inside the head.[3][4]"
+  ],
+  "sections": [
+    {
+      "title": "Early work",
+      "paras": [
+        "Cloak trained in cultural anthropology, and his doctoral dissertation (1967) asked whether a culture that is acculturating without force controls the order in which it adopts and drops traits, using material from Trinidad; his early publications include a 1968 exchange in the journal Man on the same question.[5][6][10] In a short paper titled \"Cultural Microevolution\", published in Research Previews in November 1966, he criticised the biological analogies then common in anthropology, such as Alfred Kroeber's tree of culture and the functionalist picture of society as an organism, for comparing the wrong things.[1] The right analogue for a culture, he argued, was a population, and the right analogue for the gene was what he provisionally called the unit of cultural instruction, defined as whatever is transmitted when cultural diffusion takes place.[1]"
+      ]
+    },
+    {
+      "title": "Is a Cultural Ethology Possible?",
+      "paras": [
+        "Cloak's main statement appeared in the journal Human Ecology in 1975, a complete rewrite of a talk first given to the Southern Anthropological Society in 1968.[2] He asked whether the methods of ethology, which explain animal behaviour by its survival value, could be applied to behaviour that differs between human cultures.[2] His answer rested on the concept of the instruction: a structure in the nervous system that links a cue to a behaviour, which can be simple or arranged in hierarchies, and which in the cultural case is acquired from other people rather than from genes.[2]",
+        "From this he drew the distinction between i-culture, the set of cultural instructions a people carry in their central nervous systems, and m-culture, the material structures, relationships and changes that the behaviour of those instructions brings about.[2] I-culture is acquired piece by piece, like a genotype, while m-culture often shows order and functional integration, like a phenotype, and each affects the other.[2]",
+        "Cloak's most quoted claim concerned whose interests cultural instructions serve. A cultural instruction, he wrote, spreads by making copies of itself whether or not it helps its carrier survive or reproduce, so that it resembles the gene of a virus or bacterium more than one of the carrier's own genes; it may live in symbiosis with its host or behave like the virus of a common cold.[2] He summed this up in a line that anticipates the [[Meme's-eye view|meme's-eye view]]: \"'our' cultural instructions don't work for us organisms; we work for them.\"[2] At worst, he added, people are their slaves.[2]"
+      ]
+    },
+    {
+      "title": "Later work",
+      "paras": [
+        "Cloak developed these ideas in a 1976 article in Zygon on the evolutionary success of altruism and urban social order, which compared the effects of genetic and cultural instructions on their carriers and on groups, and in a 1977 exchange in Human Ecology on the adaptive significance of cultural behaviour with Eugene Ruyle, [[Lawrence B. Slobodkin|Lawrence Slobodkin]] and [[William H. Durham|William Durham]].[7][8] In later life he worked on a neurological model of the meme and of meme replication based on the perceptual control theory of [[William T. Powers]], published on his own website and dedicated to Powers and the psychologist [[Donald T. Campbell]].[9]"
+      ]
+    },
+    {
+      "title": "Influence on memetics",
+      "paras": [
+        "Dawkins's acknowledgement in The Selfish Gene made Cloak one of the few named precursors of the meme.[3] When Dawkins later clarified, in The Extended Phenotype (1982), that a meme should be regarded as information stored in a brain rather than its outward expression, commentators noted that this matched Cloak's i-culture.[4] The distinction between the instruction in the head and its products in the world became a standing issue in debates over where memes are located; the researcher [[Luke McCrohon]], for example, considered Cloak's terms before choosing his own, to avoid the suggestion that the products of memes are always material.[4] See [[History of memetics]] and [[Replicator and vehicle]]."
+      ]
+    }
+  ],
+  "see_also": [
+    "Meme",
+    "History of memetics",
+    "Culturgen",
+    "Cultural transmission",
+    "Replicator and vehicle"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Cloak, F. T., Jr.",
+      "year": 1966,
+      "title": "Cultural Microevolution",
+      "journal": "Research Previews",
+      "volume": "13",
+      "pages": "7 to 10",
+      "url": "http://www.tedcloak.com/uploads/4/5/3/7/45374411/cultural_microevolution.pdf"
+    },
+    {
+      "kind": "paper",
+      "author": "Cloak, F. T., Jr.",
+      "year": 1975,
+      "title": "Is a Cultural Ethology Possible?",
+      "journal": "Human Ecology",
+      "volume": "3",
+      "issue": "3",
+      "pages": "161 to 182",
+      "doi": "10.1007/BF01531639",
+      "url": "http://www.tedcloak.com/uploads/4/5/3/7/45374411/cep.pdf"
+    },
+    {
+      "kind": "chapter",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "Memes: the new replicators",
+      "book": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford"
+    },
+    {
+      "kind": "paper",
+      "author": "McCrohon, Luke",
+      "year": 2012,
+      "title": "The Two-Stage Life Cycle of Cultural Replicators",
+      "journal": "Theoria et Historia Scientiarum",
+      "volume": "9",
+      "doi": "10.12775/v10235-011-0009-y",
+      "url": "https://apcz.umk.pl/THS/article/download/v10235-011-0009-y/3380/11099"
+    },
+    {
+      "kind": "web",
+      "author": "Cloak, Ted",
+      "title": "Naturalizing Culture",
+      "site": "tedcloak.com",
+      "url": "http://www.tedcloak.com/"
+    },
+    {
+      "kind": "paper",
+      "author": "Wilson, Peter J.; Cloak, F. T.",
+      "year": 1968,
+      "title": "A Natural Order of Cultural Adoption and Loss in Trinidad",
+      "journal": "Man",
+      "doi": "10.2307/2798555"
+    },
+    {
+      "kind": "paper",
+      "author": "Cloak, F. T.",
+      "year": 1976,
+      "title": "The Evolutionary Success of Altruism and Urban Social Order",
+      "journal": "Zygon: Journal of Religion and Science",
+      "volume": "11",
+      "issue": "3",
+      "doi": "10.1111/j.1467-9744.1976.tb00283.x"
+    },
+    {
+      "kind": "paper",
+      "author": "Ruyle, Eugene E.; Cloak, F. T.; Slobodkin, L. B.; Durham, William H.",
+      "year": 1977,
+      "title": "The adaptive significance of cultural behavior: Comments and reply",
+      "journal": "Human Ecology",
+      "volume": "5",
+      "issue": "1",
+      "pages": "49 to 67",
+      "doi": "10.1007/BF01880258"
+    },
+    {
+      "kind": "web",
+      "author": "Cloak, Ted",
+      "title": "A Natural Science of Culture; Or, a Neurological Model of the Meme and of Meme Replication",
+      "site": "tedcloak.com",
+      "url": "http://www.tedcloak.com/a-natural-science-of-culture-32-beta.html"
+    },
+    {
+      "kind": "web",
+      "author": "Tyler, Tim",
+      "title": "Ted Cloak: researcher",
+      "site": "On Memetics",
+      "url": "https://on-memetics.blogspot.com/2012/01/ted-cloak-researcher.html",
+      "date": "2012-01-05"
+    }
+  ]
+}

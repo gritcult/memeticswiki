@@ -1,0 +1,127 @@
+{
+  "title": "Language in Thought and Action",
+  "type": "work",
+  "short": "S. I. Hayakawa's textbook on how words shape thinking, the best-known popular account of general semantics (1949, from Language in Action, 1939 and 1941).",
+  "aliases": [
+    "Language in Action",
+    "Language in Action: A Guide to Accurate Thinking, Reading and Writing"
+  ],
+  "categories": [
+    "Abstraction",
+    "Books",
+    "Linguistics"
+  ],
+  "infobox": {
+    "Author": "[[S. I. Hayakawa]] (5th edition with Alan R. Hayakawa)",
+    "Published": "1949; earlier as Language in Action (1939; Harcourt, Brace edition 1941)",
+    "Publisher": "Harcourt, Brace and Company; later Harcourt Brace Jovanovich",
+    "ISBN": "0-15-648240-1 (5th edition, 1990)"
+  },
+  "lead": [
+    "**Language in Thought and Action** is a book by [[S. I. Hayakawa]] on the ways words shape perception, judgment and behaviour, first published under that title in 1949 as an enlarged version of his Language in Action (1939; Harcourt, Brace edition 1941).[1][2][3] Built on [[Alfred Korzybski]]'s [[General semantics|general semantics]], it carried the subject to a mass readership through the Book-of-the-Month Club and is the source of the popular [[Ladder of abstraction|ladder of abstraction]].[1][2][3]",
+    "The book teaches readers to tell reports from inferences and judgments, to notice the emotional charge of words, and to keep their talk connected to the things it is about. Much of it is a guide to resisting [[Propaganda|propaganda]] and advertising, and it is an early account of how loaded labels spread through a society.[3]"
+  ],
+  "sections": [
+    {
+      "title": "History",
+      "paras": [
+        "Hayakawa, then teaching English at the Illinois Institute of Technology in Chicago, prepared versions of Language in Action for his students, copyrighted in 1939 and 1940. Harcourt, Brace published it in 1941 with the subtitle A Guide to Accurate Thinking, Reading and Writing, and it was distributed by the Book-of-the-Month Club.[3][1] The revised and enlarged Language in Thought and Action followed in 1949.[2] Later editions appeared in 1964 and 1978, and a fifth edition, prepared with his son Alan R. Hayakawa and introduced by the broadcaster [[Robert MacNeil]], was published by Harcourt Brace Jovanovich in 1990.[4][5][6]"
+      ]
+    },
+    {
+      "title": "Contents",
+      "paras": [
+        "Language in Action opens with \"A Story with a Moral\", a parable of two towns that pay the same sum to unemployed families during the Depression. One calls the money \"relief\" and surrounds it with moral disapproval, and its recipients become demoralised and resentful; the other treats them as \"policyholders\" in a \"social insurance plan\", and they keep their self-respect. The point is that the name given to an arrangement changes how people act within it.[3] Its fifteen chapters move from symbols and reports through contexts, connotations and directive language to classification, the two-valued orientation, and the contrast between \"intensional\" and \"extensional\" orientations, terms taken from Korzybski.[3]",
+        {
+          "list": [
+            "Reports, inferences and judgments. A report states what can be verified; an inference states something about the unknown on the basis of the known; a judgment expresses approval or disapproval. Hayakawa argued that clear thinking depends on knowing which one is being made.[3]",
+            "Snarl-words and purr-words. Denunciations such as \"Reds\" or \"economic royalists\", and gushing praise, are \"symptoms of disturbance\" in the speaker rather than descriptions of the world, though they keep the grammatical form of statements.[3]",
+            "The abstraction ladder. Using a cow named Bessie, Hayakawa shows how each step from \"Bessie\" to \"cow\", \"livestock\", \"farm assets\" and \"wealth\" leaves out more of the animal, and warns against definitions and arguments that never come down the ladder to cases.[3]",
+            "The two-valued orientation. A chapter examines the habit of reducing questions to a choice between two opposites.[3]"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Reception and influence",
+      "paras": [
+        "Distributed by the Book-of-the-Month Club, the book carried general semantics far beyond the small circle of Korzybski's seminars.[1] Its ladder of abstraction was taken up in the teaching of writing and journalism; the Poynter Institute's Roy Peter Clark, for example, credited Hayakawa when he taught reporters to move between concrete detail and abstract meaning.[7]",
+        "For [[Memetics|memetics]], the book is a precursor that described, without the vocabulary of [[Meme|memes]], how short emotive words displace descriptions and pass from speaker to speaker, and how a label can reshape the thing it names. The MADRU wiki's account of low-level and high-level abstraction follows the same scheme of rungs.[8]"
+      ]
+    }
+  ],
+  "see_also": [
+    "S. I. Hayakawa",
+    "General semantics",
+    "Ladder of abstraction",
+    "Science and Sanity",
+    "Map and territory",
+    "Propaganda"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Heron, David W.",
+      "title": "Hayakawa, S(amuel) I(chiye)",
+      "site": "The Scribner Encyclopedia of American Lives, via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hayakawa-samuel-ichiye"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "S. I. Hayakawa",
+      "site": "EBSCO Research Starters",
+      "url": "https://ebsco.com/research-starters/history/s-i-hayakawa"
+    },
+    {
+      "kind": "book",
+      "author": "Hayakawa, S. I.",
+      "year": 1941,
+      "title": "Language in Action: A Guide to Accurate Thinking, Reading and Writing",
+      "publisher": "Harcourt, Brace and Company",
+      "place": "New York",
+      "url": "https://archive.org/details/languageinaction00inhaya"
+    },
+    {
+      "kind": "book",
+      "author": "Hayakawa, S. I.; Hayakawa, Alan R.",
+      "year": 1990,
+      "title": "Language in Thought and Action",
+      "edition": "5th",
+      "publisher": "Harcourt Brace Jovanovich",
+      "place": "San Diego",
+      "isbn": "0-15-648240-1"
+    },
+    {
+      "kind": "book",
+      "author": "Hayakawa, S. I.",
+      "year": 1964,
+      "title": "Language in Thought and Action",
+      "edition": "2nd",
+      "publisher": "Harcourt, Brace and World",
+      "place": "New York",
+      "url": "https://archive.org/details/languageinthough00haya_0"
+    },
+    {
+      "kind": "book",
+      "author": "Hayakawa, S. I.",
+      "year": 1978,
+      "title": "Language in Thought and Action",
+      "publisher": "Harcourt Brace Jovanovich",
+      "place": "New York",
+      "url": "https://archive.org/details/languageinthough0000haya_g6e8"
+    },
+    {
+      "kind": "web",
+      "author": "Clark, Roy Peter",
+      "title": "Writing Tool #13: Show and Tell",
+      "site": "Poynter",
+      "url": "https://poynter.org/?p=23159",
+      "date": "2004-05-19"
+    },
+    {
+      "kind": "madru",
+      "page": "Abstraction, Low level"
+    }
+  ]
+}

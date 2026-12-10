@@ -1,0 +1,123 @@
+{
+  "title": "Propaganda (book)",
+  "type": "work",
+  "short": "Edward Bernays's 1928 book arguing that organised persuasion by a small, unseen group of specialists is a necessary part of mass democracy.",
+  "aliases": [
+    "Propaganda (Bernays)"
+  ],
+  "categories": [
+    "Meme warfare and propaganda",
+    "Books"
+  ],
+  "infobox": {
+    "Author": "[[Edward Bernays]]",
+    "Published": "1928",
+    "Publisher": "Horace Liveright",
+    "Place": "New York",
+    "Chapters": "11"
+  },
+  "lead": [
+    "**Propaganda** is a book by the American public relations adviser [[Edward Bernays]], published in New York by [[Horace Liveright]] in 1928.[1] Across eleven short chapters it argues that the deliberate shaping of mass opinion by a small number of specialists is a normal and necessary feature of democratic society, and it presents the new trade of [[Public relations|public relations]] as the scientific, respectable form of that work.[1]",
+    "The book is best known for its opening claim that an \"invisible government\" of persuaders, unknown to most citizens, decides much of what the public thinks and buys.[1] Long out of print, it was reissued in 2005 with an introduction by the media critic [[Mark Crispin Miller]], and its 1928 text is now freely available.[2][7]"
+  ],
+  "sections": [
+    {
+      "title": "Background",
+      "paras": [
+        "Bernays had worked for the United States [[Committee on Public Information]] during the First World War and, after the war, set up in New York as an adviser on what he called public relations.[4] His first book, *Crystallizing Public Opinion* (Boni and Liveright, 1923), set out the duties of the \"public relations counsel\", a title he presented as the name of a new profession.[3]",
+        "*Propaganda* reworked material from articles he had written for *The Bookman*, *The Delineator*, *The Independent*, the *American Journal of Sociology* and other periodicals, as its acknowledgements note.[1] The sociology paper, \"Manipulating Public Opinion: The Why and the How\", appeared in May 1928.[5] The book is dedicated to Doris E. Fleischman, Bernays's wife and business partner.[1][4]"
+      ]
+    },
+    {
+      "title": "Argument",
+      "paras": [
+        "The first chapter, \"Organizing Chaos\", begins: \"The conscious and intelligent manipulation of the organized habits and opinions of the masses is an important element in democratic society.\"[1] Bernays reasons that no citizen can study every public question or test every soap and loaf of bread on sale, so people accept a field of choice narrowed for them by party machines, newspapers, teachers and advertisers. Those who do the narrowing make up the invisible government, and he treats their work as necessary to orderly life rather than as a scandal.[1]",
+        "The second chapter, \"The New Propaganda\", defends the word itself. Bernays quotes dictionary senses that trace it to the Roman congregation of cardinals in charge of foreign missions, and a *Scientific American* plea to restore a \"fine old word\" that had taken on a sinister colour during the war.[1] He then defines modern propaganda as \"a consistent, enduring effort to create or shape events to influence the relations of the public to an enterprise, idea or group.\"[1] The same chapter describes mass literacy as giving ordinary people identical \"rubber stamps\" inked with slogans and editorials, so that millions exposed to the same stimulus receive the same imprint.[1]",
+        "\"The Psychology of Public Relations\" draws on [[Crowd psychology|crowd and group psychology]] (it names [[Wilfred Trotter]], [[Gustave Le Bon]], [[Graham Wallas]] and [[Walter Lippmann]]) and on the followers of [[Sigmund Freud]], who taught that people often act from motives they hide from themselves.[1] Bernays contrasts an older salesmanship of repetition, illustrated by an imagined advertisement urging readers to eat more bacon, with a newer method that works through the groups people trust: persuade physicians to say publicly that bacon is wholesome, or sell pianos by making the music room a fashionable part of the home.[1] He cites the nationwide Ivory soap sculpture contests run for Procter and Gamble as a working example of spreading an idea through existing groups such as schools.[1]",
+        "Later chapters apply the method to business, political leadership, women's organisations, education, social service, and art and science. The last chapter, \"The Mechanics of Propaganda\", surveys the channels available in 1928, from newspapers and radio to film and public meetings.[1]"
+      ]
+    },
+    {
+      "title": "Reception and legacy",
+      "paras": [
+        "The book appeared when the word propaganda was already tied in many readers' minds to wartime deception, which Bernays acknowledged in its second chapter.[1] He later described the same activity as \"the engineering of consent\", the title of an essay he published in 1947.[6]",
+        "Ig Publishing's 2005 reissue, with Miller's introduction, was presented as the book's first reprint in more than thirty years.[2] Project Gutenberg released a transcription of the 1928 edition in May 2026.[7]",
+        "Read alongside later work on [[Propaganda|propaganda]] and [[Memetics|memetics]], the book stands out as an early practitioner's account of spreading ideas through trusted intermediaries rather than by direct appeal, and of public opinion as many identical copies of the same few messages.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Edward Bernays",
+    "Propaganda",
+    "Walter Lippmann",
+    "Jacques Ellul",
+    "Crowd psychology",
+    "Viral marketing"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Bernays, Edward L.",
+      "year": 1928,
+      "title": "Propaganda",
+      "publisher": "Horace Liveright",
+      "place": "New York",
+      "pages": "9",
+      "url": "https://www.gutenberg.org/ebooks/78634"
+    },
+    {
+      "kind": "book",
+      "author": "Bernays, Edward L.",
+      "year": 2005,
+      "title": "Propaganda (with an introduction by Mark Crispin Miller)",
+      "publisher": "Ig Publishing",
+      "place": "Brooklyn",
+      "isbn": "978-0-9703125-9-4"
+    },
+    {
+      "kind": "book",
+      "author": "Bernays, Edward L.",
+      "year": 1923,
+      "title": "Crystallizing Public Opinion",
+      "publisher": "Boni and Liveright",
+      "place": "New York",
+      "url": "https://www.gutenberg.org/ebooks/61364"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Edward L. Bernays",
+      "site": "Encyclopedia of World Biography, via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/edward-l-bernays"
+    },
+    {
+      "kind": "paper",
+      "author": "Bernays, Edward L.",
+      "year": 1928,
+      "title": "Manipulating Public Opinion: The Why and The How",
+      "journal": "American Journal of Sociology",
+      "volume": "33",
+      "issue": "6",
+      "pages": "958-971",
+      "doi": "10.1086/214599"
+    },
+    {
+      "kind": "paper",
+      "author": "Bernays, Edward L.",
+      "year": 1947,
+      "title": "The Engineering of Consent",
+      "journal": "The Annals of the American Academy of Political and Social Science",
+      "volume": "250",
+      "pages": "113-120",
+      "doi": "10.1177/000271624725000116"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Propaganda by Edward L. Bernays (eBook #78634)",
+      "site": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/78634",
+      "date": "2026-05-08"
+    }
+  ]
+}

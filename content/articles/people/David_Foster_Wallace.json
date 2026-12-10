@@ -1,0 +1,56 @@
+{
+  "title": "David Foster Wallace",
+  "type": "person",
+  "short": "American novelist and essayist (1962 to 2008) whose critique of postmodern irony shaped the idea of post-irony.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Internet culture",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "21 February 1962",
+    "Died": "12 September 2008",
+    "Nationality": "American",
+    "Fields": "Fiction; essays",
+    "Known for": "\"E Unibus Pluram\" (1993); critique of postmodern irony"
+  },
+  "lead": [
+    "**David Foster Wallace** (1962 to 2008) was an American fiction writer and essayist.[1] Memetics discusses him because critics place [[Post-irony]], a term later applied to the layered humour of internet memes, in the line of his critique of postmodern irony.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Critique of irony",
+      "paras": [
+        "Wallace's essay \"E Unibus Pluram: Television and U.S. Fiction\" appeared in the *Review of Contemporary Fiction* in 1993.[3] The word post-irony began in literary criticism, where it was attached to writers who followed his critique of postmodern irony.[2] Critics have described [[Dave Eggers]] and later writers as postironic, and the literary scholar [[Lee Konstantinou]] examined the idea in *Cool Characters* (2016).[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Post-irony",
+    "Dave Eggers"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "David Foster Wallace (Q313246)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q313246"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Post-irony",
+      "url": "https://en.wikipedia.org/wiki/Post-irony"
+    },
+    {
+      "kind": "paper",
+      "author": "Wallace, David Foster",
+      "year": 1993,
+      "title": "E Unibus Pluram: Television and U.S. Fiction",
+      "journal": "Review of Contemporary Fiction",
+      "volume": "13",
+      "issue": "2",
+      "pages": "151-194"
+    }
+  ]
+}

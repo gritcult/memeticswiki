@@ -1,0 +1,56 @@
+{
+  "title": "Thomas Boghardt",
+  "type": "person",
+  "short": "American historian of intelligence whose work on Soviet active measures is cited on disinformation.",
+  "aliases": [
+    "Boghardt"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Nationality": "American",
+    "Fields": "Military and intelligence history",
+    "Known for": "\"Operation INFEKTION\" (2009)"
+  },
+  "lead": [
+    "**Thomas Boghardt** is an American historian, a senior historian at the US Army Center of Military History, who took his doctorate in European history at St Antony's College, Oxford, in 1998.[3] He is cited on [[Disinformation]] and [[Propaganda]] for his account of Soviet active measures, notably his 2009 article on Operation INFEKTION.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Soviet active measures",
+      "paras": [
+        "In 'Operation INFEKTION: Soviet Bloc Intelligence and Its AIDS Disinformation Campaign' (Studies in Intelligence, 2009), Boghardt described *dezinformatsiya* as a range of techniques for placing false or misleading information in the foreign media, and as one of the most effective tools of Soviet active measures.[2]",
+        "He describes Soviet campaigns abroad as combining three kinds of output: official stories from state press organs such as TASS, Novosti and Radio Moscow ('white propaganda'), clandestine radio and international front organisations ('gray propaganda'), and forgeries and rumours spread by the KGB's Service A ('black propaganda').[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Disinformation",
+    "Propaganda"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Thomas Boghardt (Q18394225)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q18394225"
+    },
+    {
+      "kind": "paper",
+      "author": "Boghardt, Thomas",
+      "year": 2009,
+      "title": "Operation INFEKTION: Soviet Bloc Intelligence and Its AIDS Disinformation Campaign",
+      "journal": "Studies in Intelligence",
+      "volume": "53",
+      "issue": "4",
+      "url": "https://www.cia.gov/resources/csi/static/1-Operation_INFEKTION_Soviet_Bloc_AIDS_Disinformation_Campaign.pdf"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Thomas Boghardt",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Boghardt"
+    }
+  ]
+}

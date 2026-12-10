@@ -1,0 +1,63 @@
+{
+  "title": "Henri Bergson",
+  "type": "person",
+  "short": "French philosopher (1859 to 1941), Nobel laureate in literature (1927), who succeeded Gabriel Tarde in the chair of modern philosophy at the Collège de France.",
+  "aliases": [
+    "Bergson"
+  ],
+  "categories": [
+    "People",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "18 October 1859, Paris",
+    "Died": "4 January 1941, Paris",
+    "Nationality": "French",
+    "Fields": "Philosophy",
+    "Known for": "Duration (durée); élan vital",
+    "Notable works": "Time and Free Will (1889); Matter and Memory (1896); Creative Evolution (1907)"
+  },
+  "lead": [
+    "**Henri Bergson** (1859 to 1941) was a French philosopher who won the Nobel Prize in Literature in 1927.[1] He appears in the history of the study of imitation and social influence as the successor of [[Gabriel Tarde]] in the chair of modern philosophy at the Collège de France.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Bergson became a professor at the Collège de France in 1900, first in the chair of Greek and Roman philosophy and then in modern philosophy until 1920.[1] He was elected to the Académie française in 1914, and from 1920 to 1925 he presided over the League of Nations' International Committee on Intellectual Cooperation.[1]",
+        "Tarde was elected to the chair of modern philosophy in 1900, and Bergson succeeded him in it.[2][3]"
+      ]
+    },
+    {
+      "title": "Ideas",
+      "paras": [
+        "Bergson distinguished lived, continuous time, which he called duration, from the spatialised time of the clock. In *Creative Evolution* (1907) he proposed an original vital impetus, the élan vital, as the driving force of evolution, and he held that intuition grasps reality more directly than conceptual analysis.[1]",
+        "His main books are *Time and Free Will* (1889), *Matter and Memory* (1896), *Creative Evolution* (1907) and *The Two Sources of Morality and Religion* (1932).[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Gabriel Tarde"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Henri Bergson",
+      "url": "https://en.wikipedia.org/wiki/Henri_Bergson"
+    },
+    {
+      "kind": "web",
+      "author": "Clark, Terry N.",
+      "title": "Tarde, Gabriel",
+      "site": "International Encyclopedia of the Social Sciences, via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/tarde-gabriel"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Gabriel Tarde (1843-1904)",
+      "site": "Histoire et patrimoine pénitentiaire, École nationale d'administration pénitentiaire",
+      "url": "https://www.enap.justice.fr/histoire/gabriel-tarde-1843-1904"
+    }
+  ]
+}

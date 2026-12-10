@@ -1,0 +1,61 @@
+{
+  "title": "Samuel Bowles",
+  "type": "person",
+  "short": "American economist who, with Herbert Gintis and others, modelled how cooperation and altruistic punishment could evolve.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Nationality": "American",
+    "Fields": "Economics; behavioural sciences",
+    "Known for": "Evolutionary models of cooperation; cultural group selection",
+    "Notable works": "Foundations of Human Sociality (2004); A Cooperative Species (2011); The Moral Economy (2016)"
+  },
+  "lead": [
+    "**Samuel Bowles** is an American economist, professor emeritus at the University of Massachusetts Amherst and director of the Behavioral Sciences Program at the Santa Fe Institute.[1] He is part of the cultural evolution literature through work with [[Robert Boyd]], Herbert Gintis and Peter Richerson on the evolution of altruistic punishment and on cultural group selection.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Research",
+      "paras": [
+        "Bowles's research examines how preferences, institutions and behaviour co-evolve.[1] With Gintis, a frequent collaborator and former colleague at Massachusetts, he wrote several major books.[1] His books include Schooling in Capitalist America (1976), Foundations of Human Sociality (2004), A Cooperative Species (2011) and The Moral Economy (2016).[1]",
+        "With Gintis, Boyd and Richerson he later modelled the evolution of altruistic punishment.[2] With Joseph Soltis and Boyd he tested whether cultural group selection could be fast enough to matter, using ethnographic data from New Guinea.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Robert Boyd",
+    "Cultural group selection"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Samuel Bowles (economist)",
+      "url": "https://en.wikipedia.org/wiki/Samuel_Bowles_(economist)"
+    },
+    {
+      "kind": "paper",
+      "author": "Boyd, Robert; Gintis, Herbert; Bowles, Samuel; Richerson, Peter J.",
+      "year": 2003,
+      "title": "The evolution of altruistic punishment",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "100",
+      "issue": "6",
+      "pages": "3531-3535",
+      "doi": "10.1073/pnas.0630443100"
+    },
+    {
+      "kind": "paper",
+      "author": "Soltis, Joseph; Boyd, Robert; Richerson, Peter J.",
+      "year": 1995,
+      "title": "Can group-functional behaviors evolve by cultural group selection? An empirical test",
+      "journal": "Current Anthropology",
+      "volume": "36",
+      "issue": "3",
+      "pages": "473-494",
+      "doi": "10.1086/204381"
+    }
+  ]
+}

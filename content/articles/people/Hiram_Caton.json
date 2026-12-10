@@ -1,0 +1,57 @@
+{
+  "title": "Hiram Caton",
+  "type": "person",
+  "short": "American-born Australian political scientist (1936 to 2010) who reviewed Susan Blackmore's The Meme Machine and Aaron Lynch's Thought Contagion in 2000.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Memetics",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "16 August 1936",
+    "Died": "13 December 2010",
+    "Nationality": "Australian",
+    "Fields": "Political science"
+  },
+  "lead": [
+    "**Hiram Caton** (1936 to 2010) was an American-born Australian political scientist who taught at Griffith University.[1][3] Memetics knows him for a joint review of the two best-known popular books of the late 1990s on the subject, [[The Meme Machine]] by [[Susan Blackmore]] and [[Thought Contagion]] by [[Aaron Lynch]].[2]",
+    "The review, covering both books together, appeared in the journal Politics and the Life Sciences in 2000.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Review of The Meme Machine and Thought Contagion",
+      "paras": [
+        "Caton's review, titled as a review of The Meme Machine and Thought Contagion, ran to pages 272 to 275 of volume 19, issue 2.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "The Meme Machine",
+    "Thought Contagion"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Hiram Caton (Q15496855)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q15496855"
+    },
+    {
+      "kind": "paper",
+      "author": "Caton, Hiram",
+      "year": 2000,
+      "title": "Review of The Meme Machine (Blackmore) and Thought Contagion (Lynch)",
+      "journal": "Politics and the Life Sciences",
+      "volume": "19",
+      "issue": "2",
+      "pages": "272-275",
+      "doi": "10.1017/S0730938400014891"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Hiram Caton",
+      "url": "https://en.wikipedia.org/wiki/Hiram_Caton"
+    }
+  ]
+}

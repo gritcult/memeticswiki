@@ -1,0 +1,57 @@
+{
+  "title": "Joseph Bernstein",
+  "type": "person",
+  "short": "American journalist who wrote the 2021 Harper's essay \"Bad News\", a sceptical account of the disinformation research industry.",
+  "aliases": [
+    "Joseph Bernstein (journalist)",
+    "Joe Bernstein"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Nationality": "American",
+    "Occupation": "Journalist",
+    "Known for": "\"Bad News: Selling the story of disinformation\" (Harper's Magazine, 2021)"
+  },
+  "lead": [
+    "**Joseph Bernstein** is an American journalist who was a senior reporter at BuzzFeed, covering extremism and disinformation, and a 2021 Nieman Fellow.[1][2] He is known in the study of [[Disinformation]] for a 2021 Harper's Magazine essay that questioned the evidence behind the field.[3]"
+  ],
+  "sections": [
+    {
+      "title": "\"Bad News\" (2021)",
+      "paras": [
+        "Bernstein's cover story for Harper's in September 2021, \"Bad News: Selling the story of disinformation\", described the research, media and policy industry that grew up after 2016 as \"Big Disinfo\".[3][2] He argued that the industry often borrowed the advertising trade's inflated claims about the power of persuasion, that its standards of evidence were unclear, and that the term disinformation had always been political and belligerent, from its Soviet use to modern talk of weaponised lies.[3]",
+        "The essay quoted the 1952 edition of the Great Soviet Encyclopedia, which defined dezinformatsiya as the spreading of false reports through the press and radio to mislead public opinion, a method it attributed to the capitalist press.[3] The essay was discussed in a Harper's podcast and a Lawfare podcast episode, where he described the field's foundations as built on sand.[1][2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Disinformation",
+    "Propaganda"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Bad News (Harper's Magazine podcast episode)",
+      "site": "Harper's Magazine",
+      "url": "https://harpersmagazine.substack.com/p/bad-news-e9d",
+      "date": "2021-09-17"
+    },
+    {
+      "kind": "web",
+      "title": "The Lawfare Podcast: The Disinformation Industrial Complex",
+      "site": "Lawfare",
+      "url": "https://www.lawfaremedia.org/article/lawfare-podcast-disinformation-industrial-complex"
+    },
+    {
+      "kind": "web",
+      "author": "Bernstein, Joseph",
+      "title": "Bad News: Selling the story of disinformation",
+      "site": "Harper's Magazine",
+      "url": "https://harpers.org/archive/2021/09/bad-news-selling-the-story-of-disinformation/",
+      "date": "2021-09"
+    }
+  ]
+}

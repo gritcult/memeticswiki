@@ -1,0 +1,77 @@
+{
+  "title": "Robert Finkelstein (roboticist)",
+  "type": "person",
+  "short": "American roboticist and president of Robotic Technology Inc. who led a DARPA-sponsored military memetics study.",
+  "aliases": [
+    "Robert Finkelstein"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda",
+    "Cybernetics"
+  ],
+  "infobox": {
+    "Nationality": "American",
+    "Fields": "Robotics, cybernetics, military memetics",
+    "Known for": "Military memetics research and tutorials"
+  },
+  "lead": [
+    "**Robert Finkelstein** is an American roboticist, president of Robotic Technology Inc. since 1985, with a background in physics and a doctorate in systems theory and cybernetics.[4][6] He is cited in the history of [[Memetic warfare]] for leading a DARPA-commissioned study of military memetics and for giving a tutorial on the subject in 2011.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Military memetics",
+      "paras": [
+        "Motherboard reported that about a year after [[Michael B. Prosser|Michael Prosser]]'s 2006 paper for the Marine Corps School of Advanced Warfighting, which proposed a Meme Warfare Center, DARPA commissioned a four-year memetics study led by Finkelstein.[2][5] He described a military meme as information that propagates, has impact and persists.[2] In October 2011 he gave a tutorial on military memetics at the Social Media for Defense Summit.[3]",
+        "His company's account says the work began in 2006 under Department of Defense sponsorship, and acknowledges that the approach could be misused without safeguards.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetic warfare",
+    "History of memetics"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Military Memetics",
+      "site": "Robotic Technology Inc.",
+      "url": "https://robotictechnologyinc.com/index.php/military-memetics"
+    },
+    {
+      "kind": "web",
+      "author": "Siegel, Jacob",
+      "title": "Is America Prepared for Meme Warfare?",
+      "site": "Vice (Motherboard)",
+      "url": "https://www.vice.com/en/article/meme-warfare/",
+      "date": "2017-01-31"
+    },
+    {
+      "kind": "archive",
+      "author": "Finkelstein, Robert",
+      "title": "Military Memetics (tutorial presentation)",
+      "url": "https://archive.org/details/MilitaryMemetics",
+      "date": "2011-10"
+    },
+    {
+      "kind": "web",
+      "title": "Dr. Robert Finkelstein",
+      "site": "University of Maryland Center for Technology and Systems Management",
+      "url": "https://ctsm.umd.edu/?p=29"
+    },
+    {
+      "kind": "thesis",
+      "author": "Prosser, Michael B.",
+      "year": 2006,
+      "title": "Memetics: A Growth Industry in US Military Operations",
+      "publisher": "School of Advanced Warfighting, Marine Corps University, Quantico (Master of Operational Studies)",
+      "url": "https://web.archive.org/web/20180219200439/http://www.dtic.mil/dtic/tr/fulltext/u2/a507172.pdf"
+    },
+    {
+      "kind": "web",
+      "title": "Organization",
+      "site": "Robotic Technology Inc.",
+      "url": "https://robotictechnologyinc.com/index.php/organization"
+    }
+  ]
+}

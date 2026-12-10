@@ -1,0 +1,52 @@
+{
+  "title": "David D. Clark",
+  "type": "person",
+  "short": "American computer scientist at MIT, co-author of the end-to-end argument (1984) on where network functions belong.",
+  "aliases": [
+    "David Clark",
+    "David D. Clark"
+  ],
+  "categories": [
+    "People",
+    "Computing"
+  ],
+  "infobox": {
+    "Nationality": "American",
+    "Fields": "Computer networking; Internet architecture",
+    "Known for": "The end-to-end argument (1984, with Saltzer and Reed)",
+    "Notable works": "\"End-to-end arguments in system design\" (1984)"
+  },
+  "lead": [
+    "**David D. Clark** is an American computer scientist and Internet pioneer, a senior research scientist at the Massachusetts Institute of Technology, who was chief protocol architect in the Internet's development from 1981 to 1989.[1] He appears in discussions of [[Abstraction layer|abstraction layers]] as a co-author of the end-to-end argument.[2]"
+  ],
+  "sections": [
+    {
+      "title": "The end-to-end argument",
+      "paras": [
+        "In 1984 [[Jerry Saltzer|Jerome Saltzer]], [[David P. Reed|David Reed]] and Clark argued that functions such as reliable delivery often cannot be completed correctly in the lower layers of a network and are better placed at the endpoints, so that building them into lower layers can add cost without adding correctness.[2] The paper, \"End-to-end arguments in system design\", appeared in *ACM Transactions on Computer Systems*.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstraction layer",
+    "David P. Reed"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "David D. Clark",
+      "url": "https://en.wikipedia.org/wiki/David_D._Clark"
+    },
+    {
+      "kind": "paper",
+      "author": "Saltzer, J. H.; Reed, D. P.; Clark, D. D.",
+      "year": 1984,
+      "title": "End-to-end arguments in system design",
+      "journal": "ACM Transactions on Computer Systems",
+      "volume": "2",
+      "issue": "4",
+      "pages": "277-288",
+      "doi": "10.1145/357401.357402"
+    }
+  ]
+}

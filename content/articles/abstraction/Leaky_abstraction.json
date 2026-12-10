@@ -1,0 +1,128 @@
+{
+  "title": "Leaky abstraction",
+  "type": "concept",
+  "short": "An abstraction that fails to hide the detail it was meant to hide, so its users must understand what lies beneath it; named in Joel Spolsky's 2002 law.",
+  "aliases": [
+    "Law of leaky abstractions",
+    "Law of Leaky Abstractions",
+    "Leaky abstractions"
+  ],
+  "categories": [
+    "Abstraction",
+    "Computing",
+    "Memetics"
+  ],
+  "madru": "Leaky abstraction",
+  "infobox": {
+    "Coined by": "[[Joel Spolsky]]",
+    "First use": "11 November 2002",
+    "Field": "Software engineering",
+    "Related": "[[Abstraction (computer science)]], [[Abstraction layer]], [[Hyrum's law]]"
+  },
+  "lead": [
+    "A **leaky abstraction** is an [[Abstraction (computer science)|abstraction]] in computing that does not fully hide the details it was built to hide, so that the people using it are sometimes forced to deal with what lies underneath. The term was popularised by the software developer [[Joel Spolsky]] in a 2002 essay that stated the **law of leaky abstractions**: \"All non-trivial abstractions, to some degree, are leaky.\"[1]",
+    "Spolsky's point was practical: abstractions save programmers time in their daily work but not in learning, because when an abstraction leaks the programmer has to understand the layer below it.[1] The MADRU wiki later borrowed the phrase for [[Memetics|memetics]], describing [[Meme|memes]], definitions and aesthetics as leaky abstractions whose meanings drift as they spread.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Spolsky's essay",
+      "paras": [
+        "Spolsky published \"The Law of Leaky Abstractions\" on his blog Joel on Software on 11 November 2002.[1] His main example was TCP, the Internet protocol that delivers data reliably even though it runs on top of IP, a protocol that may lose, damage or reorder packets. TCP gives the programmer the abstraction of a reliable channel, but if a cable is cut no message arrives, and on an overloaded network the reliable channel becomes very slow. In those moments, he wrote, the unreliable network leaks through the abstraction.[1]",
+        "He listed other cases:[1]",
+        {
+          "list": [
+            "Iterating over a large two-dimensional array row by row or column by column can differ greatly in speed, because virtual memory only pretends to be a large flat address space and page faults are slow.",
+            "SQL is meant to let a programmer state what data is wanted without saying how to fetch it, yet logically equivalent queries can run thousands of times apart in speed, forcing the programmer to study the query plan.",
+            "Network file systems such as NFS and SMB present remote files as if they were local, until the connection slows or fails.",
+            "C++ string classes try to make strings behave like simple values, but the language still treats string literals as character pointers.",
+            "A car's roof, wipers and heater abstract away the weather, yet a driver still has to slow down in heavy rain."
+          ]
+        },
+        "From these he drew a consequence for training and tools. Code-generation tools and high-level frameworks, he argued, leak like every other abstraction, so the only way to handle the leaks competently is to learn what the abstraction is hiding. Paradoxically, as tools grow more abstract, becoming a proficient programmer grows harder.[1]"
+      ]
+    },
+    {
+      "title": "Earlier and related ideas",
+      "paras": [
+        "The complaint was older than the name. In 1994 [[Jim Waldo]] and colleagues at Sun Microsystems argued that distributed systems which present remote objects as if they were local are bound to fail, because latency, memory access, partial failure and concurrency cannot be hidden behind a uniform interface.[4] In 1996 [[Gregor Kiczales]] argued that black-box abstractions hide implementation decisions that clients sometimes need to influence, such as performance strategies, and proposed open implementation, in which a module exposes a controlled view of those decisions.[5]",
+        "Later observations extend the idea from performance to behaviour. Hyrum's law, named after Hyrum Wright, who formulated it while working as a software engineer at Google, states that with enough users of an interface, every observable behaviour of a system will be depended on by somebody, whatever its documented contract promises.[6] In that view, even the accidental details of an implementation leak into the abstraction once people come to rely on them."
+      ]
+    },
+    {
+      "title": "Reception",
+      "paras": [
+        "Later commentators tended to accept the premise and argue over what follows from it.[7] The programmer [[Jeff Atwood]], writing in 2009 about a database mapping library whose generated queries ran far slower than hand-written ones, concluded that nearly all useful abstractions leak to some degree, and that the real question is whether a given abstraction still makes code easier to write, understand and troubleshoot.[7] Spolsky himself did not argue against abstraction. His target was the hope that higher-level tools would make knowledge of the lower levels unnecessary.[1]"
+      ]
+    },
+    {
+      "title": "In memetics",
+      "paras": [
+        "The MADRU wiki, the founding project of [[MADRU]], kept two pages on the idea. Its \"Leaky abstraction\" page defined the term as an abstraction that leaks the details it was supposed to hide, and suggested that if software is used as a metaphor for memetics, abstractions become more fluid and complex as memes build on one another.[2] Its \"Law of Leaky Abstractions\" page went further, claiming that all memes are leaky abstractions, that aesthetics is a leaky abstraction of a collection of memes, and that [[Memetic drift|memetic drift]] changes the definitions of words such as \"normie\" and \"NPC\" as they spread, so that understanding another person requires knowing their frame of reference.[3]",
+        "These uses are analogies rather than technical claims: they carry the software idea of a simplification that cannot fully contain what it summarises over to ideas, labels and styles as they pass between people."
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstraction (computer science)",
+    "Abstraction layer",
+    "Abstraction",
+    "Map and territory",
+    "Memetic drift"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Spolsky, Joel",
+      "title": "The Law of Leaky Abstractions",
+      "site": "Joel on Software",
+      "url": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/",
+      "date": "2002-11-11"
+    },
+    {
+      "kind": "madru",
+      "page": "Leaky abstraction"
+    },
+    {
+      "kind": "madru",
+      "page": "Law of Leaky Abstractions"
+    },
+    {
+      "kind": "chapter",
+      "author": "Waldo, Jim; Wyant, Geoff; Wollrath, Ann; Kendall, Sam",
+      "year": 1997,
+      "title": "A note on distributed computing",
+      "book": "Mobile Object Systems: Towards the Programmable Internet",
+      "series": "Lecture Notes in Computer Science 1222",
+      "publisher": "Springer",
+      "pages": "49-64",
+      "doi": "10.1007/3-540-62852-5_6",
+      "note": "First issued as Sun Microsystems Laboratories technical report SMLI TR-94-29, 1994"
+    },
+    {
+      "kind": "paper",
+      "author": "Kiczales, Gregor",
+      "year": 1996,
+      "title": "Beyond the black box: open implementation",
+      "journal": "IEEE Software",
+      "volume": "13",
+      "issue": "1",
+      "pages": "8-11",
+      "doi": "10.1109/52.476280"
+    },
+    {
+      "kind": "web",
+      "author": "Wright, Hyrum",
+      "title": "Hyrum's Law",
+      "site": "hyrumslaw.com",
+      "url": "https://www.hyrumslaw.com/"
+    },
+    {
+      "kind": "web",
+      "author": "Atwood, Jeff",
+      "title": "All Abstractions Are Failed Abstractions",
+      "site": "Coding Horror",
+      "url": "https://blog.codinghorror.com/all-abstractions-are-failed-abstractions/",
+      "date": "2009-06-30"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "title": "Richard Lewontin",
+  "type": "person",
+  "short": "American evolutionary geneticist (1929 to 2021) who stated the general conditions for natural selection and attacked sociobiology and Darwinian models of culture.",
+  "aliases": [
+    "R. C. Lewontin",
+    "Richard C. Lewontin",
+    "Lewontin"
+  ],
+  "categories": [
+    "People",
+    "Criticism",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "29 March 1929, New York City",
+    "Died": "4 July 2021, Cambridge, Massachusetts",
+    "Nationality": "American",
+    "Fields": "Evolutionary biology, population genetics",
+    "Institutions": "North Carolina State University; University of Rochester; University of Chicago; Harvard University",
+    "Doctoral advisor": "Theodosius Dobzhansky",
+    "Known for": "Measuring genetic variation; \"The Units of Selection\" (1970); critique of adaptationism, sociobiology and cultural evolution",
+    "Notable works": "\"The Apportionment of Human Diversity\" (1972); \"The spandrels of San Marco\" (1979, with Gould); Not in Our Genes (1984); \"Does culture evolve?\" (1999, with Fracchia)"
+  },
+  "lead": [
+    "**Richard Lewontin** (1929 to 2021) was an American evolutionary geneticist, Alexander Agassiz Professor of Zoology at Harvard University from 1973 to 1998, who helped found the molecular study of genetic variation and became one of the best-known critics of adaptationism, sociobiology and genetic determinism.[1][2]",
+    "He matters to memetics in two opposite ways. His 1970 statement of the abstract conditions for evolution by natural selection, variation, differences in fitness and heritability, is the best-known recipe of its kind and the usual starting point for [[Universal Darwinism|universal Darwinism]], the claim that selection can work on things other than genes, culture included.[3][4] Yet he rejected Darwinian accounts of culture himself: his 1999 paper with Joseph Fracchia, \"Does culture evolve?\", argued that evolutionary models of [[Cultural evolution|cultural evolution]] add little to history.[8][9]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Lewontin was born in New York City on 29 March 1929. He took a BS in biology at Harvard College in 1951, then an MS in mathematical statistics and a PhD in zoology at Columbia University under Theodosius Dobzhansky.[1][2] After posts at North Carolina State University, the University of Rochester and the University of Chicago, he moved to Harvard in 1973.[2] In 1966, with J. L. Hubby, he used protein gel electrophoresis to show that natural populations of the fruit fly Drosophila pseudoobscura carry far more genetic variation than expected, a result that helped open the field of molecular evolution.[2] His 1972 paper \"The Apportionment of Human Diversity\" found that most human genetic variation, around 80 to 85 per cent, lies within local populations and little between the groups conventionally called races; A. W. F. Edwards later criticised the inference drawn from it.[6][2]",
+        "His books include Not in Our Genes (1984, with Steven Rose and Leon Kamin), The Dialectical Biologist (1985, with Richard Levins), which argued that organisms actively construct their own environments, an idea later developed as niche construction, Biology as Ideology (1991) and The Triple Helix (2000).[2] He described himself at times as a Marxist, and critics including Wilson and Dawkins argued that his politics shaped his science.[2] He died at his home in Cambridge, Massachusetts, on 4 July 2021.[1][2]"
+      ]
+    },
+    {
+      "title": "Conditions for natural selection",
+      "paras": [
+        "In \"The Units of Selection\" (1970) Lewontin argued for a hierarchy of levels at which selection can act, and gave the best-known general statement of what selection needs: a population of entities that vary, that differ in fitness, and that pass those differences on.[3][2][4] On this population-level view replication is not required; positive heritability is enough.[4] [[Peter Godfrey-Smith]] later set this classical recipe against the [[Replicator|replicator]] approach that [[Richard Dawkins]] had extended from genes to [[Meme|memes]], treating replication as a special case of what the recipe covers.[4]",
+        "With [[Stephen Jay Gould]] he wrote \"The spandrels of San Marco and the Panglossian paradigm\" (1979), which attacked the adaptationist programme for breaking organisms into separate traits, inventing an adaptive story for each, and failing to distinguish a feature's present use from the reasons it arose; they urged that organisms be analysed as integrated wholes shaped by inheritance and development.[5]"
+      ]
+    },
+    {
+      "title": "Critic of sociobiology and cultural evolution",
+      "paras": [
+        "In November 1975 Lewontin, Gould, Ruth Hubbard and other Boston-area academics, doctors and students signed a letter in The New York Review of Books, \"Against 'Sociobiology'\", which placed [[E. O. Wilson]]'s [[Sociobiology]] in a long line of biological determinist theories used to justify hierarchies of class, race and sex, and called it \"yet another defense of the status quo as an inevitable consequence of 'human nature.'\"[7] He went on to criticise sociobiology and evolutionary psychology, including work by Wilson and Dawkins, as genetic determinism when applied to humans.[2]",
+        "In \"Does culture evolve?\" (1999), written with the historian Joseph Fracchia, he traced the urge to describe cultural history as evolution to two sources: social scientists' wish for the status of natural science, and biologists' belief that evolutionary theory must apply universally. Social-scientific theories of cultural evolution, they argued, were pre-Darwinian stage models with an arbitrary idea of progress, which carried the political problem that a claim of progress over time implies ranking present-day cultures. The newer Darwinian schemes posited rules of cultural mutation, inheritance and selection but rested on simplistic notions of how individuals acquire culture and how cultural elements survive and reproduce, and it was unclear what useful work the metaphor of evolution did that history did not.[8] They also argued that cultural change has no real analogue of reproduction or selection, and that evolutionary models, including those of [[Dual inheritance theory|dual inheritance theory]], strip out the historical particulars and power relations that explain it.[8]",
+        "Philosophers of cultural evolution trace to Fracchia and Lewontin, and to [[Elliott Sober]], a general worry about explanations of this kind: being told that some ideas spread better than others explains nothing until one says what makes them fitter, and the answer is likely to come from ordinary psychology.[9] See [[Criticism of memetics]]."
+      ]
+    }
+  ],
+  "see_also": [
+    "Universal Darwinism",
+    "Criticism of memetics",
+    "Stephen Jay Gould",
+    "Sociobiology",
+    "Cultural evolution"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Richard Lewontin (Q659265)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q659265"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Richard Lewontin",
+      "url": "https://en.wikipedia.org/wiki/Richard_Lewontin"
+    },
+    {
+      "kind": "paper",
+      "author": "Lewontin, R. C.",
+      "year": 1970,
+      "title": "The Units of Selection",
+      "journal": "Annual Review of Ecology and Systematics",
+      "volume": "1",
+      "pages": "1-18",
+      "doi": "10.1146/annurev.es.01.110170.000245"
+    },
+    {
+      "kind": "web",
+      "author": "Wilkins, John S.; Bourrat, Pierrick",
+      "title": "Replication and Reproduction",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/replication/",
+      "date": "2022-10-27"
+    },
+    {
+      "kind": "paper",
+      "author": "Gould, S. J.; Lewontin, R. C.",
+      "year": 1979,
+      "title": "The spandrels of San Marco and the Panglossian paradigm: a critique of the adaptationist programme",
+      "journal": "Proceedings of the Royal Society of London. Series B. Biological Sciences",
+      "volume": "205",
+      "issue": "1161",
+      "pages": "581-598",
+      "doi": "10.1098/rspb.1979.0086"
+    },
+    {
+      "kind": "chapter",
+      "author": "Lewontin, R. C.",
+      "year": 1972,
+      "title": "The Apportionment of Human Diversity",
+      "book": "Evolutionary Biology",
+      "publisher": "Springer",
+      "pages": "381-398",
+      "doi": "10.1007/978-1-4684-9063-3_14"
+    },
+    {
+      "kind": "web",
+      "author": "Allen, Elizabeth; et al.",
+      "title": "Against 'Sociobiology'",
+      "site": "The New York Review of Books",
+      "url": "https://www.nybooks.com/articles/1975/11/13/against-sociobiology/",
+      "date": "1975-11-13"
+    },
+    {
+      "kind": "paper",
+      "author": "Fracchia, Joseph; Lewontin, R. C.",
+      "year": 1999,
+      "title": "Does culture evolve?",
+      "journal": "History and Theory",
+      "volume": "38",
+      "issue": "4",
+      "pages": "52-78",
+      "doi": "10.1111/0018-2656.00104"
+    },
+    {
+      "kind": "web",
+      "author": "Lewens, Tim; Buskell, Andrew",
+      "title": "Cultural Evolution",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/evolution-cultural/",
+      "date": "2023-05-22"
+    }
+  ]
+}

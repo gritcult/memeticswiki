@@ -1,0 +1,56 @@
+{
+  "title": "Boethius",
+  "type": "person",
+  "short": "Roman senator and philosopher (about 480 to 524) whose commentary on Porphyry shaped the medieval problem of universals.",
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "c. 480",
+    "Died": "524",
+    "Nationality": "Roman, under Ostrogothic rule",
+    "Fields": "Philosophy, translation, music theory",
+    "Notable works": "The Consolation of Philosophy"
+  },
+  "lead": [
+    "**Boethius** (about 480 to 524) was a Roman senator and philosopher of the early sixth century.[1] He matters to memetics and abstraction through the medieval debate over [[Problem of universals|universals]]: whether the general terms we use, such as genus and species, name real things or exist only in thought.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Role in the problem of universals",
+      "paras": [
+        "The debate began with three questions that Porphyry raised in his Isagoge and declined to answer.[2] Boethius, commenting on the work, argued that a universal would have to belong to many things wholly, at once and as part of their substance, and that nothing real can do this, so universals exist in the mind.[2]",
+        "He met the objection that such universals must then be false by arguing that abstraction separates in thought what cannot be separated in reality, and that a simple act of understanding, unlike a judgement, asserts nothing that could be false.[2] His answer ties the problem of universals to the history of [[Abstraction (philosophy)|abstraction]].",
+        "His best-known work, The Consolation of Philosophy, is a dialogue with a personified Philosophy that he wrote in prison while awaiting execution.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Problem of universals",
+    "Abstraction (philosophy)",
+    "Nominalism"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Boethius (Q102851)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q102851"
+    },
+    {
+      "kind": "web",
+      "author": "Klima, Gyula",
+      "title": "The Medieval Problem of Universals",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/universals-medieval/",
+      "date": "2000-09-10"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Boethius",
+      "url": "https://en.wikipedia.org/wiki/Boethius"
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "title": "Conceptual metaphor",
+  "type": "theory",
+  "short": "The theory that people understand abstract domains, such as time, love or argument, by mapping structure from concrete ones, and that this shows in everyday speech.",
+  "aliases": [
+    "Conceptual metaphor theory",
+    "Cognitive metaphor",
+    "CMT"
+  ],
+  "categories": [
+    "Abstraction",
+    "Linguistics",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Coined by": "[[George Lakoff]] and [[Mark Johnson (philosopher)|Mark Johnson]]",
+    "First use": "1980 ([[Metaphors We Live By]])",
+    "Field": "Cognitive linguistics, [[Cognitive science|cognitive science]]",
+    "Related": "[[Embodied cognition]], [[Abstract and concrete concepts]], [[Surfaces and Essences|analogy]]"
+  },
+  "lead": [
+    "A **conceptual metaphor** is a systematic mapping in thought from one domain of experience, the **source**, to another, the **target**, so that the target is understood in terms of the source. In the theory proposed by [[George Lakoff]] and [[Mark Johnson (philosopher)|Mark Johnson]] in [[Metaphors We Live By]] (1980), metaphors such as ARGUMENT IS WAR, TIME IS MONEY and LOVE IS A JOURNEY are patterns of thought, and the many expressions that reflect them in ordinary language are their surface traces.[1][2]",
+    "Conceptual metaphor theory became one of the central ideas of cognitive linguistics and a leading account of how people form abstract concepts from bodily experience.[2][3] It has been supported by psychological experiments and criticised for relying on linguistic evidence and for overstating the effect of metaphor on reasoning.[4][5][6] Because conceptual metaphors are shared, learned and passed on within a culture, they are also a natural object for [[Memetics|memetics]].[7]"
+  ],
+  "sections": [
+    {
+      "title": "The theory",
+      "paras": [
+        "Lakoff and Johnson observed that English speakers talk about arguments as battles (claims are indefensible, positions are attacked and defended), about time as a resource (it is spent, wasted, saved and budgeted) and about life as a journey. They argued that such clusters of expressions are not separate idioms but the products of a single underlying mapping in the conceptual system, and that people reason with the mapping as well as speak with it.[1]",
+        "In Lakoff's later formulation, a conceptual metaphor is a fixed set of correspondences between a source domain and a target domain.[2] In LOVE IS A JOURNEY, the lovers correspond to travellers, the relationship to a vehicle, the couple's common goals to destinations and difficulties to obstacles, which is why speakers can say that a relationship is \"going nowhere\" or has reached a crossroads. Knowledge about journeys can then be used to reason about love: a stalled vehicle must be repaired or abandoned.[2] Lakoff proposed an \"invariance principle\", according to which metaphors preserve the image-schematic structure of the source, such as containers, paths and boundaries, in a way consistent with the target.[2]",
+        "Metaphors We Live By distinguished structural metaphors, which structure one concept by another; orientational metaphors, which give concepts a spatial direction (HAPPY IS UP, MORE IS UP, GOOD IS UP); and ontological metaphors, which treat abstractions as objects, substances or containers, as when the mind is spoken of as a container or inflation as an enemy.[1]"
+      ]
+    },
+    {
+      "title": "Grounding and primary metaphor",
+      "paras": [
+        "A central claim of the theory is that metaphors are grounded in experience. MORE IS UP is motivated by the everyday correlation between adding things to a pile and its height rising.[1] [[Joseph Grady]] developed this into a theory of primary metaphors: simple mappings, such as AFFECTION IS WARMTH or IMPORTANT IS BIG, that arise in childhood from repeated co-occurrence of a subjective experience with a sensory one, and from which complex metaphors are assembled.[8] Johnson's account of image schemas, recurring patterns of bodily experience such as containment, balance and paths, supplied the source structures.[9] This grounding links conceptual metaphor to [[Embodied cognition|embodied cognition]] and to theories of how [[Abstract and concrete concepts|abstract concepts]] are built from concrete ones.[3]"
+      ]
+    },
+    {
+      "title": "Evidence",
+      "paras": [
+        "The original evidence was linguistic: systematic patterns in everyday expressions, novel extensions of familiar metaphors, and patterns of polysemy.[1] To make the identification of metaphor in texts more reliable, a group of researchers calling themselves the Pragglejaz Group published a procedure for deciding, word by word, whether a word is used metaphorically.[10]",
+        "Psychological experiments have tested whether people think with metaphors as well as talk with them. Daniel Casasanto and [[Lera Boroditsky]] found that people's judgments of how long something lasted were affected by irrelevant information about spatial length, but not the other way round, which they took as evidence that people use space to think about time in the asymmetric way metaphor theory predicts.[4] Paul Thibodeau and Boroditsky reported in 2011 that describing crime as a \"beast\" rather than a \"virus\" shifted readers' preferences towards enforcement rather than social reform.[5]"
+      ]
+    },
+    {
+      "title": "Criticism",
+      "paras": [
+        "Critics question the step from language to thought. The psychologist Gregory Murphy argued that the linguistic data fit a weaker view in which abstract concepts have their own structure and metaphorical expressions reflect similarities that people notice between domains, rather than mappings that create the structure.[6] Others have pointed out that many conventional metaphors may be stored as fixed expressions and not processed as metaphors at all; [[Steven Pinker]] made this argument against Lakoff in 2006.[11]",
+        "Some experimental findings have proved fragile. In four experiments, Gerard Steen, Gudrun Reijnierse and Christian Burgers added a non-metaphorical control text and a measure of prior opinion to the crime-metaphor design and did not replicate the effect of the beast and virus frames; reading about crime of any kind shifted people towards enforcement.[12] The authors concluded that research should identify the conditions under which metaphors do and do not influence reasoning.[12]"
+      ]
+    },
+    {
+      "title": "Culture, framing and memes",
+      "paras": [
+        "Conceptual metaphors are both universal and variable. [[Zoltán Kövecses]] argued that primary metaphors grounded in the body tend to recur across languages, while complex metaphors vary between cultures and within them, and change over time.[13] In this view a culture's metaphors are part of its shared inheritance, learned with the language and passed on largely without awareness, which makes them comparable to the cultural units that [[Memetics|memetics]] calls [[Meme|memes]].[7][13]",
+        "Lakoff applied the theory to political communication, arguing that political positions are organised by moral metaphors and that frames are strengthened by repetition, even by an opponent who negates them.[14] Seen from memetics, a successful political metaphor is a pattern that replicates through public speech and carries a whole set of inferences with it. Memetics is itself built on metaphors, chiefly the gene and the virus, and the MADRU wiki noted in its page \"Mind as metaphor\" that the metaphors used to explain the mind shape the tools used to study it.[7]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Metaphors We Live By",
+    "George Lakoff",
+    "Embodied cognition",
+    "Abstract and concrete concepts",
+    "Surfaces and Essences",
+    "Concept formation",
+    "Abstraction"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Lakoff, George; Johnson, Mark",
+      "year": 1980,
+      "title": "Metaphors We Live By",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago"
+    },
+    {
+      "kind": "chapter",
+      "author": "Lakoff, George",
+      "year": 1993,
+      "title": "The contemporary theory of metaphor",
+      "book": "Metaphor and Thought",
+      "edition": "2nd",
+      "editor": "Andrew Ortony",
+      "publisher": "Cambridge University Press",
+      "place": "Cambridge",
+      "pages": "202-251",
+      "doi": "10.1017/CBO9781139173865.013"
+    },
+    {
+      "kind": "book",
+      "author": "Lakoff, George; Johnson, Mark",
+      "year": 1999,
+      "title": "Philosophy in the Flesh: The Embodied Mind and Its Challenge to Western Thought",
+      "publisher": "Basic Books",
+      "place": "New York",
+      "isbn": "0-465-05673-3"
+    },
+    {
+      "kind": "paper",
+      "author": "Casasanto, Daniel; Boroditsky, Lera",
+      "year": 2008,
+      "title": "Time in the mind: Using space to think about time",
+      "journal": "Cognition",
+      "volume": "106",
+      "issue": "2",
+      "pages": "579-593",
+      "doi": "10.1016/j.cognition.2007.03.004"
+    },
+    {
+      "kind": "paper",
+      "author": "Thibodeau, Paul H.; Boroditsky, Lera",
+      "year": 2011,
+      "title": "Metaphors we think with: The role of metaphor in reasoning",
+      "journal": "PLoS ONE",
+      "volume": "6",
+      "issue": "2",
+      "pages": "e16782",
+      "doi": "10.1371/journal.pone.0016782"
+    },
+    {
+      "kind": "paper",
+      "author": "Murphy, Gregory L.",
+      "year": 1996,
+      "title": "On metaphoric representation",
+      "journal": "Cognition",
+      "volume": "60",
+      "issue": "2",
+      "pages": "173-204",
+      "doi": "10.1016/0010-0277(96)00711-1"
+    },
+    {
+      "kind": "madru",
+      "page": "Mind as metaphor"
+    },
+    {
+      "kind": "thesis",
+      "author": "Grady, Joseph E.",
+      "year": 1997,
+      "title": "Foundations of Meaning: Primary Metaphors and Primary Scenes",
+      "publisher": "University of California, Berkeley",
+      "note": "PhD dissertation"
+    },
+    {
+      "kind": "book",
+      "author": "Johnson, Mark",
+      "year": 1987,
+      "title": "The Body in the Mind: The Bodily Basis of Meaning, Imagination, and Reason",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago"
+    },
+    {
+      "kind": "paper",
+      "author": "Pragglejaz Group",
+      "year": 2007,
+      "title": "MIP: A method for identifying metaphorically used words in discourse",
+      "journal": "Metaphor and Symbol",
+      "volume": "22",
+      "issue": "1",
+      "pages": "1-39",
+      "doi": "10.1080/10926480709336752"
+    },
+    {
+      "kind": "web",
+      "author": "Pinker, Steven",
+      "title": "Block That Metaphor! Review of Whose Freedom? by George Lakoff",
+      "site": "The New Republic",
+      "url": "https://newrepublic.com/article/77730/block-metaphor-steven-pinker-whose-freedom-george-lakoff",
+      "date": "2006"
+    },
+    {
+      "kind": "paper",
+      "author": "Steen, Gerard J.; Reijnierse, W. Gudrun; Burgers, Christian",
+      "year": 2014,
+      "title": "When do natural language metaphors influence reasoning? A follow-up study to Thibodeau and Boroditsky (2013)",
+      "journal": "PLoS ONE",
+      "volume": "9",
+      "issue": "12",
+      "pages": "e113536",
+      "doi": "10.1371/journal.pone.0113536"
+    },
+    {
+      "kind": "book",
+      "author": "Kövecses, Zoltán",
+      "year": 2005,
+      "title": "Metaphor in Culture: Universality and Variation",
+      "publisher": "Cambridge University Press",
+      "place": "Cambridge",
+      "doi": "10.1017/CBO9780511614408"
+    },
+    {
+      "kind": "book",
+      "author": "Lakoff, George",
+      "year": 2004,
+      "title": "Don't Think of an Elephant! Know Your Values and Frame the Debate",
+      "publisher": "Chelsea Green",
+      "place": "White River Junction, Vermont",
+      "isbn": "1-931498-71-7"
+    }
+  ]
+}

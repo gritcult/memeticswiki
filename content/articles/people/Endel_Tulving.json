@@ -1,0 +1,63 @@
+{
+  "title": "Endel Tulving",
+  "type": "person",
+  "short": "Estonian-Canadian psychologist and neuroscientist (1927 to 2023) who co-wrote the 1978 reassessment of Richard Semon.",
+  "categories": [
+    "People",
+    "Cognitive science",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "26 May 1927",
+    "Died": "11 September 2023",
+    "Nationality": "Estonian and Canadian",
+    "Fields": "Psychology, neuroscience of memory"
+  },
+  "lead": [
+    "**Endel Tulving** (1927 to 2023) was an Estonian-Canadian psychologist and neuroscientist.[1] He was a co-author, with [[Daniel Schacter]] and James Eich, of the 1978 paper \"Richard Semon's theory of memory\".[2]"
+  ],
+  "sections": [
+    {
+      "title": "Role in the rediscovery of Semon",
+      "paras": [
+        "The 1978 paper, published in the Journal of Verbal Learning and Verbal Behavior, argued that [[Richard Semon]]'s theory of memory anticipated many later developments.[3] It singled out Semon's two laws of engraphy (storage) and ecphory (retrieval), and noted that Semon's contemporaries attended almost only to storage.[2]",
+        "Semon's terms [[Mneme]] and engram are part of the pre-history of memetics, and neuroscientists now use engram for the physical trace of a memory in groups of cells.[2] Schacter later wrote a book-length study of Semon.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Richard Semon",
+    "Mneme",
+    "Daniel Schacter"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Endel Tulving (Q907933)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q907933"
+    },
+    {
+      "kind": "paper",
+      "author": "Schacter, Daniel L.; Eich, James Eric; Tulving, Endel",
+      "year": 1978,
+      "title": "Richard Semon's theory of memory",
+      "journal": "Journal of Verbal Learning and Verbal Behavior",
+      "volume": "17",
+      "issue": "6",
+      "pages": "721 to 743",
+      "doi": "10.1016/S0022-5371(78)90443-7"
+    },
+    {
+      "kind": "paper",
+      "author": "Schacter, Daniel L.; Eich, James Eric; Tulving, Endel",
+      "year": 1978,
+      "title": "Richard Semon's theory of memory",
+      "journal": "Journal of Verbal Learning and Verbal Behavior",
+      "volume": "17",
+      "issue": "6",
+      "pages": "721 to 743",
+      "doi": "10.1016/S0022-5371(78)90443-7"
+    }
+  ]
+}

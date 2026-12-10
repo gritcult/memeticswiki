@@ -1,0 +1,59 @@
+{
+  "title": "Jeff Atwood",
+  "type": "person",
+  "short": "American software developer and blogger (born 1970), co-founder of Stack Overflow, who wrote that nearly all useful abstractions leak.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Computing",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "27 December 1970",
+    "Nationality": "American",
+    "Fields": "Software development",
+    "Known for": "Coding Horror; Stack Overflow; Discourse"
+  },
+  "lead": [
+    "**Jeff Atwood** (born 1970) is an American software developer, author, blogger and entrepreneur, who began the programming blog Coding Horror in 2004 and co-founded Stack Overflow with [[Joel Spolsky]] in 2008.[1][2] He is cited in discussions of the [[Leaky abstraction]] for a 2009 post arguing that nearly all useful abstractions leak.[3]"
+  ],
+  "sections": [
+    {
+      "title": "Leaky abstractions",
+      "paras": [
+        "Writing about a database mapping library whose generated queries ran far slower than hand-written ones, Atwood concluded that nearly all useful abstractions leak to some degree. For him the real question was whether a given abstraction still makes code easier to write, understand and troubleshoot.[3]"
+      ]
+    },
+    {
+      "title": "Career",
+      "paras": [
+        "Atwood's blog Coding Horror concentrates on programming and its human factors.[1] He announced the open-source discussion software Discourse in February 2013 through Civilized Discourse Construction Kit, Inc., and stepped down as its chief executive in February 2023 to become executive chairman.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Leaky abstraction",
+    "Abstraction (computer science)"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Jeff Atwood",
+      "url": "https://en.wikipedia.org/wiki/Jeff_Atwood"
+    },
+    {
+      "kind": "web",
+      "title": "Jeff Atwood (Q4703800)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4703800"
+    },
+    {
+      "kind": "web",
+      "author": "Atwood, Jeff",
+      "title": "All Abstractions Are Failed Abstractions",
+      "site": "Coding Horror",
+      "url": "https://blog.codinghorror.com/all-abstractions-are-failed-abstractions/",
+      "date": "2009-06-30"
+    }
+  ]
+}

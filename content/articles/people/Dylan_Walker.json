@@ -1,0 +1,50 @@
+{
+  "title": "Dylan Walker",
+  "type": "person",
+  "short": "Researcher who with Sinan Aral ran a 2011 randomised Facebook experiment on designing products to spread socially.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Internet culture",
+    "Memes and markets"
+  ],
+  "infobox": {
+    "Known for": "Viral product design experiment on Facebook (with Sinan Aral, 2011)",
+    "Notable works": "\"Creating Social Contagion Through Viral Product Design\" (2011)"
+  },
+  "lead": [
+    "**Dylan Walker** is a researcher affiliated with the Stern School of Business, New York University, who with Sinan Aral published a 2011 study of viral product design.[2] He is not the Australian rugby league player of the same name. The study is cited in the history of [[Viral marketing]].[1]"
+  ],
+  "sections": [
+    {
+      "title": "Viral product design experiment",
+      "paras": [
+        "In a randomised field experiment on Facebook involving 9,687 users and their 1.4 million friends, Aral and Walker tested features designed to make an application spread.[1] The paper, \"Creating Social Contagion Through Viral Product Design: A Randomized Trial of Peer Influence in Networks\", appeared in *Management Science* in 2011.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Viral marketing",
+    "Social contagion"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Aral, Sinan; Walker, Dylan",
+      "year": 2011,
+      "title": "Creating Social Contagion Through Viral Product Design: A Randomized Trial of Peer Influence in Networks",
+      "journal": "Management Science",
+      "volume": "57",
+      "issue": "9",
+      "pages": "1623-1639",
+      "doi": "10.1287/mnsc.1110.1421"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Aral and Walker, Creating Social Contagion Through Viral Product Design (RePEc record)",
+      "site": "IDEAS/RePEc",
+      "url": "https://ideas.repec.org/a/inm/ormnsc/v57y2011i9p1623-1639.html"
+    }
+  ]
+}

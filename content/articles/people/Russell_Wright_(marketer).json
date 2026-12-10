@@ -1,0 +1,62 @@
+{
+  "title": "Russell Wright (marketer)",
+  "type": "person",
+  "short": "Search engine marketing specialist and co-creator of the Theme Zoom keyword tool, who promoted the term epimemetics from about 2010.",
+  "aliases": [
+    "Russell Wright"
+  ],
+  "categories": [
+    "People",
+    "Memes and markets"
+  ],
+  "infobox": {
+    "Occupation": "Search engine optimisation auditor",
+    "Known for": "Promoting the term epimemetics; co-creator of Theme Zoom"
+  },
+  "lead": [
+    "**Russell Wright** is a search engine optimisation auditor and co-creator of Theme Zoom, a search engine marketing tool built on a system of keyword types, who promoted the idea of [[Epimemetics|epimemetics]] from about 2010.[1] His approach to the subject was aimed mainly at commercial marketing.[1]"
+  ],
+  "sections": [
+    {
+      "title": "Epimemetics",
+      "paras": [
+        "In 2010 Wright set out a natural-language, neuromarketing and memetic approach to the web in a series of videos with titles such as \"Your Epimemetic Awakening: Unmapping the Web\" and \"Unmapping the Web: genes, memes, temes and epimemes\".[1] By his own account, as a technology inventor with a company called Epimemetics LLC, he first proposed a meta-theory of epimemetics in 2011, and the topic was accepted in the Freebase database in 2014.[2]",
+        "The term was later taken up by [[GRITCULT]], who defined epimemetics as the study of memes that affect the uptake and shape of other memes.[3][4] A remark attributed to Wright, that truth is not a strong selector for memes but is a strong selector for epimemes, carried over into that usage.[5]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Epimemetics",
+    "Epimeme"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Psychosocial Implication in Gamma Animation (Part #8)",
+      "site": "Laetus in Praesens",
+      "url": "https://kairos.laetusinpraesens.org/gamma_m_h_8"
+    },
+    {
+      "kind": "archive",
+      "title": "Epimemetics (MADRU Memetics Wiki, archived copy)",
+      "site": "Internet Archive",
+      "url": "https://web.archive.org/web/20240625083156/https://memetics.miraheze.org/wiki/Epimemetics",
+      "date": "2024-06-25"
+    },
+    {
+      "kind": "post",
+      "id": "1065954201925287936",
+      "q": "epi-memetics : memes that affect the uptake and shape of other memes"
+    },
+    {
+      "kind": "madru",
+      "page": "Epimemetics"
+    },
+    {
+      "kind": "post",
+      "id": "1070986006608908288",
+      "q": "\"Truth is not a strong selector for memes, but Truth is a strong selector for Epimemes\" R Wright Epimemes = meta meme selectors (long term)"
+    }
+  ]
+}

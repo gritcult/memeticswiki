@@ -1,0 +1,70 @@
+{
+  "title": "Lawrence B. Slobodkin",
+  "type": "person",
+  "short": "American ecologist (1928 to 2009) at Stony Brook University, a participant in the 1977 exchange with F. T. Cloak on cultural adaptation.",
+  "aliases": [
+    "Lawrence Slobodkin",
+    "Lawrence Basil Slobodkin",
+    "L. B. Slobodkin"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "22 June 1928, the Bronx",
+    "Died": "12 September 2009",
+    "Nationality": "American",
+    "Fields": "Ecology; evolution",
+    "Occupation": "Professor Emeritus, Stony Brook University"
+  },
+  "lead": [
+    "**Lawrence Basil Slobodkin** (1928 to 2009) was an American ecologist and professor emeritus in the Department of Ecology and Evolution at Stony Brook University, regarded as a pioneer of modern ecology.[1] In memetics he appears in the 1977 exchange in Human Ecology in which he, Eugene Ruyle and [[William H. Durham|William Durham]] commented on [[F. T. Cloak]]'s account of the adaptive significance of cultural behaviour.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Life",
+      "paras": [
+        "Slobodkin was born in the Bronx, the son of the sculptor and illustrator Louis Slobodkin, and studied biology at Bethany College and then under G. Evelyn Hutchinson at Yale, where he took his doctorate.[1] His work helped turn ecology into a modern science with deep links to evolution.[1]"
+      ]
+    },
+    {
+      "title": "The Cloak exchange",
+      "paras": [
+        "Cloak developed his theory of cultural instructions in a 1976 article in Zygon on the evolutionary success of altruism and urban social order, which compared the effects of genetic and cultural instructions on their carriers and on groups.[2] The 1977 comments and reply in Human Ecology included contributions from Slobodkin.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "F. T. Cloak",
+    "Cultural evolution"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Lawrence B. Slobodkin",
+      "url": "https://en.wikipedia.org/wiki/Lawrence_B._Slobodkin"
+    },
+    {
+      "kind": "paper",
+      "author": "Cloak, F. T.",
+      "year": 1976,
+      "title": "The Evolutionary Success of Altruism and Urban Social Order",
+      "journal": "Zygon: Journal of Religion and Science",
+      "volume": "11",
+      "issue": "3",
+      "doi": "10.1111/j.1467-9744.1976.tb00283.x"
+    },
+    {
+      "kind": "paper",
+      "author": "Ruyle, Eugene E.; Cloak, F. T.; Slobodkin, L. B.; Durham, William H.",
+      "year": 1977,
+      "title": "The adaptive significance of cultural behavior: Comments and reply",
+      "journal": "Human Ecology",
+      "volume": "5",
+      "issue": "1",
+      "pages": "49 to 67",
+      "doi": "10.1007/BF01880258"
+    }
+  ]
+}

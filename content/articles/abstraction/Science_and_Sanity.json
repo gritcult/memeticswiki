@@ -1,0 +1,165 @@
+{
+  "title": "Science and Sanity",
+  "type": "work",
+  "short": "Alfred Korzybski's 1933 book that founded general semantics and set out the map and territory principle.",
+  "aliases": [
+    "Science and Sanity: An Introduction to Non-Aristotelian Systems and General Semantics"
+  ],
+  "categories": [
+    "Abstraction",
+    "Books",
+    "Linguistics",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Author": "[[Alfred Korzybski]]",
+    "Published": "1933; 5th edition 1994",
+    "Publisher": "International Non-Aristotelian Library Publishing Company; later the Institute of General Semantics",
+    "Pages": "798 numbered pages (first edition)",
+    "ISBN": "0-937298-01-8 (5th edition)"
+  },
+  "lead": [
+    "**Science and Sanity: An Introduction to Non-Aristotelian Systems and General Semantics** (1933) is the book in which [[Alfred Korzybski]] laid the foundations of [[General semantics|general semantics]].[1][2] It argues that people habitually confuse words and other abstractions with the events they stand for, and proposes a training in \"consciousness of abstracting\" to correct the habit. It is the source of the phrase \"a map is not the territory\".[3]",
+    "The book is long, dense and idiosyncratic, mixing mathematics, physics, neurology and psychiatry. It shaped a generation of popular writing on language, most widely through [[S. I. Hayakawa]]'s Language in Action, and it remains in print from the Institute of General Semantics.[4][5]"
+  ],
+  "sections": [
+    {
+      "title": "Publication",
+      "paras": [
+        "Korzybski worked on the book for most of the decade after Manhood of Humanity (1921); the Institute of General Semantics records that its working title was Time-Binding, The General Theory: An Introduction to Humanology.[5] It was published in 1933 in Lancaster, Pennsylvania, and New York by the International Non-Aristotelian Library Publishing Company, with the Science Press Printing Company as distributor, and ran to 798 numbered pages.[1][12] Later editions added new introductions: a second edition appeared in 1941, a fourth in 1958 with a preface by the neurosurgeon Russell Meyers, and a fifth in 1994 with a preface by Robert P. Pula, published by the Institute of General Semantics in Englewood, New Jersey.[2][6]"
+      ]
+    },
+    {
+      "title": "Contents",
+      "paras": [
+        "The book's central claim is that the structure of a language carries assumptions about the structure of the world. Korzybski associated the subject and predicate form of Indo-European languages, and the \"is\" of identity (as in \"this is a chair\"), with what he called Aristotelian habits of thought: treating categories as fixed, things as identical with their names, and questions as having two-valued answers.[3] He drew analogies with non-Euclidean geometry and non-Newtonian physics to describe the alternative he called non-Aristotelian.[3]",
+        "Chapter IV, \"On Structure\", states that a map is not the territory but, if correct, has a similar structure to it, and that an ideal map would contain a map of itself.[3] Other chapters introduce the structural differential, Korzybski's physical model of the stages by which an event is abstracted into a perception, a label and statements about labels, and the habits later called extensional devices, such as indexing and dating words to stress that no two things or moments are the same.[3][7] The 1931 paper in which he first presented the map and territory formulation is reprinted as Supplement III.[8]",
+        "The fifth edition's preface condenses the book into premises, among them that the map is not the territory and that no map covers all of the territory it stands for, which teachers of general semantics later summarised as non-identity and non-allness.[6]"
+      ]
+    },
+    {
+      "title": "Reception",
+      "paras": [
+        "Science and Sanity found a readership outside universities. Hayakawa's Language in Action (1939; Harcourt, Brace edition 1941), a Book-of-the-Month Club selection, translated its ideas into a plain textbook,[4][13] and [[Gregory Bateson]] took its map and territory premise as the starting point of his 1970 Korzybski Memorial Lecture.[9] Academic reception was cooler: philosophers and linguists questioned its claims about [[Aristotle]] and about language as a cause of mental disorder, and [[Martin Gardner]] counted general semantics among the scientific fads of the period.[10]",
+        "For the abstraction side of [[Memetics|memetics]], the book matters because it treats every word as a compression of experience that can be copied and mistaken for the experience itself. The old MADRU wiki quoted its map and territory line when describing words as tools for mapping.[11]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Alfred Korzybski",
+    "General semantics",
+    "Map and territory",
+    "Ladder of abstraction",
+    "Language in Thought and Action"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Korzybski, Alfred",
+      "year": 1933,
+      "title": "Science and Sanity: An Introduction to Non-Aristotelian Systems and General Semantics",
+      "publisher": "International Non-Aristotelian Library Publishing Company",
+      "place": "Lancaster, Pennsylvania and New York",
+      "url": "https://archive.org/details/sciencesanityint00korz"
+    },
+    {
+      "kind": "book",
+      "author": "Korzybski, Alfred",
+      "year": 1994,
+      "title": "Science and Sanity: An Introduction to Non-Aristotelian Systems and General Semantics",
+      "edition": "5th",
+      "publisher": "Institute of General Semantics",
+      "place": "Englewood, New Jersey",
+      "isbn": "0-937298-01-8"
+    },
+    {
+      "kind": "book",
+      "author": "Korzybski, Alfred",
+      "year": 1994,
+      "title": "Science and Sanity, chapter IV: On Structure",
+      "edition": "5th",
+      "publisher": "Institute of General Semantics",
+      "place": "Englewood, New Jersey",
+      "pages": "58",
+      "isbn": "0-937298-01-8"
+    },
+    {
+      "kind": "web",
+      "author": "Heron, David W.",
+      "title": "Hayakawa, S(amuel) I(chiye)",
+      "site": "The Scribner Encyclopedia of American Lives, via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hayakawa-samuel-ichiye"
+    },
+    {
+      "kind": "web",
+      "author": "Institute of General Semantics",
+      "title": "Alfred Korzybski",
+      "site": "Institute of General Semantics",
+      "url": "https://generalsemantics.org/Alfred-Korzybski"
+    },
+    {
+      "kind": "book",
+      "author": "Korzybski, Alfred",
+      "year": 1994,
+      "title": "Science and Sanity, preface to the fifth edition by Robert P. Pula",
+      "edition": "5th",
+      "publisher": "Institute of General Semantics",
+      "place": "Englewood, New Jersey",
+      "pages": "xvii",
+      "isbn": "0-937298-01-8"
+    },
+    {
+      "kind": "web",
+      "author": "Kodish, Bruce I.",
+      "title": "Korzybski: A Biography (Free Online Edition), Chapter 45: Seminars, Part 3",
+      "site": "Korzybski Files",
+      "url": "https://korzybskifiles.blogspot.com/2015/02/chapter-45-seminars-part-3.html"
+    },
+    {
+      "kind": "web",
+      "author": "Kodish, Bruce I.",
+      "title": "Korzybski: A Biography (Free Online Edition), Chapter 38: General Semantics, Part 4",
+      "site": "Korzybski Files",
+      "url": "https://korzybskifiles.blogspot.com/2015/01/chapter-38-general-semantics-part-4.html",
+      "date": "2015-01-03"
+    },
+    {
+      "kind": "chapter",
+      "author": "Bateson, Gregory",
+      "year": 1972,
+      "title": "Form, Substance, and Difference",
+      "book": "Steps to an Ecology of Mind",
+      "publisher": "Chandler Publishing Company",
+      "place": "San Francisco",
+      "url": "https://faculty.washington.edu/jernel/521/Form.htm"
+    },
+    {
+      "kind": "book",
+      "author": "Gardner, Martin",
+      "year": 1957,
+      "title": "Fads and Fallacies in the Name of Science",
+      "publisher": "Dover",
+      "place": "New York"
+    },
+    {
+      "kind": "madru",
+      "page": "Abstract"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Science and sanity (editions of 1933 to 1995)",
+      "site": "Open Library",
+      "url": "https://openlibrary.org/works/OL168125W"
+    },
+    {
+      "kind": "book",
+      "author": "Hayakawa, S. I.",
+      "year": 1941,
+      "title": "Language in Action: A Guide to Accurate Thinking, Reading and Writing",
+      "publisher": "Harcourt, Brace and Company",
+      "place": "New York",
+      "url": "https://archive.org/details/languageinaction00inhaya"
+    }
+  ]
+}

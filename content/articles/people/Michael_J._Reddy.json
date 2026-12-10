@@ -1,0 +1,78 @@
+{
+  "title": "Michael J. Reddy",
+  "type": "person",
+  "short": "Linguist who in 1979 described the conduit metaphor, the habit of talking about communication as if ideas were objects sent inside words.",
+  "aliases": [
+    "Michael Reddy",
+    "Reddy"
+  ],
+  "categories": [
+    "People",
+    "Linguistics",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Fields": "Linguistics",
+    "Known for": "The conduit metaphor",
+    "Notable works": "\"The conduit metaphor: A case of frame conflict in our language about language\" (1979)"
+  },
+  "lead": [
+    "**Michael J. Reddy** is the linguist who first described the conduit metaphor, in an essay published in 1979 in Metaphor and Thought, a collection edited by Andrew Ortony.[1][2][3] The metaphor treats communication as the sending of ideas packed inside words, and George Lakoff and Mark Johnson used it as one of their examples in [[Metaphors We Live By]] (1980).[4][1]"
+  ],
+  "sections": [
+    {
+      "title": "The conduit metaphor",
+      "paras": [
+        "Reddy gathered a large set of ordinary English expressions about whether communication succeeds or fails, and found that most of them rest on the same picture: speakers put their thoughts into words, words hold those thoughts, and listeners take them out again.[3] A smaller group of expressions treats an open space between people as the container, so that ideas can be poured out into it, float around in it and be absorbed from it.[3] Against this picture he set what he called the toolmakers paradigm, in which listeners build their own version of what a speaker means, and he argued that the clash between the two frames could get in the way of solving social and cultural problems.[3]",
+        "The essay was reprinted in the second edition of Metaphor and Thought in 1993.[2] Lakoff later traced the view that metaphor belongs to ordinary thought rather than to poetic language back to Reddy's essay, which showed it for one detailed case.[3]"
+      ]
+    },
+    {
+      "title": "Selected works",
+      "paras": [
+        "\"The conduit metaphor: A case of frame conflict in our language about language\", in Andrew Ortony (ed.), Metaphor and Thought (1979; second edition 1993, pages 164 to 201).[1][2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Metaphors We Live By",
+    "Conceptual metaphor"
+  ],
+  "sources": [
+    {
+      "kind": "chapter",
+      "author": "Reddy, Michael J.",
+      "year": 1979,
+      "title": "The conduit metaphor: A case of frame conflict in our language about language",
+      "book": "Metaphor and Thought",
+      "editor": "Andrew Ortony",
+      "publisher": "Cambridge University Press",
+      "place": "Cambridge"
+    },
+    {
+      "kind": "chapter",
+      "author": "Reddy, Michael J.",
+      "year": 1993,
+      "title": "The conduit metaphor: A case of frame conflict in our language about language",
+      "book": "Metaphor and Thought (2nd edition)",
+      "editor": "Andrew Ortony",
+      "publisher": "Cambridge University Press",
+      "place": "Cambridge",
+      "pages": "164-201",
+      "doi": "10.1017/CBO9781139173865.012"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Conduit metaphor",
+      "url": "https://en.wikipedia.org/wiki/Conduit_metaphor"
+    },
+    {
+      "kind": "book",
+      "author": "Lakoff, George; Johnson, Mark",
+      "year": 1980,
+      "title": "Metaphors We Live By",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago"
+    }
+  ]
+}

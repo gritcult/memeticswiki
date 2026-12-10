@@ -1,0 +1,54 @@
+{
+  "title": "K. Anders Ericsson",
+  "type": "person",
+  "short": "Swedish psychologist (1947 to 2020) who studied expert performance and deliberate practice, and co-authored the 1980 digit-span training study.",
+  "aliases": [
+    "Anders Ericsson",
+    "Ericsson"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "23 October 1947",
+    "Died": "17 June 2020",
+    "Nationality": "Swedish",
+    "Fields": "Psychology of expertise and expert performance",
+    "Known for": "Deliberate practice; digit-span training study (1980)"
+  },
+  "lead": [
+    "**K. Anders Ericsson** (1947 to 2020) was a Swedish psychologist, Conradi Eminent Scholar and professor of psychology at Florida State University, internationally recognised for research on the psychological nature of expertise and human performance.[1]",
+    "He is cited in the study of [[Chunking (psychology)]] for a 1980 experiment with [[William G. Chase|William Chase]] and Steve Faloon, in which a student trained over many months raised his digit span from about seven digits to nearly eighty by recoding digit groups as running times and other familiar numbers.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Expert performance",
+      "paras": [
+        "Ericsson studied expert performance in medicine, music, chess and sport, and argued that experts acquire their superior performance through extended deliberate practice, meaning concentrated practice beyond one's comfort zone.[1] In a much-cited 1993 paper, he and colleagues concluded that expert violinists owed their talent to large amounts of deliberate practice over ten years or more, not to innate ability.[1] Malcolm Gladwell drew on this research for the 10,000 hour rule in his book Outliers.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Chunking (psychology)",
+    "Abstraction"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "K. Anders Ericsson",
+      "url": "https://en.wikipedia.org/wiki/K._Anders_Ericsson"
+    },
+    {
+      "kind": "paper",
+      "author": "Ericsson, K. Anders; Chase, William G.; Faloon, Steve",
+      "year": 1980,
+      "title": "Acquisition of a memory skill",
+      "journal": "Science",
+      "volume": "208",
+      "issue": "4448",
+      "pages": "1181-1182",
+      "doi": "10.1126/science.7375930"
+    }
+  ]
+}

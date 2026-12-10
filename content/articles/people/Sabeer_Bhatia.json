@@ -1,0 +1,53 @@
+{
+  "title": "Sabeer Bhatia",
+  "type": "person",
+  "short": "Indian-American entrepreneur who co-founded Hotmail in 1996, the case most often cited in accounts of viral marketing.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Memes and markets",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Born": "30 December 1968",
+    "Nationality": "Indian-American",
+    "Fields": "Internet entrepreneurship",
+    "Known for": "Co-founding Hotmail"
+  },
+  "lead": [
+    "**Sabeer Bhatia** (born 1968) is an Indian-American entrepreneur who co-founded the free web-based email service Hotmail with Jack Smith, launching it on 4 July 1996.[1] Hotmail was the central example in [[Steve Jurvetson]] and [[Tim Draper]]'s account of [[Viral marketing]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "Hotmail",
+      "paras": [
+        "Microsoft bought Hotmail in 1998.[1] Jurvetson and Draper described how Draper suggested adding an advertisement to every email sent by a Hotmail user, so that the service spread by word of mouth.[2]"
+      ]
+    },
+    {
+      "title": "Later ventures",
+      "paras": [
+        "Bhatia later started the messaging service JaxtrSMS and invested in ccZen and E-junkie, and in 2021 he co-founded ShowReel with Javed Yunus.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Viral marketing",
+    "Steve Jurvetson"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Sabeer Bhatia",
+      "url": "https://en.wikipedia.org/wiki/Sabeer_Bhatia"
+    },
+    {
+      "kind": "archive",
+      "author": "Jurvetson, Steve; Draper, Tim",
+      "title": "Viral Marketing: Viral Marketing phenomenon explained",
+      "site": "Draper Fisher Jurvetson",
+      "url": "http://web.archive.org/web/20160927102420/http://dfj.com/news/article_26.shtml",
+      "date": "1997-01-01"
+    }
+  ]
+}

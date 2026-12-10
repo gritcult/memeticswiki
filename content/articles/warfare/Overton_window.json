@@ -1,0 +1,134 @@
+{
+  "title": "Overton window",
+  "type": "concept",
+  "short": "The range of policies that politicians can support without losing public backing, and the idea that changing public opinion can move that range.",
+  "aliases": [
+    "Overton Window",
+    "Window of political possibility",
+    "Window of discourse"
+  ],
+  "categories": [
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Also called": "window of political possibility",
+    "Coined by": "Joseph P. Overton (concept); named by colleagues after his death",
+    "First use": "Mid-1990s (concept); 2003 onwards (name)",
+    "Field": "Political science, public policy",
+    "Related": "[[Propaganda]], [[Memetic warfare]], [[Astroturfing]]"
+  },
+  "lead": [
+    "The **Overton window** is a model of the range of policies that a politician can support without seriously risking electoral support. Ideas inside the window are treated as legitimate options; ideas outside it are seen as too costly to champion. The model holds that the window moves mainly through slow changes in public values and ideas rather than through the boldness of politicians.[1]",
+    "The idea was developed in the mid-1990s by [[Joseph Overton|Joseph P. Overton]] of the Mackinac Center for Public Policy, a free-market think tank in Michigan, and was named after him by colleagues following his death in 2003.[1][4] Since the 2010s the phrase has spread far beyond think tanks, and it is often used to describe attempts, including online meme campaigns, to make fringe ideas sayable in public.[5][6]"
+  ],
+  "sections": [
+    {
+      "title": "Origin",
+      "paras": [
+        "Joseph P. Overton (1960 to 2003) was an electrical engineer at Dow Chemical before joining the Mackinac Center in Midland, Michigan, in 1992, where he became senior vice president. He was killed in the crash of his ultralight aircraft on 30 June 2003.[2]",
+        "According to his colleague Joseph G. Lehman, Overton shared the idea with him in the mid-1990s as a way of explaining how a think tank could change what lawmakers were able to do. Overton laid out the policy options in a given area on a vertical scale from less free to more free, deliberately avoiding the left and right of the usual political spectrum, and marked the band of options that officeholders could accept.[4] Overton himself spoke of a window of political possibilities; Lehman has said that Overton never called it the Overton window, and that he and colleagues attached the name as a tribute after his death.[3][4]"
+      ]
+    },
+    {
+      "title": "How the window moves",
+      "paras": [
+        "In the Mackinac Center's account, politicians rarely move the window by endorsing ideas outside it. They are more followers than leaders: they react to the window and confirm it, while it is shifted by changes in norms and values that social movements, families, churches, schools and the media help to shape.[1][4] A think tank's work, on this view, is to educate the public so that ideas once considered radical become acceptable and then become policy.[4]",
+        "The commentator [[Joshua Treviño]] later suggested in a 2006 blog post that ideas pass through six degrees of acceptance on their way into the window: unthinkable, radical, acceptable, sensible, popular and policy.[8] The Mackinac Center notes that lies and mistakes can also move the window, but says that spreading misleading information on purpose is wrong.[1]",
+        "Glenn Beck's 2010 thriller *The Overton Window* took its title from the concept. The Mackinac Center has said it had no part in the book.[1]"
+      ]
+    },
+    {
+      "title": "Use in politics and online culture",
+      "paras": [
+        "From the mid-2010s the term became common in American political commentary for any movement of the boundary of acceptable opinion.[5] Online, it became part of the vocabulary of activists who saw memes as a way to change what could be said. The scholar Maxime Dafaure, writing about the pro-Trump users of 4chan and Reddit who called their 2016 campaign the [[Great Meme War]], describes their view of memes as tools of metapolitics, a struggle over culture meant to shift the Overton window.[6]",
+        "Empirical work has tested a related idea, that the perceived popularity of a view changes whether people will express it. In experiments run around the 2016 United States election, the economists Leonardo Bursztyn, Georgy Egorov and Stefano Fiorin found that [[Donald Trump]]'s rise and victory made people more willing to voice xenophobic views publicly, and that such views were judged less harshly when they were believed to be widespread.[7] This links the window to research on social norms and to [[Memetic warfare|memetic warfare]], [[Astroturfing|astroturfing]] and [[Social bot|bots]], all of which try to change the apparent popularity of an idea."
+      ]
+    },
+    {
+      "title": "Assessment",
+      "paras": [
+        "Overton's model was meant as an explanatory picture of what think tanks do rather than as a predictive theory, and it describes a single policy area on a single scale.[4] Outside policy circles the term is often used loosely for whatever can be said in public at all, which is broader than Overton's model of what elected officials can safely support.[1][6]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "In memetic terms the window marks which [[Meme|memes]] can be expressed openly in a population at a given time. Ideas outside it may still circulate in smaller groups, and campaigns that aim to move the window try to raise an idea's apparent acceptability so that more people will repeat it.[6][7] See also [[Propaganda]] and [[Information cascade]]."
+      ]
+    }
+  ],
+  "see_also": [
+    "Propaganda",
+    "Memetic warfare",
+    "Great Meme War",
+    "Astroturfing",
+    "Information cascade",
+    "Social contagion"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Mackinac Center for Public Policy",
+      "title": "The Overton Window",
+      "site": "mackinac.org",
+      "url": "https://www.mackinac.org/OvertonWindow"
+    },
+    {
+      "kind": "web",
+      "author": "Reed, Lawrence W.",
+      "title": "Who Was Joe Overton of Overton Window Fame?",
+      "site": "Foundation for Economic Education",
+      "url": "https://fee.org/articles/who-was-joe-overton-of-overton-window-fame/",
+      "date": "2024-11-07"
+    },
+    {
+      "kind": "web",
+      "author": "Hohman, James M.",
+      "title": "Larry Reed and Joe Lehman on the Overton Window and Joe Overton",
+      "site": "Mackinac Center for Public Policy",
+      "url": "https://www.mackinac.org/podcasts/the-overton-window/larry-reed-and-joe-lehman-on-the-overton-window-and-joe-overton",
+      "date": "2023-08-25"
+    },
+    {
+      "kind": "web",
+      "author": "Lehman, Joseph G.",
+      "title": "An Introduction to the Overton Window of Political Possibility",
+      "site": "Mackinac Center for Public Policy (introduction to 101 Recommendations to Revitalize Michigan)",
+      "url": "https://www.mackinac.org/12481",
+      "date": "2010-04"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Overton window",
+      "url": "https://en.wikipedia.org/wiki/Overton_window"
+    },
+    {
+      "kind": "paper",
+      "author": "Dafaure, Maxime",
+      "year": 2020,
+      "title": "The \"Great Meme War:\" the Alt-Right and its Multifarious Enemies",
+      "journal": "Angles: New Perspectives on the Anglophone World",
+      "doi": "10.4000/angles.369",
+      "url": "https://journals.openedition.org/angles/369"
+    },
+    {
+      "kind": "paper",
+      "author": "Bursztyn, Leonardo; Egorov, Georgy; Fiorin, Stefano",
+      "year": 2020,
+      "title": "From Extreme to Mainstream: The Erosion of Social Norms",
+      "journal": "American Economic Review",
+      "volume": "110",
+      "issue": "11",
+      "pages": "3522 to 3548",
+      "doi": "10.1257/aer.20171175"
+    },
+    {
+      "kind": "web",
+      "author": "thereisnospoon",
+      "title": "The Overton Window (quoting Joshua Treviño's post on Swords Crossed)",
+      "site": "Daily Kos",
+      "url": "https://www.dailykos.com/stories/2006/5/9/208784/-",
+      "date": "2006-05-09"
+    }
+  ]
+}

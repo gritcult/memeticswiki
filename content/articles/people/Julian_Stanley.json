@@ -1,0 +1,57 @@
+{
+  "title": "Julian Stanley",
+  "type": "person",
+  "short": "American psychologist (1918 to 2005), co-author with Donald T. Campbell of a standard text on experimental and quasi-experimental research designs.",
+  "aliases": [
+    "Julian C. Stanley",
+    "Julian Cecil Stanley"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "9 July 1918, Macon, Georgia",
+    "Died": "12 August 2005",
+    "Nationality": "American",
+    "Fields": "Educational psychology; research design",
+    "Notable works": "Experimental and Quasi-Experimental Designs for Research (1963, with Donald T. Campbell)"
+  },
+  "lead": [
+    "**Julian Cecil Stanley** (1918 to 2005) was an American psychologist who spent most of his career at Johns Hopkins University and became known both for research methodology and for advocating accelerated education for gifted children.[1] With [[Donald T. Campbell]] he wrote Experimental and Quasi-Experimental Designs for Research (1963), a short guide to drawing causal conclusions when true experiments are impossible.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Stanley taught high school mathematics and chemistry, served in the Army Air Corps in the Second World War and took an Ed.D. at Harvard in 1950.[1] He held posts at George Peabody College, the University of Wisconsin and Stanford before joining Johns Hopkins, where he retired as professor emeritus in 1992.[1]",
+        "In 1971 he founded the Study of Mathematically Precocious Youth, which used SAT-based talent searches to identify young students of exceptional mathematical reasoning, and he later founded the university's Center for Talented Youth.[1]"
+      ]
+    },
+    {
+      "title": "Campbell and Stanley",
+      "paras": [
+        "Experimental and Quasi-Experimental Designs for Research (1963) became a widely cited text in education and psychology.[1][2] It sits within Campbell's wider work on method, which also shaped his account of [[Evolutionary epistemology]]."
+      ]
+    }
+  ],
+  "see_also": [
+    "Donald T. Campbell",
+    "Evolutionary epistemology"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Julian Stanley",
+      "url": "https://en.wikipedia.org/wiki/Julian_Stanley"
+    },
+    {
+      "kind": "book",
+      "author": "Campbell, Donald T.; Stanley, Julian C.",
+      "year": 1963,
+      "title": "Experimental and Quasi-Experimental Designs for Research",
+      "publisher": "Rand McNally",
+      "place": "Chicago"
+    }
+  ]
+}

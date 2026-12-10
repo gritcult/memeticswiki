@@ -1,0 +1,21 @@
+# built site and the Vercel link
+site/
+.vercel/
+.env*
+
+# private working material: never published
+review/
+WRITER-BRIEF.md
+data/private/
+data/cache/
+data/openalex/
+data/people-dossiers/
+data/people-batches/
+data/posts/*
+!data/posts/cited-posts.jsonl
+tools/build_posts.py
+tools/search_posts.py
+
+.DS_Store
+__pycache__/
+*.pyc

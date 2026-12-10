@@ -1,0 +1,80 @@
+{
+  "title": "Duncan J. Watts",
+  "type": "person",
+  "short": "Australian physicist and sociologist (born 1971) known for experiments on cultural markets and for the structural virality of online diffusion.",
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Born": "20 February 1971",
+    "Nationality": "Australian",
+    "Fields": "Physics, sociology, network science",
+    "Known for": "The online music market experiment (2006); \"The Structural Virality of Online Diffusion\" (2016)"
+  },
+  "lead": [
+    "**Duncan J. Watts** (born 1971) is an Australian physicist and sociologist.[1] He is a co-author of two studies that bear on how culture spreads: an online \"music market\" experiment on [[Information cascade|information cascades]] (2006) and a study of the structure of [[Virality|viral]] diffusion on Twitter (2016).[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "The music market experiment",
+      "paras": [
+        "With Matthew Salganik and Peter Sheridan Dodds, Watts built an online music market in which 14,341 participants chose among previously unknown songs, either with or without seeing how often others had downloaded them.[2][4] Showing download counts made success both more unequal and less predictable: the best songs rarely did badly and the worst rarely did well, but almost any other outcome was possible.[4]",
+        "The paper, \"Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market\", appeared in Science in 2006.[2]"
+      ]
+    },
+    {
+      "title": "Structural virality",
+      "paras": [
+        "In 2016 Sharad Goel, Ashton Anderson, Jake Hofman and Watts tested the disease metaphor of virality on a billion diffusion events on Twitter, covering news stories, videos, images and petitions.[3] They proposed a measure of structural virality, which runs from content made popular by a single large broadcast to content spread through many generations of sharing.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Information cascade",
+    "Virality",
+    "Meme"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Duncan J. Watts (Q1265475)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1265475"
+    },
+    {
+      "kind": "paper",
+      "author": "Salganik, Matthew J.; Dodds, Peter Sheridan; Watts, Duncan J.",
+      "year": 2006,
+      "title": "Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market",
+      "journal": "Science",
+      "volume": "311",
+      "issue": "5762",
+      "pages": "854-856",
+      "doi": "10.1126/science.1121066"
+    },
+    {
+      "kind": "paper",
+      "author": "Goel, Sharad; Anderson, Ashton; Hofman, Jake; Watts, Duncan J.",
+      "year": 2016,
+      "title": "The Structural Virality of Online Diffusion",
+      "journal": "Management Science",
+      "volume": "62",
+      "issue": "1",
+      "pages": "180-196",
+      "doi": "10.1287/mnsc.2015.2158"
+    },
+    {
+      "kind": "paper",
+      "author": "Salganik, Matthew J.; Dodds, Peter Sheridan; Watts, Duncan J.",
+      "year": 2006,
+      "title": "Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market",
+      "journal": "Science",
+      "volume": "311",
+      "issue": "5762",
+      "pages": "854-856",
+      "doi": "10.1126/science.1121066"
+    }
+  ]
+}

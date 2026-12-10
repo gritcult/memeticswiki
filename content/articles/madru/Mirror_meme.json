@@ -1,0 +1,127 @@
+{
+ "title": "Mirror meme",
+ "type": "concept",
+ "short": "A meme that copies the form of a rival meme while opposing it, so that both compete for the same space in the mind.",
+ "aliases": [
+  "Mirror memes",
+  "Mirror tactics"
+ ],
+ "categories": [
+  "GRITCULT's concepts",
+  "Memetics",
+  "Meme warfare and propaganda"
+ ],
+ "infobox": {
+  "Introduced by": "[[GRITCULT]]",
+  "First use": "24 August 2018",
+  "Field": "[[Memetics]]",
+  "Related": "[[Mimetic theory]], [[Memetic time dilation]], [[Memetic clouding]]"
+ },
+ "lead": [
+  "A **mirror meme** is a [[Meme|meme]] that copies the form of another meme while opposing it, so that the two compete for the same place in people's minds.[1] The term was introduced by [[GRITCULT]] in 2018, together with mirror tactics for turning such copies against a meme judged toxic.[1][2] The analogies offered are stereoisomers in chemistry and Bizarro, the inverted double of Superman.[1][2]"
+ ],
+ "sections": [
+  {
+   "title": "Mirror tactics",
+   "paras": [
+    "The idea starts from the observation that repression can increase the spread of a meme.[13] A mirror offers another route in [[Memetic warfare|memetic warfare]]: it challenges the transference of the toxic meme by imitating it on the same memetic plane, where the two compete for survival in the marketplace of ideas, locked in battle like two pawns that block each other in chess.[2] The term's definition reads:",
+    {
+     "quote": "mirror memes => stereo isomers / mimesis => mimic one another / memetic plane => compete for same space in region of mindware",
+     "cite": 1,
+     "by": "GRITCULT"
+    },
+    "The opposed pair is like the Red Queen, in constant conflict without moving, a dynamic equilibrium that adding or removing entropy can tip.[3] The result is a dichotomy, the simplest structure for people to perceive, though perception of reality is not reality.[1]",
+    "Mirror memes can also arise without design. Because low entropy makes the online medium highly mutagenic, a meme can ricochet back, and mirror memes can form that reduce the effectiveness of a memetic attack; see [[Memetic time dilation|memetic time dilation]].[4]"
+   ]
+  },
+  {
+   "title": "Interpretation and related ideas",
+   "paras": [
+    "Stereoisomers are molecules with the same formula and bonds whose atoms are arranged differently in space; a pair that are mirror images which cannot be superposed are enantiomers.[5] The analogy points to a meme built from the same parts as its rival but with the orientation reversed. This differs from what Glenn Grant's *Memetic Lexicon* called mimicry, an infection strategy in which a meme \"attempts to imitate the semiotics of another successful meme\" in order to spread, a definition the MADRU wiki kept under \"Memecry\". A mimic copies to borrow success; a mirror meme copies to oppose.[6][7]",
+    "The Red Queen of the analogy is Leigh Van Valen's 1973 hypothesis that competing species must keep evolving merely to hold their place.[8] The picture of rivals locked together by imitation is close to [[René Girard]]'s [[Mimetic theory|mimetic theory]], first set out in 1961, in which a model who stands close enough to the imitator becomes a rival and an obstacle.[9][10] The phrase \"memetic desire\", in online use by 2018, was traced to Girard's \"mimetic desire\", and the MADRU wiki's \"Mimesis\" page later separated mimesis, as behaviour and action, from memetics, as abstracted concepts.[11][12]"
+   ]
+  }
+ ],
+ "see_also": [
+  "Memetic clouding",
+  "Memetic time dilation",
+  "Memetic transference",
+  "Mimetic theory",
+  "Memetic warfare"
+ ],
+ "sources": [
+  {
+   "kind": "post",
+   "id": "1032949855990231041",
+   "q": "mirror memes => stereo isomers mimesis => mimic one another memetic plane => compete for same space in region of mindware"
+  },
+  {
+   "kind": "post",
+   "id": "1032949230254665728",
+   "q": "mirror tactics bizarro of superman mirror can be a challenge to the transference of the identified toxic meme"
+  },
+  {
+   "kind": "post",
+   "id": "1032949231831736320",
+   "q": "like the red queen they stay in constant conflict not moving"
+  },
+  {
+   "kind": "post",
+   "id": "1032956638272081920",
+   "q": "its highly mutagenic and can ricochet and come back and mirror memes can arise which reduce effectiveness of memetic attack"
+  },
+  {
+   "kind": "wikipedia",
+   "title": "Stereoisomerism",
+   "url": "https://en.wikipedia.org/wiki/Stereoisomerism"
+  },
+  {
+   "kind": "web",
+   "author": "Grant, Glenn",
+   "title": "Memetic Lexicon",
+   "site": "Principia Cybernetica Web",
+   "url": "http://pespmc1.vub.ac.be/MEMLEX.html",
+   "date": "1990"
+  },
+  {
+   "kind": "madru",
+   "page": "Memecry"
+  },
+  {
+   "kind": "paper",
+   "author": "Van Valen, Leigh",
+   "year": 1973,
+   "title": "A new evolutionary law",
+   "journal": "Evolutionary Theory",
+   "volume": "1",
+   "pages": "1-30"
+  },
+  {
+   "kind": "book",
+   "author": "Girard, René",
+   "year": 1961,
+   "title": "Mensonge romantique et vérité romanesque",
+   "publisher": "Grasset",
+   "place": "Paris"
+  },
+  {
+   "kind": "wikipedia",
+   "title": "René Girard",
+   "url": "https://en.wikipedia.org/wiki/Ren%C3%A9_Girard"
+  },
+  {
+   "kind": "post",
+   "id": "1036053187386634240",
+   "q": "im seeing a lot of people use the term memetic desire im sure this stemmed from mimetic desire"
+  },
+  {
+   "kind": "madru",
+   "page": "Mimesis"
+  },
+  {
+   "kind": "post",
+   "id": "1032946620395139072",
+   "q": "current repressions actually increase virality of strains"
+  }
+ ]
+}

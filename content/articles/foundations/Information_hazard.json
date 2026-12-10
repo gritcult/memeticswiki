@@ -1,0 +1,109 @@
+{
+  "title": "Information hazard",
+  "type": "concept",
+  "short": "A risk that comes from spreading true information, named and classified by the philosopher Nick Bostrom in 2011.",
+  "aliases": [
+    "Information hazards",
+    "Infohazard",
+    "Infohazards"
+  ],
+  "categories": [
+    "Core concepts",
+    "Philosophy"
+  ],
+  "madru": "Information hazards",
+  "infobox": {
+    "Coined by": "[[Nick Bostrom]]",
+    "First use": "2011 (published paper)",
+    "Field": "Philosophy, risk analysis",
+    "Related": "[[Memetic hazard]], dual-use research"
+  },
+  "lead": [
+    "An **information hazard** (often shortened to infohazard) is a risk that arises from the spread, or the possible spread, of true information that may cause harm or enable someone to cause harm. The term and its standard definition come from the Oxford philosopher [[Nick Bostrom]], whose paper \"Information Hazards: A Typology of Potential Harms from Knowledge\" was published in the Review of Contemporary Philosophy in 2011.[1]",
+    "Bostrom's paper sorts information hazards in two ways: by the route through which information does damage (data, ideas, attention, templates, signals and evocation) and by the kind of harm that results (adversarial risks, risks to social organisation and markets, risks of irrationality and error, and others).[1] The concept has since been taken up in biosecurity, where published research can itself be the dangerous material.[2] In memetics it sits next to the looser idea of a [[Memetic hazard|memetic hazard]], a harmful idea that spreads from mind to mind.[3]"
+  ],
+  "sections": [
+    {
+      "title": "Definition",
+      "paras": [
+        "Bostrom begins from what he calls a common presumption in favour of knowledge and the free circulation of information, and notes that societies already make many exceptions to it, for example to protect national security, jury impartiality, patient anonymity or the suspense of a novel.[1] He then defines the term:",
+        {
+          "quote": "A risk that arises from the dissemination or the potential dissemination of (true) information that may cause harm or enable some agent to cause harm.",
+          "cite": 1,
+          "by": "Nick Bostrom, 2011"
+        },
+        "Two limits are built into the definition. The information must be true: harm done by falsehood, such as a misleading claim that a carcinogenic drug is safe, is set aside as a separate and more familiar problem. And the hazard is a risk, not a certainty, so the same piece of knowledge can be both useful and dangerous.[1]"
+      ]
+    },
+    {
+      "title": "Typology",
+      "paras": [
+        "The first classification is by mode of information transfer. Bostrom lists six modes:[1]",
+        {
+          "list": [
+            "Data hazard: particular data whose release is risky, for example the genome of a deadly pathogen or the plans for a hydrogen bomb.[1]",
+            "Idea hazard: a general idea that is dangerous even without detailed data. His examples include the idea of using fission to build a bomb, where showing that something is possible may be guidance enough.[1]",
+            "Attention hazard: drawing attention to particularly potent ideas or data raises risk even when they are already known, because it shortens an adversary's search.[1]",
+            "Template hazard: presenting a template that others can copy enables a distinctive mode of transfer.[1]",
+            "Signalling hazard: actions and words reveal hidden qualities of the sender, and that social signalling can itself create risk.[1]",
+            "Evocation hazard: the way content is presented may trigger undesirable mental states or processes.[1]"
+          ]
+        },
+        "The second classification is by effect. Bostrom groups the harms under six headings: adversarial risks (enemy, competitiveness, intellectual property, commitment and knowing-too-much hazards); risks to social organisation and markets (norm, information asymmetry, unveiling and recognition hazards); risks of irrationality and error (ideological, distraction and temptation, role model, biasing, de-biasing, neuropsychological and information-burying hazards); risks to valuable states and activities (psychological reaction, disappointment, spoiler, mindset, belief-constituted value and embarrassment hazards); risks from information technology systems; and risks from development, where progress in a field produces capabilities that can be misused.[1]",
+        "Several of these have a plain memetic reading. Bostrom's role model hazard is illustrated with the Werther effect, the copycat suicides reported after Goethe's 1774 novel The Sorrows of Young Werther, a case of harmful behaviour spreading by example.[1] His ideological hazard describes an idea that, once it enters an ecology of other ideas and institutions, interacts with them to produce bad outcomes.[1]"
+      ]
+    },
+    {
+      "title": "Responses",
+      "paras": [
+        "Bostrom does not argue for secrecy as a default. In his discussion he writes that the best response is often no response at all, because the benefits of information usually outweigh its costs and ignorance carries dangers of its own.[1] Where mitigation is needed, he points out that it need not mean censorship or bans: people can simply invest less in finding certain things out, and some hazards that come from partial knowledge are best met with more information rather than less.[1]"
+      ]
+    },
+    {
+      "title": "Later use",
+      "paras": [
+        "The term spread through research on global catastrophic risk and biosecurity. A 2019 paper in Risk Analysis by Gregory Lewis, Piers Millett, [[Anders Sandberg]], Andrew Snyder-Beattie and Gigi Gronvall argued that biological information, rather than biological material, was becoming the main security concern, and that existing biosecurity rules were poorly suited to it. It used three cases, the mousepox experiments, the H5N1 gain-of-function studies and the botulinum toxin H sequence, and proposed judging hazard before research begins and disclosing results in ways that favour defenders over attackers.[2]",
+        "Online, \"infohazard\" also became a loose label for anything said to be harmful merely to know, close to the memetic and cognitive hazards of internet fiction. The preserved MADRU wiki, for example, described an infohazard as something dangerous to know about and set it apart from a \"cognitohazard\", which does harm when it is directly perceived.[3] That popular sense is wider than Bostrom's, which concerns true information and risk in the ordinary sense.[1]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Information hazards and [[Meme|memes]] answer different questions. Memetics asks why some ideas spread; Bostrom's typology asks which true ideas do harm when they spread. The two meet in the notion of a [[Memetic hazard|memetic hazard]], and the preserved MADRU wiki treated the subjects together: its page on information hazards took Bostrom's definition and categories as a starting point and proposed extending them with memetic and abstraction theory, adding for example that attention is itself a resource spent in time.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetic hazard",
+    "Mind virus",
+    "Memetic immunity",
+    "Meme"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Bostrom, Nick",
+      "year": 2011,
+      "title": "Information Hazards: A Typology of Potential Harms from Knowledge",
+      "journal": "Review of Contemporary Philosophy",
+      "volume": "10",
+      "pages": "44-79",
+      "url": "https://nickbostrom.com/information-hazards.pdf"
+    },
+    {
+      "kind": "paper",
+      "author": "Lewis, Gregory; Millett, Piers; Sandberg, Anders; Snyder-Beattie, Andrew; Gronvall, Gigi",
+      "year": 2019,
+      "title": "Information Hazards in Biotechnology",
+      "journal": "Risk Analysis",
+      "volume": "39",
+      "issue": "5",
+      "pages": "975-981",
+      "doi": "10.1111/risa.13235"
+    },
+    {
+      "kind": "madru",
+      "page": "Information hazards"
+    }
+  ]
+}

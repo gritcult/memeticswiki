@@ -1,0 +1,144 @@
+{
+  "title": "Metaphors We Live By",
+  "type": "work",
+  "short": "George Lakoff and Mark Johnson's 1980 book arguing that metaphor structures ordinary thought, the founding text of conceptual metaphor theory.",
+  "aliases": [
+    "Metaphors we live by"
+  ],
+  "categories": [
+    "Abstraction",
+    "Books",
+    "Linguistics",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Author": "[[George Lakoff]] and [[Mark Johnson (philosopher)|Mark Johnson]]",
+    "Published": "1980; new edition with afterword 2003",
+    "Publisher": "University of Chicago Press",
+    "ISBN": "978-0-226-46801-3 (2003 edition)"
+  },
+  "lead": [
+    "**Metaphors We Live By** (University of Chicago Press, 1980), written by the linguist [[George Lakoff]] and the philosopher [[Mark Johnson (philosopher)|Mark Johnson]], is the book that launched [[Conceptual metaphor|conceptual metaphor]] theory.[1] Its thesis is that metaphor belongs to thought before it belongs to language: people understand and experience one kind of thing in terms of another, and the systematic metaphors of everyday speech reveal the conceptual system by which they reason and act.[1]",
+    "The book became a founding text of cognitive linguistics and a starting point for research on [[Embodied cognition|embodied cognition]] and on how abstract concepts are grounded in concrete experience.[2][3] A second edition with a new afterword appeared in 2003.[4]"
+  ],
+  "sections": [
+    {
+      "title": "Argument",
+      "paras": [
+        "Lakoff and Johnson open with the concept ARGUMENT IS WAR, shown in ordinary expressions such as calling a claim indefensible, attacking weak points or winning an argument. They argue that these are not decorative figures of speech: people really do treat arguments as contests with positions, attacks and defences, and a culture that conceived argument as a dance would argue differently.[1] Other examples include TIME IS MONEY (spending, wasting and budgeting time) and the conduit metaphor of communication, borrowed from the linguist [[Michael J. Reddy|Michael Reddy]], in which ideas are objects packed into words and sent to a listener.[1][5]",
+        "The book classifies metaphors into structural metaphors, which organise one concept in terms of another; orientational metaphors, which give concepts a spatial direction, such as HAPPY IS UP and MORE IS UP; and ontological metaphors, which treat events, activities and ideas as entities or containers.[1] Each metaphor highlights some aspects of a concept and hides others, so that a culture's stock of metaphors shapes what its members notice.[1]",
+        "The authors hold that metaphors are grounded in physical and cultural experience: MORE IS UP, for instance, reflects the experience of a pile rising as things are added.[1] In the final chapters they reject both \"objectivism\", the view that meaning is a matter of correspondence to a mind-independent world, and radical \"subjectivism\", proposing instead an \"experientialist\" account in which truth and understanding depend on embodied human interaction with the world.[1]"
+      ]
+    },
+    {
+      "title": "Reception and influence",
+      "paras": [
+        "The book was written in plain language for readers outside linguistics.[1] It led to Lakoff's Women, Fire, and Dangerous Things (1987), Johnson's The Body in the Mind (1987), and their joint Philosophy in the Flesh (1999), which developed its claims about categories and embodiment.[6][10][3]",
+        "Critics questioned whether linguistic patterns prove anything about thought. The psychologist Gregory Murphy argued in 1996 that the evidence was consistent with a weaker view, in which concepts have their own structure and metaphors in language reflect similarities between domains rather than create them.[7] Later experiments, such as studies of how people use space to think about time, gave partial support to the stronger claim while leaving its scope in dispute; this debate is covered under [[Conceptual metaphor]].[8]"
+      ]
+    },
+    {
+      "title": "Relevance to memetics",
+      "paras": [
+        "The book bears on [[Memetics|memetics]] in two ways. It describes metaphors as shared cultural structures that are learned, passed on and taken for granted by the members of a culture, a description close to that of a [[Meme|meme]] or [[Memeplex|memeplex]].[1] And it shows that the vocabulary used to talk about ideas, including memetics' own talk of ideas spreading like viruses, is itself metaphorical; the conduit metaphor of ideas as objects sent between minds is one such frame.[1][5] The old MADRU wiki made a similar point in its page \"Mind as metaphor\", noting that explanations of the mind depend on metaphors that shape how the mind is studied.[9]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Conceptual metaphor",
+    "George Lakoff",
+    "Embodied cognition",
+    "Abstract and concrete concepts",
+    "Surfaces and Essences"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Lakoff, George; Johnson, Mark",
+      "year": 1980,
+      "title": "Metaphors We Live By",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago"
+    },
+    {
+      "kind": "web",
+      "author": "Simonsen, Hanne Gram; Eiesland, Eli Anne",
+      "title": "George Lakoff",
+      "site": "Store norske leksikon",
+      "url": "https://snl.no/George_Lakoff",
+      "date": "2025-07-07"
+    },
+    {
+      "kind": "book",
+      "author": "Lakoff, George; Johnson, Mark",
+      "year": 1999,
+      "title": "Philosophy in the Flesh: The Embodied Mind and Its Challenge to Western Thought",
+      "publisher": "Basic Books",
+      "place": "New York",
+      "isbn": "0-465-05673-3"
+    },
+    {
+      "kind": "book",
+      "author": "Lakoff, George; Johnson, Mark",
+      "year": 2003,
+      "title": "Metaphors We Live By",
+      "edition": "2nd, with a new afterword",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago",
+      "isbn": "978-0-226-46801-3"
+    },
+    {
+      "kind": "chapter",
+      "author": "Reddy, Michael J.",
+      "year": 1979,
+      "title": "The conduit metaphor: A case of frame conflict in our language about language",
+      "book": "Metaphor and Thought",
+      "editor": "Andrew Ortony",
+      "publisher": "Cambridge University Press",
+      "place": "Cambridge"
+    },
+    {
+      "kind": "book",
+      "author": "Lakoff, George",
+      "year": 1987,
+      "title": "Women, Fire, and Dangerous Things: What Categories Reveal about the Mind",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago",
+      "isbn": "0-226-46804-6"
+    },
+    {
+      "kind": "paper",
+      "author": "Murphy, Gregory L.",
+      "year": 1996,
+      "title": "On metaphoric representation",
+      "journal": "Cognition",
+      "volume": "60",
+      "issue": "2",
+      "pages": "173-204",
+      "doi": "10.1016/0010-0277(96)00711-1"
+    },
+    {
+      "kind": "paper",
+      "author": "Casasanto, Daniel; Boroditsky, Lera",
+      "year": 2008,
+      "title": "Time in the mind: Using space to think about time",
+      "journal": "Cognition",
+      "volume": "106",
+      "issue": "2",
+      "pages": "579-593",
+      "doi": "10.1016/j.cognition.2007.03.004"
+    },
+    {
+      "kind": "madru",
+      "page": "Mind as metaphor"
+    },
+    {
+      "kind": "book",
+      "author": "Johnson, Mark",
+      "year": 1987,
+      "title": "The Body in the Mind: The Bodily Basis of Meaning, Imagination, and Reason",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago"
+    }
+  ]
+}

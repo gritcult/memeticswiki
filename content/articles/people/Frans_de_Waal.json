@@ -1,0 +1,59 @@
+{
+  "title": "Frans de Waal",
+  "type": "person",
+  "short": "Dutch-American primatologist (1948 to 2024) who studied social behaviour and culture in chimpanzees and other primates.",
+  "aliases": [
+    "Frans de Waal"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "29 October 1948, 's-Hertogenbosch",
+    "Died": "14 March 2024",
+    "Nationality": "Dutch-American",
+    "Fields": "Primatology, ethology",
+    "Notable works": "Chimpanzee Politics (1982); Bonobo: The Forgotten Ape (1997); Mama's Last Hug (2019)"
+  },
+  "lead": [
+    "**Frans de Waal** (1948 to 2024) was a Dutch-American primatologist and ethologist, Charles Howard Candler Professor of Primate Behavior at Emory University and director of its Living Links Center.[1] He is cited in the study of [[Conformist transmission]] as a co-author of an experiment on social learning in captive chimpanzees.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Animal culture",
+      "paras": [
+        "In 2005 [[Andrew Whiten]], Victoria Horner and de Waal seeded two groups of captive chimpanzees with different techniques for getting food from a device. Each technique spread through its group, and some animals who had found the other method went back to their group's.[2] De Waal also co-edited *Chimpanzee Cultures* (1994) with Richard Wrangham, W. C. McGrew and Paul Heltne.[1]"
+      ]
+    },
+    {
+      "title": "Career",
+      "paras": [
+        "De Waal took his doctorate in biology at Utrecht University in 1977 under Jan van Hooff and became a US citizen in 2008.[1] His books include *Chimpanzee Politics* (1982), *Peacemaking Among Primates* (1989), *Bonobo: The Forgotten Ape* (1997), *The Age of Empathy* (2009) and *Are We Smart Enough to Know How Smart Animals Are?* (2016).[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Conformist transmission",
+    "Cumulative culture",
+    "Andrew Whiten"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Frans de Waal",
+      "url": "https://en.wikipedia.org/wiki/Frans_de_Waal"
+    },
+    {
+      "kind": "paper",
+      "author": "Whiten, Andrew; Horner, Victoria; de Waal, Frans B. M.",
+      "year": 2005,
+      "title": "Conformity to cultural norms of tool use in chimpanzees",
+      "journal": "Nature",
+      "volume": "437",
+      "issue": "7059",
+      "pages": "737-740",
+      "doi": "10.1038/nature04047"
+    }
+  ]
+}

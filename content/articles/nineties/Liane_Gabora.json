@@ -1,0 +1,168 @@
+{
+  "title": "Liane Gabora",
+  "type": "person",
+  "short": "Psychologist at UBC Okanagan who built an early computer model of cultural evolution and argued that worldviews, not ideas, are what evolve.",
+  "aliases": [
+    "Liane M. Gabora",
+    "Lee Gabora",
+    "Gabora"
+  ],
+  "categories": [
+    "People",
+    "Memetics",
+    "History of memetics",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Citizenship": "Canadian and American",
+    "Fields": "Psychology, cognitive science, cultural evolution, creativity",
+    "Education": "University of Western Ontario (BSc 1986); Queen's University (MSc 1988); Free University of Brussels (PhD 2001)",
+    "Institution": "University of British Columbia, Okanagan",
+    "Known for": "Meme and Variations (MAV) model; worldviews as the unit of cultural evolution; honing theory of creativity",
+    "Notable works": "\"The Origin and Evolution of Culture and Creativity\" (1997); \"Ideas are not replicators but minds are\" (2004)"
+  },
+  "lead": [
+    "**Liane Gabora** is a psychologist and cognitive scientist, with Canadian and American citizenship, and a professor of psychology at the University of British Columbia's Okanagan campus, whose research covers creativity, concepts and cultural evolution.[1][2] In the 1990s she was active in academic memetics: she built Meme and Variations, a computer model of a society of agents that invent and imitate memes, wrote one of the papers in the first issue of the [[Journal of Memetics]], and sat on that journal's advisory board.[3][4][5]",
+    "Gabora's view moved away from the idea of the meme as a [[Replicator|replicator]]. From the late 1990s she argued that single ideas do not replicate and that the unit of [[Cultural evolution|cultural evolution]] is the whole interconnected network of a person's ideas, or worldview, which evolves through creative change and social exchange.[6][7][8]"
+  ],
+  "sections": [
+    {
+      "title": "Education and career",
+      "paras": [
+        "Gabora took an honours BSc in psychology and biology at the University of Western Ontario in 1986 and an MSc in biology at Queen's University, Kingston, in 1988.[2] She attended the Santa Fe Institute's summer school in complexity studies in 1993, and her Meme and Variations model appeared in the institute's 1993 Lectures in Complex Systems, published in 1995.[2][3] When her first Journal of Memetics paper appeared in 1997 she gave her address as the Center for the Study of the Evolution and Origin of Life at the University of California, Los Angeles.[4]",
+        "She completed a PhD in interdisciplinary studies at the Free University of Brussels in 2001 under the physicist [[Diederik Aerts]], at the Center Leo Apostel, where [[Francis Heylighen]] of the [[Principia Cybernetica Project]] was an associate director.[2][1][5] After postdoctoral posts in Brussels (2001 to 2003) and at the University of California, Berkeley (2003 to 2005), she joined the psychology department of the University of British Columbia in 2005 and became an associate professor in 2010.[2] UBC now lists her as a professor.[1]"
+      ]
+    },
+    {
+      "title": "Memetics",
+      "paras": [
+        "Meme and Variations, or MAV, modelled a society of agents built from neural networks that had no genes, did not die and did not reproduce, but could invent, carry out and imitate memes.[3][4] Gabora reported that it reproduced patterns known from biological evolution, such as drift, and that the best ratio of creating to imitating for the society as a whole was about two to one, while the agent with the fittest memes did best by imitating less.[4]",
+        "Her paper in the first volume of the [[Journal of Memetics]], \"The Origin and Evolution of Culture and Creativity\" (1997), treated memes as mental representations that brains select, vary and pass on strategically, guided by a fitness landscape shaped by drives and by the need for a coherent worldview.[4] It proposed that culture began when a person's memories became densely enough connected to form a self-sustaining, or autocatalytic, network, by analogy with theories of the origin of life, and argued that memetics could become an overarching framework for the humanities.[4] She developed the autocatalytic scenario in Psycoloquy in 1998.[2]",
+        "In 1999 she reviewed [[Susan Blackmore]]'s [[The Meme Machine]] in the Journal of Artificial Societies and Social Simulation and in the Journal of Consciousness Studies, questioning Blackmore's claim that imitation is unique to humans and her definition of a meme as whatever is copied by imitation.[9][2] At the conference \"Do Memes Account for Culture?\" at King's College, Cambridge, in the same year, she argued that memes do not act in isolation and that conceptual networks, or worldviews, should be the basic level of analysis.[6] She wrote the entry on memetics for the Encyclopedia of Semiotics (Oxford University Press, 2000).[2]"
+      ]
+    },
+    {
+      "title": "Later work",
+      "paras": [
+        "In \"Ideas are not replicators but minds are\" (Biology and Philosophy, 2004) Gabora argued that an idea lacks the coded self-assembly instructions a replicator needs, and that the worldview is a primitive replicator like the autocatalytic sets of molecules thought to precede the first cells, copying itself with low fidelity and passing on acquired traits.[7] In a 2013 target article in Physics of Life Reviews she went further, arguing that because cultural evolution has no way to discard acquired change, a selectionist framework built on [[Richard Dawkins]]'s replicator does not fit it, and proposing instead a non-Darwinian process of communal exchange.[8]",
+        "Her other work includes models of concepts that use a generalisation of the mathematics of quantum mechanics, first set out with Aerts in 2002, and the honing theory of creativity, which draws on complex systems, associative memory and formal models of how concepts combine.[10][1][11] UBC describes her later account of culture as the Self-Other Reorganization theory of cultural evolution.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cultural evolution",
+    "Memetics",
+    "Journal of Memetics",
+    "Criticism of memetics",
+    "Imitation (memetics)"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Liane (Lee) Gabora",
+      "site": "Department of Psychology, University of British Columbia Okanagan",
+      "url": "https://psych.ok.ubc.ca/about/contact/liane-lee-gabora/"
+    },
+    {
+      "kind": "web",
+      "author": "Gabora, Liane",
+      "title": "Curriculum vitae (17 August 2019)",
+      "site": "University of British Columbia Okanagan",
+      "url": "https://psych.ok.ubc.ca/wp-content/uploads/sites/118/2019/09/gabora-cv.pdf",
+      "date": "2019-08-17"
+    },
+    {
+      "kind": "chapter",
+      "author": "Gabora, Liane",
+      "year": 1995,
+      "title": "Meme and variations: A computer model of cultural evolution",
+      "book": "1993 Lectures in Complex Systems",
+      "editor": "Nadel, L. and Stein, D.",
+      "publisher": "Addison-Wesley",
+      "place": "Boston",
+      "pages": "471-486"
+    },
+    {
+      "kind": "paper",
+      "author": "Gabora, Liane",
+      "year": 1997,
+      "title": "The Origin and Evolution of Culture and Creativity",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "1",
+      "pages": "29-57",
+      "url": "http://cfpm.org/jom-emit/1997/vol1/gabora_l.html"
+    },
+    {
+      "kind": "web",
+      "title": "Information about JoM-EMIT",
+      "site": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "url": "http://cfpm.org/jom-emit/about.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Aunger, Robert",
+      "year": 1999,
+      "title": "A Report on the Conference \"Do Memes Account for Culture?\" Held at King's College, Cambridge",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "3",
+      "pages": "123-131",
+      "url": "http://cfpm.org/jom-emit/1999/vol3/cambridge_conference.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Gabora, Liane",
+      "year": 2004,
+      "title": "Ideas are not replicators but minds are",
+      "journal": "Biology and Philosophy",
+      "volume": "19",
+      "issue": "1",
+      "pages": "127-143",
+      "doi": "10.1023/B:BIPH.0000013234.87103.76",
+      "url": "https://arxiv.org/abs/q-bio/0402002"
+    },
+    {
+      "kind": "paper",
+      "author": "Gabora, Liane",
+      "year": 2013,
+      "title": "An evolutionary framework for cultural change: Selectionism versus communal exchange",
+      "journal": "Physics of Life Reviews",
+      "volume": "10",
+      "issue": "2",
+      "pages": "117-145",
+      "doi": "10.1016/j.plrev.2013.03.006",
+      "url": "https://arxiv.org/abs/1206.4386"
+    },
+    {
+      "kind": "paper",
+      "author": "Gabora, Liane",
+      "year": 1999,
+      "title": "Review of The Meme Machine by Susan Blackmore",
+      "journal": "Journal of Artificial Societies and Social Simulation",
+      "volume": "2",
+      "issue": "2",
+      "url": "https://jasss.soc.surrey.ac.uk/2/2/review2.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Gabora, Liane; Aerts, Diederik",
+      "year": 2002,
+      "title": "Contextualizing concepts using a mathematical generalization of the quantum formalism",
+      "journal": "Journal of Experimental and Theoretical Artificial Intelligence",
+      "volume": "14",
+      "issue": "4",
+      "pages": "327-358",
+      "doi": "10.1080/09528130210162253"
+    },
+    {
+      "kind": "paper",
+      "author": "Gabora, Liane",
+      "year": 2017,
+      "title": "Honing Theory: A Complex Systems Framework for Creativity",
+      "journal": "Nonlinear Dynamics, Psychology, and Life Sciences",
+      "volume": "21",
+      "issue": "1",
+      "pages": "35-88",
+      "url": "https://arxiv.org/abs/1610.02484"
+    }
+  ]
+}

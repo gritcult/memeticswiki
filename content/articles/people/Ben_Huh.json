@@ -1,0 +1,73 @@
+{
+  "title": "Ben Huh",
+  "type": "person",
+  "short": "American entrepreneur (born 1979) who bought the LOLcats site in 2007 and built the Cheezburger Network, which later acquired Know Your Meme.",
+  "categories": [
+    "People",
+    "Internet culture",
+    "Internet memes"
+  ],
+  "infobox": {
+    "Born": "1979",
+    "Nationality": "American",
+    "Occupation": "Businessman",
+    "Known for": "Running the Cheezburger Network"
+  },
+  "lead": [
+    "**Ben Huh** (born 1979) is an American businessman.[1] He matters to the history of internet memes as the entrepreneur behind the Cheezburger Network, the Seattle publisher best known for [[Lolcats|LOLcats]], which in 2011 bought the [[Know Your Meme]] website.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Role in internet meme history",
+      "paras": [
+        "In spring 2007, during a pet-food contamination scare, the LOLcats site linked to a story on a page run by Huh, and the resulting surge took his server down.[3] That contact led Huh and a group of investors to buy the site in September 2007, for a price that Time magazine reported as $2 million.[3][4]",
+        "On 28 March 2011 the Cheezburger Network announced that it had bought Know Your Meme, together with its staff and web series.[2] The deal put a publisher of captioned-image humour and a database that documents memes under one company.[2] Cheezburger was itself acquired by Literally Media in 2016.[5]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Lolcats",
+    "Know Your Meme",
+    "Image macro"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Ben Huh (Q4885877)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4885877"
+    },
+    {
+      "kind": "web",
+      "author": "Tsotsis, Alexia",
+      "title": "When LOLs Collide: Cheezburger Network Buys Know Your Meme",
+      "site": "TechCrunch",
+      "url": "https://techcrunch.com/2011/03/28/when-lols-collide-cheezburger-network-buys-know-your-meme/",
+      "date": "2011-03-28"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "The Origin of the LOLCat Meme",
+      "site": "Today I Found Out",
+      "url": "https://todayifoundout.com/?p=747",
+      "date": "2011-08-01"
+    },
+    {
+      "kind": "web",
+      "author": "Engle, Erika",
+      "title": "Hawaii entrepreneurs sitting in catbird seat",
+      "site": "Honolulu Star-Bulletin",
+      "url": "https://archives.starbulletin.com/2008/09/21/business/story01.html",
+      "date": "2008-09-21"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Cheezburger Acquired by Literally Media, Joining eBaum's World as the Destination for Reaching Millennial and Generation Z Audiences",
+      "site": "PR Newswire",
+      "url": "https://prnewswire.com/news-releases/cheezburger-acquired-by-literally-media-joining-ebaums-world-as-the-destination-for-reaching-millennial-and-generation-z-audiences-and-the-5-entertainment---humor-destination-according-to-comscore-data-576567001.html",
+      "date": "2016-04-21"
+    }
+  ]
+}

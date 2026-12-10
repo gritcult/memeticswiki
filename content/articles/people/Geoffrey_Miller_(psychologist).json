@@ -1,0 +1,87 @@
+{
+  "title": "Geoffrey Miller (psychologist)",
+  "type": "person",
+  "short": "American evolutionary psychologist (born 1965) who in 2000 argued that The Meme Machine credited memes with what sexual selection and deliberate design explain better.",
+  "aliases": [
+    "Geoffrey Miller",
+    "Geoffrey F. Miller",
+    "Geoffrey Franklin Miller"
+  ],
+  "categories": [
+    "People",
+    "Criticism",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "1965, Cincinnati, Ohio",
+    "Nationality": "American",
+    "Fields": "Evolutionary psychology",
+    "Known for": "Research on sexual selection in human evolution",
+    "Notable works": "The Mating Mind (2000)"
+  },
+  "lead": [
+    "**Geoffrey Miller** (born 1965) is an American evolutionary psychologist at the University of New Mexico, known for his research on sexual selection in human evolution.[1] In a review of [[Susan Blackmore]]'s [[The Meme Machine]] for The Quarterly Review of Biology in 2000, he argued that much of what memetics treats as cultural evolution is better explained by sexual selection and by deliberate human design.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Miller studied biology and psychology at Columbia University and took a PhD in cognitive psychology at Stanford University in 1993.[1] He held research posts at the University of Sussex, the Max Planck Institute for Psychological Research in Munich and University College London before joining the University of New Mexico.[1] His book The Mating Mind (2000) proposes that art, morality, language and creativity evolved largely through mate choice, as displays of heritable fitness.[1]"
+      ]
+    },
+    {
+      "title": "Criticism of memetics",
+      "paras": [
+        "Miller had already argued in 1999 that the habit of treating culture as an autonomous sphere had produced much writing on cultural transmission and memes but no good account of the selection pressures behind the human capacity for culture, which he traced instead to courtship display.[4]",
+        "His review called The Meme Machine clear, provocative and entertaining, but said it showed memetics still far from the theoretical coherence of evolutionary biology.[3] He made three main objections.[3] First, if people prefer to mate with the best spreaders of memes, as Blackmore suggests, spreading memes should bring reproductive benefits, so memes need not run against their carriers' genetic interests; he thought most [[Memeplex|memeplexes]] were the work of individual creators rather than of cumulative cultural selection.[3] Second, he charged Blackmore with a kind of group-selection fallacy, in which single memes seem to work for the good of memes in general.[3] Third, he said meme theories overlook the institutions, from churches to corporations with large marketing budgets, that deliberately produce and promote much of modern culture.[3]"
+      ]
+    },
+    {
+      "title": "Selected works",
+      "paras": [
+        "\"Sexual selection for cultural displays\", in R. Dunbar, C. Knight and C. Power (eds), The Evolution of Culture (1999).[4] The Mating Mind: How Sexual Choice Shaped the Evolution of Human Nature (2000).[1] \"Memetic evolution and human culture\", review of The Meme Machine, The Quarterly Review of Biology 75(4) (2000).[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "The Meme Machine",
+    "Criticism of memetics"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Geoffrey Miller (psychologist)",
+      "url": "https://en.wikipedia.org/wiki/Geoffrey_Miller_(psychologist)"
+    },
+    {
+      "kind": "paper",
+      "author": "Miller, Geoffrey F.",
+      "year": 2000,
+      "title": "Memetic Evolution and Human Culture (review of The Meme Machine)",
+      "journal": "The Quarterly Review of Biology",
+      "volume": "75",
+      "issue": "4",
+      "pages": "434-436",
+      "doi": "10.1086/393623"
+    },
+    {
+      "kind": "web",
+      "author": "Miller, Geoffrey",
+      "title": "Review of The meme machine by Susan Blackmore (author's copy)",
+      "site": "University of New Mexico",
+      "url": "http://www.unm.edu/~gfmiller/new_papers2/miller%202000%20meme.doc"
+    },
+    {
+      "kind": "chapter",
+      "author": "Miller, Geoffrey F.",
+      "year": 1999,
+      "title": "Sexual selection for cultural displays",
+      "book": "The Evolution of Culture",
+      "editor": "R. Dunbar; C. Knight; C. Power",
+      "publisher": "Edinburgh University Press",
+      "place": "Edinburgh",
+      "pages": "71-91",
+      "url": "https://static1.squarespace.com/static/58e2a71bf7e0ab3ba886cea3/t/58ebd1741b10e3a41654e92b/1491849597101/1999+sexual+selection+cultural+displays.pdf"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "title": "Saurabh Kumar (programmer)",
+  "type": "person",
+  "short": "Programmer whose compressor fast cmix set a new Hutter Prize record for compressing a gigabyte of Wikipedia in July 2023.",
+  "aliases": [
+    "Saurabh Kumar"
+  ],
+  "categories": [
+    "People",
+    "Computing",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Education": "Indian Institutes of Technology",
+    "Known for": "fast cmix, winner of the Hutter Prize in 2023"
+  },
+  "lead": [
+    "**Saurabh Kumar** is a programmer and graduate of the Indian Institutes of Technology who won the [[Hutter Prize]] in July 2023 with fast cmix, a compressor for enwik9, the first gigabyte of English Wikipedia.[1][2][3] His entry compressed the file to 114,156,155 bytes, 1.04 per cent smaller than the previous record, and earned an award of 5,187 euros.[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "fast cmix",
+      "paras": [
+        "The Hutter Prize, set up by [[Marcus Hutter]], rewards compression of human knowledge on the view that compressing well is closely related to intelligence.[1] Kumar's entry was a free, open-source speed optimisation of two earlier compressors, cmix-hp and starlit, the latter being Artemiy Margaritov's winning entry of 2021.[3][1] It was the record that stood until Kaido Orav's fx-cmix took the prize in February 2024.[1] Kumar submitted the entry in April 2023, and Hutter announced the award in July.[3][2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Hutter Prize",
+    "Marcus Hutter"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Hutter, Marcus",
+      "title": "500'000 euro Prize for Compressing Human Knowledge",
+      "site": "Hutter Prize",
+      "url": "http://prize.hutter1.net/"
+    },
+    {
+      "kind": "web",
+      "author": "James, Mike",
+      "title": "Hutter Prize Awarded Again",
+      "site": "I Programmer",
+      "url": "https://www.i-programmer.info/news/239-awards-and-prizes/16495-sixth-hutter-prize-.html",
+      "date": "2023-08-01"
+    },
+    {
+      "kind": "web",
+      "author": "Mahoney, Matt",
+      "title": "Large Text Compression Benchmark",
+      "site": "mattmahoney.net",
+      "url": "https://mattmahoney.net/dc/text.html"
+    }
+  ]
+}

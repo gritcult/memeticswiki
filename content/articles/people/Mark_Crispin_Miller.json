@@ -1,0 +1,63 @@
+{
+  "title": "Mark Crispin Miller",
+  "type": "person",
+  "short": "American media scholar at New York University who wrote the introduction to the 2005 reissue of Edward Bernays's Propaganda.",
+  "aliases": [
+    "Miller"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "1949, Chicago",
+    "Nationality": "American",
+    "Occupation": "Professor of media studies, New York University",
+    "Notable works": "Boxed In: The Culture of TV (1988); The Bush Dyslexicon (2001); Fooled Again (2005)"
+  },
+  "lead": [
+    "**Mark Crispin Miller** (born 1949) is an American media scholar and professor of media studies at New York University, with a doctorate in English from Johns Hopkins University.[1] He wrote the introduction to the 2005 Ig Publishing reissue of [[Edward Bernays]]'s [[Propaganda (book)|Propaganda]], first published in 1928.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Books",
+      "paras": [
+        "Miller's books include Boxed In: The Culture of TV (1988), The Bush Dyslexicon (2001), Cruel and Unusual (2004), Fooled Again (2005) and Loser Take All (2008), and he edited Seeing Through Movies (1990).[1]"
+      ]
+    },
+    {
+      "title": "The Bernays reissue",
+      "paras": [
+        "Bernays's Propaganda had long been out of print when Ig Publishing, of Brooklyn, reissued it in 2005 with Miller's introduction. Its 1928 text is now freely available.[2][3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Edward Bernays",
+    "Propaganda (book)"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Mark Crispin Miller",
+      "url": "https://en.wikipedia.org/wiki/Mark_Crispin_Miller"
+    },
+    {
+      "kind": "book",
+      "author": "Bernays, Edward L.",
+      "year": 2005,
+      "title": "Propaganda (with an introduction by Mark Crispin Miller)",
+      "publisher": "Ig Publishing",
+      "place": "Brooklyn",
+      "isbn": "978-0-9703125-9-4"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Propaganda by Edward L. Bernays (eBook #78634)",
+      "site": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/78634",
+      "date": "2026-05-08"
+    }
+  ]
+}

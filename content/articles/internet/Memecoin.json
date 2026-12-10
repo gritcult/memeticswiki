@@ -1,0 +1,131 @@
+{
+  "title": "Memecoin",
+  "type": "concept",
+  "short": "A cryptocurrency inspired by an internet meme, character or trend, valued mainly through community attention and speculation; from Dogecoin (2013) to the Solana launchpads of 2024.",
+  "aliases": [
+    "Meme coin",
+    "Meme coins",
+    "Memecoins"
+  ],
+  "categories": [
+    "Memes and markets",
+    "Internet culture"
+  ],
+  "infobox": {
+    "First example": "[[Dogecoin]] (December 2013)",
+    "Related": "[[Meme stock]], [[Dogecoin]], [[Doge (meme)]], [[Attention economy]], [[Virality]]"
+  },
+  "lead": [
+    "A **memecoin** (or meme coin) is a cryptocurrency inspired by an internet meme, character, current event or trend. The United States Securities and Exchange Commission's Division of Corporation Finance described meme coins in 2025 as typically bought for entertainment or cultural reasons, with value driven mainly by demand and speculation and with little or no practical use, and compared them to collectibles.[1]",
+    "The first memecoin was [[Dogecoin]], launched in 2013 as a joke based on the [[Doge (meme)|doge]] meme.[2] The category expanded with Shiba Inu in 2021 and exploded in 2024, when launchpad sites on the Solana blockchain let anyone create a token in minutes.[3][4] Memecoins are a direct case of [[Internet meme|internet memes]] being turned into tradable assets, and researchers have documented widespread manipulation and losses among them.[4][5]"
+  ],
+  "sections": [
+    {
+      "title": "History",
+      "paras": [
+        "Dogecoin was created by Billy Markus and [[Jackson Palmer (software engineer)|Jackson Palmer]], who felt that cryptocurrency was being taken far too seriously, and launched on 6 December 2013 with the doge image as its logo.[2] It remained the dominant meme-based coin for years and surged in early 2021 alongside the wave of retail speculation in [[Meme stock|meme stocks]].[6]",
+        "Shiba Inu (SHIB), a dog-themed token on the Ethereum blockchain, drew wide attention in May 2021 when the Ethereum co-founder [[Vitalik Buterin]], who had been sent a large share of its supply by its creators, burned most of his holding, then valued at about $6.7 billion, and set aside the rest for charity.[3]",
+        "In 2024 the Solana launchpad pump.fun made token creation almost frictionless. A study of its activity in the last quarter of 2024 found that it accounted for up to 71.1 per cent of all tokens minted on Solana and that daily active users rose from about 60,000 to peaks of 260,000, but that fewer than 2 per cent of its tokens went on to trade on major decentralised exchanges.[4]"
+      ]
+    },
+    {
+      "title": "Politics and scandal",
+      "paras": [
+        "In January 2025, about three days before [[Donald Trump]]'s second inauguration, an official $TRUMP memecoin was launched; Reuters reported that it peaked above $70 within two days and then fell to about $17, and that a $MELANIA coin promoted by [[Melania Trump]] fell from $13.05 to about $3.49 within hours.[7] On 14 February 2025 the Argentine president [[Javier Milei]] promoted a token called LIBRA on X. It reached a reported launch valuation of $4.5 billion, then lost more than 95 per cent of its value within hours; the analytics firm Nansen found that most traders lost money while 34 accounts made $124.6 million between them. Milei deleted the post, denied any business link, and a federal judge opened an investigation.[7]"
+      ]
+    },
+    {
+      "title": "Regulation",
+      "paras": [
+        "On 27 February 2025 the SEC's Division of Corporation Finance issued a staff statement concluding that meme coins of the kind it described are not securities under the Howey test, because buyers do not expect profits from the managerial efforts of others; as a result, buyers are not protected by federal securities laws.[1] The statement noted that products labelled meme coins may still be securities if their economic reality says so, that fraud can be pursued under other laws, and that it is staff guidance with no legal force.[1]"
+      ]
+    },
+    {
+      "title": "Research",
+      "paras": [
+        "Studies of the market describe extensive manipulation. Alberto Maria Mongardini and Alessandro Mei examined 34,988 meme coins on Ethereum, BNB Smart Chain, Solana and Base and found that 82.8 per cent of tokens with returns above 100 per cent showed signs of artificial growth, such as wash trading; profit-taking schemes like pump-and-dumps and rug pulls usually followed, and they identified more than 17,000 victimised addresses.[5] Research on [[Elon Musk]]'s posts about Dogecoin found significant abnormal returns after his tweets, showing how strongly a single source of attention can move these assets.[8]"
+      ]
+    },
+    {
+      "title": "Memecoins and memetics",
+      "paras": [
+        "Memecoins make the competition between memes for attention directly measurable in prices. A coin's value depends on how widely its image and joke spread and how strongly a community identifies with it, and its price often rises and falls with bursts of online attention, a pattern that links memecoins to the study of [[Virality|virality]], [[Information cascade|information cascades]] and the [[Attention economy|attention economy]].[1][4][8] The low cost of launching a coin also means that most memecoins, like most memes, fail to spread at all.[4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Dogecoin",
+    "Meme stock",
+    "GameStop short squeeze",
+    "Doge (meme)",
+    "Pepe the Frog",
+    "Attention economy"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Division of Corporation Finance",
+      "title": "Staff Statement on Meme Coins",
+      "site": "US Securities and Exchange Commission",
+      "url": "https://www.sec.gov/newsroom/speeches-statements/staff-statement-meme-coins",
+      "date": "2025-02-27"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "History of Dogecoin",
+      "site": "Dogecoin (Dogepedia)",
+      "url": "https://dogecoin.com/dogepedia/articles/history-of-dogecoin/"
+    },
+    {
+      "kind": "web",
+      "author": "Young, Martin",
+      "title": "Vitalik burns $6.7B of Shiba to reward generous hodlers",
+      "site": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/vitalik-burns-6-7b-of-shiba-to-reward-generous-hodlers",
+      "date": "2021-05-17"
+    },
+    {
+      "kind": "paper",
+      "author": "Mancino, Davide",
+      "year": 2025,
+      "title": "The Memecoin Phenomenon: An In-Depth Study of Solana's Blockchain Trends",
+      "journal": "2025 IEEE Symposium on Computers and Communications (ISCC)",
+      "url": "https://arxiv.org/abs/2512.11850"
+    },
+    {
+      "kind": "paper",
+      "author": "Mongardini, Alberto Maria; Mei, Alessandro",
+      "year": 2025,
+      "title": "A Midsummer Meme's Dream: Investigating Market Manipulations in the Meme Coin Ecosystem",
+      "journal": "arXiv preprint 2507.01963",
+      "url": "https://arxiv.org/abs/2507.01963"
+    },
+    {
+      "kind": "web",
+      "author": "Hackett, Robert",
+      "title": "Dogecoin price tumbles 30% as Elon Musk delivers crypto jokes on Saturday Night Live",
+      "site": "Fortune",
+      "url": "https://fortune.com/2021/05/09/dogecoin-price-stock-buy-elon-musk-snl-host/",
+      "date": "2021-05-09"
+    },
+    {
+      "kind": "web",
+      "author": "Howcroft, Elizabeth; Elliott, Lucinda; Lang, Hannah (Reuters)",
+      "title": "Politician-linked meme coins backfire after Libra scandal",
+      "site": "Irish Examiner",
+      "url": "https://www.irishexaminer.com/business/companies/arid-41578990.html",
+      "date": "2025-02-21"
+    },
+    {
+      "kind": "paper",
+      "author": "Ante, Lennart",
+      "year": 2023,
+      "title": "How Elon Musk's Twitter activity moves cryptocurrency markets",
+      "journal": "Technological Forecasting and Social Change",
+      "volume": "186",
+      "pages": "122112",
+      "doi": "10.1016/j.techfore.2022.122112"
+    }
+  ]
+}

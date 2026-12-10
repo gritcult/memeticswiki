@@ -1,0 +1,145 @@
+{
+  "title": "Social bot",
+  "type": "concept",
+  "short": "A software-controlled social media account that posts and interacts automatically while passing as a human user.",
+  "aliases": [
+    "Social bots",
+    "Socialbot",
+    "Political bot",
+    "Twitter bot"
+  ],
+  "categories": [
+    "Meme warfare and propaganda",
+    "Internet culture",
+    "Computing"
+  ],
+  "infobox": {
+    "Also called": "socialbot, political bot; partly automated accounts are called cyborgs",
+    "Field": "Computational social science, information security",
+    "Detection tools": "Bot or Not? (2014), later Botometer",
+    "Related": "[[Computational propaganda]], [[Astroturfing]], [[Internet Research Agency]]"
+  },
+  "lead": [
+    "A **social bot** is a social media account run wholly or partly by software that produces content and interacts with people while imitating human behaviour, and that may try to change what those people think or do.[1] Many bots are harmless, such as automated news feeds and customer-service responders, but bots can also be built to persuade, smear or deceive, for example by making a fringe view look popular or by pushing a story into trending lists.[1]",
+    "Social bots became a major subject of research after studies of the 2016 United States election and of the [[Internet Research Agency]], and they are one of the main tools of what researchers call [[Computational propaganda|computational propaganda]].[2][3] How many bots there are, and how much they matter, is disputed, partly because the tools used to detect them make many errors.[6][7]"
+  ],
+  "sections": [
+    {
+      "title": "Definition and types",
+      "paras": [
+        "In their 2016 review in Communications of the ACM, [[Emilio Ferrara]], Onur Varol, Clayton Davis, [[Filippo Menczer]] and Alessandro Flammini defined a social bot as an algorithm that automatically produces content and interacts with humans on social media, trying to emulate and possibly alter their behaviour.[1] They distinguished benign bots, which aggregate content or answer queries, from bots designed for harm, and noted that accounts mixing human and automated activity, sometimes called cyborgs, were especially hard to detect.[1] In security research, a set of fake identities controlled by one adversary is called a Sybil attack, after the name given to accounts used this way.[1]",
+        "Ferrara and colleagues gave early examples of political use: bots that pushed links to misleading websites during the 2010 US midterm elections and around a Massachusetts special election that year, campaigns they noted were sometimes called astroturf or Twitter bombs.[1] They also cited the 2013 hack of the Associated Press Twitter account, whose false report of an attack on the White House briefly hit the stock market, as an example of how automated trading and social media rumours could interact.[1]"
+      ]
+    },
+    {
+      "title": "Estimates and studies",
+      "paras": [
+        "Varol and colleagues, using a classifier built on more than a thousand features of accounts and their activity, estimated in 2017 that between 9 and 15 per cent of active Twitter accounts were bots.[4] Alessandro Bessi and Emilio Ferrara reported in November 2016 that bots produced about one fifth of the Twitter conversation they sampled about the presidential election, and warned that they could distort public opinion.[2] A 2018 study in Nature Communications by Chengcheng Shao and colleagues analysed 14 million messages that spread 400,000 articles during and after the 2016 campaign; it found that accounts spreading articles from low-credibility sources were much more likely to be bots, that bots were most active in the first moments after an article appeared, and that they targeted users with many followers through replies and mentions.[3]",
+        "State operations also used automation. Twitter told investigators that, besides 3,814 accounts run by the Internet Research Agency, it had found 50,258 automated accounts connected to the Russian government that tweeted more than a million times in the ten weeks before the 2016 election.[5]"
+      ]
+    },
+    {
+      "title": "Detection and its limits",
+      "paras": [
+        "The first public detection tool for Twitter, Bot or Not?, was released in 2014 by researchers at Indiana University to raise awareness of social bots; it used supervised machine learning on features of accounts' content, networks, timing and sentiment.[1] Its successor, Botometer, became what Adrian Rauchfleisch and Jonas Kaiser called the de facto standard in computational social science. It gives each account a score rather than a yes or no answer, so researchers must choose their own threshold, and published studies have used very different cut-offs.[6]",
+        "Rauchfleisch and Kaiser tested Botometer on 4,134 known human and bot accounts in English and German, including politicians' official accounts, and found that its scores were imprecise, especially outside English, and varied over time, producing both false positives and false negatives. They warned that studies relying on fixed thresholds could misclassify humans as bots without noticing.[6] Florian Gallwitz and Michael Kreil also questioned the validity of social bot studies built on Botometer.[7] Critics of this kind do not deny that automated accounts exist; they argue that the prevalence and influence of bots have often been overstated.[6][7]"
+      ]
+    },
+    {
+      "title": "Bots and language models",
+      "paras": [
+        "Large language models have made it cheaper to give bots fluent, varied text. In 2023 Kai-Cheng Yang and Filippo Menczer described a network of 1,140 Twitter accounts that used ChatGPT-generated content to promote suspicious websites and post harmful comments, alongside stolen images. The accounts were found through their coordinated behaviour, and the authors reported that current classifiers for machine-written text could not reliably tell them apart from human accounts.[8]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Computational propaganda",
+    "Astroturfing",
+    "Internet Research Agency",
+    "Disinformation",
+    "Memetic warfare",
+    "Virality"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Ferrara, Emilio; Varol, Onur; Davis, Clayton; Menczer, Filippo; Flammini, Alessandro",
+      "year": 2016,
+      "title": "The Rise of Social Bots",
+      "journal": "Communications of the ACM",
+      "volume": "59",
+      "issue": "7",
+      "pages": "96 to 104",
+      "doi": "10.1145/2818717",
+      "url": "https://arxiv.org/abs/1407.5225"
+    },
+    {
+      "kind": "paper",
+      "author": "Bessi, Alessandro; Ferrara, Emilio",
+      "year": 2016,
+      "title": "Social bots distort the 2016 U.S. Presidential election online discussion",
+      "journal": "First Monday",
+      "volume": "21",
+      "issue": "11",
+      "doi": "10.5210/fm.v21i11.7090"
+    },
+    {
+      "kind": "paper",
+      "author": "Shao, Chengcheng; Ciampaglia, Giovanni Luca; Varol, Onur; Yang, Kai-Cheng; Flammini, Alessandro; Menczer, Filippo",
+      "year": 2018,
+      "title": "The spread of low-credibility content by social bots",
+      "journal": "Nature Communications",
+      "volume": "9",
+      "pages": "4787",
+      "doi": "10.1038/s41467-018-06930-7"
+    },
+    {
+      "kind": "paper",
+      "author": "Varol, Onur; Ferrara, Emilio; Davis, Clayton; Menczer, Filippo; Flammini, Alessandro",
+      "year": 2017,
+      "title": "Online Human-Bot Interactions: Detection, Estimation, and Characterization",
+      "journal": "Proceedings of the International AAAI Conference on Web and Social Media",
+      "volume": "11",
+      "pages": "280 to 289",
+      "doi": "10.1609/icwsm.v11i1.14871"
+    },
+    {
+      "kind": "web",
+      "author": "Mueller, Robert S., III",
+      "title": "Report on the Investigation into Russian Interference in the 2016 Presidential Election, Volume I",
+      "site": "U.S. Department of Justice",
+      "url": "https://www.justice.gov/archives/sco/file/1373816/dl",
+      "date": "2019-03",
+      "pages": "28 to 29"
+    },
+    {
+      "kind": "paper",
+      "author": "Rauchfleisch, Adrian; Kaiser, Jonas",
+      "year": 2020,
+      "title": "The False positive problem of automatic bot detection in social science research",
+      "journal": "PLOS ONE",
+      "volume": "15",
+      "issue": "10",
+      "pages": "e0241045",
+      "doi": "10.1371/journal.pone.0241045"
+    },
+    {
+      "kind": "chapter",
+      "author": "Gallwitz, Florian; Kreil, Michael",
+      "year": 2022,
+      "title": "Investigating the Validity of Botometer-Based Social Bot Studies",
+      "journal": "Disinformation in Open Online Media (Lecture Notes in Computer Science)",
+      "publisher": "Springer",
+      "pages": "63 to 78",
+      "doi": "10.1007/978-3-031-18253-2_5"
+    },
+    {
+      "kind": "paper",
+      "author": "Yang, Kai-Cheng; Menczer, Filippo",
+      "year": 2023,
+      "title": "Anatomy of an AI-powered malicious social botnet",
+      "journal": "arXiv preprint 2307.16336 (published in Journal of Quantitative Description: Digital Media, 2024)",
+      "url": "https://arxiv.org/abs/2307.16336"
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "title": "Luigi Luca Cavalli-Sforza",
+  "type": "person",
+  "short": "Italian population geneticist who, with Marcus Feldman, founded the quantitative theory of cultural transmission and evolution.",
+  "aliases": [
+    "Luca Cavalli-Sforza",
+    "L. L. Cavalli-Sforza",
+    "Cavalli-Sforza"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "25 January 1922, Genoa, Italy",
+    "Died": "31 August 2018, Belluno, Italy",
+    "Nationality": "Italian",
+    "Fields": "Population genetics, human evolution, cultural evolution",
+    "Known for": "Cultural transmission theory, human genetic diversity, the Human Genome Diversity Project",
+    "Notable works": "Cultural Transmission and Evolution (1981, with Marcus Feldman); The History and Geography of Human Genes (1994)"
+  },
+  "lead": [
+    "**Luigi Luca Cavalli-Sforza** (1922 to 2018) was an Italian geneticist who worked at Stanford University from 1970. He was one of the founders of the study of human genetic diversity and, with [[Marcus Feldman]], of the mathematical theory of [[Cultural evolution|cultural evolution]].[1][2]",
+    "Cavalli-Sforza and Feldman began publishing models of cultural inheritance in 1973 and summed them up in [[Cultural Transmission and Evolution]] (1981), which introduced the now standard distinction between vertical, oblique and horizontal [[Cultural transmission|cultural transmission]].[3][4] Their approach treated culture with the tools of population genetics, the same general project that [[Memetics|memetics]] pursued in a looser, verbal form after [[Richard Dawkins]] coined the word [[Meme|meme]] in 1976.[4][5]"
+  ],
+  "sections": [
+    {
+      "title": "Life",
+      "paras": [
+        "Cavalli-Sforza was born in Genoa in 1922 and took a medical degree at the University of Pavia in 1944.[1] After a year as a physician he turned to genetics, at first in bacteria and then in human populations, and taught at Cambridge, Parma and Pavia before moving to Stanford in 1970, where he later became professor emeritus of genetics in the School of Medicine.[1] He died at his home in Belluno, Italy, on 31 August 2018, aged 96.[1]",
+        "He received the Balzan Prize in 1999 for the science of human origins, cited for work on human evolution that brought together genetic and cultural features.[6]"
+      ]
+    },
+    {
+      "title": "Human genetic diversity",
+      "paras": [
+        "Much of Cavalli-Sforza's career was spent reconstructing human history from the geographic distribution of genes. With Walter Bodmer he wrote The Genetics of Human Populations (1971), a standard text of nearly a thousand pages.[7] With the archaeologist [[Albert Ammerman]] he measured the rate at which early farming spread across Europe; their later work argued that farming spread mainly because farming populations themselves expanded, a model known as demic diffusion.[8][1]",
+        "In 1988 he and colleagues compared a tree of human populations built from genetic data with the classification of the world's languages and found that they broadly matched.[9] The History and Geography of Human Genes (1994), written with Paolo Menozzi and [[Alberto Piazza]], mapped the frequencies of classical genetic markers across the world.[10] He also launched the Human Genome Diversity Project to collect DNA from populations around the world. Supporters saw it as a record of human history; critics accused it of exploiting indigenous peoples, and the resulting samples came to be stored in Paris.[1][11] His work was widely cited as evidence against the biological reality of traditional racial classifications.[1]"
+      ]
+    },
+    {
+      "title": "Cultural transmission",
+      "paras": [
+        "Cavalli-Sforza saw cultural and genetic inheritance as parallel systems that could be studied with the same mathematics. From 1973 he and Feldman published a series of papers on cultural inheritance, including the first dynamic models of how a trait spreads when it is passed on both genetically and culturally.[3][12] Their 1981 book set out the general theory: transmission can run from parents to children (vertical), from other members of the older generation (oblique) or between peers (horizontal), and each route has different effects on how quickly culture changes and how much variation it keeps.[4]",
+        "They tested the theory in the field. A 1982 study with K. H. Chen and Sanford Dornbusch of Stanford students and their parents measured how strongly beliefs and habits were passed from parents to children, and a 1986 study with [[Barry Hewlett]] found that most skills among Aka foragers in central Africa were learned from parents.[13][14]",
+        "The Stanford obituary credits the two men with founding the field of cultural evolution.[1] Their models influenced [[Robert Boyd]] and [[Peter Richerson]], whose [[Dual inheritance theory|dual inheritance theory]] built on the same foundations.[2][15]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Cavalli-Sforza's cultural models predate [[The Selfish Gene]] and grew from population genetics rather than from the replicator idea. They track the transmission of traits between people without assuming that the traits are discrete units copied with high fidelity.[4][12] Within the field he helped found, the word meme never took hold; researchers kept the language of cultural traits and transmission that he and Feldman had introduced.[2][15]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Marcus Feldman",
+    "Cultural Transmission and Evolution",
+    "Cultural transmission",
+    "Gene-culture coevolution",
+    "Cultural evolution"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Adams, Amy; Armitage, Hanae",
+      "title": "Luigi Luca Cavalli-Sforza, a giant in population genetics, dies at 96",
+      "site": "Stanford Medicine News Center",
+      "url": "https://med.stanford.edu/news/all-news/2018/09/luigi-luca-cavalli-sforza-a-giant-in-population-genetics-dies-at-96.html",
+      "date": "2018-09-10"
+    },
+    {
+      "kind": "web",
+      "author": "Lewens, Tim; Buskell, Andrew",
+      "title": "Cultural Evolution",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/evolution-cultural/",
+      "date": "2023-05-22"
+    },
+    {
+      "kind": "paper",
+      "author": "Cavalli-Sforza, L. L.; Feldman, Marcus W.",
+      "year": 1973,
+      "title": "Models for cultural inheritance I. Group mean and within group variation",
+      "journal": "Theoretical Population Biology",
+      "volume": "4",
+      "issue": "1",
+      "pages": "42-55",
+      "doi": "10.1016/0040-5809(73)90005-1"
+    },
+    {
+      "kind": "book",
+      "author": "Cavalli-Sforza, L. L.; Feldman, M. W.",
+      "year": 1981,
+      "title": "Cultural Transmission and Evolution: A Quantitative Approach",
+      "publisher": "Princeton University Press",
+      "place": "Princeton",
+      "isbn": "0-691-08283-9"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Luigi Luca Cavalli-Sforza: 1999 Balzan Prize for the Science of Human Origins",
+      "site": "International Balzan Prize Foundation",
+      "url": "https://www.balzan.org/en/prizewinners/luigi-luca-cavalli-sforza"
+    },
+    {
+      "kind": "paper",
+      "author": "Harrison, G. Ainsworth",
+      "year": 1973,
+      "title": "The Genetics of Human Populations, by L. L. Cavalli-Sforza and W. F. Bodmer (review)",
+      "journal": "Journal of Biosocial Science",
+      "volume": "5",
+      "issue": "3",
+      "pages": "405-407",
+      "doi": "10.1017/S0021932000009275"
+    },
+    {
+      "kind": "paper",
+      "author": "Ammerman, A. J.; Cavalli-Sforza, L. L.",
+      "year": 1971,
+      "title": "Measuring the rate of spread of early farming in Europe",
+      "journal": "Man (New Series)",
+      "volume": "6",
+      "issue": "4",
+      "doi": "10.2307/2799190",
+      "pages": "674-688"
+    },
+    {
+      "kind": "paper",
+      "author": "Cavalli-Sforza, L. L.; Piazza, A.; Menozzi, P.; Mountain, J.",
+      "year": 1988,
+      "title": "Reconstruction of human evolution: bringing together genetic, archaeological, and linguistic data",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "85",
+      "issue": "16",
+      "pages": "6002-6006",
+      "doi": "10.1073/pnas.85.16.6002"
+    },
+    {
+      "kind": "paper",
+      "author": "O'Rourke, Dennis H.",
+      "year": 1995,
+      "title": "Patterns of peopling: The History and Geography of Human Genes, by L. Luca Cavalli-Sforza, Paolo Menozzi and Alberto Piazza (review)",
+      "journal": "Science",
+      "volume": "267",
+      "issue": "5203",
+      "pages": "1530-1532",
+      "doi": "10.1126/science.267.5203.1530.b"
+    },
+    {
+      "kind": "paper",
+      "author": "Cavalli-Sforza, L. Luca",
+      "year": 2005,
+      "title": "The Human Genome Diversity Project: past, present and future",
+      "journal": "Nature Reviews Genetics",
+      "volume": "6",
+      "issue": "4",
+      "pages": "333-340",
+      "doi": "10.1038/nrg1596"
+    },
+    {
+      "kind": "paper",
+      "author": "Feldman, Marcus W.; Cavalli-Sforza, L. L.",
+      "year": 1976,
+      "title": "Cultural and biological evolutionary processes, selection for a trait under complex transmission",
+      "journal": "Theoretical Population Biology",
+      "volume": "9",
+      "issue": "2",
+      "pages": "238-259",
+      "doi": "10.1016/0040-5809(76)90047-2"
+    },
+    {
+      "kind": "paper",
+      "author": "Cavalli-Sforza, L. L.; Feldman, M. W.; Chen, K. H.; Dornbusch, S. M.",
+      "year": 1982,
+      "title": "Theory and observation in cultural transmission",
+      "journal": "Science",
+      "volume": "218",
+      "issue": "4567",
+      "pages": "19-27",
+      "doi": "10.1126/science.7123211"
+    },
+    {
+      "kind": "paper",
+      "author": "Hewlett, Barry S.; Cavalli-Sforza, L. L.",
+      "year": 1986,
+      "title": "Cultural transmission among Aka pygmies",
+      "journal": "American Anthropologist",
+      "volume": "88",
+      "issue": "4",
+      "pages": "922-934",
+      "doi": "10.1525/aa.1986.88.4.02a00100"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph; McElreath, Richard",
+      "year": 2003,
+      "title": "The evolution of cultural evolution",
+      "journal": "Evolutionary Anthropology",
+      "volume": "12",
+      "issue": "3",
+      "pages": "123-135",
+      "doi": "10.1002/evan.10110"
+    }
+  ]
+}

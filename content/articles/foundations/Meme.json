@@ -1,0 +1,367 @@
+{
+  "title": "Meme",
+  "type": "concept",
+  "short": "A unit of culture, such as a tune, idea, phrase or technique, that spreads by copying from person to person; coined by Richard Dawkins in 1976 by analogy with the gene.",
+  "aliases": [
+    "Memes",
+    "Cultural replicator",
+    "Unit of cultural transmission",
+    "Mimeme"
+  ],
+  "categories": [
+    "Memetics",
+    "Core concepts"
+  ],
+  "madru": "Memes",
+  "infobox": {
+    "Coined by": "[[Richard Dawkins]]",
+    "First use": "1976, The Selfish Gene",
+    "Etymology": "from Greek mimēma via \"mimeme\", shortened to rhyme with gene",
+    "Field": "[[Memetics]], [[Cultural evolution]]",
+    "Related": "[[Replicator]], [[Memeplex]], [[Internet meme]]"
+  },
+  "lead": [
+    "A **meme** is a unit of culture, such as a tune, an idea, a catch-phrase, a fashion or a way of making something, that is passed from person to person by copying, and that can therefore vary, compete and be selected in a way loosely like a gene. The word was coined by the biologist [[Richard Dawkins]] in the last chapter of [[The Selfish Gene]] (1976), where he described the meme as a new kind of [[Replicator|replicator]], \"a unit of cultural transmission, or a unit of imitation\".[1][2]",
+    "Dawkins introduced the meme mainly to show that Darwinian evolution need not be about genes, but the idea took on a life of its own. It was popularised by [[Douglas Hofstadter]] and [[Daniel Dennett]], became the basis of the research programme called [[Memetics|memetics]] in the 1990s, and was attacked by anthropologists, psychologists and biologists who doubted that culture is copied faithfully enough, or divided neatly enough, for the analogy to work.[3][4][5] Since the 2000s the word has been used above all, in everyday speech, for the [[Internet meme|internet meme]], a joke, image or video format that users copy and change online.[6]",
+    "Scholars still disagree about what a meme is: a pattern of information stored in brains, the observable behaviours and artefacts that carry it, or simply whatever is copied. Within academic research on culture the gene analogy has largely given way to the broader framework of [[Cultural evolution|cultural evolution]], but the word itself has become part of everyday English.[5][7]"
+  ],
+  "sections": [
+    {
+      "title": "Origin of the word",
+      "paras": [
+        "Dawkins wanted a name for a cultural replicator that would sound like gene. In chapter 11 of The Selfish Gene, \"Memes: the new replicators\", he explained that \"mimeme\" came from a suitable Greek root, but that he wanted a single syllable, and so shortened it to meme. He added that the word could also be thought of as related to memory, or to the French même, meaning \"same\".[1] The Greek root is mimēma, something imitated, from the verb mimeisthai, to imitate.",
+        "The idea of units of culture or memory had earlier names. The German zoologist [[Richard Semon]] wrote about Mneme, an organic memory that he believed could be passed between generations, in his book Die Mneme (1904), and the Belgian writer [[Maurice Maeterlinck]] repeated the word in The Life of the White Ant (English edition 1927).[27][8] The historian [[John Laurent (historian)|John Laurent]] pointed out the resemblance to meme in the Journal of Memetics in 1999 and noted that Dawkins nowhere refers to it.[8] In 1975 the anthropologist [[F. T. Cloak]] had divided culture into instructions carried in the nervous system, which he called i-culture, and the behaviour and material culture they produce, m-culture, a distinction Dawkins later adopted.[9][10] Other forerunners include the [[Culturgen|culturgen]] of [[Charles Lumsden]] and [[E. O. Wilson]].[11] The wider prehistory is covered in [[History of memetics]]."
+      ]
+    },
+    {
+      "title": "Dawkins's original idea",
+      "paras": [
+        "Dawkins's meme chapter starts from the claim that genes are only one kind of replicator, and that any entity that makes copies of itself, with variation and selection among the copies, will evolve. Human culture, he suggested, had produced a second replicator still in its \"primeval soup\" stage.[1] His list of examples became the most quoted line about memes: \"Examples of memes are tunes, ideas, catch-phrases, clothes fashions, ways of making pots or of building arches.\"[1] As genes move from body to body through sperm and eggs, he wrote, memes spread through the [[Meme pool|meme pool]] by leaping from brain to brain through a process that can broadly be called imitation.[1]",
+        "He quoted his colleague N. K. Humphrey's view that memes should be regarded as living structures in a technical sense, and not merely as a metaphor: a meme planted in a mind parasitises the brain and turns it into a vehicle for its own spread.[1] Dawkins applied the scheme to the idea of God, to the doctrine of hell fire and to celibacy, and asked whether, as with genes, there could be selfish or ruthless memes that spread whether or not they benefit their carriers. He suggested that successful memes share the qualities of successful genes, [[Fidelity, fecundity and longevity|longevity, fecundity and copying-fidelity]], and that co-adapted groups of memes, later called [[Memeplex|memeplexes]], might evolve together.[1] The chapter ends with the claim that humans alone can \"rebel against the tyranny of the selfish replicators\".[1]",
+        "Dawkins later said his intentions had been modest. Blackmore reports him explaining that he coined the word to stop readers from thinking that the gene was the be-all and end-all of evolution and the only possible unit of selection.[4]"
+      ]
+    },
+    {
+      "title": "Definitions",
+      "paras": [
+        "The 1976 account mixed mental items (ideas), behaviour (ways of building arches) and objects (clothes). Later writers tried to tighten it in incompatible directions, and the resulting dispute over the location of the meme, often framed as the difference between a [[Memotype|memotype and phemotype]], has never been settled.[11][12]",
+        {
+          "list": [
+            "Memes in brains. In The Extended Phenotype (1982) Dawkins said he had been insufficiently clear about the difference between the meme as replicator and its phenotypic effects. He redefined the meme as a unit of information residing in a brain, and treated words, music, gestures and styles as its outward effects, adding in a 1989 endnote that memes would have to be self-replicating brain structures.[10][8] Glenn Grant's [[Memetic Lexicon]] (1990) defined the meme as \"a contagious information pattern that replicates by parasitically infecting human minds and altering their behavior, causing them to propagate the pattern\", and added that an idea only counts as a meme once someone passes it on.[13]",
+            "Memes as observable culture. [[Derek Gatherer]] argued in 1998 that the brain-based definition, which he labelled \"Dawkins B\", had become orthodox but could not be observed or measured. Following William Benzon, he proposed defining a meme as an observable cultural phenomenon, such as a behaviour, artefact or piece of objective information, that is copied, imitated or learned and may replicate within a cultural system.[11]",
+            "Whatever is copied. [[Susan Blackmore]] defined memes as stories, songs, habits, skills, inventions and ways of doing things copied from person to person by imitation, and called them information rather than simply ideas: the same tune can be stored in neurons, on tape or as ink on sheet music.[4] In 2010 she wrote that by definition whatever is copied is the meme.[12]",
+            "Ways of doing and making. In From Bacteria to Bach and Back (2017), Dennett described memes as ways of doing or making something that are passed on perceptually rather than genetically, a looser definition that does not require high-fidelity copying.[14][7]",
+            "Internal and external. The neuroscientist [[Adam McNamara]] proposed in 2011 to call memes represented in the nervous system i-memes and those represented in the environment e-memes.[15]"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How memes are said to evolve",
+      "paras": [
+        "Memetic theory treats culture as a [[Universal Darwinism|Darwinian]] process: memes are copied, copying introduces variation, and some variants are copied more than others. The variants that win are not necessarily true, useful or good for the people who carry them, only good at getting copied. Seen from this [[Meme's-eye view|meme's-eye view]], a person is in part a vehicle that memes use to make more copies of themselves.[1][4]",
+        "Blackmore's version gives [[Imitation (memetics)|imitation]] the central role. She argued that the human capacity for generalised imitation released memes as a second replicator, and that competition among memes then drove the evolution of the large human brain and of language through what she called memetic drive, a form of [[Meme-gene coevolution|meme-gene coevolution]]. In her account, spoken words built from discrete sounds won out because they offered higher fecundity, fidelity and longevity than gestures, and writing, printing and electronic media later raised all three.[4]",
+        "Other parts of the theory describe the units that carry memes and the forces acting on them: [[Host (memetics)|hosts]] and [[Vector (memetics)|vectors]], [[Memetic selection|memetic selection]], [[Memetic drift|memetic drift]], and the idea that some memes behave like parasites, developed in the literature on the [[Mind virus|mind virus]].[13]"
+      ]
+    },
+    {
+      "title": "Memes and genes compared",
+      "paras": [
+        "Dawkins was the first to list the ways memes differ from genes. In The Extended Phenotype he noted that memes are not strung along chromosomes, may not have clear loci or alleles, are probably copied much less precisely, may blend with one another, may mutate in directed rather than random ways, and may allow \"Lamarckian\" influence from phenotype back to replicator. He conceded that these differences might make the analogy with genetic selection worthless or even misleading, while arguing that the question was worth exploring.[10]",
+        "Blackmore's answer was to stop treating memes as cultural genes and to treat them as a new replicator with its own ways of surviving, one that can move from speech to paper to computer and back.[4] Critics drew the opposite conclusion: that the differences are fatal (see below and [[Criticism of memetics]])."
+      ]
+    },
+    {
+      "title": "Evidence and empirical work",
+      "paras": [
+        "Supporters of memetics have pointed to studies in which cultural items spread in ways a selection account predicts. Richard Pocklington and [[Michael L. Best|Michael Best]] proposed in 1997 an empirical method for detecting candidate units of cultural selection, using discussion on the Usenet newsgroups as a model system.[16] [[Chip Heath]], [[Chris Bell (researcher)|Chris Bell]] and Emily Sternberg reported in 2001 that urban legends are selected partly for the emotion they arouse: people preferred to pass on versions that evoked more disgust, and legends with more disgusting elements were more widely circulated online.[17] Later transmission-chain experiments found that urban legends containing social information were remembered more accurately than control material as they were passed from person to person.[18]",
+        "Computer scientists took up the word for tracking the spread of text. In 2009 [[Jure Leskovec]], [[Lars Backstrom]] and [[Jon Kleinberg]] tracked short distinctive phrases, which they called memes, across 1.6 million news sites and blogs and 90 million articles over three months, finding a typical lag of about 2.5 hours between the peak of attention to a phrase in the mainstream media and its peak in blogs.[19]",
+        "Theorists in neighbouring fields argued that the formal tools already existed. Jeremy Kendal and [[Kevin Lala|Kevin Laland]] wrote in the Journal of Memetics in 2000 that the models of cultural evolution and gene-culture coevolution developed in population genetics since the 1970s could be applied directly to memetic questions, and rejected the claim that memetics differed from them in any meaningful way.[20]",
+        "Critics answered that none of this needed the gene analogy. [[Bruce Edmonds]], announcing the end of the Journal of Memetics in 2005, argued that memetics in the narrow sense had produced no explanatory or predictive power beyond what was available without it.[21]"
+      ]
+    },
+    {
+      "title": "Criticism",
+      "paras": [
+        "The main objections are covered in [[Criticism of memetics]]. In summary, [[Dan Sperber]] argued that ideas are not copied but reconstructed: each person rebuilds a representation from fragmentary input, guided by inference and existing knowledge, so that stability comes from shared psychological \"attractors\" rather than faithful replication.[22][7] [[Robert Boyd]] and [[Peter Richerson]] doubted that cultural items form clear lineages, since people usually acquire beliefs from many sources at once.[23][7] The anthropologist [[Adam Kuper]] objected that cultural traits are not particulate: an idea about God cannot be separated from the other ideas it is bound up with.[24][7] [[Stephen Jay Gould]], according to Blackmore, called memes a \"meaningless metaphor\" in a radio debate shortly before 1997.[25]"
+      ]
+    },
+    {
+      "title": "Internet memes",
+      "paras": [
+        "With the growth of the internet the word was taken up for jokes, images, catch-phrases and videos that are copied and altered online.[6] Limor Shifman, re-examining the concept for digital culture in 2013, noted that the internet had turned the spread of memes into something anyone could watch, and that the word had entered the everyday language of people online. She defined internet memes as \"units of popular culture that are circulated, imitated, and transformed\" by individual users, and proposed analysing them along three dimensions: content, form and stance.[6]",
+        "Shifman also listed the standing objections to memetics, including the ambiguity of the concept, the charge that the gene analogy is reductive, the question of human agency and the claim that memetics adds nothing, and criticised the related viral metaphor for treating people as passive.[6] The online sense differs from Dawkins's in that internet memes are usually changed deliberately by the people who share them. Its history, formats and examples are covered in [[Internet meme]] and [[History of internet memes]]."
+      ]
+    },
+    {
+      "title": "Status today",
+      "paras": [
+        "The Stanford Encyclopedia of Philosophy's entry on cultural evolution describes memetics as probably the best-known attempt to apply evolutionary thinking to culture, but one that, despite wide popular attention, has not become established in scientific circles; most current researchers prefer population models that do not assume cultural replicators, such as [[Dual inheritance theory|dual inheritance theory]] and [[Cultural attraction theory|cultural attraction theory]].[7] Defenders such as Dennett have continued to argue that the meme concept earns its keep by drawing attention to cultural variants that are passed on and evolve without anyone understanding or choosing them.[14][7]",
+        "Outside the academy the word has spread far beyond its origin, in exactly the way its coiner described. The preserved MADRU wiki, which defined memes as replicating patterns of information that can spread, also proposed moving away from the replicator analogy towards a more fluid view of memes as information in general.[26]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetics",
+    "Replicator",
+    "Memeplex",
+    "Memotype",
+    "Internet meme",
+    "Cultural evolution",
+    "Criticism of memetics",
+    "History of memetics"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "chapter": "11, Memes: the new replicators"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Information about JoM-EMIT",
+      "site": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "url": "http://cfpm.org/jom-emit/about.html"
+    },
+    {
+      "kind": "chapter",
+      "author": "Hofstadter, Douglas R.",
+      "year": 1985,
+      "title": "On Viral Sentences and Self-Replicating Structures",
+      "book": "Metamagical Themas: Questing for the Essence of Mind and Pattern",
+      "publisher": "Basic Books",
+      "place": "New York",
+      "chapter": "3"
+    },
+    {
+      "kind": "paper",
+      "author": "Blackmore, Susan",
+      "year": 2000,
+      "title": "The Power of Memes",
+      "journal": "Scientific American",
+      "volume": "283",
+      "issue": "4",
+      "pages": "64-73",
+      "doi": "10.1038/scientificamerican1000-64",
+      "url": "https://www.susanblackmore.uk/articles/the-power-of-memes/"
+    },
+    {
+      "kind": "book",
+      "author": "Aunger, Robert (ed.)",
+      "year": 2000,
+      "title": "Darwinizing Culture: The Status of Memetics as a Science",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "doi": "10.1093/acprof:oso/9780192632449.001.0001"
+    },
+    {
+      "kind": "paper",
+      "author": "Shifman, Limor",
+      "year": 2013,
+      "title": "Memes in a Digital World: Reconciling with a Conceptual Troublemaker",
+      "journal": "Journal of Computer-Mediated Communication",
+      "volume": "18",
+      "issue": "3",
+      "pages": "362-377",
+      "doi": "10.1111/jcc4.12013"
+    },
+    {
+      "kind": "web",
+      "author": "Lewens, Tim; Buskell, Andrew",
+      "title": "Cultural Evolution",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/evolution-cultural/",
+      "date": "2023-05-22"
+    },
+    {
+      "kind": "paper",
+      "author": "Laurent, John",
+      "year": 1999,
+      "title": "A Note on the Origin of 'Memes'/'Mnemes'",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "3",
+      "pages": "20-21",
+      "url": "http://cfpm.org/jom-emit/1999/vol3/laurent_j.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Cloak, F. T.",
+      "year": 1975,
+      "title": "Is a cultural ethology possible?",
+      "journal": "Human Ecology",
+      "volume": "3",
+      "issue": "3",
+      "pages": "161-182",
+      "doi": "10.1007/BF01531639"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1999,
+      "title": "The Extended Phenotype: The Long Reach of the Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "pages": "109",
+      "edition": "revised edition (first published 1982)"
+    },
+    {
+      "kind": "paper",
+      "author": "Gatherer, Derek",
+      "year": 1998,
+      "title": "Why the 'Thought Contagion' Metaphor is Retarding the Progress of Memetics",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "2",
+      "pages": "135-158",
+      "url": "http://cfpm.org/jom-emit/1998/vol2/gatherer_d.html"
+    },
+    {
+      "kind": "web",
+      "author": "Blackmore, Susan",
+      "title": "The Third Replicator",
+      "site": "The New York Times (Opinionator)",
+      "url": "https://opinionator.blogs.nytimes.com/2010/08/22/the-third-replicator/",
+      "date": "2010-08-22"
+    },
+    {
+      "kind": "web",
+      "author": "Grant, Glenn",
+      "title": "Memetic Lexicon",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/MEMLEX.html",
+      "date": "1990"
+    },
+    {
+      "kind": "book",
+      "author": "Dennett, Daniel C.",
+      "year": 2017,
+      "title": "From Bacteria to Bach and Back: The Evolution of Minds",
+      "publisher": "W. W. Norton",
+      "place": "New York",
+      "pages": "206"
+    },
+    {
+      "kind": "paper",
+      "author": "McNamara, Adam",
+      "year": 2011,
+      "title": "Can We Measure Memes?",
+      "journal": "Frontiers in Evolutionary Neuroscience",
+      "volume": "3",
+      "doi": "10.3389/fnevo.2011.00001"
+    },
+    {
+      "kind": "paper",
+      "author": "Pocklington, Richard; Best, Michael L.",
+      "year": 1997,
+      "title": "Cultural Evolution and Units of Selection in Replicating Text",
+      "journal": "Journal of Theoretical Biology",
+      "volume": "188",
+      "issue": "1",
+      "pages": "79-87",
+      "doi": "10.1006/jtbi.1997.0460"
+    },
+    {
+      "kind": "paper",
+      "author": "Heath, Chip; Bell, Chris; Sternberg, Emily",
+      "year": 2001,
+      "title": "Emotional selection in memes: The case of urban legends",
+      "journal": "Journal of Personality and Social Psychology",
+      "volume": "81",
+      "issue": "6",
+      "pages": "1028-1041",
+      "doi": "10.1037/0022-3514.81.6.1028"
+    },
+    {
+      "kind": "paper",
+      "author": "Stubbersfield, Joseph M.; Tehrani, Jamshid J.; Flynn, Emma G.",
+      "year": 2015,
+      "title": "Serial killers, spiders and cybersex: Social and survival information bias in the transmission of urban legends",
+      "journal": "British Journal of Psychology",
+      "volume": "106",
+      "issue": "2",
+      "pages": "288-307",
+      "doi": "10.1111/bjop.12073"
+    },
+    {
+      "kind": "paper",
+      "author": "Leskovec, Jure; Backstrom, Lars; Kleinberg, Jon",
+      "year": 2009,
+      "title": "Meme-tracking and the dynamics of the news cycle",
+      "journal": "Proceedings of the 15th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+      "pages": "497-506",
+      "doi": "10.1145/1557019.1557077"
+    },
+    {
+      "kind": "paper",
+      "author": "Kendal, Jeremy R.; Laland, Kevin N.",
+      "year": 2000,
+      "title": "Mathematical Models for Memetics",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "4",
+      "url": "http://cfpm.org/jom-emit/2000/vol4/kendal_jr&laland_kn.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Edmonds, Bruce",
+      "year": 2005,
+      "title": "The revealed poverty of the gene-meme analogy: why memetics per se has failed to produce substantive results",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "9",
+      "url": "http://cfpm.org/jom-emit/2005/vol9/edmonds_b.html"
+    },
+    {
+      "kind": "chapter",
+      "author": "Sperber, Dan",
+      "year": 2000,
+      "title": "An Objection to the Memetic Approach to Culture",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "editor": "Robert Aunger",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "pages": "163-173"
+    },
+    {
+      "kind": "chapter",
+      "author": "Boyd, Robert; Richerson, Peter J.",
+      "year": 2000,
+      "title": "Memes: Universal Acid or a Better Mousetrap?",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "editor": "Robert Aunger",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "pages": "143-162"
+    },
+    {
+      "kind": "chapter",
+      "author": "Kuper, Adam",
+      "year": 2000,
+      "title": "If Memes Are the Answer, What Is the Question?",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "editor": "Robert Aunger",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "pages": "174-188"
+    },
+    {
+      "kind": "web",
+      "author": "Blackmore, Susan",
+      "title": "The Power of the Meme Meme",
+      "site": "susanblackmore.uk (first published in Skeptic 5(2), 1997)",
+      "url": "https://www.susanblackmore.uk/articles/the-power-of-the-meme-meme-2/",
+      "date": "1997"
+    },
+    {
+      "kind": "madru",
+      "page": "Memes"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Richard Semon",
+      "url": "https://en.wikipedia.org/wiki/Richard_Semon"
+    }
+  ]
+}

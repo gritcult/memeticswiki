@@ -1,0 +1,126 @@
+{
+  "title": "Vector (memetics)",
+  "type": "term",
+  "short": "The medium or means by which a meme passes from one host to another, such as speech, print, broadcast or the internet.",
+  "aliases": [
+    "Vector",
+    "Memetic vector",
+    "Meme vector",
+    "Meme vehicle (transmission)"
+  ],
+  "categories": [
+    "Memetics",
+    "Core concepts"
+  ],
+  "madru": "Vector",
+  "infobox": {
+    "Defined in": "Glenn Grant, [[Memetic Lexicon]] (1990)",
+    "Definition": "A medium, method, or vehicle for the transmission of memes",
+    "Examples": "Speech, writing, print, radio, television, email, the web",
+    "Related": "[[Host (memetics)]], [[Virality]], [[Social contagion]]"
+  },
+  "lead": [
+    "A **vector**, in [[Memetics|memetics]], is the medium or means by which a [[Meme|meme]] travels from one [[Host (memetics)|host]] to another. Glenn Grant's [[Memetic Lexicon]] (1990) defined it as \"a medium, method, or vehicle for the transmission of memes\", and added: \"Almost any communication medium can be a memetic vector\".[1] The word comes from epidemiology, where a vector is an agent, such as a mosquito, that carries a disease between hosts.[8]",
+    "[[Susan Blackmore]] argued that culture has evolved ever better machinery for copying memes, from writing and printing to the telegraph, email and the internet, each of which changed how far, how fast and how faithfully memes could spread.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Definitions",
+      "paras": [
+        "Grant's lexicon tied the vector to its other epidemiological terms. Censorship, for example, it defined as any attempt to hinder the spread of a meme by eliminating its vectors, comparing it to halting a disease by spraying insecticide, and warned that censorship can never fully kill off an offensive meme and may promote its most virulent strain while killing off milder forms.[1]",
+        "[[Francis Heylighen]] described the same idea in his model of meme replication. To reach another person, an expression of a meme needs a physical carrier or medium stable enough to transmit it without too much loss or distortion: speech uses sound, text uses ink on paper or electrical impulses in a wire. The resulting physical shape he called the meme vehicle, giving books, photographs and artefacts as examples.[4] He argued that since the rise of mass media, the transmission stage is where the gap between successful and unsuccessful memes is largest, since a manuscript may be shredded or printed in thousands of copies, and a radio message lost to noise or broadcast to millions.[4]",
+        "This use of vehicle should not be confused with Dawkins's sense of the word, in which a vehicle is the organism or other unit that carries replicators and is selected; see [[Replicator and vehicle]]."
+      ]
+    },
+    {
+      "title": "Better vectors",
+      "paras": [
+        "[[Richard Dawkins]] noted in 1976 that memes compete not only for space in brains but for radio and television time, billboard space, newspaper column inches and library shelves.[5] [[Susan Blackmore]] argued that just as early life evolved better machinery for copying genes, culture evolved better machinery for copying memes. Writing gave a great leap in longevity and fidelity, the printing press raised fecundity, and copying machinery kept improving, from the telegraph to the mobile phone and from post to email and the internet, spreading memes farther and faster. Today's information explosion, she wrote, is just what memetic evolution should be expected to produce.[2]",
+        "In 2010 she went further, arguing that machines had become more than vectors: digital information copied, varied and selected by computers and search engines was becoming a third replicator in its own right.[3]"
+      ]
+    },
+    {
+      "title": "Later use",
+      "paras": [
+        "The epidemiological framing passed into the study of online sharing, where content is described as spreading through networks of people and platforms; see [[Virality]], [[Social contagion]] and [[Information cascade]]. Most research in cultural evolution instead models transmission as social learning within populations, using assumptions about how individuals acquire cultural traits, rather than the language of hosts and vectors.[6]"
+      ]
+    },
+    {
+      "title": "In the MADRU wiki",
+      "paras": [
+        "The preserved MADRU wiki defined a vector as \"anything that transports a meme between hosts without the capacity to reflect on the meme\", giving a voice, an email and a picture as examples, and then quoted Grant's definition.[7] Its distinction between hosts, which can reflect on a meme, and vectors, which cannot, does not appear in Grant's lexicon."
+      ]
+    }
+  ],
+  "see_also": [
+    "Host (memetics)",
+    "Mind virus",
+    "Virality",
+    "Social contagion",
+    "Fidelity, fecundity and longevity"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Grant, Glenn",
+      "title": "Memetic Lexicon",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/MEMLEX.html",
+      "date": "1990"
+    },
+    {
+      "kind": "paper",
+      "author": "Blackmore, Susan",
+      "year": 2000,
+      "title": "The Power of Memes",
+      "journal": "Scientific American",
+      "volume": "283",
+      "issue": "4",
+      "pages": "64-73",
+      "doi": "10.1038/scientificamerican1000-64",
+      "url": "https://www.susanblackmore.uk/articles/the-power-of-memes/"
+    },
+    {
+      "kind": "web",
+      "author": "Blackmore, Susan",
+      "title": "The Third Replicator",
+      "site": "The New York Times (Opinionator)",
+      "url": "https://opinionator.blogs.nytimes.com/2010/08/22/the-third-replicator/",
+      "date": "2010-08-22"
+    },
+    {
+      "kind": "paper",
+      "author": "Heylighen, Francis",
+      "year": 1998,
+      "title": "What makes a meme successful? Selection criteria for cultural evolution",
+      "journal": "Proceedings of the 15th International Congress on Cybernetics, Namur",
+      "url": "https://pespmc1.vub.ac.be/Papers/MemeticsNamur.html"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "chapter": "11, Memes: the new replicators"
+    },
+    {
+      "kind": "web",
+      "author": "Lewens, Tim; Buskell, Andrew",
+      "title": "Cultural Evolution",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/evolution-cultural/",
+      "date": "2023-05-22"
+    },
+    {
+      "kind": "madru",
+      "page": "Vector"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Disease vector",
+      "url": "https://en.wikipedia.org/wiki/Disease_vector"
+    }
+  ]
+}

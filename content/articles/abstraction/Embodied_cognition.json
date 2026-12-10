@@ -1,0 +1,226 @@
+{
+  "title": "Embodied cognition",
+  "type": "theory",
+  "short": "The research programme holding that thinking depends on the body and its interaction with the world, not only on computation in the brain.",
+  "aliases": [
+    "Embodied mind",
+    "Embodiment (cognitive science)",
+    "Grounded cognition",
+    "4E cognition"
+  ],
+  "categories": [
+    "Abstraction",
+    "Cognitive science",
+    "Philosophy"
+  ],
+  "madru": "Embodied cognition",
+  "infobox": {
+    "Field": "[[Cognitive science|Cognitive science]], philosophy of mind, psychology, robotics",
+    "First use": "1991 (The Embodied Mind) for the modern programme",
+    "Key figures": "[[Francisco Varela]], [[Evan Thompson]], [[Eleanor Rosch]], [[George Lakoff]], [[Mark Johnson (philosopher)|Mark Johnson]], [[Lawrence Barsalou]], [[Andy Clark]]",
+    "Related": "[[Conceptual metaphor]], [[Abstract and concrete concepts]], [[Extended mind thesis]]"
+  },
+  "lead": [
+    "**Embodied cognition** is a broad research programme in psychology, neuroscience, philosophy, linguistics and robotics which holds that the body, and its interaction with the environment, shapes or even constitutes cognition, against the classical view that thinking is computation over abstract symbols inside the brain.[1] Its proponents share no single doctrine, and the programme includes claims about how concepts are formed, about whether cognition needs internal representations, and about whether the mind extends beyond the skull.[1][2]",
+    "For the study of [[Abstraction|abstraction]], embodied cognition raises a central puzzle: if concepts are grounded in perception and action, how do people think about things they cannot see or touch, such as justice, numbers or time? Answers from [[Conceptual metaphor|conceptual metaphor]] theory and later research on [[Abstract and concrete concepts|abstract concepts]] are among its main contributions.[3][4] The programme has also been set against [[Memetics|memetics]], since memetics treats ideas as information that can be copied largely independently of the bodies that carry it.[5]"
+  ],
+  "sections": [
+    {
+      "title": "Origins",
+      "paras": [
+        "The programme drew on older work: the phenomenology of Husserl, Heidegger and especially Merleau-Ponty, who described the subject as inseparable from its body and world, and James J. Gibson's ecological psychology, with its rejection of information processing and its idea of affordances.[1]",
+        "The term became current with The Embodied Mind: Cognitive Science and Human Experience (1991) by the biologist [[Francisco Varela]], the philosopher [[Evan Thompson]] and the psychologist [[Eleanor Rosch]], which proposed an \"enactive\" approach in which cognition is the bringing forth of a world through the activity of a living organism.[6] In the same period the roboticist [[Rodney Brooks]] built robots without central world models, linking sensors directly to layered behaviours, and argued that such machines could use the world as its own model.[7][1] [[George Lakoff]] and [[Mark Johnson (philosopher)|Mark Johnson]] developed the linguistic version, arguing that abstract thought is built by metaphor from bodily experience; their Philosophy in the Flesh (1999) made the case at book length.[3]"
+      ]
+    },
+    {
+      "title": "Varieties",
+      "paras": [
+        "In a much-cited 2002 review, the psychologist [[Margaret Wilson (psychologist)|Margaret Wilson]] separated six distinct claims made under the embodied banner: that cognition is situated in a real environment; that it is time-pressured; that people off-load cognitive work onto the environment; that the environment is part of the cognitive system; that cognition is for action; and that offline cognition, such as memory and imagination, is body-based.[2] She argued that the claims differ in plausibility and should be judged separately; the fourth, that the environment is part of the cognitive system, was the most problematic.[2]",
+        "The philosopher [[Andy Clark]] and [[David Chalmers]] defended a version of that fourth claim in \"The Extended Mind\" (1998), arguing that a notebook used by a man with memory loss can play the role that biological memory plays for others, and so can count as part of his mind.[8] Together with embedded and enactive approaches, these views are sometimes grouped as 4E cognition (embodied, embedded, enacted, extended).[1]"
+      ]
+    },
+    {
+      "title": "Grounded concepts",
+      "paras": [
+        "The strand most relevant to abstraction concerns concepts. In \"Perceptual symbol systems\" (1999), [[Lawrence Barsalou]] proposed that concepts are not amodal symbols but partial re-enactments, or simulations, of the perceptual, motor and emotional states active when a category was experienced, and that such simulations can be combined to support abstract thought.[9] Experiments seemed to support this. Arthur Glenberg and Michael Kaschak reported in 2002 that people judged sentences describing movement towards or away from the body faster when their response required a movement in the same direction, the action-sentence compatibility effect.[10]",
+        "Abstract concepts are the hardest case. Embodied theorists have proposed several routes from body to abstraction: metaphorical mapping from concrete domains, simulation of the situations and inner states in which abstract words are used, and the role of language and social interaction in learning them. These proposals are discussed under [[Abstract and concrete concepts]].[4]"
+      ]
+    },
+    {
+      "title": "Criticism",
+      "paras": [
+        "Critics argue that the evidence shows at most that the body influences cognition, not that it constitutes it. Bradford Mahon and Alfonso Caramazza argued in 2008 that the activation of motor and sensory areas during comprehension could be a downstream consequence of understanding rather than its basis, and proposed a middle position in which abstract, amodal concepts are linked to sensorimotor information.[11] Stephen Goldinger and colleagues, in \"The poverty of embodied cognition\" (2016), argued that the basic principles of embodiment are either too vague to test or offer nothing new, and that for most classic findings in cognitive science the approach adds no scientifically useful insight.[12] Philosophers such as [[Frederick Adams]] and Kenneth Aizawa criticised the extended mind thesis for confusing causal coupling with constitution.[1]",
+        "Several well-known effects have failed to replicate. A pre-registered study across 18 laboratories, led by Richard Morey and including both Kaschak and Glenberg, found no reliable action-sentence compatibility effect in any of them.[13] A registered replication of the 1988 \"pen in mouth\" facial feedback study, in which holding a pen between the teeth was said to make cartoons seem funnier, pooled 17 direct replications and likewise did not reproduce the original result.[14]"
+      ]
+    },
+    {
+      "title": "Embodiment and memetics",
+      "paras": [
+        "Embodied cognition and [[Memetics|memetics]] pull in different directions. Memetics, following [[Richard Dawkins]] and [[Susan Blackmore]], treats ideas as information that replicates from mind to mind and can be studied apart from the bodies that host it. Embodied theorists hold that meaning is tied to a particular kind of body and its history. The computer scientist [[Joanna Bryson]] addressed the conflict directly in \"Embodiment versus memetics\" (2008), linking memetic transmission to research on semantic space, the statistical patterns of word use, asking how far such mechanisms could account for language independently of embodiment, and arguing that language evolved through uniquely human capacities that make memetic evolution possible.[5]",
+        "The old MADRU wiki kept a long page on embodied cognition and cited an earlier version of Bryson's paper on its page about abstraction nodes, using it to ask why culture grew so much faster in humans than in other animals.[15][16]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Conceptual metaphor",
+    "Abstract and concrete concepts",
+    "Concept formation",
+    "George Lakoff",
+    "Metaphors We Live By",
+    "Abstraction"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Shapiro, Lawrence",
+      "title": "Embodied Cognition",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/embodied-cognition/",
+      "date": "2026-11-21"
+    },
+    {
+      "kind": "paper",
+      "author": "Wilson, Margaret",
+      "year": 2002,
+      "title": "Six views of embodied cognition",
+      "journal": "Psychonomic Bulletin and Review",
+      "volume": "9",
+      "issue": "4",
+      "pages": "625-636",
+      "doi": "10.3758/BF03196322"
+    },
+    {
+      "kind": "book",
+      "author": "Lakoff, George; Johnson, Mark",
+      "year": 1999,
+      "title": "Philosophy in the Flesh: The Embodied Mind and Its Challenge to Western Thought",
+      "publisher": "Basic Books",
+      "place": "New York",
+      "isbn": "0-465-05673-3"
+    },
+    {
+      "kind": "paper",
+      "author": "Borghi, Anna M.; Binkofski, Ferdinand; Castelfranchi, Cristiano; Cimatti, Felice; Scorolli, Claudia; Tummolini, Luca",
+      "year": 2017,
+      "title": "The challenge of abstract concepts",
+      "journal": "Psychological Bulletin",
+      "volume": "143",
+      "issue": "3",
+      "pages": "263-292",
+      "doi": "10.1037/bul0000089"
+    },
+    {
+      "kind": "paper",
+      "author": "Bryson, Joanna J.",
+      "year": 2008,
+      "title": "Embodiment versus memetics",
+      "journal": "Mind and Society",
+      "volume": "7",
+      "issue": "1",
+      "pages": "77-94",
+      "doi": "10.1007/s11299-007-0044-4"
+    },
+    {
+      "kind": "book",
+      "author": "Varela, Francisco J.; Thompson, Evan; Rosch, Eleanor",
+      "year": 1991,
+      "title": "The Embodied Mind: Cognitive Science and Human Experience",
+      "publisher": "MIT Press",
+      "place": "Cambridge, Massachusetts"
+    },
+    {
+      "kind": "paper",
+      "author": "Brooks, Rodney A.",
+      "year": 1991,
+      "title": "Intelligence without representation",
+      "journal": "Artificial Intelligence",
+      "volume": "47",
+      "pages": "139-159",
+      "doi": "10.1016/0004-3702(91)90053-M"
+    },
+    {
+      "kind": "paper",
+      "author": "Clark, Andy; Chalmers, David",
+      "year": 1998,
+      "title": "The extended mind",
+      "journal": "Analysis",
+      "volume": "58",
+      "issue": "1",
+      "pages": "7-19",
+      "doi": "10.1093/analys/58.1.7"
+    },
+    {
+      "kind": "paper",
+      "author": "Barsalou, Lawrence W.",
+      "year": 1999,
+      "title": "Perceptual symbol systems",
+      "journal": "Behavioral and Brain Sciences",
+      "volume": "22",
+      "issue": "4",
+      "pages": "577-660",
+      "doi": "10.1017/S0140525X99002149"
+    },
+    {
+      "kind": "paper",
+      "author": "Glenberg, Arthur M.; Kaschak, Michael P.",
+      "year": 2002,
+      "title": "Grounding language in action",
+      "journal": "Psychonomic Bulletin and Review",
+      "volume": "9",
+      "issue": "3",
+      "pages": "558-565",
+      "doi": "10.3758/BF03196313"
+    },
+    {
+      "kind": "paper",
+      "author": "Mahon, Bradford Z.; Caramazza, Alfonso",
+      "year": 2008,
+      "title": "A critical look at the embodied cognition hypothesis and a new proposal for grounding conceptual content",
+      "journal": "Journal of Physiology-Paris",
+      "volume": "102",
+      "issue": "1-3",
+      "pages": "59-70",
+      "doi": "10.1016/j.jphysparis.2008.03.004"
+    },
+    {
+      "kind": "paper",
+      "author": "Goldinger, Stephen D.; Papesh, Megan H.; Barnhart, Anthony S.; Hansen, Whitney A.; Hout, Michael C.",
+      "year": 2016,
+      "title": "The poverty of embodied cognition",
+      "journal": "Psychonomic Bulletin and Review",
+      "volume": "23",
+      "issue": "4",
+      "pages": "959-978",
+      "doi": "10.3758/s13423-015-0860-1"
+    },
+    {
+      "kind": "paper",
+      "author": "Morey, Richard D.; Kaschak, Michael P.; Díez-Álamo, Antonio M.; and others",
+      "year": 2022,
+      "title": "A pre-registered, multi-lab non-replication of the action-sentence compatibility effect (ACE)",
+      "journal": "Psychonomic Bulletin and Review",
+      "volume": "29",
+      "pages": "613-626",
+      "doi": "10.3758/s13423-021-01927-8"
+    },
+    {
+      "kind": "paper",
+      "author": "Wagenmakers, E.-J.; Beek, T.; Dijkhoff, L.; Gronau, Q. F.; and others",
+      "year": 2016,
+      "title": "Registered Replication Report: Strack, Martin, and Stepper (1988)",
+      "journal": "Perspectives on Psychological Science",
+      "volume": "11",
+      "issue": "6",
+      "pages": "917-928",
+      "doi": "10.1177/1745691616674458"
+    },
+    {
+      "kind": "madru",
+      "page": "Embodied cognition"
+    },
+    {
+      "kind": "madru",
+      "page": "Abstraction node"
+    }
+  ]
+}

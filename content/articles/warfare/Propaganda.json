@@ -1,0 +1,234 @@
+{
+  "title": "Propaganda",
+  "type": "concept",
+  "short": "Deliberate, organised communication meant to shape the attitudes and actions of a large audience in the interest of its sender.",
+  "aliases": [
+    "Propagandist",
+    "Political propaganda",
+    "War propaganda"
+  ],
+  "categories": [
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Origin": "Sacred Congregation de propaganda fide, Rome, 1622",
+    "Key theorists": "[[Walter Lippmann]], [[Edward Bernays]], [[Harold Lasswell]], [[Jacques Ellul]]",
+    "Field": "Political communication, history, sociology",
+    "Related": "[[Disinformation]], [[Psychological operations]], [[Computational propaganda]], [[Memetic warfare]]"
+  },
+  "lead": [
+    "**Propaganda** is organised communication that aims to shape the attitudes and behaviour of a large public in the interest of whoever sends it. The political scientist [[Harold Lasswell]] defined it in 1927 as the management of collective attitudes by the manipulation of significant symbols.[6] It may use true, selective or false material, and it usually works through emotion, repetition and trusted intermediaries rather than open argument.[2][9]",
+    "The word comes from the name of a Catholic body founded in Rome in 1622 to spread the faith, and long meant any scheme for propagating a doctrine.[1][2] It took on its modern, largely negative sense during the First World War, when the warring governments set up official propaganda agencies.[2][3][5] Later writers, from [[Walter Lippmann]] and [[Edward Bernays]] to [[Jacques Ellul]], [[Edward S. Herman]] and [[Noam Chomsky]], treated it as a permanent feature of mass society, and since the 2010s researchers have studied its automated forms as [[Computational propaganda|computational propaganda]].[7][9][12][13]"
+  ],
+  "sections": [
+    {
+      "title": "Origin of the word",
+      "paras": [
+        "The term comes from the *Sacra Congregatio de propaganda fide*, the department of the papal government charged with spreading Catholicism and overseeing the Church in non-Catholic countries. [[Pope Gregory XV]] announced his plan for a permanent congregation of cardinals on 6 January 1622 and founded it by the bull *Inscrutabili Divinae* on 22 June of that year, at a time when the Church was competing with Protestant powers for converts in newly explored lands.[1] From the name of the congregation the word passed to any institution or plan for propagating a doctrine or system, and then to the systematic effort to win public support for an opinion.[2]",
+        "Writing in 1928, Bernays quoted a *Scientific American* article that called propaganda a \"fine old word\" whose meaning had been distorted, mainly during the war, when it took on a sinister complexion. He defended the term and defined modern propaganda as \"a consistent, enduring effort to create or shape events to influence the relations of the public to an enterprise, idea or group.\"[2]"
+      ]
+    },
+    {
+      "title": "The First World War",
+      "paras": [
+        "The war turned propaganda into a function of government. In Britain the cabinet, alarmed by German propaganda abroad, much of it aimed at the United States, decided on 5 September 1914 to counter it, and accepted the need for an organisation to influence foreign opinion although there was no peacetime precedent for one.[3] The task went to the Liberal minister [[Charles Masterman]], who ran the War Propaganda Bureau from Wellington House in Westminster. At a meeting on 2 September 1914 he set out the bureau's aims to leading British writers, among them [[H. G. Wells]], [[Thomas Hardy]], [[Arthur Conan Doyle]] and [[John Buchan]].[4]",
+        "When the United States entered the war, [[Woodrow Wilson|President Woodrow Wilson]] established the [[Committee on Public Information]] by executive order on 13 April 1917, with the journalist [[George Creel]] as chairman. It released government news, worked to sustain morale and administered a voluntary system of press censorship, and it was abolished in August 1919.[5] Bernays worked for the committee, and Lippmann served as an army intelligence officer producing propaganda on the Western Front; both later drew on the experience in their writing.[15][16]"
+      ]
+    },
+    {
+      "title": "Interwar theory",
+      "paras": [
+        "In *Public Opinion* (1922), Lippmann argued that people act on simplified pictures of a world they cannot see directly, and that \"the manufacture of consent\" had become capable of great refinements now that persuasion could draw on psychology and modern communication.[7] Bernays turned this analysis into a profession. His book *[[Propaganda (book)|Propaganda]]* (1928) presented the deliberate shaping of mass opinion by experts as a normal and necessary part of democracy, and recommended working through groups and leaders whom the public already trusted.[2]",
+        "Lasswell gave this early academic definition in the *American Political Science Review* in 1927:[6]",
+        {
+          "quote": "Propaganda is the management of collective attitudes by the manipulation of significant symbols.",
+          "cite": 6,
+          "by": "Harold Lasswell, 1927"
+        }
+      ]
+    },
+    {
+      "title": "Totalitarian propaganda",
+      "paras": [
+        "After taking power in 1933 the Nazi government created a Reich Ministry of Public Enlightenment and Propaganda under [[Joseph Goebbels]], which sought to carry the party's message through art, music, theatre, film, books, radio, schools and the press.[8] According to the United States Holocaust Memorial Museum, a permanent propaganda ministry was a new idea for a country at peace, and Goebbels at first disliked the word propaganda because it was associated with lies. Through the Reich Press Chamber the ministry controlled entry to journalism, and an editors' law of October 1933 excluded Jews and those married to Jews from the profession.[8]",
+        "Soviet campaigns abroad, as the historian [[Thomas Boghardt]] describes them, combined three kinds of output: official stories from state press organs such as TASS, Novosti and Radio Moscow (\"white propaganda\"), clandestine radio and international front organisations (\"gray propaganda\"), and forgeries and rumours spread by the KGB's Service A (\"black propaganda\"). The planting of false stories in foreign media was called *dezinformatsiya*; see [[Disinformation]].[14]"
+      ]
+    },
+    {
+      "title": "Ellul and sociological propaganda",
+      "paras": [
+        "The French sociologist Jacques Ellul's *Propagandes* (1962), translated as *Propaganda: The Formation of Men's Attitudes* (1965), argued that modern propaganda aims less to change ideas than to provoke action and form lasting attitudes, and that it must be total, reaching the individual through every available medium.[9][10] He distinguished political propaganda, run by governments and parties, from sociological propaganda, the diffuse pressure of a whole way of life that may have no single author, and agitation propaganda, which mobilises people against an order, from integration propaganda, which makes them conform to it.[9][10]",
+        "Ellul also argued that propaganda answers a demand from below. People in a mass society, he wrote, need it in order to feel informed and to hold opinions on problems they cannot master, and information is a precondition of propaganda rather than a defence against it.[9][10]"
+      ]
+    },
+    {
+      "title": "The propaganda model",
+      "paras": [
+        "In *Manufacturing Consent* (1988), Edward S. Herman and Noam Chomsky proposed a \"propaganda model\" of the American news media. They argued that news passes through five filters: the size, concentrated ownership and profit orientation of the main media firms; dependence on advertising; reliance on official and business sources; \"flak\", or organised attacks on media that step out of line; and anticommunism as a control mechanism.[11][12] On this account, propaganda in a democracy needs no central ministry, because the filters shape what counts as news while journalists sincerely believe they are being objective.[12]"
+      ]
+    },
+    {
+      "title": "Propaganda online",
+      "paras": [
+        "Social media gave propagandists cheap tools for reach and imitation. [[Samuel Woolley]] and [[Philip N. Howard]] defined [[Computational propaganda|computational propaganda]] as the use of algorithms, automation and human curation to distribute misleading information on purpose over social media networks.[13] The Oxford project they led found organised social media manipulation by governments or parties in 70 countries in 2019, using fake human accounts, [[Social bot|bots]], paid advertising and the gaming of platform algorithms.[17]",
+        "State operations of this kind are described under [[Internet Research Agency]] and [[Astroturfing]], military forms under [[Psychological operations]] and [[Information warfare]], and online meme campaigns under [[Memetic warfare]]."
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Propaganda is the oldest organised attempt to do on purpose what [[Memetics|memetics]] describes ideas doing on their own: to make a chosen message copy itself into as many minds as possible. Bernays described mass literacy as giving millions of people the same \"rubber stamps\", inked with the same slogans, so that one stimulus left an identical imprint on each.[2] Ellul's sociological propaganda, carried by a whole way of life rather than by a single sender, comes close to the memetic picture of a [[Meme|meme]] spreading because a culture keeps reproducing it.[9] Campaigns that rely on users to remix and share material, rather than on a central broadcaster, are discussed under [[Memetic warfare]] and [[Memetic engineering]]."
+      ]
+    }
+  ],
+  "see_also": [
+    "Disinformation",
+    "Computational propaganda",
+    "Psychological operations",
+    "Memetic warfare",
+    "Propaganda (book)",
+    "Edward Bernays",
+    "Jacques Ellul",
+    "Walter Lippmann"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Benigni, Umberto",
+      "title": "Sacred Congregation of Propaganda",
+      "site": "The Catholic Encyclopedia, vol. 12 (Robert Appleton Company, 1911), via New Advent",
+      "url": "https://www.newadvent.org/cathen/12456a.htm"
+    },
+    {
+      "kind": "book",
+      "author": "Bernays, Edward L.",
+      "year": 1928,
+      "title": "Propaganda",
+      "publisher": "Horace Liveright",
+      "place": "New York",
+      "url": "https://www.gutenberg.org/ebooks/78634"
+    },
+    {
+      "kind": "paper",
+      "author": "Sanders, M. L.",
+      "year": 1975,
+      "title": "Wellington House and British Propaganda during the First World War",
+      "journal": "The Historical Journal",
+      "volume": "18",
+      "issue": "1",
+      "pages": "119 to 146",
+      "doi": "10.1017/S0018246X00008700"
+    },
+    {
+      "kind": "archive",
+      "author": "",
+      "title": "Who's Who: Charles Masterman",
+      "site": "FirstWorldWar.com (archived by Library and Archives Canada)",
+      "url": "https://bac-lac.wayback.archive-it.org/web/20171107155659/http://firstworldwar.com/bio/masterman.htm",
+      "date": "2017-11-07"
+    },
+    {
+      "kind": "web",
+      "author": "National Archives and Records Administration",
+      "title": "Records of the Committee on Public Information (Record Group 63)",
+      "site": "archives.gov",
+      "url": "https://www.archives.gov/research/guide-fed-records/groups/063.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Lasswell, Harold D.",
+      "year": 1927,
+      "title": "The Theory of Political Propaganda",
+      "journal": "American Political Science Review",
+      "volume": "21",
+      "issue": "3",
+      "pages": "627 to 631",
+      "doi": "10.2307/1945515"
+    },
+    {
+      "kind": "book",
+      "author": "Lippmann, Walter",
+      "year": 1922,
+      "title": "Public Opinion",
+      "publisher": "Harcourt, Brace and Company",
+      "place": "New York",
+      "url": "https://www.gutenberg.org/ebooks/6456"
+    },
+    {
+      "kind": "web",
+      "author": "United States Holocaust Memorial Museum",
+      "title": "Ministry of Propaganda and Public Enlightenment",
+      "site": "Holocaust Encyclopedia",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/ministry-of-propaganda-and-public-enlightenment"
+    },
+    {
+      "kind": "book",
+      "author": "Ellul, Jacques",
+      "year": 1965,
+      "title": "Propaganda: The Formation of Men's Attitudes",
+      "publisher": "Alfred A. Knopf",
+      "place": "New York",
+      "url": "https://archive.org/details/propagandaformat0000ellu"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Propaganda: The Formation of Men's Attitudes",
+      "url": "https://en.wikipedia.org/wiki/Propaganda:_The_Formation_of_Men%27s_Attitudes"
+    },
+    {
+      "kind": "book",
+      "author": "Herman, Edward S.; Chomsky, Noam",
+      "year": 1988,
+      "title": "Manufacturing Consent: The Political Economy of the Mass Media",
+      "publisher": "Pantheon Books",
+      "place": "New York"
+    },
+    {
+      "kind": "web",
+      "author": "Herman, Edward S.; Chomsky, Noam",
+      "title": "A Propaganda Model (excerpt from Manufacturing Consent)",
+      "site": "chomsky.info",
+      "url": "https://chomsky.info/consent01/"
+    },
+    {
+      "kind": "web",
+      "author": "Woolley, Samuel C.; Howard, Philip N.",
+      "title": "Computational Propaganda Worldwide: Executive Summary (Working Paper 2017.11)",
+      "site": "Computational Propaganda Research Project, Oxford Internet Institute",
+      "url": "https://demtech.oii.ox.ac.uk/research/posts/computational-propaganda-worldwide-executive-summary/",
+      "date": "2017-07-11"
+    },
+    {
+      "kind": "paper",
+      "author": "Boghardt, Thomas",
+      "year": 2009,
+      "title": "Operation INFEKTION: Soviet Bloc Intelligence and Its AIDS Disinformation Campaign",
+      "journal": "Studies in Intelligence",
+      "volume": "53",
+      "issue": "4",
+      "url": "https://www.cia.gov/resources/csi/static/1-Operation_INFEKTION_Soviet_Bloc_AIDS_Disinformation_Campaign.pdf"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Edward L. Bernays",
+      "site": "Encyclopedia of World Biography, via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/edward-l-bernays"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Lippmann, Walter",
+      "site": "Encyclopedia.com (The Scribner Encyclopedia of American Lives; International Encyclopedia of the Social Sciences; Encyclopedia of World Biography; Encyclopaedia Judaica)",
+      "url": "https://www.encyclopedia.com/people/literature-and-arts/journalism-and-publishing-biographies/walter-lippmann"
+    },
+    {
+      "kind": "web",
+      "author": "Bradshaw, Samantha; Howard, Philip N.",
+      "title": "The Global Disinformation Order: 2019 Global Inventory of Organised Social Media Manipulation",
+      "site": "Computational Propaganda Research Project, Oxford Internet Institute",
+      "url": "https://demtech.oii.ox.ac.uk/wp-content/uploads/sites/12/2020/10/CyberTroop-Report19_V2NOV.pdf",
+      "date": "2019"
+    }
+  ]
+}

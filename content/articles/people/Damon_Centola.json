@@ -1,0 +1,65 @@
+{
+  "title": "Damon Centola",
+  "type": "person",
+  "short": "American sociologist and network scientist (born 1973) who showed that complex contagions spread better through clustered networks.",
+  "aliases": [
+    "Centola"
+  ],
+  "categories": [
+    "People",
+    "Memetics",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "1973",
+    "Nationality": "American",
+    "Fields": "Sociology, network science",
+    "Employer": "University of Pennsylvania",
+    "Known for": "Complex contagion; online network experiments"
+  },
+  "lead": [
+    "**Damon Centola** (born 1973) is an American sociologist and university teacher working in network science at the University of Pennsylvania.[1] He is known in the study of [[Social contagion|social contagion]] for the idea of complex contagion and for experiments that showed how network structure affects the spread of behaviour."
+  ],
+  "sections": [
+    {
+      "title": "Complex contagions and weak ties",
+      "paras": [
+        "Centola and [[Michael Macy]] argued in \"Complex Contagions and the Weakness of Long Ties\" (American Journal of Sociology, 2007) that the long-range weak ties that speed the spread of information are less useful for complex contagions.[2] A complex contagion is one that needs reinforcement from several contacts before a person adopts it.[2]",
+        "In a 2010 experiment, published in Science, Centola tested this by building artificial online networks for a health forum.[3] Sign-ups spread further and faster in clustered networks, where people received repeated signals from several neighbours, than in random ones.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Social contagion"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Damon Centola (Q27825242)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q27825242"
+    },
+    {
+      "kind": "paper",
+      "author": "Centola, Damon; Macy, Michael",
+      "year": 2007,
+      "title": "Complex Contagions and the Weakness of Long Ties",
+      "journal": "American Journal of Sociology",
+      "volume": "113",
+      "issue": "3",
+      "pages": "702-734",
+      "doi": "10.1086/521848"
+    },
+    {
+      "kind": "paper",
+      "author": "Centola, Damon",
+      "year": 2010,
+      "title": "The Spread of Behavior in an Online Social Network Experiment",
+      "journal": "Science",
+      "volume": "329",
+      "issue": "5996",
+      "pages": "1194-1197",
+      "doi": "10.1126/science.1185231"
+    }
+  ]
+}

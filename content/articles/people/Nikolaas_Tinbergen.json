@@ -1,0 +1,66 @@
+{
+  "title": "Nikolaas Tinbergen",
+  "type": "person",
+  "short": "Dutch biologist and ethologist (1907 to 1988), Nobel laureate and doctoral supervisor of Richard Dawkins.",
+  "aliases": [
+    "Niko Tinbergen"
+  ],
+  "categories": [
+    "People",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "15 April 1907",
+    "Died": "21 December 1988",
+    "Nationality": "Dutch, later British",
+    "Fields": "Ethology; ornithology",
+    "Known for": "Founding ethology; 1973 Nobel Prize in Physiology or Medicine",
+    "Notable works": "The Study of Instinct (1951)"
+  },
+  "lead": [
+    "**Nikolaas \"Niko\" Tinbergen** (1907 to 1988) was a Dutch biologist and ornithologist, regarded as one of the founders of ethology, the study of animal behaviour.[1][2] He shared the 1973 Nobel Prize in Physiology or Medicine with Karl von Frisch and [[Konrad Lorenz]].[2] He appears in the history of memetics as the supervisor of [[Richard Dawkins]], who completed his Oxford doctorate on animal behaviour under him in 1966.[3][4]"
+  ],
+  "sections": [
+    {
+      "title": "Work",
+      "paras": [
+        "Tinbergen published The Study of Instinct, an influential book on animal behaviour, in 1951.[2] In the 1960s he collaborated with the filmmaker Hugh Falkus on wildlife films, including Signals for Survival (1969), which won the Italia prize.[2] He died in Oxford.[1]"
+      ]
+    },
+    {
+      "title": "Link to Dawkins",
+      "paras": [
+        "Dawkins read zoology at Balliol College, Oxford, took his BA in 1962 and stayed on for a doctorate on animal behaviour, finished in 1966 under Tinbergen.[3][4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Richard Dawkins",
+    "Meme"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Nikolaas Tinbergen (Q153890)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q153890"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Nikolaas Tinbergen",
+      "url": "https://en.wikipedia.org/wiki/Nikolaas_Tinbergen"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Richard Dawkins",
+      "url": "https://en.wikipedia.org/wiki/Richard_Dawkins"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Dawkins, Richard 1941- (Clinton Richard Dawkins)",
+      "site": "Contemporary Authors, New Revision Series, via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/arts/educational-magazines/dawkins-richard-1941-clinton-richard-dawkins"
+    }
+  ]
+}

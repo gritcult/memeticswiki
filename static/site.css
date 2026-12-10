@@ -1,0 +1,79 @@
+/* Memetics Wiki additions on top of wiki.css (the Vector 2022 look). */
+a.new, a.new:visited { color: var(--wp-link-red); }
+.wp-logo__icon { background: #f1ede4; }
+.wp-logo__icon img { width: 40px; height: 40px; }
+.wp-toc ol ol { padding-left: 12px; }
+.wp-toc ol ol a { font-size: 13px; padding-top: 3px; padding-bottom: 3px; }
+
+/* message boxes */
+.ambox--madru { border-left-color: #7b3fa0; }
+.ambox--credit { border-left-color: #14866d; }
+.ambox--notice { border-left-color: #fc3; }
+.ambox p { margin: .2em 0; }
+.ambox ul { margin: .2em 0 .2em 1.4em; padding: 0; }
+
+/* infobox type line */
+.infobox .ib-type { text-align: center; font-size: 90%; color: var(--wp-text-subtle); padding-bottom: .3em; }
+.infobox td ul { margin: 0 0 0 1.1em; padding: 0; }
+
+/* quotations */
+blockquote.wq { margin: 1em 1.6em; padding: .1em 0 .1em 1em; border-left: 3px solid var(--wp-border-subtle); }
+blockquote.wq p { margin: .2em 0; }
+blockquote.wq footer { font-size: 90%; color: var(--wp-text-subtle); }
+
+/* preserved MADRU pages */
+.madru-original { overflow-wrap: anywhere; }
+.madru-original img { max-width: 100%; height: auto; }
+.madru-original pre { white-space: pre-wrap; }
+.wp-title .ns { color: var(--wp-text-subtle); }
+
+/* references: long URLs wrap */
+.references li { overflow-wrap: anywhere; }
+
+/* timeline */
+.tl-filter { display: flex; flex-wrap: wrap; gap: 6px; margin: .4em 0 1em; }
+.tl-filter button, .bib-controls select, .bib-controls label {
+  border: 1px solid var(--wp-border-subtle); background: var(--wp-subtle); color: var(--wp-text);
+  padding: 3px 10px; border-radius: 2px; cursor: pointer; font: 13px var(--wp-sans);
+}
+.tl-filter button[aria-pressed="true"] { background: var(--wp-link); border-color: var(--wp-link); color: var(--wp-bg); }
+.timeline { list-style: none; margin: 0 !important; padding: 0; }
+.timeline li { display: grid; grid-template-columns: 9em minmax(0, 1fr); gap: 0 1em; padding: .4em 0; border-bottom: 1px solid var(--wp-border-faint); }
+.timeline .tl-date { font-weight: 700; font-variant-numeric: tabular-nums; }
+.timeline .tl-topic { display: inline-block; margin-left: .4em; font-size: 12px; color: var(--wp-text-subtle); }
+@media (max-width: 640px) { .timeline li { grid-template-columns: minmax(0, 1fr); } }
+
+/* bibliography */
+.bib-controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: .6em 0 .4em; }
+.bib-controls input[type="search"] {
+  flex: 1 1 260px; height: 32px; padding: 0 10px; border: 1px solid var(--wp-border); border-radius: 2px;
+  background: var(--wp-input); color: var(--wp-text); font: 15px var(--wp-sans);
+}
+.bib-controls select { height: 32px; }
+.bib-controls label { display: inline-flex; align-items: center; gap: 6px; height: 32px; }
+.bib-count { font-size: 14px; color: var(--wp-text-subtle); margin: .2em 0 .6em; }
+.bib-list { list-style: none; margin: 0 !important; padding: 0; }
+.bib-list li { padding: .45em 0; border-bottom: 1px solid var(--wp-border-faint); }
+.bib-list .bib-meta { font-size: 13px; color: var(--wp-text-subtle); }
+.bib-more { margin: 1em 0; padding: 6px 14px; border: 1px solid var(--wp-border); background: var(--wp-subtle); color: var(--wp-text); border-radius: 2px; cursor: pointer; }
+
+/* main page */
+.mp-stats { font-size: 14px; color: var(--wp-text-subtle); }
+.mp-stats b { color: var(--wp-text); font-weight: 700; }
+.mp-tl li { margin-bottom: .5em; }
+.mp-tl .tl-date { font-weight: 700; }
+.mp-list-cols { columns: 2 14em; column-gap: 1.6em; }
+.mp-list-cols li { break-inside: avoid; }
+
+/* portal and list pages */
+.pg-list { columns: 2 18em; column-gap: 2em; }
+.pg-list li { break-inside: avoid; }
+.pg-list .short { color: var(--wp-text-subtle); font-size: 14px; }
+.count-badge { font-size: 13px; color: var(--wp-text-subtle); font-weight: normal; }
+
+@media print {
+  .wp-header, .wp-side, .wp-toolbar, .wp-footer, .search-overlay { display: none !important; }
+  .wp-page { display: block; }
+}
+
+.contributors{margin-top:1.5em;font-size:.875em;color:var(--wp-text-subtle)}

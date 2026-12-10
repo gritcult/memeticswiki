@@ -1,0 +1,60 @@
+{
+  "title": "Jennifer Pan",
+  "type": "person",
+  "short": "American political scientist at Stanford, co-author of a 2017 study of how the Chinese government fabricates social media comments.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Nationality": "American",
+    "Fields": "Political science, communication",
+    "Known for": "Research on Chinese online censorship and propaganda"
+  },
+  "lead": [
+    "**Jennifer Pan** is an American political scientist, professor of communication at Stanford University and a senior fellow at its Freeman Spogli Institute for International Studies.[1][2] In the study of [[Astroturfing]] she is cited as a co-author, with [[Gary King]] and [[Margaret E. Roberts]], of a 2017 study of fabricated social media commentary in China.[3]"
+  ],
+  "sections": [
+    {
+      "title": "State commentary in China",
+      "paras": [
+        "The 2017 study by King, Pan and Roberts, published in the American Political Science Review, used leaked documents to estimate that the Chinese government fabricates about 448 million social media comments a year, posted as if they were the opinions of ordinary users.[3] The three authors had earlier published an American Political Science Review article on censorship in China in 2013.[1]"
+      ]
+    },
+    {
+      "title": "Career",
+      "paras": [
+        "Pan took a bachelor's degree at Princeton University in 2004 and a doctorate in government at Harvard University in 2015.[1] Her book Welfare for Autocrats: How Social Assistance in China Cares for its Rulers (Oxford University Press, 2020) examines China's guaranteed minimum income system.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Astroturfing",
+    "Information warfare"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Jennifer Pan",
+      "url": "https://en.wikipedia.org/wiki/Jennifer_Pan"
+    },
+    {
+      "kind": "web",
+      "title": "Jennifer Pan (Q118902869)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q118902869"
+    },
+    {
+      "kind": "paper",
+      "author": "King, Gary; Pan, Jennifer; Roberts, Margaret E.",
+      "year": 2017,
+      "title": "How the Chinese Government Fabricates Social Media Posts for Strategic Distraction, Not Engaged Argument",
+      "journal": "American Political Science Review",
+      "volume": "111",
+      "issue": "3",
+      "pages": "484 to 501",
+      "doi": "10.1017/S0003055417000144"
+    }
+  ]
+}

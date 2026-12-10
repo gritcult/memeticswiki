@@ -1,0 +1,60 @@
+{
+  "title": "Josep Call",
+  "type": "person",
+  "short": "Spanish comparative psychologist who studies primate cognition and, with Tennie and Tomasello, argued that ape traditions do not ratchet.",
+  "aliases": [
+    "Call"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "1967, Barcelona",
+    "Nationality": "Spanish",
+    "Fields": "Comparative psychology; primate cognition",
+    "Known for": "Research on great ape cognition; the zone of latent solutions argument"
+  },
+  "lead": [
+    "**Josep Call** is a Spanish comparative psychologist who specialises in primate cognition.[1] He is a senior scientist at the Max Planck Institute for Evolutionary Anthropology in Leipzig and professor of the evolutionary origins of mind at the University of St Andrews.[1]",
+    "Memetics meets his work in the debate over [[Cumulative culture]], where he, [[Claudio Tennie]] and [[Michael Tomasello]] argued that ape traditions do not ratchet.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Call took a BA at the Universitat Autonoma de Barcelona in 1990, then a master's degree (1995) and a PhD (1997) at Emory University under Michael Tomasello.[1] He lectured at the University of Liverpool from 1997 to 1999 and then moved to Leipzig, where he co-founded and co-directs the Wolfgang Köhler Primate Research Centre.[1]",
+        "His research looks at technical and social problem solving in animals, with particular attention to the great apes, and at the cognitive and cultural processes that set humans apart from their nearest relatives.[1]"
+      ]
+    },
+    {
+      "title": "Contribution to cumulative culture",
+      "paras": [
+        "In a 2009 paper, Tennie, Call and Tomasello proposed that the behaviours seen in chimpanzee and other ape traditions fall within a zone of latent solutions: behaviours that individuals could reinvent for themselves. On this view ape traditions do not show the stacking of improvements, the ratchet effect, found in human culture.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cumulative culture",
+    "Cultural evolution"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Josep Call",
+      "url": "https://en.wikipedia.org/wiki/Josep_Call"
+    },
+    {
+      "kind": "paper",
+      "author": "Tennie, Claudio; Call, Josep; Tomasello, Michael",
+      "year": 2009,
+      "title": "Ratcheting up the ratchet: on the evolution of cumulative culture",
+      "journal": "Philosophical Transactions of the Royal Society B",
+      "volume": "364",
+      "issue": "1528",
+      "pages": "2405-2415",
+      "doi": "10.1098/rstb.2009.0052"
+    }
+  ]
+}

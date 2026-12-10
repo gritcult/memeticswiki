@@ -1,0 +1,57 @@
+{
+  "title": "Yevgeny Prigozhin",
+  "type": "person",
+  "short": "Russian businessman (1961 to 2023) who funded the Internet Research Agency and led the Wagner Group.",
+  "aliases": [
+    "Prigozhin"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "1 June 1961",
+    "Died": "23 August 2023",
+    "Nationality": "Russian",
+    "Fields": "Business; private military contracting",
+    "Known for": "Funding the Internet Research Agency; leading the Wagner Group"
+  },
+  "lead": [
+    "**Yevgeny Prigozhin** (1961 to 2023) was a Russian businessman who led the Wagner Group, a private military company.[1] In accounts of online influence operations he is named as the funder of the [[Internet Research Agency]], an organisation that posted [[Internet meme|memes]] and commentary under invented American personas before the 2016 US presidential election.[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Internet Research Agency",
+      "paras": [
+        "The Internet Research Agency was funded by Prigozhin and companies he controlled, chiefly Concord Management and Consulting and Concord Catering.[2] Its work on Facebook, Instagram, Twitter, YouTube and other platforms favoured [[Donald Trump]] and attacked [[Hillary Clinton]] by early 2016.[2]",
+        "On 16 February 2018 a US grand jury indicted Prigozhin, the agency and Concord, among others, on charges of funding and organising operations to interfere in US elections, including the 2016 presidential election, and of identity theft.[1] The charges against Concord were dismissed in March 2020.[1]"
+      ]
+    },
+    {
+      "title": "Wagner Group and death",
+      "paras": [
+        "Prigozhin said in 2022 that he had founded the Wagner Group in 2014, and in February 2023 that he had founded the Internet Research Agency.[1] In June 2023 he led a rebellion against Russia's military leadership that ended within a day, and the criminal charges against him were dropped on his agreeing to move to Belarus.[1] He was killed on 23 August 2023 when his business jet crashed in Tver Oblast.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Internet Research Agency",
+    "Disinformation"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Yevgeny Prigozhin",
+      "url": "https://en.wikipedia.org/wiki/Yevgeny_Prigozhin"
+    },
+    {
+      "kind": "web",
+      "author": "Mueller, Robert S., III",
+      "title": "Report on the Investigation into Russian Interference in the 2016 Presidential Election, Volume I",
+      "site": "U.S. Department of Justice",
+      "url": "https://www.justice.gov/archives/sco/file/1373816/dl",
+      "date": "2019-03",
+      "pages": "4, 14 to 29"
+    }
+  ]
+}

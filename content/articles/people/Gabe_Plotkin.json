@@ -1,0 +1,50 @@
+{
+  "title": "Gabe Plotkin",
+  "type": "person",
+  "short": "American hedge fund manager, founder of Melvin Capital, who testified to Congress after the GameStop short squeeze of 2021.",
+  "aliases": [
+    "Gabriel Plotkin",
+    "Gabe Plotkin"
+  ],
+  "categories": [
+    "People",
+    "Memes and markets",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Nationality": "American",
+    "Occupation": "Investor",
+    "Known for": "Founding Melvin Capital (2014)"
+  },
+  "lead": [
+    "**Gabriel \"Gabe\" Plotkin** is an American investor who founded Melvin Capital Management and was its chief investment officer.[1] He features in memetics as the head of the hedge fund that was a main target of the [[GameStop short squeeze]] of 2021.[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Role in the GameStop episode",
+      "paras": [
+        "Plotkin told Congress that his fund had been short GameStop since its founding six years earlier because it expected digital sales to overtake the company's business.[2] The squeeze affected the fund and lowered his compensation in 2021, and in 2021 reports said he would shut the firm down.[1]",
+        "Melvin Capital was founded in 2014 with a $200 million investment from Steve Cohen.[1] Plotkin later ran Tallwoods Capital and is majority owner and co-chairman of the Charlotte Hornets.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "GameStop short squeeze",
+    "WallStreetBets"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Gabe Plotkin",
+      "url": "https://en.wikipedia.org/wiki/Gabe_Plotkin"
+    },
+    {
+      "kind": "web",
+      "author": "Committee on Financial Services, US House of Representatives",
+      "title": "Game Stopped? Who Wins and Loses When Short Sellers, Social Media, and Retail Investors Collide (hearing transcript, Serial No. 117-3)",
+      "site": "GovInfo",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-117hhrg43966/html/CHRG-117hhrg43966.htm",
+      "date": "2021-02-18"
+    }
+  ]
+}

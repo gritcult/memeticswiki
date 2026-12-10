@@ -1,0 +1,61 @@
+{
+  "title": "Seth Godin",
+  "type": "person",
+  "short": "American marketing author whose free ebook Unleashing the Ideavirus (2000) popularised the idea that marketing messages spread like viruses.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Memes and markets"
+  ],
+  "infobox": {
+    "Born": "1960",
+    "Nationality": "American",
+    "Fields": "Marketing; writing",
+    "Known for": "Permission marketing; ideavirus",
+    "Notable works": "Permission Marketing (1999); Unleashing the Ideavirus (2000); Purple Cow (2003)"
+  },
+  "lead": [
+    "**Seth Godin** (born 1960) is an American author, marketer and entrepreneur, and a former dot-com executive.[1] He promoted the approach called [[Viral marketing]] in Unleashing the Ideavirus, which he wrote in 2000 and gave away as a free ebook.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Godin co-founded the permission-marketing company Yoyodyne with Mark Hurst, and it was sold to Yahoo! in 1998.[1] His books include Permission Marketing (1999), Purple Cow (2003) and Tribes (2008).[1]"
+      ]
+    },
+    {
+      "title": "Unleashing the Ideavirus",
+      "paras": [
+        "He later described Unleashing the Ideavirus, at one time, as the most popular ebook ever.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Viral marketing",
+    "Steve Jurvetson"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Seth Godin",
+      "url": "https://en.wikipedia.org/wiki/Seth_Godin"
+    },
+    {
+      "kind": "web",
+      "author": "Godin, Seth",
+      "title": "Unleashing the Ideavirus",
+      "site": "Seth's Blog",
+      "url": "https://seths.blog/2018/04/unleashing-the-ideavirus/",
+      "date": "2018-04-19"
+    },
+    {
+      "kind": "book",
+      "author": "Godin, Seth",
+      "year": 2000,
+      "title": "Unleashing the Ideavirus",
+      "publisher": "Do You Zoom",
+      "isbn": "978-0-9703099-0-7"
+    }
+  ]
+}

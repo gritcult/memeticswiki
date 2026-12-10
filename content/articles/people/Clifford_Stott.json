@@ -1,0 +1,62 @@
+{
+  "title": "Clifford Stott",
+  "type": "person",
+  "short": "British social psychologist who with Stephen Reicher and John Drury developed an account of how crowd conflict escalates through the interaction of crowds and police.",
+  "aliases": [
+    "Stott"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "1965",
+    "Nationality": "British",
+    "Fields": "Social psychology",
+    "Known for": "Research on crowd conflict and policing"
+  },
+  "lead": [
+    "**Clifford Stott** (born 1965) is a British social psychologist, a professor at Keele University who specialises in the psychology of crowds, group identity and football hooliganism.[1] He is cited in work on [[Crowd psychology]] for the view that crowd violence arises from the interaction between crowds and police."
+  ],
+  "sections": [
+    {
+      "title": "Crowd conflict and social identity",
+      "paras": [
+        "With Stephen Reicher and [[John Drury]], Stott developed an account of how crowd conflict escalates through the interaction of crowds and police, and of how collective action changes the identities of those involved.[2][3]",
+        "His paper with Reicher, \"Crowd action as intergroup process: introducing the police perspective\" (European Journal of Social Psychology, 1998), put the police's own perceptions and behaviour inside the explanation.[2] Drury and Reicher's companion paper of 2000 argued that new social identities emerge through collective action.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Crowd psychology"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Clifford Stott",
+      "url": "https://en.wikipedia.org/wiki/Clifford_Stott"
+    },
+    {
+      "kind": "paper",
+      "author": "Stott, Clifford; Reicher, Stephen",
+      "year": 1998,
+      "title": "Crowd action as intergroup process: introducing the police perspective",
+      "journal": "European Journal of Social Psychology",
+      "volume": "28",
+      "issue": "4",
+      "pages": "509 to 529",
+      "doi": "10.1002/(SICI)1099-0992(199807/08)28:4<509::AID-EJSP877>3.0.CO;2-C"
+    },
+    {
+      "kind": "paper",
+      "author": "Drury, John; Reicher, Stephen",
+      "year": 2000,
+      "title": "Collective action and psychological change: The emergence of new social identities",
+      "journal": "British Journal of Social Psychology",
+      "volume": "39",
+      "issue": "4",
+      "pages": "579 to 604",
+      "doi": "10.1348/014466600164642"
+    }
+  ]
+}

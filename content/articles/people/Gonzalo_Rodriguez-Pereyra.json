@@ -1,0 +1,60 @@
+{
+  "title": "Gonzalo Rodriguez-Pereyra",
+  "type": "person",
+  "short": "Philosopher (born 1969), a leading defender of resemblance nominalism.",
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "7 August 1969",
+    "Fields": "Metaphysics",
+    "Known for": "Defence of resemblance nominalism (2002)"
+  },
+  "lead": [
+    "**Gonzalo Rodriguez-Pereyra** (born 1969) is a philosopher who works on metaphysics and holds the title of Professor of Metaphysics at the University of Oxford.[4] He is the detailed defender of resemblance nominalism, one answer to the [[Problem of universals]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "Resemblance nominalism",
+      "paras": [
+        "Resemblance nominalism takes facts of resemblance between particulars as basic, and uses them to explain why things are classified together.[3] Rodriguez-Pereyra defended it in detail in 2002, in the book Resemblance Nominalism: A Solution to the Problem of Universals, published by Oxford University Press.[2][3][4]",
+        "The question connects to [[Abstraction (philosophy)|abstraction]], the study of how general terms and concepts arise. Other views of the problem identify properties with classes of their instances or with fusions of them.[2] A different nominalist answer, trope theory, which treats the redness of one apple as a different entity from the redness of another, is associated with [[Donald C. Williams]] and Keith Campbell.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Problem of universals",
+    "Nominalism"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Gonzalo Rodriguez-Pereyra (Q5582247)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5582247"
+    },
+    {
+      "kind": "web",
+      "author": "Cowling, Sam; Giberman, Daniel",
+      "title": "Nominalism in Metaphysics",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/nominalism-metaphysics/",
+      "date": "2025-04-21"
+    },
+    {
+      "kind": "web",
+      "author": "Cowling, Sam; Giberman, Daniel",
+      "title": "Nominalism in Metaphysics",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/nominalism-metaphysics/",
+      "date": "2025-04-21"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Gonzalo Rodriguez-Pereyra",
+      "url": "https://en.wikipedia.org/wiki/Gonzalo_Rodriguez-Pereyra"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "title": "Jakob Segal",
+  "type": "person",
+  "short": "Russian-born German biologist (1911 to 1995) whose pamphlet on the origin of AIDS was used in the Soviet bloc disinformation campaign known as Operation INFEKTION.",
+  "aliases": [
+    "Segal"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "17 April 1911, Saint Petersburg",
+    "Died": "30 September 1995, Berlin",
+    "Nationality": "Russian-born German",
+    "Fields": "Biology; physiology",
+    "Known for": "The Segal Report (1986)"
+  },
+  "lead": [
+    "**Jakob Segal** (1911 to 1995) was a Russian-born East German biologist whose pamphlet on the origin of AIDS was used in a Soviet bloc [[Disinformation]] campaign.[1][2] The East German intelligence service HVA, the KGB's junior partner in the campaign, code-named the operation INFEKTION and VORWÄRTS II, and Segal gave the story apparent scientific weight.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Born in Saint Petersburg, Segal took a doctorate in physiology at the Sorbonne in 1936 and joined France's CNRS in 1946.[1] He became a professor of biology at Humboldt University of Berlin in 1952 and founded its Institute for Applied Bacteriology in 1953, and he worked in Havana from 1967 to 1970.[1]"
+      ]
+    },
+    {
+      "title": "The AIDS claims",
+      "paras": [
+        "The KGB recruited Segal for Operation INFEKTION, a campaign that claimed the United States government had created HIV.[1] With Ronald Dehmlow he wrote the 47-page pamphlet \"AIDS: Its Nature and Origin\", known as the Segal Report, which was distributed at the 1986 Non-Aligned Movement conference in Harare.[1]",
+        "Critics, among them the former KGB defector Vasili Mitrokhin and two former Stasi members, accused him of acting as a Soviet disinformation agent.[1] The operation is analysed in [[Thomas Boghardt]]'s 2009 study in Studies in Intelligence.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Disinformation"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Jakob Segal",
+      "url": "https://en.wikipedia.org/wiki/Jakob_Segal"
+    },
+    {
+      "kind": "paper",
+      "author": "Boghardt, Thomas",
+      "year": 2009,
+      "title": "Operation INFEKTION: Soviet Bloc Intelligence and Its AIDS Disinformation Campaign",
+      "journal": "Studies in Intelligence",
+      "volume": "53",
+      "issue": "4",
+      "url": "https://www.cia.gov/resources/csi/static/1-Operation_INFEKTION_Soviet_Bloc_AIDS_Disinformation_Campaign.pdf"
+    }
+  ]
+}

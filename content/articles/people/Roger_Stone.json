@@ -1,0 +1,52 @@
+{
+  "title": "Roger Stone",
+  "type": "person",
+  "short": "American Republican political consultant and lobbyist (born 1952) whose account was among those that retweeted Internet Research Agency posts in 2016.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "27 August 1952",
+    "Nationality": "American",
+    "Fields": "Political consulting; lobbying"
+  },
+  "lead": [
+    "**Roger Stone** (born 1952) is an American conservative activist, political consultant and lobbyist who has worked on Republican campaigns since the 1970s.[1] Memetics discusses him in connection with the [[Internet Research Agency]], some of whose fake Twitter personas had their posts retweeted by public figures including Stone.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Born in Norwalk, Connecticut, Stone co-founded the lobbying firm Black, Manafort, Stone and Kelly in 1980 with Charles R. Black Jr. and Paul Manafort.[1] He worked on campaigns for Nixon, Reagan, Kemp, Dole, George W. Bush and Trump.[1]"
+      ]
+    },
+    {
+      "title": "Role in the Internet Research Agency case",
+      "paras": [
+        "The Mueller report records that the Twitter accounts @jenn_abrams and @Pamela_Moore13, run by the agency, each had about 70,000 followers, and that their posts were retweeted by public figures including Stone, [[Sean Hannity]] and Michael Flynn Jr.[2] US news outlets also quoted the agency's tweets as if they were the views of ordinary Americans.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Internet Research Agency",
+    "Sean Hannity"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Roger Stone",
+      "url": "https://en.wikipedia.org/wiki/Roger_Stone"
+    },
+    {
+      "kind": "web",
+      "author": "Mueller, Robert S., III",
+      "title": "Report on the Investigation into Russian Interference in the 2016 Presidential Election, Volume I",
+      "site": "U.S. Department of Justice",
+      "url": "https://www.justice.gov/archives/sco/file/1373816/dl",
+      "date": "2019-03",
+      "pages": "4, 14 to 29"
+    }
+  ]
+}

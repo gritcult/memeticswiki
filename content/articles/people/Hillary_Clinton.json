@@ -1,0 +1,68 @@
+{
+  "title": "Hillary Clinton",
+  "type": "person",
+  "short": "American politician (born 1947), Democratic nominee in the 2016 presidential election and the main target of that year's pro-Trump meme campaigns.",
+  "aliases": [
+    "Hillary Rodham Clinton",
+    "Hillary Diane Rodham Clinton"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda",
+    "Internet memes"
+  ],
+  "infobox": {
+    "Born": "26 October 1947, Chicago",
+    "Nationality": "American",
+    "Occupation": "Politician, lawyer",
+    "Offices": "First Lady of the United States (1993 to 2001); United States senator for New York (2001 to 2009); Secretary of State (2009 to 2013)",
+    "Known for": "Democratic presidential nominee, 2016; the \"basket of deplorables\" remark",
+    "Notable works": "What Happened (2017)"
+  },
+  "lead": [
+    "**Hillary Clinton** (born 1947) is an American politician and lawyer who was First Lady of the United States from 1993 to 2001, a United States senator for New York from 2001 to 2009 and Secretary of State from 2009 to 2013.[1][2] In 2016 she became the first woman nominated for president by a major American party; she won the popular vote by more than 2.8 million votes but lost the election to [[Donald Trump]] in the Electoral College.[2]",
+    "In the study of [[Memetic warfare|memetic warfare]] she is the main target of the online campaigns that Trump's supporters later called the [[Great Meme War]], and of the Russian [[Internet Research Agency]]'s influence operation. Her \"basket of deplorables\" remark was turned into one of the campaign's most copied slogans, and her campaign's explainer on [[Pepe the Frog]] helped make a cartoon frog a national news story.[3][5][6][8]"
+  ],
+  "sections": [
+    {
+      "title": "Role in the 2016 meme campaigns",
+      "paras": [
+        "On 9 September 2016, at an LGBT fundraiser in New York City, Clinton said that half of Trump's supporters could be put into what she called a \"basket of deplorables\", and described them as racist, sexist, homophobic, xenophobic and Islamophobic. The next day she said she regretted saying \"half\", while holding that Trump had amplified hateful views.[3] His supporters took up the insult as a badge. [[Donald Trump Jr.]] posted on Instagram an image, which a friend had sent him, showing Trump, Pepe and other campaign figures in a parody of the poster for the film The Expendables, retitled \"The Deplorables\".[5][4] The campaign sold merchandise carrying the word, Trump invited \"deplorable\" supporters on stage at a Miami rally on 16 September under the banner \"Les Déplorables\", and a \"DeploraBall\" was held in Washington on the eve of his inauguration in January 2017.[3]",
+        "Clinton had attacked the alt-right in a speech in Reno, Nevada, on 25 August 2016; during it a 4chan user who was liveblogging the event shouted \"Pepe!\" and was removed.[3][7] On 12 September her campaign website published an explainer, \"Donald Trump, Pepe the frog, and white supremacists\", which described the frog as a symbol associated with white supremacy.[7] Researchers at Data & Society later described how the subcultures behind the pro-Trump memes used trolling, memes and bots to win the attention of the mainstream news media, and how Pepe became news when the campaign published its explainer and the Anti-Defamation League added the image to its database of hate symbols later that month.[6][4]",
+        "Groups formed specifically to make memes against her. The Daily Beast reported in September 2016 on Nimble America, a pro-Trump group devoted to [[Shitposting|shitposting]] and anti-Clinton memes.[9]"
+      ]
+    },
+    {
+      "title": "Target of disinformation",
+      "paras": [
+        "The [[Internet Research Agency]] worked through invented American personas, pages and groups on Facebook, Instagram, Twitter, YouTube and other platforms, posting [[Internet meme|memes]], advertisements and commentary on divisive issues. By early 2016, according to the Mueller report, its work favoured Trump and disparaged Clinton, and Facebook estimated that up to 126 million people might have seen its content.[8]",
+        "After WikiLeaks published the hacked emails of her campaign chairman, John Podesta, in October and November 2016, users of 4chan, 8chan, Reddit and Twitter claimed to find in them code words for a child-trafficking ring linked to leading Democrats and to a Washington pizzeria, Comet Ping Pong. A researcher at Elon University found that some of the most frequent retweeters of the theory, known as Pizzagate, were bots. On 4 December 2016 a man who said he had come to investigate the claim fired a rifle inside the restaurant; no one was hurt, and he was later sentenced to four years in prison. Pizzagate went on to become one of the foundations of QAnon.[10]"
+      ]
+    },
+    {
+      "title": "Assessment",
+      "paras": [
+        "Commentators compared the \"deplorables\" remark to Mitt Romney's \"47 percent\" comment of 2012. Her campaign manager, Robby Mook, said in December 2016 that it could have alienated voters, while the Financial Times writer Courtney Weaver argued that it was foolish to blame one word for the result.[3] In her book What Happened (2017), Clinton counted the remark among the causes of her defeat and called it a political gift to Trump.[3][2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Great Meme War",
+    "Pepe the Frog",
+    "Internet Research Agency",
+    "Memetic warfare",
+    "Disinformation"
+  ],
+  "sources": [
+    {"kind": "web", "title": "Hillary Clinton (Q6294)", "site": "Wikidata", "url": "https://www.wikidata.org/wiki/Q6294"},
+    {"kind": "wikipedia", "title": "Hillary Clinton", "url": "https://en.wikipedia.org/wiki/Hillary_Clinton"},
+    {"kind": "wikipedia", "title": "Basket of deplorables", "url": "https://en.wikipedia.org/wiki/Basket_of_deplorables"},
+    {"kind": "web", "author": "", "title": "Pepe the Frog meme added to ADL hate database", "site": "Jewish Telegraphic Agency", "url": "https://www.jta.org/2016/09/28/default/pepe-the-frog-meme-added-to-adl-hate-database", "date": "2016-09-28"},
+    {"kind": "thesis", "author": "Peck, Andrew", "year": 2017, "title": "The Memetic Vernacular: Everyday Argument in the Digital Age", "publisher": "University of Wisconsin-Madison", "degree": "PhD dissertation", "pages": "178-183", "url": "https://asset.library.wisc.edu/1711.dl/ZPZFB6YGYWVDS8I/R/file-5655b.pdf"},
+    {"kind": "web", "author": "Marwick, Alice; Lewis, Rebecca", "title": "Media Manipulation and Disinformation Online", "site": "Data & Society Research Institute", "url": "https://datasociety.net/library/media-manipulation-and-disinfo-online/", "date": "2017-05-15"},
+    {"kind": "wikipedia", "title": "Pepe the Frog", "url": "https://en.wikipedia.org/wiki/Pepe_the_Frog"},
+    {"kind": "web", "author": "Mueller, Robert S., III", "title": "Report on the Investigation into Russian Interference in the 2016 Presidential Election, Volume I", "site": "U.S. Department of Justice", "url": "https://www.justice.gov/archives/sco/file/1373816/dl", "date": "2019-03", "pages": "4, 14 to 29"},
+    {"kind": "wikipedia", "title": "Shitposting", "url": "https://en.wikipedia.org/wiki/Shitposting"},
+    {"kind": "wikipedia", "title": "Pizzagate conspiracy theory", "url": "https://en.wikipedia.org/wiki/Pizzagate_conspiracy_theory"}
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "title": "Diederik Aerts",
+  "type": "person",
+  "short": "Belgian theoretical physicist (born 1953) who supervised Liane Gabora and co-wrote an ecological theory of concepts.",
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "17 April 1953",
+    "Nationality": "Belgian",
+    "Fields": "Theoretical physics, quantum cognition",
+    "Known for": "Quantum-inspired models of concepts"
+  },
+  "lead": [
+    "**Diederik Aerts** (born 1953) is a Belgian theoretical physicist.[1] He was the doctoral supervisor of the cultural evolution theorist [[Liane Gabora]] and, with Gabora and [[Eleanor Rosch]], co-author of a theory of concepts.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Role in the study of concepts",
+      "paras": [
+        "Gabora completed a PhD in interdisciplinary studies at the Free University of Brussels in 2001 under Aerts, at the Center Leo Apostel, where [[Francis Heylighen]] of the [[Principia Cybernetica Project]] was an associate director.[2][4][5]",
+        "In 2008 Gabora, Rosch and Aerts published \"Toward an ecological theory of concepts\" in Ecological Psychology. It proposed that a concept has no fixed meaning but takes on different states in different contexts, a view meant to explain how concepts combine and change.[3] The proposal belongs to the study of [[Concept formation]]."
+      ]
+    }
+  ],
+  "see_also": [
+    "Concept formation",
+    "Liane Gabora",
+    "Principia Cybernetica Project"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Diederik Aerts (Q3707123)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3707123"
+    },
+    {
+      "kind": "web",
+      "title": "Liane (Lee) Gabora",
+      "site": "Department of Psychology, University of British Columbia Okanagan",
+      "url": "https://psych.ok.ubc.ca/about/contact/liane-lee-gabora/"
+    },
+    {
+      "kind": "paper",
+      "author": "Gabora, Liane; Rosch, Eleanor; Aerts, Diederik",
+      "year": 2008,
+      "title": "Toward an ecological theory of concepts",
+      "journal": "Ecological Psychology",
+      "volume": "20",
+      "issue": "1",
+      "pages": "84-116",
+      "doi": "10.1080/10407410701766676"
+    },
+    {
+      "kind": "web",
+      "author": "Gabora, Liane",
+      "title": "Curriculum vitae (17 August 2019)",
+      "site": "University of British Columbia Okanagan",
+      "url": "https://psych.ok.ubc.ca/wp-content/uploads/sites/118/2019/09/gabora-cv.pdf",
+      "date": "2019-08-17"
+    },
+    {
+      "kind": "web",
+      "title": "Information about JoM-EMIT",
+      "site": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "url": "http://cfpm.org/jom-emit/about.html"
+    }
+  ]
+}

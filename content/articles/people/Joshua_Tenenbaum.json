@@ -1,0 +1,60 @@
+{
+  "title": "Joshua Tenenbaum",
+  "type": "person",
+  "short": "American cognitive scientist at MIT known for Bayesian models of how people learn concepts and words.",
+  "aliases": [
+    "Josh Tenenbaum",
+    "Joshua B. Tenenbaum"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Nationality": "American",
+    "Fields": "Computational cognitive science",
+    "Education": "BS physics, Yale (1993); PhD, MIT (1999)",
+    "Known for": "Probabilistic and Bayesian models of learning and reasoning"
+  },
+  "lead": [
+    "**Joshua Brett Tenenbaum** is professor of computational cognitive science at the Massachusetts Institute of Technology and is known for contributions to mathematical psychology and Bayesian cognitive science.[1] He was named a MacArthur Fellow in 2019 for developing probabilistic models of human learning, reasoning and perception.[1]",
+    "His work matters to the study of [[Concept formation]] because it treats generalisation from few examples as probabilistic inference."
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Tenenbaum took a physics degree at Yale in 1993 and a PhD at MIT in 1999.[1] His research treats probabilistic inference as the engine of human cognition and as a route to better machine learning, and asks how minds understand so much from so little, so quickly.[1]"
+      ]
+    },
+    {
+      "title": "Word learning",
+      "paras": [
+        "With Fei Xu he showed in 2007 that a Bayesian learner, given a few labelled examples, generalises words to the right level of a category hierarchy in the way children do.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Concept formation",
+    "Abstraction"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Joshua Tenenbaum",
+      "url": "https://en.wikipedia.org/wiki/Joshua_Tenenbaum"
+    },
+    {
+      "kind": "paper",
+      "author": "Xu, Fei; Tenenbaum, Joshua B.",
+      "year": 2007,
+      "title": "Word learning as Bayesian inference",
+      "journal": "Psychological Review",
+      "volume": "114",
+      "issue": "2",
+      "pages": "245-272",
+      "doi": "10.1037/0033-295X.114.2.245"
+    }
+  ]
+}

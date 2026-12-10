@@ -1,0 +1,87 @@
+{
+  "title": "Jim Smith (computer scientist)",
+  "type": "person",
+  "short": "Computer scientist, Professor in Interactive Artificial Intelligence at UWE Bristol, who with Natalio Krasnogor set out a model and taxonomy of memetic algorithms (2005).",
+  "aliases": [
+    "Jim Smith"
+  ],
+  "categories": [
+    "People",
+    "Computing",
+    "Artificial intelligence"
+  ],
+  "infobox": {
+    "Institutions": "University of the West of England, Bristol",
+    "Fields": "Evolutionary computation; machine learning; interactive artificial intelligence",
+    "Known for": "Work on memetic algorithms",
+    "Notable works": "\"A Tutorial for Competent Memetic Algorithms: Model, Taxonomy, and Design Issues\" (2005, with Natalio Krasnogor)"
+  },
+  "lead": [
+    "**Jim Smith** is a computer scientist and Professor in Interactive Artificial Intelligence at the University of the West of England (UWE Bristol), where he leads the artificial intelligence theme of the Computer Science Research Centre.[1][2] In the field of [[Memetic algorithm|memetic algorithms]], evolutionary methods named after the meme, he is known for a 2005 tutorial written with Natalio Krasnogor that set out a formal model and taxonomy of the design choices such algorithms involve.[3][4][5]"
+  ],
+  "sections": [
+    {
+      "title": "Memetic algorithms",
+      "paras": [
+        "Memetic algorithms combine an evolving population with local search by its members, and the name, given by [[Pablo Moscato]] in 1989, borrows [[Richard Dawkins]]'s idea of the meme as a unit of cultural evolution that can be refined locally.[4] In their tutorial, published in IEEE Transactions on Evolutionary Computation while Smith was at UWE, Krasnogor and Smith reviewed applications of these methods to well-known combinatorial optimisation problems and placed them within a general syntactic model.[4][5] The model gave a classification scheme based on a computable index, and the authors used it to discuss the design issues that make such algorithms effective and efficient.[4]",
+        "With William E. Hart and Krasnogor, Smith also edited Recent Advances in Memetic Algorithms (2005), published by Springer in the series Studies in Fuzziness and Soft Computing.[6]"
+      ]
+    },
+    {
+      "title": "Later work",
+      "paras": [
+        "His listed research areas are interactive artificial intelligence, evolutionary computation, machine learning and statistical disclosure control.[1] Much of his recent work combines artificial intelligence with privacy protection in research that uses sensitive data, in projects funded by UK Research and Innovation.[1][2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetic algorithm",
+    "Pablo Moscato"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Professor Jim Smith",
+      "site": "UWE Bristol",
+      "url": "https://people.uwe.ac.uk/Person/JamesSmith"
+    },
+    {
+      "kind": "web",
+      "title": "Artificial Intelligence research theme",
+      "site": "UWE Bristol Computer Science Research Centre",
+      "url": "https://www.uwe.ac.uk/research/centres-and-groups/csrc/research-themes/artificial-intelligence"
+    },
+    {
+      "kind": "paper",
+      "author": "Krasnogor, Natalio; Smith, Jim",
+      "year": 2005,
+      "title": "A Tutorial for Competent Memetic Algorithms: Model, Taxonomy, and Design Issues",
+      "journal": "IEEE Transactions on Evolutionary Computation",
+      "volume": "9",
+      "issue": "5",
+      "pages": "474-488",
+      "doi": "10.1109/TEVC.2005.850260"
+    },
+    {
+      "kind": "web",
+      "title": "A Tutorial for Competent Memetic Algorithms: Model, Taxonomy, and Design Issues (abstract)",
+      "site": "OpenAlex",
+      "url": "https://api.openalex.org/works/doi:10.1109/TEVC.2005.850260"
+    },
+    {
+      "kind": "web",
+      "title": "A Tutorial for Competent Memetic Algorithms (authorships and affiliations)",
+      "site": "OpenAlex",
+      "url": "https://openalex.org/works/doi:10.1109/TEVC.2005.850260"
+    },
+    {
+      "kind": "book",
+      "author": "Hart, William E.; Krasnogor, Natalio; Smith, J. E. (eds)",
+      "year": 2005,
+      "title": "Recent Advances in Memetic Algorithms",
+      "publisher": "Springer",
+      "place": "Berlin and Heidelberg",
+      "doi": "10.1007/3-540-32363-5"
+    }
+  ]
+}

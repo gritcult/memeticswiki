@@ -1,0 +1,53 @@
+{
+  "title": "Leon Festinger",
+  "type": "person",
+  "short": "American social psychologist (1919 to 1989) known for cognitive dissonance theory, social comparison theory and the 1952 paper on deindividuation.",
+  "aliases": [
+    "Festinger"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "1919, Brooklyn",
+    "Died": "1989",
+    "Nationality": "American",
+    "Fields": "Social psychology",
+    "Known for": "Cognitive dissonance; social comparison theory",
+    "Notable works": "When Prophecy Fails (1956)"
+  },
+  "lead": [
+    "**Leon Festinger** (1919 to 1989) was an American social psychologist who took his MA and PhD at the University of Iowa under Kurt Lewin and went on to teach at MIT, Michigan, Minnesota, Stanford and The New School.[1] He is best known for cognitive dissonance theory (1957), and in [[Crowd psychology]] for the 1952 paper, with Albert Pepitone and [[Theodore Newcomb]], that introduced the term deindividuation for the reduced inner restraint people show when they feel submerged in a group.[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "Main ideas",
+      "paras": [
+        "Cognitive dissonance theory holds that conflicting beliefs or actions create discomfort that people try to reduce. In a 1959 experiment with James Carlsmith, participants paid one dollar to describe a dull task as enjoyable rated it more enjoyable than those paid twenty dollars.[1]",
+        "When Prophecy Fails (1956), written with Henry Riecken and Stanley Schachter, studied a doomsday group. After its predicted end of the world failed to happen, members grew more committed and proselytised more, which showed that disconfirmation can strengthen belief.[1] His social comparison theory (1954) proposes that people judge their opinions and abilities by comparing themselves with similar others.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Crowd psychology"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Leon Festinger",
+      "url": "https://en.wikipedia.org/wiki/Leon_Festinger"
+    },
+    {
+      "kind": "paper",
+      "author": "Festinger, Leon; Pepitone, Albert; Newcomb, Theodore",
+      "year": 1952,
+      "title": "Some consequences of de-individuation in a group",
+      "journal": "Journal of Abnormal and Social Psychology",
+      "volume": "47",
+      "issue": "2, supplement",
+      "pages": "382 to 389",
+      "doi": "10.1037/h0057906"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "title": "Maurice Maeterlinck",
+  "type": "person",
+  "short": "Belgian Symbolist playwright and essayist (1862 to 1949) whose book on termites repeated Richard Semon's word mneme, a possible source of the word meme.",
+  "aliases": [
+    "Maeterlinck",
+    "Maurice Polydore Marie Bernard Maeterlinck"
+  ],
+  "categories": [
+    "People",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "29 August 1862, Ghent, Belgium",
+    "Died": "6 May 1949, Nice, France",
+    "Nationality": "Belgian",
+    "Fields": "Drama, poetry, essays on nature and philosophy",
+    "Movement": "Symbolism",
+    "Known for": "Pelléas and Mélisande; The Blue Bird; The Life of the Bee; Nobel Prize in Literature (1911)",
+    "Notable works": "The Life of the Bee (1901); The Life of the White Ant (1926; English 1927)"
+  },
+  "lead": [
+    "**Maurice Maeterlinck** (1862 to 1949) was a Belgian playwright, poet and essayist, a leading figure of the Symbolist movement, who received the Nobel Prize in Literature in 1911.[1][2] Besides plays such as Pelléas and Mélisande and The Blue Bird he wrote popular books on the social insects.[2]",
+    "He appears in the history of [[Memetics|memetics]] because his book on termites, translated into English as The Life of the White Ant (1927), quoted [[Richard Semon]]'s technical vocabulary of memory, including the word [[Mneme|mneme]].[3][4] In 1999 [[John Laurent]] argued that the passage made mneme a plausible alternative source for [[Richard Dawkins]]'s word [[Meme|meme]].[4]"
+  ],
+  "sections": [
+    {
+      "title": "Life and work",
+      "paras": [
+        "Maeterlinck was born in Ghent and made his name in the 1890s with short Symbolist plays, among them The Intruder and The Blind (both 1890), Pelléas and Mélisande (published 1892) and Interior (1895); The Blue Bird was first performed in 1908.[2] Alongside the theatre he wrote a series of essays on nature, beginning with The Life of the Bee (La Vie des abeilles, 1901) and continuing with The Intelligence of Flowers (1907), The Life of the Termites (La Vie des termites, 1926) and The Life of the Ant (1930).[2] He died in Nice in 1949.[1][2]"
+      ]
+    },
+    {
+      "title": "The insect society as one creature",
+      "paras": [
+        "In The Life of the Bee Maeterlinck gave the name \"spirit of the hive\" to whatever governs the colony's collective decisions, such as the number of births, the rearing of new queens, the division of labour among the workers, and the massacre of the males once the young queen has mated. He insisted that it was neither a fixed instinct nor a mechanical habit of the race, since it adjusted to events as they came.[5]",
+        "He developed the idea in his book on termites. Discussing theories of instinct, he grouped Semon with the experts who explain it in technical phrases that reveal nothing, quoting Semon's \"engrammata upon the individual mneme, comprising also their ekphories\".[3] His own provisional answer was that the hive, the ant-hill and the termitary each seem to be a single living individual whose cells are scattered only in appearance, so that the colony never dies and none of its experiences is lost; a worker bee knows what to do because the organism of which it is a cell knows it.[3]",
+        "The termite book closely resembled The Soul of the White Ant by the South African poet and naturalist Eugène Marais, whose ideas on termites had appeared in Afrikaans in newspaper and magazine articles from 1923 to 1926. Marais accused Maeterlinck of copying his work page after page and tried to sue, but could not afford to pursue the case; in 2003 the zoologist David Bignell called the book a classic example of academic plagiarism.[2]"
+      ]
+    },
+    {
+      "title": "The mneme and the meme",
+      "paras": [
+        "In Die Mneme (1904) Semon had written of the mneme, an organic memory that he believed could be passed between generations.[6] Dawkins said that he formed meme by shortening mimeme, from the Greek for imitation.[4] In a note in the [[Journal of Memetics]], Laurent pointed out that Maeterlinck had used Semon's phrase on page 198 of the English edition of the termite book, in the same context of social insects. Since Dawkins wrote at length about termites and cited many works on them, Laurent found it hard to believe that he had never met the word mneme, from the Greek for remembering, which he called a more straightforward source.[4] Laurent did not claim proof, presenting the link only as a plausible alternative origin.[4] See [[Mimeme]] and [[Engram (Semon)]]."
+      ]
+    },
+    {
+      "title": "Selected works",
+      "paras": [
+        {
+          "list": [
+            "Pelléas et Mélisande (1892).[2]",
+            "La Vie des abeilles (1901); English, The Life of the Bee, translated by Alfred Sutro.[2][5]",
+            "L'Oiseau bleu (The Blue Bird, first performed 1908).[2]",
+            "La Vie des termites (1926); English, The Life of the White Ant, translated by Alfred Sutro (George Allen and Unwin, 1927).[2][3]",
+            "La Vie des fourmis (The Life of the Ant, 1930).[2]"
+          ]
+        }
+      ]
+    }
+  ],
+  "see_also": [
+    "Mneme",
+    "Richard Semon",
+    "John Laurent",
+    "Mimeme",
+    "Social superorganism"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Maurice Maeterlinck (Q49747)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q49747"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Maurice Maeterlinck",
+      "url": "https://en.wikipedia.org/wiki/Maurice_Maeterlinck"
+    },
+    {
+      "kind": "book",
+      "author": "Maeterlinck, Maurice",
+      "year": 1927,
+      "title": "The Life of the White Ant",
+      "publisher": "George Allen and Unwin",
+      "place": "London",
+      "pages": "197-200",
+      "note": "Translated by Alfred Sutro from La Vie des termites (1926)",
+      "url": "https://archive.org/details/in.ernet.dli.2015.209789"
+    },
+    {
+      "kind": "paper",
+      "author": "Laurent, John",
+      "year": 1999,
+      "title": "A Note on the Origin of 'Memes'/'Mnemes'",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "3",
+      "pages": "20-21",
+      "url": "http://cfpm.org/jom-emit/1999/vol3/laurent_j.html"
+    },
+    {
+      "kind": "book",
+      "author": "Maeterlinck, Maurice",
+      "year": 1901,
+      "title": "The Life of the Bee",
+      "publisher": "Project Gutenberg",
+      "note": "Translated by Alfred Sutro from La Vie des abeilles (1901)",
+      "url": "https://www.gutenberg.org/ebooks/4511"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Richard Semon",
+      "url": "https://en.wikipedia.org/wiki/Richard_Semon"
+    }
+  ]
+}

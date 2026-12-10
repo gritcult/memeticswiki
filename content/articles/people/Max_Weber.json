@@ -1,0 +1,60 @@
+{
+  "title": "Max Weber",
+  "type": "person",
+  "short": "German sociologist and political economist (1864 to 1920) whose view of the crowd drew on Gustave Le Bon.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "21 April 1864",
+    "Died": "14 June 1920",
+    "Nationality": "German",
+    "Fields": "Sociology; political economy",
+    "Notable works": "The Protestant Ethic and the Spirit of Capitalism; Economy and Society"
+  },
+  "lead": [
+    "**Max Weber** (1864 to 1920) was a German sociologist, historian and political economist, one of the central figures in the development of sociology.[1][2] He enters the history of ideas about contagion and imitation as one of the early German sociologists who took over [[Gustave Le Bon]]'s image of the crowd largely without question.[3]"
+  ],
+  "sections": [
+    {
+      "title": "Place in social thought",
+      "paras": [
+        "Born in Erfurt, Weber studied law and history in Berlin, Göttingen and Heidelberg, took his doctorate in law in 1889, and taught in Berlin, Freiburg, Heidelberg, Vienna and Munich, where he died in 1920.[2] He wrote on rationalisation and disenchantment, on the link between Protestant ethics and capitalism, and on the state as holder of a monopoly of legitimate force.[2] He distinguished charismatic, traditional and rational-legal authority, and argued for an interpretive study of social action.[2]",
+        "Gerhard Thonhauser has shown that early German sociology, including the work of Weber and [[Georg Simmel]], inherited Le Bon's crowd psychology with little challenge.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Gustave Le Bon",
+    "Georg Simmel",
+    "Social contagion"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Max Weber (Q9387)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q9387"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Max Weber",
+      "url": "https://en.wikipedia.org/wiki/Max_Weber"
+    },
+    {
+      "kind": "paper",
+      "author": "Thonhauser, Gerhard",
+      "year": 2022,
+      "title": "A critique of the crowd psychological heritage in early sociology, classic phenomenology and recent social psychology",
+      "journal": "Continental Philosophy Review",
+      "volume": "55",
+      "issue": "3",
+      "pages": "371 to 389",
+      "doi": "10.1007/s11007-022-09566-z",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8919694"
+    }
+  ]
+}

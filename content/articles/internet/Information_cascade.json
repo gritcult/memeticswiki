@@ -1,0 +1,144 @@
+{
+  "title": "Information cascade",
+  "type": "concept",
+  "short": "Situation in which people, observing others' choices, rationally follow them and ignore their own information; a model of fads, herding and viral spread.",
+  "aliases": [
+    "Informational cascade",
+    "Information cascades",
+    "Informational herding",
+    "Herd behaviour (economics)"
+  ],
+  "categories": [
+    "Internet culture",
+    "Memes and markets",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Coined by": "Sushil Bikhchandani, David Hirshleifer and Ivo Welch; Abhijit Banerjee (as \"herd behaviour\")",
+    "First use": "1992",
+    "Field": "Economics, social learning",
+    "Related": "[[Social contagion]], [[Virality]], [[Conformist transmission]], [[Social learning]], [[Availability cascade]]"
+  },
+  "lead": [
+    "An **information cascade** (or informational cascade) occurs when a person who has observed the decisions of others finds it best to copy them, setting aside his or her own private information. Once people start doing this, their choices reveal nothing new to those who come after them, so a whole sequence of people can converge on the same action, right or wrong, on the strength of the first few decisions.[1][3]",
+    "The idea was introduced in 1992 by the economists Sushil Bikhchandani, [[David Hirshleifer]] and [[Ivo Welch]], and at the same time, as \"herd behaviour\", by [[Abhijit Banerjee]].[1][2][3] It offers an explanation for why fads, fashions and mass behaviour are both conformist and fragile, and it has become a standard model for the spread of choices, beliefs and content online, including [[Virality|viral]] sharing and speculative manias such as [[Meme stock|meme stocks]].[1][3]"
+  ],
+  "sections": [
+    {
+      "title": "Origin",
+      "paras": [
+        "Bikhchandani, Hirshleifer and Welch opened their 1992 paper in the Journal of Political Economy by observing that human societies show strong local conformity but that mass behaviour often shifts suddenly, as with attitudes to cohabitation or the rapid fall of communism across Eastern Europe. Earlier explanations of conformity, such as sanctions on deviants, benefits from doing what others do, a direct preference for conforming, or communication, could explain uniformity but not why conformity is so often mistaken and so easily overturned.[1] They proposed that people often conform because they learn from what others do, and showed that this rational learning can produce cascades.[1]",
+        "Banerjee's \"A Simple Model of Herd Behavior\", published the same year in the Quarterly Journal of Economics, reached similar conclusions; later surveys treat the two papers as founding the field, using \"information cascade\" for the shared concept.[2][3]"
+      ]
+    },
+    {
+      "title": "The basic model",
+      "paras": [
+        "In the simplest version, people decide one after another whether to adopt something, such as a new product or technology, whose value is uncertain. Each receives a private signal that is more likely to be favourable if the option is good, and each sees the choices, though not the signals, of everyone who went before.[3] If the first two people both adopt, the third can infer that both probably had favourable signals. That public evidence outweighs her own signal, so she adopts even if her signal is unfavourable: she is in a cascade.[3] Her choice now tells later people nothing about what she knew, so they face exactly the same situation and also adopt, and the cascade continues indefinitely.[3]",
+        "Bikhchandani, Hirshleifer, Omer Tamuz and Welch define an information cascade as a situation in which it is optimal for one or more people to choose an action independently of their private information.[3] Because cascades block the pooling of private information, they impose what the authors call an information externality: everyone acts sensibly for themselves, but the group as a whole learns little, and a cascade can easily form on the wrong choice.[3]"
+      ]
+    },
+    {
+      "title": "Properties",
+      "paras": [
+        "The theory predicts several features that match observed fads:",
+        {
+          "list": [
+            "Idiosyncrasy and path dependence: the actions of a few early decision-makers can determine the behaviour of many later ones, so outcomes are hard to predict.[3]",
+            "Fragility: because a cascade rests on little real information, a small shock, such as the release of new public information, can reverse it, producing the sudden shifts seen in fashions and fads.[1][3]",
+            "Error: even when the society as a whole holds enough information to choose correctly, cascades frequently settle on the worse option.[3]"
+          ]
+        },
+        "Cascades differ from simple imitation for its own sake. In the model, people are fully rational and would act on their own information if they had no reason to think others knew more; the conformity comes from inference about others' knowledge.[1][3]"
+      ]
+    },
+    {
+      "title": "Evidence",
+      "paras": [
+        "Cascades have been studied in laboratory experiments, in the field and online.[3] A widely cited example is the online \"music market\" built by [[Matthew J. Salganik|Matthew Salganik]], Peter Sheridan Dodds and Duncan Watts, in which 14,341 participants chose among previously unknown songs either with or without seeing how often others had downloaded them. Showing download counts made success both more unequal and less predictable: the best songs rarely did badly and the worst rarely did well, but almost any other outcome was possible.[5] Survey authors cite such results as consistent with cascade theory's prediction that early choices strongly shape later popularity.[3]"
+      ]
+    },
+    {
+      "title": "Availability and belief cascades",
+      "paras": [
+        "The economist [[Timur Kuran]][6] and the legal scholar [[Cass Sunstein]] extended the idea to public opinion with the concept of an [[Availability cascade|availability cascade]], which they described as \"a self-reinforcing process of collective belief formation\": a claim gains credibility as it is repeated more often in public discourse, partly because people learn from others' apparent beliefs and partly because they adjust what they say in public to protect their reputations.[4] They argued that activists, whom they called availability entrepreneurs, can deliberately trigger such cascades, with effects on risk regulation that may be helpful or harmful.[4] Later work has applied cascade models to the spread of conspiracy theories, false news and the decision whether to share an item on social media.[3]"
+      ]
+    },
+    {
+      "title": "Relevance to memetics",
+      "paras": [
+        "Information cascades give an economic account of something memetics describes in evolutionary language: ideas and behaviours spreading because people copy what others visibly do. The cascade model adds two points that a simple contagion picture lacks. First, copying can be individually rational even when the result is collectively foolish. Second, the popularity of a meme may say little about its quality, since a few early adopters can tip a whole population.[1][3][5] The concept is used to explain online phenomena such as the rapid rise of particular posts, products and assets, and connects to the study of [[Social contagion|social contagion]] and [[Conformist transmission|conformist transmission]] in cultural evolution.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Social contagion",
+    "Virality",
+    "Conformist transmission",
+    "Meme stock",
+    "Attention economy",
+    "Social learning"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Bikhchandani, Sushil; Hirshleifer, David; Welch, Ivo",
+      "year": 1992,
+      "title": "A Theory of Fads, Fashion, Custom, and Cultural Change as Informational Cascades",
+      "journal": "Journal of Political Economy",
+      "volume": "100",
+      "issue": "5",
+      "pages": "992-1026",
+      "doi": "10.1086/261849"
+    },
+    {
+      "kind": "paper",
+      "author": "Banerjee, Abhijit V.",
+      "year": 1992,
+      "title": "A Simple Model of Herd Behavior",
+      "journal": "The Quarterly Journal of Economics",
+      "volume": "107",
+      "issue": "3",
+      "pages": "797-817",
+      "doi": "10.2307/2118364"
+    },
+    {
+      "kind": "paper",
+      "author": "Bikhchandani, Sushil; Hirshleifer, David; Tamuz, Omer; Welch, Ivo",
+      "year": 2021,
+      "title": "Information Cascades and Social Learning",
+      "journal": "NBER Working Paper 28887",
+      "doi": "10.3386/w28887",
+      "url": "https://arxiv.org/abs/2105.11044"
+    },
+    {
+      "kind": "paper",
+      "author": "Kuran, Timur; Sunstein, Cass R.",
+      "year": 1999,
+      "title": "Availability Cascades and Risk Regulation",
+      "journal": "Stanford Law Review",
+      "volume": "51",
+      "issue": "4",
+      "pages": "683-768",
+      "doi": "10.2307/1229439"
+    },
+    {
+      "kind": "paper",
+      "author": "Salganik, Matthew J.; Dodds, Peter Sheridan; Watts, Duncan J.",
+      "year": 2006,
+      "title": "Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market",
+      "journal": "Science",
+      "volume": "311",
+      "issue": "5762",
+      "pages": "854-856",
+      "doi": "10.1126/science.1121066"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Timur Kuran, Professor of Economics and Political Science",
+      "site": "Duke University",
+      "url": "https://sites.duke.edu/timurkuran/"
+    }
+  ]
+}

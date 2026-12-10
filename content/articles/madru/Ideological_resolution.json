@@ -1,0 +1,123 @@
+{
+ "title": "Ideological resolution",
+ "type": "concept",
+ "short": "The level of detail an idea keeps as it spreads, by analogy with image resolution; scaling an ideology to a crowd lowers its resolution.",
+ "aliases": [
+  "Resolution degradation",
+  "Scaling ideological resolution",
+  "Ideology resolution"
+ ],
+ "categories": [
+  "GRITCULT's concepts",
+  "Memetics",
+  "Abstraction"
+ ],
+ "infobox": {
+  "Introduced by": "[[GRITCULT]]",
+  "First use": "13 July 2018",
+  "Field": "[[Memetics]], [[Abstraction]]",
+  "Influences": "[[Gustave Le Bon]], The Crowd (1895)",
+  "Related": "[[Memetic transference]], [[Memetic entropy]], [[Abstraction theory of mind]]"
+ },
+ "lead": [
+  "**Ideological resolution** is the level of detail an idea or ideology keeps as it passes between minds, by analogy with the resolution of an image.[1] The central claim is that resolution falls as an ideology scales: one person can hold it in fine detail, but by the time it spreads through a movement or crowd it has been reduced to images and symbols.[1][2] The term was introduced by [[GRITCULT]] in 2018, drawing on [[Gustave Le Bon]]'s 1895 study of crowds.[1][3]",
+  "The idea belongs to the [[Abstraction theory of mind|abstraction theory of mind]] and describes one source of change in [[Memetic transference|memetic transference]], the passage of memes from mind to mind.[4]"
+ ],
+ "sections": [
+  {
+   "title": "Scaling and resolution degradation",
+   "paras": [
+    "In the original outline an idea passes from a person to a group of people, then to a movement and a growing crowd. As a [[Meme|meme]] spreads it mutates, and the result is called resolution degradation: the more an ideology scales, the less detail survives.[1][5] The outline ends with the contrast between the individual and the crowd:",
+    {
+     "quote": "a person = think intricately / \"people\" see images / note to self: low abstraction cognition",
+     "cite": 1,
+     "by": "GRITCULT"
+    },
+    "The claim that crowds see images echoes Le Bon's argument that crowds think in images and accept ideas only in simple, absolute forms.[3][6]"
+   ]
+  },
+  {
+   "title": "Compression, conflict and technology",
+   "paras": [
+    "One form of the loss is the passage from ideology to aesthetics, a kind of ideological compression in which a detailed philosophy is reduced to a set of logos and symbols.[2] Resolution also bears on communication. People who hold an idea at different resolutions misunderstand each other, which can lead to conflict, and a further problem arises when a high-resolution idea has only lower-resolution words to express it.[7][8] When memes pass from brain to brain through language, their resolution may mutate or fall.[4]",
+    "The term extends to technology, where ideological resolution shows in concrete actions and in software built to embody an ideology; see [[Memetic technology|memetic technology]].[9] The scale can also be used on purpose: zooming out to a low ideological resolution lets a whole debate be sorted into a few broad camps, such as monotheism against paganism.[10]"
+   ]
+  },
+  {
+   "title": "Relation to other ideas",
+   "paras": [
+    "Le Bon's *The Crowd* argued that individuals lose their reasoning in crowds and that ideas reach crowds only in simplified form.[6] In memetics, [[Richard Dawkins]] named copying fidelity as one of three qualities, with longevity and fecundity, that make a replicator successful (see [[Fidelity, fecundity and longevity]]); resolution degradation describes a loss of fidelity that grows with each step of spread.[11] The concept differs from both by treating the loss as a matter of abstraction: a crowd holds the idea at a lower level of detail than the person who first held it.[1][2] A web search for this article found no earlier use of \"ideological resolution\" in this sense."
+   ]
+  }
+ ],
+ "see_also": [
+  "Memetic transference",
+  "Memetic entropy",
+  "Abstraction theory of mind",
+  "Ladder of abstraction",
+  "Memetic technology"
+ ],
+ "sources": [
+  {
+   "kind": "post",
+   "id": "1017757128524750848",
+   "q": "scaling ideological resolution people => movement => crowd grows ... as meme spreads/scales(memetic reproduction => mutates) =>>resolution degradation a person = think intricately \"people\" see images"
+  },
+  {
+   "kind": "post",
+   "id": "1032368390495559680",
+   "q": "ideology => aesthetics :: form of ideological compression ... intricate philosophy => bunch of logos/symbols"
+  },
+  {
+   "kind": "post",
+   "id": "1015934967002664960",
+   "q": "note : currently reading \"The Crowd\" by gustave le bon, 1895"
+  },
+  {
+   "kind": "post",
+   "id": "1033399079760547849",
+   "q": "Communication Brain to Brain Node to node Meme transfer. Memes via language Resolution may mutate or reduce."
+  },
+  {
+   "kind": "post",
+   "id": "1019669624173092865",
+   "q": "scaling => resolution degredation"
+  },
+  {
+   "kind": "book",
+   "author": "Le Bon, Gustave",
+   "year": 1896,
+   "title": "The Crowd: A Study of the Popular Mind",
+   "publisher": "T. Fisher Unwin",
+   "place": "London"
+  },
+  {
+   "kind": "post",
+   "id": "1032367009902673920",
+   "q": "misunderstanding in communication => disagreement differing resolutions => conflict"
+  },
+  {
+   "kind": "post",
+   "id": "1032513341317677056",
+   "q": "a problem also occurs when you have a high resolution idea in your mindware for which you have many many lower resolution words attached"
+  },
+  {
+   "kind": "post",
+   "id": "1028619501900845056",
+   "q": "scaling ideological resolution as reflected in concrete actions taken and imbued into corporeal technology such as software"
+  },
+  {
+   "kind": "post",
+   "id": "1126956479376969728",
+   "q": "Go even further by zooming out at the ideology resolution. ... monotheistic Vs paganism (atheist)"
+  },
+  {
+   "kind": "book",
+   "author": "Dawkins, Richard",
+   "year": 1976,
+   "title": "The Selfish Gene",
+   "publisher": "Oxford University Press",
+   "place": "Oxford"
+  }
+ ]
+}

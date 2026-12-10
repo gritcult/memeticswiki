@@ -1,0 +1,176 @@
+{
+  "title": "David Hume",
+  "type": "person",
+  "short": "Scottish philosopher and historian (1711-1776) who explained general ideas by custom and the spread of opinions by sympathy and 'contagion'.",
+  "aliases": [
+    "Hume"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "7 May 1711 (26 April Old Style), Edinburgh, Scotland",
+    "Died": "25 August 1776, Edinburgh, Scotland",
+    "Nationality": "Scottish",
+    "Fields": "Philosophy, history, political economy",
+    "Known for": "Empiricism; the principles of association; custom; sympathy; his account of [[Abstract ideas|abstract ideas]]",
+    "Notable works": "A Treatise of Human Nature (1739 to 1740); An Enquiry Concerning Human Understanding (1748); The History of England (1754 to 1762)"
+  },
+  "lead": [
+    "**David Hume** (1711 to 1776) was a Scottish philosopher, historian and essayist of the Scottish Enlightenment, known for applying the experimental method to traditional problems of philosophy in A Treatise of Human Nature (1739 to 1740) and An Enquiry Concerning Human Understanding (1748).[1][2]",
+    "His work bears on [[Memetics|memetics]] in two ways. In the debate on [[Abstract ideas|abstract ideas]] he endorsed [[George Berkeley]]'s view that all general ideas are particular ones attached to a word, and explained how a word, by custom, keeps a whole set of resembling ideas ready to be called up.[3][4] And in his account of sympathy, and in his essay on national characters, he described opinions, passions and manners as passing from person to person by communication and spreading \"as it were, by contagion\" through a group, which he thought explained national character better than climate.[7][9]"
+  ],
+  "sections": [
+    {
+      "title": "Life",
+      "paras": [
+        "Hume was born in Edinburgh and studied at the University of Edinburgh from about the age of eleven. His family hoped he would take up the law, but he turned instead to philosophy, and he wrote most of A Treatise of Human Nature while living at La Flèche in France.[2] Books 1 and 2 appeared anonymously in 1739 and Book 3 in 1740, and the work made far less impact than he had hoped.[2] He was refused chairs at Edinburgh in 1745 and at Glasgow in 1751 and never held an academic post.[2] His Essays (1741 to 1742) and his six-volume History of England (1754 to 1762), written while he was librarian of the Advocates Library in Edinburgh, brought him far wider success.[2] He became private secretary to the British ambassador in Paris in 1763, and died in Edinburgh in 1776; his Dialogues Concerning Natural Religion appeared posthumously in 1779.[2]"
+      ]
+    },
+    {
+      "title": "Abstract ideas and custom",
+      "paras": [
+        "Hume opened the section 'Of abstract ideas' in the Treatise by crediting \"a great philosopher\", identified in a note as Berkeley, with showing that all general ideas are particular ones annexed to a term that gives them a wider use, and called this one of the greatest and most valuable discoveries of recent years.[3] Where Berkeley had argued against [[John Locke]]'s abstract ideas, Hume supplied a mechanism. When we notice a resemblance among objects we give them a common name; once we have the custom, hearing the name revives the idea of one of them, together with a readiness to produce any of the others as the occasion requires.[3][12] The other ideas are present not \"really and in fact\" but \"only in power\".[3] [[Don Garrett]] later called the group of ideas that a term can call up its 'revival set'.[5]",
+        "[[Bertrand Russell]] accepted much of this as a description of how we actually think, but argued in 1912 that Berkeley and Hume had not escaped universals, because the resemblance that groups the ideas together must itself be one.[10]"
+      ]
+    },
+    {
+      "title": "Association of ideas",
+      "paras": [
+        "Hume held that ideas are joined in the imagination not by any inseparable connection but by a \"gentle force, which commonly prevails\", and that the qualities which carry the mind from one idea to another are three: resemblance, contiguity in time or place, and cause and effect.[6] He thought this uniform force explained why different languages so nearly correspond.[6] In the Enquiry he made custom the basis of all reasoning about matters of fact, calling it \"the great guide of human life\".[8]"
+      ]
+    },
+    {
+      "title": "Sympathy and the contagion of manners",
+      "paras": [
+        "In Book 2 of the Treatise Hume wrote that no quality of human nature is more remarkable than the propensity to sympathise with others and \"to receive by communication their inclinations and sentiments\", even when they run against our own.[7] It shows most plainly in children, who embrace whatever opinion is put to them, but even people of sound judgement find it hard to hold out against their friends and companions; and he attributed the uniformity of temper and thinking within a nation to sympathy rather than to soil or climate.[7]",
+        "His essay 'Of National Characters' develops the point. \"The human mind is of a very imitative nature,\" it begins one argument, and people who often talk together acquire a likeness of manners and pass on vices and virtues alike, so that passions and inclinations run \"as it were, by contagion\" through a whole group of companions.[9] Surveying history and geography, he claimed to find everywhere signs of \"a sympathy or contagion of manners\" and none of the influence of air or climate, and he argued that nations in close contact through trade, travel or politics come to share manners in proportion to that contact.[9]"
+      ]
+    },
+    {
+      "title": "Later readings",
+      "paras": [
+        "[[Gilles Deleuze]]'s first book, Empiricism and Subjectivity (1953), was a study of Hume.[11] Don Garrett's Cognition and Commitment in Hume's Philosophy (1997) is a standard modern interpretation of the theory of abstract ideas.[5] For the wider dispute see [[Abstract ideas]], [[Abstraction (philosophy)]] and [[Nominalism]]."
+      ]
+    },
+    {
+      "title": "Selected works",
+      "paras": [
+        {
+          "list": [
+            "A Treatise of Human Nature (1739 to 1740).[2][3]",
+            "Essays, Moral and Political (1741 to 1742), later collected with additions including 'Of National Characters'.[2][9]",
+            "An Enquiry Concerning Human Understanding (1748; first titled Philosophical Essays concerning Human Understanding).[2][8]",
+            "The History of England, 6 volumes (1754 to 1762).[2]",
+            "Dialogues Concerning Natural Religion (1779).[2]"
+          ]
+        }
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstract ideas",
+    "George Berkeley",
+    "John Locke",
+    "Abstraction (philosophy)",
+    "Nominalism"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "David Hume (Q37160)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q37160"
+    },
+    {
+      "kind": "web",
+      "author": "Qu, Hsueh; Radcliffe, Elizabeth S.",
+      "title": "David Hume",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/hume/",
+      "date": "2026-06-16"
+    },
+    {
+      "kind": "archive",
+      "author": "Hume, David",
+      "year": 1739,
+      "title": "A Treatise of Human Nature, Book I, Part I, Section VII: Of Abstract Ideas",
+      "site": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/4705"
+    },
+    {
+      "kind": "archive",
+      "author": "Berkeley, George",
+      "year": 1710,
+      "title": "A Treatise Concerning the Principles of Human Knowledge, Introduction, sections 6-24",
+      "site": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/4723"
+    },
+    {
+      "kind": "book",
+      "author": "Garrett, Don",
+      "year": 1997,
+      "title": "Cognition and Commitment in Hume's Philosophy",
+      "publisher": "Oxford University Press"
+    },
+    {
+      "kind": "archive",
+      "author": "Hume, David",
+      "year": 1739,
+      "title": "A Treatise of Human Nature, Book I, Part I, Section IV: Of the Connexion or Association of Ideas",
+      "site": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/4705"
+    },
+    {
+      "kind": "archive",
+      "author": "Hume, David",
+      "year": 1739,
+      "title": "A Treatise of Human Nature, Book II, Part I, Section XI: Of the Love of Fame",
+      "site": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/4705"
+    },
+    {
+      "kind": "archive",
+      "author": "Hume, David",
+      "year": 1748,
+      "title": "An Enquiry Concerning Human Understanding, Sections III and V",
+      "site": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/9662"
+    },
+    {
+      "kind": "web",
+      "author": "Hume, David",
+      "title": "Of National Characters (Essays, Moral, Political, and Literary, Part 1)",
+      "site": "davidhume.org",
+      "url": "https://davidhume.org/texts/empl1/nc"
+    },
+    {
+      "kind": "book",
+      "author": "Russell, Bertrand",
+      "year": 1912,
+      "title": "The Problems of Philosophy",
+      "publisher": "Williams and Norgate",
+      "place": "London",
+      "pages": "chapter 9",
+      "url": "https://www.gutenberg.org/ebooks/5827"
+    },
+    {
+      "kind": "web",
+      "author": "Smith, Daniel; Protevi, John",
+      "title": "Gilles Deleuze",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/deleuze/",
+      "date": "2022-06-03"
+    },
+    {
+      "kind": "archive",
+      "author": "Locke, John",
+      "year": 1689,
+      "title": "An Essay Concerning Human Understanding (II.xi.9-10, III.iii.6-11, IV.vii.9), Project Gutenberg volumes 1 and 2",
+      "site": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10615"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "title": "Melanie Mitchell",
+  "type": "person",
+  "short": "American computer scientist at the Santa Fe Institute who built the Copycat analogy program with Douglas Hofstadter.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Artificial intelligence"
+  ],
+  "infobox": {
+    "Nationality": "American",
+    "Fields": "Computer science; analogy; complex systems",
+    "Known for": "Copycat; Complexity: A Guided Tour",
+    "Notable works": "Analogy-Making as Perception; Artificial Intelligence: A Guide for Thinking Humans"
+  },
+  "lead": [
+    "**Melanie Mitchell** is an American computer scientist, a professor at the Santa Fe Institute, known for work on analogical reasoning, complex systems and genetic algorithms.[1][2] She is part of the story of [[Douglas Hofstadter]]'s research on analogy as the author, with him, of the Copycat program.[3][4]"
+  ],
+  "sections": [
+    {
+      "title": "Copycat",
+      "paras": [
+        "Mitchell took her PhD in 1990 at the University of Michigan under Hofstadter and John Holland, developing the Copycat architecture.[2] Hofstadter's Fluid Analogies Research Group built computer models of high-level perception and analogy-making, including Copycat, developed with Mitchell, and described them in Fluid Concepts and Creative Analogies (1995).[3] Her 1990 paper with Hofstadter, \"The emergence of understanding in a computer model of concepts and analogy-making\", appeared in Physica D.[4]",
+        "Her book Analogy-Making as Perception is essentially a book about Copycat.[2]"
+      ]
+    },
+    {
+      "title": "Other work",
+      "paras": [
+        "Mitchell wrote An Introduction to Genetic Algorithms (MIT Press, 1996) and Complexity: A Guided Tour (Oxford University Press, 2009), which won the 2010 Phi Beta Kappa Science Book Award, and Artificial Intelligence: A Guide for Thinking Humans.[2] She also critiqued Stephen Wolfram's A New Kind of Science.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Douglas Hofstadter",
+    "Surfaces and Essences"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Melanie Mitchell (Q3304896)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3304896"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Melanie Mitchell",
+      "url": "https://en.wikipedia.org/wiki/Melanie_Mitchell"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Douglas R. Hofstadter",
+      "site": "Indiana University Honors and Awards",
+      "url": "https://honorsandawards.iu.edu/awards/honoree/1678.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Mitchell, Melanie; Hofstadter, Douglas R.",
+      "year": 1990,
+      "title": "The emergence of understanding in a computer model of concepts and analogy-making",
+      "journal": "Physica D: Nonlinear Phenomena",
+      "volume": "42",
+      "issue": "1 to 3",
+      "pages": "322 to 334",
+      "doi": "10.1016/0167-2789(90)90086-5"
+    }
+  ]
+}

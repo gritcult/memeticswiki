@@ -1,0 +1,83 @@
+{
+  "title": "Daniel Schacter",
+  "type": "person",
+  "short": "American psychologist (born 1952) who helped rehabilitate Richard Semon's theory of memory.",
+  "categories": [
+    "People",
+    "Cognitive science",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "17 June 1952",
+    "Nationality": "American",
+    "Fields": "Psychology, neuroscience of memory",
+    "Notable works": "Forgotten Ideas, Neglected Pioneers (2001)"
+  },
+  "lead": [
+    "**Daniel Schacter** (born 1952) is an American psychologist and neuroscientist.[1] He is known in memetics for his work on [[Richard Semon]] and his theory of memory.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Role in the rediscovery of Semon",
+      "paras": [
+        "In 1978 Schacter, James Eich and [[Endel Tulving]] published \"Richard Semon's theory of memory\" in the Journal of Verbal Learning and Verbal Behavior.[3] They argued that Semon's theory, with its two laws of engraphy (storage) and ecphory (retrieval), had anticipated much later work in memory research, at a time when his contemporaries attended almost only to storage.[4][2]",
+        "Schacter later wrote a book-length study, Forgotten Ideas, Neglected Pioneers: Richard Semon and the Story of Memory, published by Psychology Press in 2001.[5] Semon's word engram survived in memory research, and neuroscientists now use it for the physical trace of a memory in groups of cells.[4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Mneme",
+    "Richard Semon",
+    "Endel Tulving"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Daniel Schacter (Q369879)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q369879"
+    },
+    {
+      "kind": "paper",
+      "author": "Schacter, Daniel L.; Eich, James Eric; Tulving, Endel",
+      "year": 1978,
+      "title": "Richard Semon's theory of memory",
+      "journal": "Journal of Verbal Learning and Verbal Behavior",
+      "volume": "17",
+      "issue": "6",
+      "pages": "721 to 743",
+      "doi": "10.1016/S0022-5371(78)90443-7"
+    },
+    {
+      "kind": "paper",
+      "author": "Schacter, Daniel L.; Eich, James Eric; Tulving, Endel",
+      "year": 1978,
+      "title": "Richard Semon's theory of memory",
+      "journal": "Journal of Verbal Learning and Verbal Behavior",
+      "volume": "17",
+      "issue": "6",
+      "pages": "721 to 743",
+      "doi": "10.1016/S0022-5371(78)90443-7"
+    },
+    {
+      "kind": "paper",
+      "author": "Schacter, Daniel L.; Eich, James Eric; Tulving, Endel",
+      "year": 1978,
+      "title": "Richard Semon's theory of memory",
+      "journal": "Journal of Verbal Learning and Verbal Behavior",
+      "volume": "17",
+      "issue": "6",
+      "pages": "721 to 743",
+      "doi": "10.1016/S0022-5371(78)90443-7"
+    },
+    {
+      "kind": "book",
+      "author": "Schacter, Daniel L.",
+      "year": 2001,
+      "title": "Forgotten Ideas, Neglected Pioneers: Richard Semon and the Story of Memory",
+      "publisher": "Psychology Press",
+      "place": "Philadelphia",
+      "doi": "10.4324/9780203720134"
+    }
+  ]
+}

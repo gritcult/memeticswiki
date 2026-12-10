@@ -1,0 +1,52 @@
+{
+  "title": "Sean Hannity",
+  "type": "person",
+  "short": "American television and radio host (born 1961), named in the Mueller report among public figures who retweeted Internet Research Agency posts.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "30 December 1961",
+    "Nationality": "American",
+    "Fields": "Broadcasting; political commentary"
+  },
+  "lead": [
+    "**Sean Hannity** (born 1961) is an American television presenter and political commentator who hosts a programme on Fox News and the syndicated radio programme The Sean Hannity Show.[1] He is named in the Mueller report among the public figures who retweeted posts from fake accounts run by the [[Internet Research Agency]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Hannity began co-hosting Hannity & Colmes on Fox News in 1996, and his own Fox programme began in January 2009.[1] His radio show went into national syndication on 10 September 2001.[1]"
+      ]
+    },
+    {
+      "title": "Role in the Internet Research Agency case",
+      "paras": [
+        "The Mueller report states that the agency's accounts @jenn_abrams and @Pamela_Moore13 each had about 70,000 followers and were retweeted by public figures including [[Roger Stone]], Hannity and Michael Flynn Jr.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Internet Research Agency",
+    "Roger Stone"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Sean Hannity",
+      "url": "https://en.wikipedia.org/wiki/Sean_Hannity"
+    },
+    {
+      "kind": "web",
+      "author": "Mueller, Robert S., III",
+      "title": "Report on the Investigation into Russian Interference in the 2016 Presidential Election, Volume I",
+      "site": "U.S. Department of Justice",
+      "url": "https://www.justice.gov/archives/sco/file/1373816/dl",
+      "date": "2019-03",
+      "pages": "4, 14 to 29"
+    }
+  ]
+}

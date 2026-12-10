@@ -1,0 +1,55 @@
+{
+  "title": "Ben Goertzel",
+  "type": "person",
+  "short": "American researcher in artificial intelligence who co-founded the Global Brain Group in 1996.",
+  "aliases": [
+    "Goertzel"
+  ],
+  "categories": [
+    "People",
+    "Artificial intelligence",
+    "Cybernetics"
+  ],
+  "infobox": {
+    "Born": "8 December 1966",
+    "Nationality": "American",
+    "Fields": "Artificial intelligence, mathematics, bioinformatics",
+    "Known for": "Co-founding the Global Brain Group (1996)"
+  },
+  "lead": [
+    "**Ben Goertzel** (born 1966) is an American author and researcher in artificial intelligence, also trained in mathematics and bioinformatics.[1] He figures in the history of the [[Global brain]], the idea that humanity's networked communication works like a planetary nervous system, as the co-founder with [[Francis Heylighen]] of the Global Brain Group in 1996."
+  ],
+  "sections": [
+    {
+      "title": "Global Brain Group",
+      "paras": [
+        "In 1996 Heylighen and Goertzel set up the Global Brain Group, a discussion circle chaired by Heylighen.[2] Its members included [[Joël de Rosnay]], Valentin Turchin, [[Peter Russell]], Gottfried Mayer-Kress, [[Johan Bollen]], [[Cliff Joslyn]] and [[Pierre Lévy]].[2][3] The group was later replaced by the Global Brain Institute at the Free University of Brussels, set up in 2012.[2][3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Global brain",
+    "Francis Heylighen"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Ben Goertzel (Q4027185)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4027185"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis",
+      "title": "The Global Brain Group",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/GBRAIN-L.html",
+      "date": "2012-07-23"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Global brain",
+      "url": "https://en.wikipedia.org/wiki/Global_brain"
+    }
+  ]
+}

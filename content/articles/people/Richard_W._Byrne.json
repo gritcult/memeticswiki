@@ -1,0 +1,50 @@
+{
+  "title": "Richard W. Byrne",
+  "type": "person",
+  "short": "Psychologist at the University of St Andrews who, with Anne Russon, proposed program-level imitation in great apes (1998).",
+  "aliases": [
+    "Richard Byrne"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Fields": "Psychology; primate cognition",
+    "Notable works": "Learning by imitation: a hierarchical approach (1998, with Anne E. Russon)"
+  },
+  "lead": [
+    "**Richard W. Byrne** is a researcher of primate cognition and an emeritus professor at the University of St Andrews.[2][3] With Anne E. Russon he proposed in 1998 that imitation in great apes can work at two levels, copying the detailed sequence of actions or copying the broader structure of a behavioural programme.[1][2]",
+    "Their paper, Learning by imitation: a hierarchical approach, appeared in Behavioral and Brain Sciences.[2] They called the second level program-level imitation, a mechanism adapted to learning complex skills efficiently, and drew on wild mountain gorillas' food preparation and orangutans being rehabilitated to the wild.[1][2] Their work is cited in discussion of [[Imitation (memetics)|imitation]] as a basis of cultural transmission.[1]"
+  ],
+  "sections": [],
+  "see_also": [
+    "Imitation (memetics)"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Byrne, Richard W.; Russon, Anne E.",
+      "year": 1998,
+      "title": "Learning by imitation: A hierarchical approach",
+      "journal": "Behavioral and Brain Sciences",
+      "volume": "21",
+      "issue": "5",
+      "pages": "667-684",
+      "doi": "10.1017/S0140525X98001745"
+    },
+    {
+      "kind": "web",
+      "title": "Learning by imitation: a hierarchical approach",
+      "site": "University of St Andrews research portal",
+      "url": "https://research-portal.st-andrews.ac.uk/en/publications/learning-by-imitation-a-hierarchical-approach/"
+    },
+    {
+      "kind": "web",
+      "title": "Richard William Byrne (Q73255107)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q73255107"
+    }
+  ]
+}

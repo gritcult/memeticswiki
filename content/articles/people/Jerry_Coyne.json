@@ -1,0 +1,62 @@
+{
+  "title": "Jerry Coyne",
+  "type": "person",
+  "short": "American evolutionary biologist who reviewed Susan Blackmore's The Meme Machine in Nature under the title \"The self-centred meme\".",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Criticism",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "30 December 1949",
+    "Nationality": "American",
+    "Fields": "Evolutionary biology, speciation",
+    "Known for": "Why Evolution Is True (2009); Speciation (2004)"
+  },
+  "lead": [
+    "**Jerry Coyne** (born 1949) is an American evolutionary biologist, professor emeritus of ecology and evolution at the University of Chicago, whose research concerns speciation and the genetics of populations, often using fruit flies.[1][2] He is one of the critics of [[The Meme Machine]] (1999): his review of it in Nature was titled \"The self-centred meme\".[3]"
+  ],
+  "sections": [
+    {
+      "title": "Review of The Meme Machine",
+      "paras": [
+        "Susan Blackmore's book drew praise for its clarity and ambition, and criticism from biologists and social scientists, among them Coyne.[3] His review appeared in Nature in 1999.[3]"
+      ]
+    },
+    {
+      "title": "Books",
+      "paras": [
+        "Coyne wrote Speciation (2004) with [[H. Allen Orr]], and the popular books Why Evolution Is True (2009) and Faith Versus Fact (2015).[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "The Meme Machine",
+    "Susan Blackmore"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Jerry Coyne",
+      "url": "https://en.wikipedia.org/wiki/Jerry_Coyne"
+    },
+    {
+      "kind": "web",
+      "title": "Jerry Coyne (Q4227192)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4227192"
+    },
+    {
+      "kind": "paper",
+      "author": "Coyne, Jerry A.",
+      "year": 1999,
+      "title": "The self-centred meme",
+      "journal": "Nature",
+      "volume": "398",
+      "issue": "6730",
+      "pages": "767-768",
+      "doi": "10.1038/19677"
+    }
+  ]
+}

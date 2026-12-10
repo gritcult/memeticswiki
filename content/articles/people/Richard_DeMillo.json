@@ -1,0 +1,50 @@
+{
+  "title": "Richard DeMillo",
+  "type": "person",
+  "short": "American computer scientist (born 1947), co-author with Richard Lipton and Alan Perlis of a 1979 paper on proofs of programs that Edsger Dijkstra attacked.",
+  "aliases": [
+    "DeMillo",
+    "Richard A. DeMillo"
+  ],
+  "categories": [
+    "People",
+    "Computing"
+  ],
+  "infobox": {
+    "Born": "26 January 1947",
+    "Nationality": "American",
+    "Fields": "Computer science",
+    "Known for": "Mutation testing; differential fault analysis"
+  },
+  "lead": [
+    "**Richard Allan DeMillo** (born 26 January 1947, Hibbing, Minnesota) is an American computer scientist, educator and executive who is a professor at Georgia Tech.[1] He was a co-author, with [[Richard Lipton]] and [[Alan Perlis]], of a well-known paper on program verification that [[Edsger W. Dijkstra]] attacked as \"a political pamphlet from the Middle Ages\".[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "DeMillo took a B.A. in mathematics at the University of St. Thomas in 1969 and a Ph.D. at Georgia Tech in 1972.[1] Working with Lipton at Georgia Tech from 1976, he developed program mutation, the basis of mutation testing.[1] He later directed the Software Engineering Research Center at Purdue University, led the National Science Foundation's Computer and Computation Research Division, and was chief technology officer at Hewlett-Packard and dean of Georgia Tech's College of Computing.[1] In 2011 he published *Abelard to Apple* with MIT Press.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Edsger W. Dijkstra",
+    "Richard Lipton",
+    "Alan Perlis"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Richard DeMillo",
+      "url": "https://en.wikipedia.org/wiki/Richard_DeMillo"
+    },
+    {
+      "kind": "web",
+      "author": "Misra, Jayadev; Richards, Hamilton",
+      "title": "In Memoriam: Edsger Wybe Dijkstra (1930-2002), Memorial Resolution",
+      "site": "The University of Texas at Austin",
+      "url": "https://www.cs.utexas.edu/~EWD/MemRes(USLtr).pdf",
+      "date": "2003-08-25"
+    }
+  ]
+}

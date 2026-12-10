@@ -1,0 +1,69 @@
+{
+  "title": "Humberto Maturana",
+  "type": "person",
+  "short": "Chilean biologist and philosopher (1928 to 2021) who, with Francisco Varela, coined autopoiesis to describe living things as self-producing systems.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Cybernetics",
+    "Systems theory",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "14 September 1928",
+    "Died": "6 May 2021",
+    "Nationality": "Chilean",
+    "Fields": "Biology, philosophy",
+    "Known for": "Autopoiesis (with Francisco Varela)",
+    "Notable works": "Autopoiesis and Cognition: The Realization of the Living"
+  },
+  "lead": [
+    "**Humberto Maturana** (1928 to 2021) was a Chilean biologist and philosopher.[1] With Francisco Varela he coined the term [[Autopoiesis]] in the early 1970s to state what distinguishes living things from non-living ones, taking the biological cell as the model case.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Autopoiesis",
+      "paras": [
+        "Maturana and Varela described living systems as self-producing: a living system continually makes the components that make up the system.[2][4] Their book Autopoiesis and Cognition: The Realization of the Living presented the theory, and an earlier paper, \"Autopoiesis: The organization of living systems, its characterization and a model\", gave a formal model.[3][4]",
+        "The theory was presented as a new cybernetics fitted to the autonomy of living things, and it is closely associated with [[Second-order cybernetics]].[4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Autopoiesis",
+    "Second-order cybernetics",
+    "Francisco Varela"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Humberto Maturana (Q376452)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q376452"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Autopoiesis",
+      "url": "https://en.wikipedia.org/wiki/Autopoiesis"
+    },
+    {
+      "kind": "book",
+      "author": "Maturana, Humberto R.; Varela, Francisco J.",
+      "year": 1980,
+      "title": "Autopoiesis and Cognition: The Realization of the Living",
+      "publisher": "D. Reidel",
+      "place": "Dordrecht"
+    },
+    {
+      "kind": "paper",
+      "author": "Varela, F. G.; Maturana, H. R.; Uribe, R.",
+      "year": 1974,
+      "title": "Autopoiesis: The organization of living systems, its characterization and a model",
+      "journal": "BioSystems",
+      "volume": "5",
+      "issue": "4",
+      "pages": "187-196",
+      "doi": "10.1016/0303-2647(74)90031-8"
+    }
+  ]
+}

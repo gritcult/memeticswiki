@@ -1,0 +1,132 @@
+{
+  "title": "NATO Strategic Communications Centre of Excellence",
+  "type": "organisation",
+  "short": "A NATO-accredited research and training centre in Riga, Latvia, that studies strategic communications, disinformation and online manipulation.",
+  "aliases": [
+    "NATO StratCom COE",
+    "StratCom COE",
+    "NATO StratCom Centre of Excellence"
+  ],
+  "categories": [
+    "Organisations",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Location": "Riga, Latvia",
+    "Founded": "2014",
+    "NATO accreditation": "1 September 2014",
+    "Founding nations": "Estonia, Germany, Italy, Latvia, Lithuania, Poland, United Kingdom",
+    "Journal": "Defence Strategic Communications",
+    "Known for": "Research on Russian information operations, social media manipulation and bots"
+  },
+  "lead": [
+    "The **NATO Strategic Communications Centre of Excellence** (NATO StratCom COE) is a multinational research and training body based in Riga, Latvia. It was set up in 2014 and accredited by NATO on 1 September of that year, with the aim of improving the strategic communications of the alliance, its members and its partners.[1] Like other NATO centres of excellence it is funded and staffed by the countries that join it rather than being part of NATO's command structure.[1][2]",
+    "The centre is best known outside defence circles for its studies of [[Disinformation|disinformation]], automated accounts and paid fake engagement on social media, and for publishing [[Jeff Giesea]]'s 2015 essay \"It's Time to Embrace Memetic Warfare\" in the first issue of its journal, an early argument that Western militaries should treat [[Memetic warfare|memetic warfare]] as a serious discipline.[3][4]"
+  ],
+  "sections": [
+    {
+      "title": "History",
+      "paras": [
+        "According to the centre, it became operational in January 2014. Seven states signed its founding memoranda of understanding on 1 July 2014: Estonia, Germany, Italy, Latvia, Lithuania, Poland and the United Kingdom. NATO accredited it as a centre of excellence on 1 September 2014.[1] Other countries joined over the following decade, among them the Netherlands and Finland in 2016, Sweden in 2017, Canada in 2018, Slovakia in 2019, Denmark and the United States in 2020, Hungary in 2021 and Spain in 2024.[1]",
+        "Jānis Sārts, who had been state secretary of Latvia's Ministry of Defence, became the centre's second director in 2015. In a 2019 interview with the Atlantic Council he described its origins in a Latvian national effort to answer Russian [[Disinformation|disinformation]] around Latvia's 2012 referendum, which was later turned into a NATO centre, and said its mandate was to research information warfare, especially attempts to change behaviour, and to train military and civilian leaders.[2]",
+        "The centre held its first large conference, the Riga StratCom Dialogue, on 20 and 21 August 2015, under the title \"Perception Matters\"; it drew more than 200 participants and has since become an annual event.[5]"
+      ]
+    },
+    {
+      "title": "Organisation and work",
+      "paras": [
+        "The centre is governed by a steering committee with one voting representative from each participating nation, which approves its programme of work and budget. Latvia, as the framework nation, chairs the committee.[6] Its staff are drawn from military, government, academic and private sector backgrounds, and its activities include analysis, research, training and education.[1]",
+        "In the 2019 interview, Sārts said the centre does not run day-to-day monitoring of false stories. Instead it identifies trends in disinformation, publishes most of its reports openly and shares the rest with NATO headquarters and member governments, and advises countries on threats to their elections.[2]"
+      ]
+    },
+    {
+      "title": "Research on social media manipulation",
+      "paras": [
+        "From August 2017 the centre published *Robotrolling*, a quarterly report on automation in social media that tracked automated and inauthentic accounts, largely Russian-language, posting about NATO's presence in the Baltic states and Poland.[7][2]",
+        "In December 2019 it released *Falling Behind: How Social Media Companies are Failing to Combat Inauthentic Behaviour Online*, by Rolf Fredheim and Sebastian Bay. For the study the researchers spent 300 euros buying fake engagement on 105 posts on Facebook, Instagram, Twitter and YouTube: 3,530 comments, 25,750 likes, 20,000 views and 5,100 followers. Four weeks later, four in five of the purchased engagements were still online, and more than 95 per cent of the accounts they reported to the platforms were still active three weeks after the report.[8] The study showed how cheaply the appearance of popularity, a basic tool of [[Astroturfing|astroturfing]], could be bought.[8]"
+      ]
+    },
+    {
+      "title": "Defence Strategic Communications and memetic warfare",
+      "paras": [
+        "The centre publishes an academic journal, *Defence Strategic Communications*.[1] Its first volume, dated winter 2015, carried [[Jeff Giesea]]'s essay \"It's Time to Embrace Memetic Warfare\".[3] Giesea, an American entrepreneur, argued that NATO and its members had no developed vocabulary for strategic communications on social media and that memetic warfare, which he defined as competition over narrative, ideas and social control on social media, should move from the fringe into mainstream military thinking. He named the Riga centre as the body best placed to lead that work and proposed a cross-disciplinary summit on the subject.[3]",
+        "The essay later drew attention for reasons beyond its argument. In 2017 *Vice*'s Motherboard noted that Giesea had gone on to organise online support for [[Donald Trump]]'s 2016 campaign, and presented the article as part of the early history of the meme campaigns of that election, known to participants as the [[Great Meme War]].[4] The same article discussed it alongside [[Michael Prosser]]'s earlier Marine Corps paper as an early military treatment of the idea.[4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetic warfare",
+    "Jeff Giesea",
+    "Disinformation",
+    "Information warfare",
+    "Social bot",
+    "Computational propaganda"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "NATO Strategic Communications Centre of Excellence",
+      "title": "About NATO StratCom COE",
+      "site": "stratcomcoe.org",
+      "url": "https://stratcomcoe.org/about_us/about-nato-stratcom-coe/5"
+    },
+    {
+      "kind": "web",
+      "author": "Foster, Hal",
+      "title": "#StrongerWithAllies: Meet the Latvian who leads NATO's fight against fake news",
+      "site": "Atlantic Council, New Atlanticist",
+      "url": "https://www.atlanticcouncil.org/blogs/new-atlanticist/strongerwithallies-latvian-leads-nato-s-fight-against-fake-news/",
+      "date": "2019-03-19"
+    },
+    {
+      "kind": "paper",
+      "author": "Giesea, Jeff",
+      "year": 2015,
+      "title": "It's Time to Embrace Memetic Warfare",
+      "journal": "Defence Strategic Communications",
+      "volume": "1",
+      "pages": "67 to 75",
+      "doi": "10.30966/2018.RIGA.1.4",
+      "url": "https://stratcomcoe.org/publications/download/jeff_gisea.pdf"
+    },
+    {
+      "kind": "web",
+      "author": "Siegel, Jacob",
+      "title": "Is America Prepared for Meme Warfare?",
+      "site": "Vice (Motherboard)",
+      "url": "https://www.vice.com/en/article/meme-warfare/",
+      "date": "2017-01-31"
+    },
+    {
+      "kind": "web",
+      "author": "NATO Strategic Communications Centre of Excellence",
+      "title": "The Riga StratCom Dialogue: Perception Matters",
+      "site": "stratcomcoe.org",
+      "url": "https://stratcomcoe.org/events/rigastratcomdialogue-the-riga-stratcom-dialogue-perception-matters/13",
+      "date": "2015-08"
+    },
+    {
+      "kind": "web",
+      "author": "NATO Strategic Communications Centre of Excellence",
+      "title": "Structure: Steering Committee",
+      "site": "stratcomcoe.org",
+      "url": "https://stratcomcoe.org/about_us/structure/7"
+    },
+    {
+      "kind": "web",
+      "author": "NATO Strategic Communications Centre of Excellence",
+      "title": "Robotrolling 2017/1",
+      "site": "stratcomcoe.org",
+      "url": "https://stratcomcoe.org/publications/robotrolling-20171/203",
+      "date": "2017-08-31"
+    },
+    {
+      "kind": "web",
+      "author": "Fredheim, Rolf; Bay, Sebastian",
+      "title": "Falling Behind: How Social Media Companies are Failing to Combat Inauthentic Behaviour Online",
+      "site": "NATO Strategic Communications Centre of Excellence",
+      "url": "https://stratcomcoe.org/publications/how-social-media-companies-are-failing-to-combat-inauthentic-behaviour-online/33",
+      "date": "2019-12-05"
+    }
+  ]
+}

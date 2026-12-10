@@ -1,0 +1,45 @@
+{
+  "title": "Andrew G. Young",
+  "type": "person",
+  "short": "Psychologist and co-author, with Derek E. Lyons and Frank Keil, of the 2007 paper that named overimitation.",
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Memetics"
+  ],
+  "infobox": {
+    "Fields": "Developmental and cognitive psychology",
+    "Known for": "Co-authoring \"The hidden structure of overimitation\" (2007)"
+  },
+  "lead": [
+    "**Andrew G. Young** is a psychologist who, with [[Derek E. Lyons]] and Frank Keil, published \"The hidden structure of overimitation\" in the Proceedings of the National Academy of Sciences in 2007.[1] Its results are discussed in [[Imitation (memetics)]] and [[Social learning]].",
+    "The name is easily confused with that of the American politician Andrew Young, who is a different person."
+  ],
+  "sections": [
+    {
+      "title": "Contribution to memetics",
+      "paras": [
+        "Young was at the Department of Psychology of the University of Wisconsin in Madison when the paper appeared, while Lyons and Keil were at Yale.[1] They reported that children often copy an adult's unnecessary actions, and called this overimitation.[1] Their explanation was that children automatically encode an adult's intentional actions as causally meaningful, so that the habit is not only a social one.[1] The finding bears on memetics because it shows a form of copying that continues even when the copied action serves no purpose, which is the kind of faithful transmission that cultural evolution relies on."
+      ]
+    }
+  ],
+  "see_also": [
+    "Imitation (memetics)",
+    "Social learning",
+    "Derek E. Lyons"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Lyons, Derek E.; Young, Andrew G.; Keil, Frank C.",
+      "year": 2007,
+      "title": "The hidden structure of overimitation",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "104",
+      "issue": "50",
+      "pages": "19751-19756",
+      "doi": "10.1073/pnas.0704452104",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2148370"
+    }
+  ]
+}

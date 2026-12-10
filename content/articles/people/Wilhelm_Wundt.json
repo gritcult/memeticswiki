@@ -1,0 +1,55 @@
+{
+  "title": "Wilhelm Wundt",
+  "type": "person",
+  "short": "German physician, physiologist and philosopher (1832 to 1920), founder of the first formal psychological laboratory, at Leipzig in 1879.",
+  "aliases": [
+    "Wundt"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "16 August 1832",
+    "Died": "31 August 1920",
+    "Nationality": "German",
+    "Fields": "Psychology; physiology; philosophy",
+    "Known for": "The Leipzig psychology laboratory; Völkerpsychologie",
+    "Notable works": "Grundzüge der physiologischen Psychologie (1874); Völkerpsychologie (1900 to 1920)"
+  },
+  "lead": [
+    "**Wilhelm Wundt** (1832 to 1920) was a German physician, physiologist and philosopher who founded the first formal laboratory for psychological research, at the University of Leipzig in 1879.[1] The psychologist and philosopher [[James Mark Baldwin]] heard him lecture in Leipzig during a year in Germany after graduating from Princeton in 1884.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Wundt studied at Tübingen, Heidelberg and Berlin and took his medical doctorate at Heidelberg in 1856.[1] He became assistant to Hermann von Helmholtz in 1858, held a chair at Zurich, and moved to the University of Leipzig in 1875, where he taught until he retired in 1917.[1] His Leipzig laboratory is generally treated as the beginning of psychology as an independent discipline.[1]"
+      ]
+    },
+    {
+      "title": "Works",
+      "paras": [
+        "Wundt's Grundzüge der physiologischen Psychologie (1874) was an early textbook of experimental psychology.[1] His ten-volume Völkerpsychologie (1900 to 1920) treated language, myth and custom, and is a major work of cultural psychology.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "James Mark Baldwin"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Wilhelm Wundt",
+      "url": "https://en.wikipedia.org/wiki/Wilhelm_Wundt"
+    },
+    {
+      "kind": "web",
+      "author": "Boring, Edwin G.",
+      "title": "Baldwin, James Mark",
+      "site": "International Encyclopedia of the Social Sciences, via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/baldwin-james-mark"
+    }
+  ]
+}

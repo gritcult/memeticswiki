@@ -1,0 +1,56 @@
+{
+  "title": "Brian Massumi",
+  "type": "person",
+  "short": "Canadian philosopher and translator (born 1956) whose 1987 English translation introduced A Thousand Plateaus to Anglophone readers.",
+  "aliases": [
+    "Massumi"
+  ],
+  "categories": [
+    "People",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "8 May 1956",
+    "Nationality": "Canadian",
+    "Fields": "Philosophy, cultural theory, translation",
+    "Known for": "English translation of [[A Thousand Plateaus]] (1987)"
+  },
+  "lead": [
+    "**Brian Massumi** (born 1956) is a Canadian philosopher and social theorist.[1][3] He is known in this field as the translator of [[Gilles Deleuze]] and [[Félix Guattari]]'s [[A Thousand Plateaus]] into English, published by the University of Minnesota Press in 1987.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Translation of A Thousand Plateaus",
+      "paras": [
+        "Massumi's English version of A Thousand Plateaus: Capitalism and Schizophrenia appeared from the University of Minnesota Press at Minneapolis in 1987.[2] In his translator's foreword he presents the work as \"less a critique than a positive exercise in the affirmative 'nomad' thought called for in Anti-Oedipus\".[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "A Thousand Plateaus"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Brian Massumi (Q912704)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q912704"
+    },
+    {
+      "kind": "book",
+      "author": "Deleuze, Gilles; Guattari, Félix",
+      "year": 1987,
+      "title": "A Thousand Plateaus: Capitalism and Schizophrenia",
+      "translator": "Brian Massumi",
+      "publisher": "University of Minnesota Press",
+      "place": "Minneapolis",
+      "isbn": "978-0-8166-1402-8",
+      "url": "https://www.upress.umn.edu/book-division/books/a-thousand-plateaus"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Brian Massumi",
+      "url": "https://en.wikipedia.org/wiki/Brian_Massumi"
+    }
+  ]
+}

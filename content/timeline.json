@@ -1,0 +1,3451 @@
+{
+  "events": [
+    {
+      "year": 1870,
+      "date": "1870-05-30",
+      "text": "The physiologist Ewald Hering tells the Vienna Academy that memory is a general function of organised matter, an idea later built on by [[Richard Semon]].",
+      "topic": "precursors",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Semon, Richard",
+          "year": 1921,
+          "title": "The Mneme",
+          "publisher": "George Allen and Unwin",
+          "place": "London",
+          "url": "https://archive.org/details/cu31924100387210"
+        }
+      ]
+    },
+    {
+      "year": 1878,
+      "date": "1878",
+      "text": "Samuel Butler's Life and Habit treats heredity as a form of unconscious memory, a theme [[Richard Semon]] later systematised.",
+      "topic": "precursors",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Semon, Richard",
+          "year": 1921,
+          "title": "The Mneme",
+          "publisher": "George Allen and Unwin",
+          "place": "London",
+          "url": "https://archive.org/details/cu31924100387210"
+        }
+      ]
+    },
+    {
+      "year": 1884,
+      "date": "1884",
+      "topic": "abstraction",
+      "text": "Gottlob Frege publishes *Die Grundlagen der Arithmetik*, defining numbers through what concepts with equally many instances share, a landmark in the philosophy of [[Abstract object|abstract objects]].",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Frege, Gottlob",
+          "year": 1884,
+          "title": "Die Grundlagen der Arithmetik",
+          "publisher": "Wilhelm Koebner",
+          "place": "Breslau"
+        }
+      ]
+    },
+    {
+      "year": 1890,
+      "date": "1890",
+      "text": "[[Gabriel Tarde]] publishes [[The Laws of Imitation|Les lois de l'imitation]] in Paris, arguing that society is built from inventions copied from mind to mind.",
+      "topic": "precursors",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "Clark, Terry N.",
+          "title": "Tarde, Gabriel",
+          "site": "International Encyclopedia of the Social Sciences, via Encyclopedia.com",
+          "url": "https://www.encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/tarde-gabriel"
+        },
+        {
+          "kind": "paper",
+          "author": "Marsden, Paul",
+          "year": 2000,
+          "title": "Forefathers of Memetics: Gabriel Tarde and the Laws of Imitation",
+          "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+          "volume": "4",
+          "issue": "1",
+          "url": "http://cfpm.org/jom-emit/2000/vol4/marsden_p.html"
+        }
+      ]
+    },
+    {
+      "year": 1895,
+      "date": "1895",
+      "text": "[[Gustave Le Bon]] publishes [[The Crowd: A Study of the Popular Mind|Psychologie des foules]], claiming that ideas and emotions spread through crowds by contagion, like microbes.",
+      "topic": "precursors",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "Stoetzel, Jean",
+          "title": "Le Bon, Gustave",
+          "site": "International Encyclopedia of the Social Sciences, via Encyclopedia.com",
+          "url": "https://www.encyclopedia.com/people/social-sciences-and-law/sociology-biographies/gustave-le-bon"
+        },
+        {
+          "kind": "book",
+          "author": "Le Bon, Gustave",
+          "year": 1896,
+          "title": "The Crowd: A Study of the Popular Mind",
+          "publisher": "T. Fisher Unwin",
+          "place": "London",
+          "url": "https://www.gutenberg.org/ebooks/445"
+        }
+      ]
+    },
+    {
+      "year": 1895,
+      "date": "1895",
+      "text": "[[James Mark Baldwin]] publishes Mental Development in the Child and the Race, describing imitation as a circular reaction at the root of mental growth.",
+      "topic": "precursors",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Baldwin, James Mark",
+          "year": 1895,
+          "title": "Mental Development in the Child and the Race: Methods and Processes",
+          "publisher": "Macmillan",
+          "place": "New York and London",
+          "url": "https://archive.org/details/mentaldevelopmen00bald"
+        }
+      ]
+    },
+    {
+      "year": 1896,
+      "date": "1896-06",
+      "text": "[[James Mark Baldwin]]'s \"A New Factor in Evolution\" in The American Naturalist proposes organic selection, later called the Baldwin effect.",
+      "topic": "precursors",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Baldwin, James Mark",
+          "year": 1896,
+          "title": "A New Factor in Evolution",
+          "journal": "The American Naturalist",
+          "volume": "30",
+          "issue": "354",
+          "pages": "441 to 451",
+          "doi": "10.1086/276408"
+        }
+      ]
+    },
+    {
+      "year": 1896,
+      "date": "1896",
+      "text": "The English translation of Le Bon's book appears as [[The Crowd: A Study of the Popular Mind]], carrying [[Crowd psychology|crowd psychology]] to British and American readers.",
+      "topic": "precursors",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Le Bon, Gustave",
+          "year": 1896,
+          "title": "The Crowd: A Study of the Popular Mind",
+          "publisher": "T. Fisher Unwin",
+          "place": "London",
+          "url": "https://www.gutenberg.org/ebooks/445"
+        }
+      ]
+    },
+    {
+      "year": 1901,
+      "date": "1901",
+      "topic": "cybernetics",
+      "text": "Annie Besant and C. W. Leadbeater publish *Thought-Forms*, a Theosophical book claiming that thoughts and feelings take visible shapes, a source for later occult ideas of the [[Thoughtform|thoughtform]].",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Besant, Annie; Leadbeater, C. W.",
+          "year": 1901,
+          "title": "Thought-Forms",
+          "publisher": "Theosophical Publishing Society",
+          "place": "London"
+        }
+      ]
+    },
+    {
+      "year": 1901,
+      "date": "1901",
+      "text": "[[Gabriel Tarde]] publishes L'opinion et la foule, describing the public, people scattered but reading the same newspapers, as the successor to the crowd.",
+      "topic": "precursors",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "Clark, Terry N.",
+          "title": "Tarde, Gabriel",
+          "site": "International Encyclopedia of the Social Sciences, via Encyclopedia.com",
+          "url": "https://www.encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/tarde-gabriel"
+        }
+      ]
+    },
+    {
+      "year": 1902,
+      "date": "1902",
+      "text": "In Development and Evolution, [[James Mark Baldwin]] calls the passing on of tradition by imitation social heredity, an independent factor in evolution.",
+      "topic": "precursors",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Baldwin, James Mark",
+          "year": 1902,
+          "title": "Development and Evolution",
+          "publisher": "Macmillan",
+          "place": "New York",
+          "url": "https://archive.org/details/developmentande00baldgoog"
+        }
+      ]
+    },
+    {
+      "year": 1903,
+      "date": "1903-09",
+      "text": "Elsie Clews Parsons's English translation of Tarde's [[The Laws of Imitation]] is published in New York by Henry Holt.",
+      "topic": "precursors",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Tarde, Gabriel",
+          "year": 1903,
+          "title": "The Laws of Imitation",
+          "publisher": "Henry Holt and Company",
+          "place": "New York",
+          "url": "https://archive.org/details/lawsofimitation00tard"
+        }
+      ]
+    },
+    {
+      "year": 1904,
+      "date": "1904",
+      "text": "[[Richard Semon]] publishes Die Mneme, coining [[Mneme|mneme]] for the capacity of living matter to retain experience and engram for the trace it leaves.",
+      "topic": "precursors",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "Hoßfeld, Uwe",
+          "title": "Semon, Richard",
+          "site": "Neue Deutsche Biographie 24 (2010), via Deutsche Biographie",
+          "url": "https://www.deutsche-biographie.de/sfz121204.html"
+        },
+        {
+          "kind": "book",
+          "author": "Semon, Richard",
+          "year": 1921,
+          "title": "The Mneme",
+          "publisher": "George Allen and Unwin",
+          "place": "London",
+          "url": "https://archive.org/details/cu31924100387210"
+        }
+      ]
+    },
+    {
+      "year": 1921,
+      "date": "1921",
+      "text": "Louis Simon's English translation of Semon's [[Mneme|The Mneme]] appears, and Bertrand Russell adopts Semon's mnemic terminology in The Analysis of Mind.",
+      "topic": "precursors",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Semon, Richard",
+          "year": 1921,
+          "title": "The Mneme",
+          "publisher": "George Allen and Unwin",
+          "place": "London",
+          "url": "https://archive.org/details/cu31924100387210"
+        },
+        {
+          "kind": "book",
+          "author": "Russell, Bertrand",
+          "year": 1921,
+          "title": "The Analysis of Mind",
+          "publisher": "George Allen and Unwin",
+          "place": "London",
+          "url": "https://www.gutenberg.org/ebooks/2529"
+        }
+      ]
+    },
+    {
+      "year": 1921,
+      "date": "1921",
+      "text": "Sigmund Freud's Massenpsychologie und Ich-Analyse (Group Psychology and the Analysis of the Ego) devotes its first chapter after the introduction to a long commentary on Le Bon's crowd theory.",
+      "topic": "precursors",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Freud, Sigmund",
+          "year": 1922,
+          "title": "Group Psychology and the Analysis of the Ego",
+          "publisher": "International Psycho-Analytical Press",
+          "place": "London and Vienna",
+          "url": "https://www.gutenberg.org/ebooks/35877"
+        }
+      ]
+    },
+    {
+      "year": 1922,
+      "date": "1922",
+      "topic": "warfare",
+      "text": "Walter Lippmann's *Public Opinion* argues that people act on simplified pictures in their heads and describes the manufacture of consent by those who shape them.",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Lippmann, Walter",
+          "year": 1922,
+          "title": "Public Opinion",
+          "publisher": "Harcourt, Brace",
+          "place": "New York"
+        }
+      ]
+    },
+    {
+      "year": 1924,
+      "date": "1924",
+      "text": "Floyd Allport's Social Psychology rejects the idea of a crowd mind: in a crowd, he writes, the individual behaves as he would alone, only more so.",
+      "topic": "precursors",
+      "sources": [
+        {
+          "kind": "chapter",
+          "author": "Allport, Floyd Henry",
+          "year": 1924,
+          "title": "Response to Social Stimulation in the Crowd",
+          "book": "Social Psychology",
+          "publisher": "Houghton Mifflin",
+          "place": "Boston",
+          "pages": "292 to 319",
+          "url": "https://brocku.ca/MeadProject/Allport/1924/1924_12.html"
+        }
+      ]
+    },
+    {
+      "year": 1928,
+      "date": "1928",
+      "topic": "warfare",
+      "text": "[[Edward Bernays]] publishes [[Propaganda (book)|Propaganda]], defending the deliberate shaping of mass opinion by experts as necessary in a democracy.",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Bernays, Edward L.",
+          "year": 1928,
+          "title": "Propaganda",
+          "publisher": "Horace Liveright",
+          "place": "New York"
+        }
+      ]
+    },
+    {
+      "year": 1928,
+      "date": "1928",
+      "topic": "cybernetics",
+      "text": "Édouard Le Roy's *Les origines humaines et l'évolution de l'intelligence* presents the [[Noosphere|noosphere]], a layer of thought around the Earth, an idea he developed with [[Pierre Teilhard de Chardin]].",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Vidal, Clément",
+          "year": 2021,
+          "title": "Pierre Teilhard de Chardin: a visionary in controversy",
+          "journal": "History and Philosophy of the Life Sciences",
+          "doi": "10.1007/s40656-021-00475-7",
+          "volume": "43"
+        }
+      ]
+    },
+    {
+      "year": 1929,
+      "date": "1929",
+      "topic": "cybernetics",
+      "text": "Alexandra David-Néel's *Mystiques et magiciens du Thibet* describes the [[Tulpa|tulpa]], a being said to be created by concentrated thought, bringing the term to Western readers.",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "David-Néel, Alexandra",
+          "year": 1929,
+          "title": "Mystiques et magiciens du Thibet",
+          "publisher": "Plon",
+          "place": "Paris"
+        }
+      ]
+    },
+    {
+      "year": 1931,
+      "date": "1931-12-28",
+      "topic": "abstraction",
+      "text": "[[Alfred Korzybski]] presents \"A Non-Aristotelian System and its Necessity for Rigour in Mathematics and Physics\" at a scientific meeting in New Orleans, the paper in which his line that a map is not the territory first appears. See [[Map and territory]].",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Korzybski, Alfred",
+          "year": 1933,
+          "title": "Science and Sanity: An Introduction to Non-Aristotelian Systems and General Semantics",
+          "publisher": "International Non-Aristotelian Library Publishing Company",
+          "place": "Lancaster, Pennsylvania"
+        }
+      ]
+    },
+    {
+      "year": 1933,
+      "date": "1933",
+      "topic": "abstraction",
+      "text": "Korzybski publishes [[Science and Sanity]], founding [[General semantics|general semantics]], a discipline for keeping words and abstractions distinct from the things they stand for.",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Korzybski, Alfred",
+          "year": 1933,
+          "title": "Science and Sanity: An Introduction to Non-Aristotelian Systems and General Semantics",
+          "publisher": "International Non-Aristotelian Library Publishing Company",
+          "place": "Lancaster, Pennsylvania"
+        },
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Mission and History",
+          "site": "Institute of General Semantics",
+          "url": "https://generalsemantics.org/Mission-History"
+        }
+      ]
+    },
+    {
+      "year": 1933,
+      "date": "1933",
+      "topic": "warfare",
+      "text": "The Nazi government creates a Ministry of Propaganda and Public Enlightenment under Joseph Goebbels to control the press, radio, film and the arts. See [[Propaganda]].",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Ministry of Propaganda and Public Enlightenment",
+          "site": "United States Holocaust Memorial Museum, Holocaust Encyclopedia",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/ministry-of-propaganda-and-public-enlightenment"
+        }
+      ]
+    },
+    {
+      "year": 1937,
+      "date": "1937",
+      "topic": "warfare",
+      "text": "The Institute for Propaganda Analysis is founded in New York and publishes its list of seven propaganda devices, from name calling to the bandwagon, to teach the public to spot persuasion.",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Sproule, J. Michael",
+          "year": 2001,
+          "title": "Authorship and origins of the seven propaganda devices: a research note",
+          "journal": "Rhetoric and Public Affairs",
+          "doi": "10.1353/rap.2001.0014",
+          "volume": "4",
+          "pages": "135-143"
+        }
+      ]
+    },
+    {
+      "year": 1938,
+      "date": "1938",
+      "topic": "abstraction",
+      "text": "Korzybski establishes the Institute of General Semantics in Chicago to teach and publish his system.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Mission and History",
+          "site": "Institute of General Semantics",
+          "url": "https://generalsemantics.org/Mission-History"
+        }
+      ]
+    },
+    {
+      "year": 1943,
+      "date": "1943-01",
+      "topic": "cybernetics",
+      "text": "Arturo Rosenblueth, [[Norbert Wiener]] and Julian Bigelow publish \"Behavior, Purpose and Teleology\", explaining purposeful action in animals and machines by negative feedback.",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Rosenblueth, Arturo; Wiener, Norbert; Bigelow, Julian",
+          "year": 1943,
+          "title": "Behavior, Purpose and Teleology",
+          "journal": "Philosophy of Science",
+          "doi": "10.1086/286788",
+          "volume": "10",
+          "pages": "18-24"
+        }
+      ]
+    },
+    {
+      "year": 1945,
+      "date": "1945",
+      "topic": "abstraction",
+      "text": "Samuel Eilenberg and Saunders Mac Lane publish \"General theory of natural equivalences\", founding [[Category theory|category theory]], mathematics about structure-preserving maps between structures.",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Eilenberg, Samuel; MacLane, Saunders",
+          "year": 1945,
+          "title": "General theory of natural equivalences",
+          "journal": "Transactions of the American Mathematical Society",
+          "doi": "10.1090/S0002-9947-1945-0013131-6",
+          "volume": "58",
+          "pages": "231-294"
+        }
+      ]
+    },
+    {
+      "year": 1945,
+      "date": "1945",
+      "topic": "cybernetics",
+      "text": "[[Vladimir Vernadsky]]'s essay \"The biosphere and the noösphere\" appears in American Scientist, presenting the noosphere as the stage at which human thought becomes a geological force.",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Vernadsky, W. I.",
+          "year": 1945,
+          "title": "The biosphere and the noösphere",
+          "journal": "American Scientist",
+          "volume": "33"
+        },
+        {
+          "kind": "paper",
+          "author": "Vidal, Clément",
+          "year": 2021,
+          "title": "Pierre Teilhard de Chardin: a visionary in controversy",
+          "journal": "History and Philosophy of the Life Sciences",
+          "doi": "10.1007/s40656-021-00475-7",
+          "volume": "43"
+        }
+      ]
+    },
+    {
+      "year": 1946,
+      "date": "1946",
+      "topic": "cybernetics",
+      "text": "The Macy conferences on circular causal and feedback mechanisms begin in New York, bringing together the group that founded [[Cybernetics|cybernetics]]; ten meetings run until 1953.",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Heims, Steve J.",
+          "year": 1991,
+          "title": "The Cybernetics Group",
+          "publisher": "MIT Press",
+          "place": "Cambridge, Massachusetts"
+        }
+      ]
+    },
+    {
+      "year": 1948,
+      "date": "1948",
+      "topic": "cybernetics",
+      "text": "Wiener publishes *Cybernetics: Or Control and Communication in the Animal and the Machine*, naming the new science of feedback and information.",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Wiener, Norbert",
+          "year": 1948,
+          "title": "Cybernetics: Or Control and Communication in the Animal and the Machine",
+          "publisher": "Technology Press and John Wiley",
+          "place": "New York"
+        }
+      ]
+    },
+    {
+      "year": 1949,
+      "date": "1949",
+      "topic": "abstraction",
+      "text": "[[S. I. Hayakawa]] publishes [[Language in Thought and Action]], a revision of his 1941 bestseller *Language in Action*; its abstraction ladder becomes the best-known teaching image of the [[Ladder of abstraction|ladder of abstraction]].",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Hayakawa, S. I.",
+          "year": 1949,
+          "title": "Language in Thought and Action",
+          "publisher": "Harcourt, Brace",
+          "place": "New York"
+        },
+        {
+          "kind": "book",
+          "author": "Hayakawa, S. I.",
+          "year": 1941,
+          "title": "Language in Action",
+          "publisher": "Harcourt, Brace",
+          "place": "New York"
+        }
+      ]
+    },
+    {
+      "year": 1953,
+      "date": "1953-06",
+      "text": "George Gaylord Simpson's paper \"The Baldwin Effect\" gives [[James Mark Baldwin]]'s organic selection the name it now carries.",
+      "topic": "cultural evolution",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Simpson, George Gaylord",
+          "year": 1953,
+          "title": "The Baldwin Effect",
+          "journal": "Evolution",
+          "volume": "7",
+          "issue": "2",
+          "pages": "110 to 117",
+          "doi": "10.1111/j.1558-5646.1953.tb00069.x"
+        }
+      ]
+    },
+    {
+      "year": 1955,
+      "date": "1955",
+      "topic": "cybernetics",
+      "text": "Teilhard de Chardin's *Le Phénomène humain* is published after his death in April 1955, setting out evolution as rising complexity and consciousness that culminates in the noosphere.",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Teilhard de Chardin, Pierre",
+          "year": 1955,
+          "title": "Le Phénomène humain",
+          "publisher": "Éditions du Seuil",
+          "place": "Paris"
+        },
+        {
+          "kind": "paper",
+          "author": "Vidal, Clément",
+          "year": 2021,
+          "title": "Pierre Teilhard de Chardin: a visionary in controversy",
+          "journal": "History and Philosophy of the Life Sciences",
+          "doi": "10.1007/s40656-021-00475-7",
+          "volume": "43"
+        }
+      ]
+    },
+    {
+      "year": 1956,
+      "date": "1956-03",
+      "topic": "abstraction",
+      "text": "George A. Miller's \"The magical number seven, plus or minus two\" describes how memory recodes information into larger units, or chunks. See [[Chunking (psychology)]].",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Miller, George A.",
+          "year": 1956,
+          "title": "The magical number seven, plus or minus two: some limits on our capacity for processing information",
+          "journal": "Psychological Review",
+          "doi": "10.1037/h0043158",
+          "volume": "63",
+          "pages": "81-97"
+        }
+      ]
+    },
+    {
+      "year": 1956,
+      "date": "1956-05",
+      "topic": "warfare",
+      "text": "Guy Debord and Gil J. Wolman publish \"Mode d'emploi du détournement\" in the Belgian journal Les Lèvres nues, a guide to [[Détournement|détournement]], turning existing images and texts against their original meaning.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "Debord, Guy; Wolman, Gil J.",
+          "title": "A User's Guide to Détournement",
+          "site": "Bureau of Public Secrets",
+          "url": "https://www.bopsecrets.org/SI/detourn.htm"
+        }
+      ]
+    },
+    {
+      "year": 1956,
+      "date": "1956",
+      "topic": "cybernetics",
+      "text": "W. Ross Ashby publishes *An Introduction to Cybernetics*, the standard textbook of the field, including his law of requisite variety.",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Ashby, W. Ross",
+          "year": 1956,
+          "title": "An Introduction to Cybernetics",
+          "publisher": "Chapman and Hall",
+          "place": "London"
+        }
+      ]
+    },
+    {
+      "year": 1956,
+      "date": "1956",
+      "topic": "cybernetics",
+      "text": "[[Gregory Bateson]], Don Jackson, Jay Haley and John Weakland publish \"Toward a theory of schizophrenia\", introducing the double bind as a pathology of communication.",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Bateson, Gregory; Jackson, Don D.; Haley, Jay; Weakland, John",
+          "year": 1956,
+          "title": "Toward a theory of schizophrenia",
+          "journal": "Behavioral Science",
+          "doi": "10.1002/bs.3830010402",
+          "volume": "1",
+          "pages": "251-264"
+        }
+      ]
+    },
+    {
+      "year": 1957,
+      "date": "1957-07",
+      "topic": "warfare",
+      "text": "The [[Situationist International]] is founded at a meeting in Cosio di Arroscia, Italy; it lasts until 1972.",
+      "sources": [
+        {
+          "kind": "wikipedia",
+          "title": "Situationist International",
+          "url": "https://en.wikipedia.org/wiki/Situationist_International"
+        }
+      ]
+    },
+    {
+      "year": 1960,
+      "date": "1960-11",
+      "topic": "cultural evolution",
+      "text": "[[Donald T. Campbell]] argues in Psychological Review that all growth of knowledge, from animal learning to creative thought, works by blind variation and selective retention, a Darwinian model of ideas.",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Campbell, Donald T.",
+          "year": 1960,
+          "title": "Blind variation and selective retentions in creative thought as in other knowledge processes",
+          "journal": "Psychological Review",
+          "doi": "10.1037/h0040373",
+          "volume": "67",
+          "pages": "380-400"
+        }
+      ]
+    },
+    {
+      "year": 1961,
+      "date": "1961",
+      "topic": "cultural evolution",
+      "text": "[[René Girard]] publishes *Mensonge romantique et vérité romanesque* (Deceit, Desire and the Novel), the first statement of [[Mimetic theory|mimetic desire]]: people learn what to want by copying the desires of others.",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Girard, René",
+          "year": 1961,
+          "title": "Mensonge romantique et vérité romanesque",
+          "publisher": "Bernard Grasset",
+          "place": "Paris"
+        }
+      ]
+    },
+    {
+      "year": 1966,
+      "date": "1966-11",
+      "text": "The anthropologist [[F. T. Cloak]] proposes the unit of cultural instruction, whatever is passed on when a cultural trait spreads, as the cultural analogue of the gene.",
+      "topic": "precursors",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Cloak, F. T., Jr.",
+          "year": 1966,
+          "title": "Cultural Microevolution",
+          "journal": "Research Previews",
+          "volume": "13",
+          "pages": "7 to 10",
+          "url": "http://www.tedcloak.com/uploads/4/5/3/7/45374411/cultural_microevolution.pdf"
+        }
+      ]
+    },
+    {
+      "year": 1967,
+      "date": "1967",
+      "topic": "warfare",
+      "text": "Debord publishes *La Société du spectacle* (The Society of the Spectacle), describing a society in which social relations are mediated by images.",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Debord, Guy",
+          "year": 1967,
+          "title": "La Société du spectacle",
+          "publisher": "Buchet-Chastel",
+          "place": "Paris"
+        }
+      ]
+    },
+    {
+      "year": 1968,
+      "date": "1968-05",
+      "topic": "abstraction",
+      "text": "[[Edsger W. Dijkstra]] describes the THE multiprogramming system as a stack of layers, each hiding the one below, an early model of the [[Abstraction layer|abstraction layer]].",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Dijkstra, Edsger W.",
+          "year": 1968,
+          "title": "The structure of the 'THE'-multiprogramming system",
+          "journal": "Communications of the ACM",
+          "doi": "10.1145/363095.363143",
+          "volume": "11",
+          "pages": "341-346"
+        }
+      ]
+    },
+    {
+      "year": 1970,
+      "date": "1970",
+      "topic": "warfare",
+      "text": "Marshall McLuhan writes in *Culture Is Our Business* that a third world war would be a guerrilla [[Information warfare|information war]] with no line between soldiers and civilians.",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "McLuhan, Marshall",
+          "year": 1970,
+          "title": "Culture Is Our Business",
+          "publisher": "McGraw-Hill",
+          "place": "New York",
+          "pages": "66"
+        }
+      ]
+    },
+    {
+      "year": 1971,
+      "date": "1971",
+      "topic": "internet memes",
+      "text": "Herbert Simon argues that a wealth of information creates a poverty of attention, the starting point for later talk of an [[Attention economy|attention economy]].",
+      "sources": [
+        {
+          "kind": "chapter",
+          "author": "Simon, Herbert A.",
+          "year": 1971,
+          "title": "Designing organizations for an information-rich world",
+          "book": "Computers, Communications, and the Public Interest",
+          "editor": "Greenberger, Martin",
+          "publisher": "Johns Hopkins Press",
+          "place": "Baltimore"
+        }
+      ]
+    },
+    {
+      "year": 1972,
+      "date": "1972-10",
+      "topic": "abstraction",
+      "text": "In his Turing Award lecture \"The Humble Programmer\", Dijkstra argues that the point of abstraction is to create a new level at which one can be precise, not to be vague.",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Dijkstra, Edsger W.",
+          "year": 1972,
+          "title": "The humble programmer",
+          "journal": "Communications of the ACM",
+          "doi": "10.1145/355604.361591",
+          "volume": "15",
+          "pages": "859-866"
+        }
+      ]
+    },
+    {
+      "year": 1972,
+      "date": "1972",
+      "topic": "cybernetics",
+      "text": "Bateson's *Steps to an Ecology of Mind* collects his essays treating mind as a property of systems of information, difference and feedback.",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Bateson, Gregory",
+          "year": 1972,
+          "title": "Steps to an Ecology of Mind",
+          "publisher": "Chandler Publishing",
+          "place": "San Francisco"
+        }
+      ]
+    },
+    {
+      "year": 1972,
+      "date": "1972",
+      "topic": "cultural evolution",
+      "text": "Girard's *La Violence et le sacré* (Violence and the Sacred) extends mimetic theory to the scapegoat mechanism, in which a community ends spreading rivalry by uniting against one victim.",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Girard, René",
+          "year": 1972,
+          "title": "La Violence et le sacré",
+          "publisher": "Bernard Grasset",
+          "place": "Paris"
+        }
+      ]
+    },
+    {
+      "year": 1972,
+      "date": "1972",
+      "topic": "cybernetics",
+      "text": "Humberto Maturana and Francisco Varela publish *De máquinas y seres vivos* in Santiago, introducing [[Autopoiesis|autopoiesis]], the self-production that defines living systems; an English paper follows in 1974.",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Maturana, Humberto; Varela, Francisco",
+          "year": 1972,
+          "title": "De máquinas y seres vivos",
+          "publisher": "Editorial Universitaria",
+          "place": "Santiago"
+        },
+        {
+          "kind": "paper",
+          "author": "Varela, F. G.; Maturana, H. R.; Uribe, R.",
+          "year": 1974,
+          "title": "Autopoiesis: the organization of living systems, its characterization and a model",
+          "journal": "BioSystems",
+          "doi": "10.1016/0303-2647(74)90031-8",
+          "volume": "5",
+          "pages": "187-196"
+        }
+      ]
+    },
+    {
+      "year": 1973,
+      "date": "1973-03",
+      "topic": "cultural evolution",
+      "text": "[[Luigi Luca Cavalli-Sforza]] and [[Marcus Feldman]] publish the first of their \"Models for cultural inheritance\", applying the mathematics of population genetics to learned traits.",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Cavalli-Sforza, L. L.; Feldman, M. W.",
+          "year": 1973,
+          "title": "Models for cultural inheritance I. Group mean and within group variation",
+          "journal": "Theoretical Population Biology",
+          "doi": "10.1016/0040-5809(73)90005-1",
+          "volume": "4",
+          "pages": "42-55"
+        }
+      ]
+    },
+    {
+      "year": 1974,
+      "date": "1974-04",
+      "topic": "abstraction",
+      "text": "Barbara Liskov and Stephen Zilles publish \"Programming with abstract data types\", a foundation of data abstraction in [[Abstraction (computer science)|programming languages]].",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Liskov, Barbara; Zilles, Stephen",
+          "year": 1974,
+          "title": "Programming with abstract data types",
+          "journal": "ACM SIGPLAN Notices",
+          "doi": "10.1145/942572.807045",
+          "volume": "9",
+          "pages": "50-59"
+        }
+      ]
+    },
+    {
+      "year": 1974,
+      "date": "1974",
+      "topic": "cultural evolution",
+      "text": "Campbell names [[Evolutionary epistemology|evolutionary epistemology]] in his essay for a volume on the philosophy of Karl Popper, treating knowledge itself as a product of variation and selection.",
+      "sources": [
+        {
+          "kind": "chapter",
+          "author": "Campbell, Donald T.",
+          "year": 1974,
+          "title": "Evolutionary epistemology",
+          "book": "The Philosophy of Karl Popper",
+          "editor": "Schilpp, Paul Arthur",
+          "publisher": "Open Court",
+          "place": "La Salle, Illinois",
+          "pages": "413-463"
+        }
+      ]
+    },
+    {
+      "year": 1974,
+      "date": "1974",
+      "topic": "cybernetics",
+      "text": "Heinz von Foerster's *Cybernetics of Cybernetics* separates the cybernetics of observed systems from the cybernetics of observing systems, the core of [[Second-order cybernetics|second-order cybernetics]].",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Scott, Bernard",
+          "year": 2004,
+          "title": "Second-order cybernetics: an historical introduction",
+          "journal": "Kybernetes",
+          "doi": "10.1108/03684920410556007",
+          "volume": "33",
+          "pages": "1365-1378"
+        }
+      ]
+    },
+    {
+      "year": 1975,
+      "date": "1975-07",
+      "text": "[[F. T. Cloak]]'s \"Is a Cultural Ethology Possible?\" separates i-culture, the instructions in people's heads, from m-culture, their products, and argues that we work for our cultural instructions.",
+      "topic": "precursors",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Cloak, F. T., Jr.",
+          "year": 1975,
+          "title": "Is a Cultural Ethology Possible?",
+          "journal": "Human Ecology",
+          "volume": "3",
+          "issue": "3",
+          "pages": "161 to 182",
+          "doi": "10.1007/BF01531639"
+        }
+      ]
+    },
+    {
+      "year": 1975,
+      "date": "1975-09",
+      "topic": "abstraction",
+      "text": "Eleanor Rosch reports that people judge members of a category by their likeness to a central prototype, changing the study of [[Concept formation|concept formation]].",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Rosch, Eleanor",
+          "year": 1975,
+          "title": "Cognitive representations of semantic categories",
+          "journal": "Journal of Experimental Psychology: General",
+          "doi": "10.1037/0096-3445.104.3.192",
+          "volume": "104",
+          "pages": "192-233"
+        }
+      ]
+    },
+    {
+      "year": 1975,
+      "date": "1975",
+      "topic": "cultural evolution",
+      "text": "E. O. Wilson publishes *Sociobiology: The New Synthesis*, carrying evolutionary explanations of social behaviour from insects to humans and setting off a long public dispute. See [[Sociobiology]].",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Wilson, Edward O.",
+          "year": 1975,
+          "title": "Sociobiology: The New Synthesis",
+          "publisher": "Belknap Press of Harvard University Press",
+          "place": "Cambridge, Massachusetts"
+        }
+      ]
+    },
+    {
+      "year": 1976,
+      "date": "1976",
+      "text": "[[Richard Dawkins]]'s [[The Selfish Gene]] coins the word [[Meme|meme]] in its last chapter, \"Memes: the new replicators\".",
+      "topic": "memetics",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Dawkins, Richard",
+          "year": 1976,
+          "title": "The Selfish Gene",
+          "publisher": "Oxford University Press",
+          "place": "Oxford"
+        },
+        {
+          "kind": "web",
+          "author": "",
+          "title": "The Selfish Gene: 40th Anniversary edition",
+          "site": "Oxford University Press",
+          "url": "https://india.oup.com/product/the-selfish-gene-9780198788607/"
+        }
+      ]
+    },
+    {
+      "year": 1977,
+      "date": "1977",
+      "topic": "cybernetics",
+      "text": "[[Valentin Turchin]] publishes *The Phenomenon of Science: A Cybernetic Approach to Human Evolution*, built around the [[Metasystem transition|metasystem transition]], in which a new level of control emerges over many copies of an older system.",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Turchin, Valentin F.",
+          "year": 1977,
+          "title": "The Phenomenon of Science: A Cybernetic Approach to Human Evolution",
+          "publisher": "Columbia University Press",
+          "place": "New York"
+        }
+      ]
+    },
+    {
+      "year": 1978,
+      "date": "1978",
+      "topic": "cybernetics",
+      "text": "Peter J. Carroll first issues *Liber Null*, later one of the defining texts of [[Chaos magic|chaos magic]], which treats belief as a tool to be adopted and dropped at will.",
+      "sources": [
+        {
+          "kind": "wikipedia",
+          "title": "Peter J. Carroll",
+          "url": "https://en.wikipedia.org/wiki/Peter_J._Carroll"
+        },
+        {
+          "kind": "book",
+          "author": "Carroll, Peter J.",
+          "year": 1987,
+          "title": "Liber Null and Psychonaut",
+          "publisher": "Samuel Weiser",
+          "place": "York Beach, Maine"
+        }
+      ]
+    },
+    {
+      "year": 1979,
+      "date": "1979",
+      "text": "[[Douglas Hofstadter]] publishes [[Gödel, Escher, Bach]], arguing that minds and selves arise from self-referential patterns he calls [[Strange loop|strange loops]]; it wins the Pulitzer Prize in 1980.",
+      "topic": "abstraction",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Hofstadter, Douglas R.",
+          "year": 1979,
+          "title": "Gödel, Escher, Bach: an Eternal Golden Braid",
+          "publisher": "Basic Books",
+          "place": "New York"
+        },
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Douglas R. Hofstadter",
+          "site": "Indiana University Honors and Awards",
+          "url": "https://honorsandawards.iu.edu/awards/honoree/1678.html"
+        }
+      ]
+    },
+    {
+      "year": 1980,
+      "date": "1980",
+      "topic": "cybernetics",
+      "text": "Gilles Deleuze and Félix Guattari publish *Mille plateaux* ([[A Thousand Plateaus]]), whose opening plateau sets the [[Rhizome (philosophy)|rhizome]], a network without centre or hierarchy, against the tree.",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Deleuze, Gilles; Guattari, Félix",
+          "year": 1980,
+          "title": "Mille plateaux",
+          "publisher": "Les Éditions de Minuit",
+          "place": "Paris"
+        },
+        {
+          "kind": "book",
+          "author": "Deleuze, Gilles; Guattari, Félix",
+          "year": 1987,
+          "title": "A Thousand Plateaus: Capitalism and Schizophrenia",
+          "publisher": "University of Minnesota Press",
+          "place": "Minneapolis",
+          "translator": "Massumi, Brian"
+        }
+      ]
+    },
+    {
+      "year": 1980,
+      "date": "1980",
+      "topic": "abstraction",
+      "text": "[[George Lakoff]] and Mark Johnson publish [[Metaphors We Live By]], founding the theory of [[Conceptual metaphor|conceptual metaphor]]: abstract ideas are understood through concrete, bodily experience.",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Lakoff, George; Johnson, Mark",
+          "year": 1980,
+          "title": "Metaphors We Live By",
+          "publisher": "University of Chicago Press",
+          "place": "Chicago"
+        }
+      ]
+    },
+    {
+      "year": 1981,
+      "date": "1981",
+      "topic": "cultural evolution",
+      "text": "Cavalli-Sforza and Feldman publish [[Cultural Transmission and Evolution]]: A Quantitative Approach, with formal models of [[Cultural transmission|cultural transmission]] from parents, from other elders and between peers.",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Cavalli-Sforza, L. L.; Feldman, M. W.",
+          "year": 1981,
+          "title": "Cultural Transmission and Evolution: A Quantitative Approach",
+          "publisher": "Princeton University Press",
+          "place": "Princeton"
+        }
+      ]
+    },
+    {
+      "year": 1981,
+      "date": "1981",
+      "text": "Charles Lumsden and Edward O. Wilson's Genes, Mind, and Culture introduces the [[Culturgen|culturgen]] as the basic unit of culture in a model of [[Gene-culture coevolution|gene-culture coevolution]].",
+      "topic": "cultural evolution",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Lumsden, Charles J.; Wilson, Edward O.",
+          "year": 1981,
+          "title": "Genes, Mind, and Culture: The Coevolutionary Process",
+          "publisher": "Harvard University Press",
+          "place": "Cambridge, Massachusetts"
+        },
+        {
+          "kind": "web",
+          "author": "Medawar, P. B.",
+          "title": "Stretch Genes",
+          "site": "The New York Review of Books",
+          "url": "https://www.nybooks.com/articles/1981/07/16/stretch-genes/",
+          "date": "1981-07-16"
+        }
+      ]
+    },
+    {
+      "year": 1982,
+      "date": "1982-09-19",
+      "topic": "internet memes",
+      "text": "Scott Fahlman proposes the sideways smiley :-) on a Carnegie Mellon University message board to mark jokes; the convention spreads to other universities and research labs.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "Fahlman, Scott E.",
+          "title": "Smiley Lore :-)",
+          "site": "Carnegie Mellon University School of Computer Science",
+          "url": "https://www.cs.cmu.edu/~sef/sefSmiley.htm"
+        }
+      ]
+    },
+    {
+      "year": 1982,
+      "date": "1982",
+      "text": "In The Extended Phenotype, [[Richard Dawkins]] redefines the [[Meme|meme]] as a structure stored in the brain rather than the behaviour or artefact it produces.",
+      "topic": "memetics",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Maynard Smith, John",
+          "year": 1982,
+          "title": "Genes and Memes",
+          "journal": "London Review of Books",
+          "volume": "4",
+          "issue": "2",
+          "url": "https://www.lrb.co.uk/the-paper/v04/n02/john-maynard-smith/genes-and-memes"
+        }
+      ]
+    },
+    {
+      "year": 1982,
+      "date": "1982",
+      "topic": "cybernetics",
+      "text": "Peter Russell's *The Global Brain* argues that communication links between people are joining humanity into one planetary mind, the [[Global brain|global brain]].",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "Ferguson, Marilyn",
+          "title": "Foreword to The Global Brain",
+          "site": "peterrussell.com",
+          "url": "https://www.peterrussell.com/GB/GBForeword.html"
+        }
+      ]
+    },
+    {
+      "year": 1983,
+      "date": "1983-01",
+      "text": "[[Douglas Hofstadter]]'s [[Metamagical Themas]] column in Scientific American on viral sentences and self-replicating structures introduces memes to a wide readership.",
+      "topic": "memetics",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Hofstadter, Douglas R.",
+          "year": 1983,
+          "title": "Metamagical Themas: Virus-like sentences and self-replicating structures",
+          "journal": "Scientific American",
+          "volume": "248",
+          "issue": "1",
+          "pages": "14",
+          "doi": "10.1038/scientificamerican0183-14"
+        }
+      ]
+    },
+    {
+      "year": 1983,
+      "date": "1983-07",
+      "topic": "warfare",
+      "text": "An anonymous letter in the Indian newspaper Patriot claims that the US military created AIDS, the opening of a Soviet bloc [[Disinformation|disinformation]] campaign known as Operation INFEKTION or Operation Denver.",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Boghardt, Thomas",
+          "year": 2009,
+          "title": "Soviet Bloc Intelligence and Its AIDS Disinformation Campaign",
+          "journal": "Studies in Intelligence",
+          "volume": "53",
+          "url": "https://www.cia.gov/resources/csi/static/1-Operation_INFEKTION_Soviet_Bloc_AIDS_Disinformation_Campaign.pdf"
+        },
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Operation \"Denver\": KGB and Stasi Disinformation regarding AIDS",
+          "site": "Wilson Center",
+          "url": "https://www.wilsoncenter.org/blog-post/operation-denver-kgb-and-stasi-disinformation-regarding-aids"
+        }
+      ]
+    },
+    {
+      "year": 1984,
+      "date": "1984",
+      "topic": "warfare",
+      "text": "The sound collage band Negativland uses the phrase [[Culture jamming|culture jamming]] on its radio show and album *Over the Edge Vol. 1: JamCon '84*, borrowing from the jamming of radio signals.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Over The Edge Vol. 1: JamCon '84",
+          "site": "Negativland",
+          "url": "https://negativland.com/products/004-ote-1-jamcon-84"
+        },
+        {
+          "kind": "wikipedia",
+          "title": "Negativland",
+          "url": "https://en.wikipedia.org/wiki/Negativland"
+        }
+      ]
+    },
+    {
+      "year": 1985,
+      "date": "1985-03",
+      "topic": "cultural evolution",
+      "text": "[[Dan Sperber]] proposes an [[Epidemiology of representations|epidemiology of representations]] in the journal Man: culture is to be explained by how mental and public representations are distributed and transformed across a population.",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Sperber, Dan",
+          "year": 1985,
+          "title": "Anthropology and psychology: towards an epidemiology of representations",
+          "journal": "Man",
+          "doi": "10.2307/2802222",
+          "volume": "20",
+          "pages": "73-89"
+        }
+      ]
+    },
+    {
+      "year": 1985,
+      "date": "1985",
+      "text": "In the book version of [[Metamagical Themas]], Hofstadter reports Arel Lucas's suggestion that the study of memes be called [[Memetics|memetics]].",
+      "topic": "memetics",
+      "sources": [
+        {
+          "kind": "chapter",
+          "author": "Hofstadter, Douglas R.",
+          "year": 1985,
+          "title": "On Viral Sentences and Self-Replicating Structures",
+          "book": "Metamagical Themas: Questing for the Essence of Mind and Pattern",
+          "publisher": "Basic Books",
+          "place": "New York"
+        }
+      ]
+    },
+    {
+      "year": 1985,
+      "date": "1985",
+      "topic": "warfare",
+      "text": "Senator Lloyd Bentsen, faced with a flood of letters organised by the insurance industry, says he can tell grass roots from AstroTurf, giving [[Astroturfing|astroturfing]] its name.",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Ostler, Rosemarie",
+          "year": 2011,
+          "title": "Slinging Mud: Rude Nicknames, Scurrilous Slogans, and Insulting Slang from Two Centuries of American Politics",
+          "publisher": "Penguin Books",
+          "place": "New York"
+        },
+        {
+          "kind": "wikipedia",
+          "title": "Astroturfing",
+          "url": "https://en.wikipedia.org/wiki/Astroturfing"
+        }
+      ]
+    },
+    {
+      "year": 1985,
+      "date": "1985",
+      "topic": "cultural evolution",
+      "text": "[[Robert Boyd]] and [[Peter Richerson]] publish [[Culture and the Evolutionary Process]], the founding text of [[Dual inheritance theory|dual inheritance theory]], with models of biased learning such as [[Conformist transmission|conformist transmission]].",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Boyd, Robert; Richerson, Peter J.",
+          "year": 1985,
+          "title": "Culture and the Evolutionary Process",
+          "publisher": "University of Chicago Press",
+          "place": "Chicago"
+        }
+      ]
+    },
+    {
+      "year": 1989,
+      "date": "1989-10-27",
+      "text": "[[Daniel Dennett]] gives the Mandel Lecture to the American Society for Aesthetics in New York, published in 1990 as \"Memes and the Exploitation of Imagination\", with the slogan that a scholar is just a library's way of making another library.",
+      "topic": "memetics",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Dennett, Daniel C.",
+          "year": 1990,
+          "title": "Memes and the Exploitation of Imagination",
+          "journal": "The Journal of Aesthetics and Art Criticism",
+          "volume": "48",
+          "issue": "2",
+          "pages": "127 to 135",
+          "doi": "10.2307/430902"
+        }
+      ]
+    },
+    {
+      "year": 1989,
+      "date": "1989-10",
+      "topic": "warfare",
+      "text": "William S. Lind and four co-authors describe \"fourth generation\" war in the Marine Corps Gazette, a generational model later stretched to [[Fifth-generation warfare|fifth-generation warfare]] fought through information and perception.",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Lind, William S.; Nightengale, Keith; Schmitt, John F.; Sutton, Joseph W.; Wilson, Gary I.",
+          "year": 1989,
+          "title": "The Changing Face of War: Into the Fourth Generation",
+          "journal": "Marine Corps Gazette",
+          "volume": "73"
+        }
+      ]
+    },
+    {
+      "year": 1989,
+      "date": "1989",
+      "topic": "cybernetics",
+      "text": "Valentin Turchin and Cliff Joslyn start the [[Principia Cybernetica Project]], a collaborative attempt to build an evolutionary-cybernetic philosophy; [[Francis Heylighen]] joins its editorial board in 1990.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "History of the Principia Cybernetica Project",
+          "site": "Principia Cybernetica Web",
+          "url": "http://pespmc1.vub.ac.be/HISTORY.html"
+        },
+        {
+          "kind": "web",
+          "author": "Joslyn, Cliff",
+          "title": "First public introduction of the Principia Cybernetica Project",
+          "site": "Principia Cybernetica Web",
+          "url": "http://pespmc1.vub.ac.be/FPUBINT.html"
+        }
+      ]
+    },
+    {
+      "year": 1989,
+      "date": "1989",
+      "topic": "warfare",
+      "text": "[[Kalle Lasn]] and Bill Schmalz found the Adbusters Media Foundation in Vancouver; its magazine [[Adbusters]] becomes the main outlet of culture jamming.",
+      "sources": [
+        {
+          "kind": "wikipedia",
+          "title": "Adbusters",
+          "url": "https://en.wikipedia.org/wiki/Adbusters"
+        }
+      ]
+    },
+    {
+      "year": 1990,
+      "date": "1990",
+      "text": "Glenn Grant compiles the [[Memetic Lexicon]], about forty terms for how ideas spread, from host and vector to toxic meme.",
+      "topic": "memetics",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "Grant, Glenn",
+          "title": "Memetic Lexicon",
+          "site": "Principia Cybernetica Web",
+          "url": "https://pespmc1.vub.ac.be/MEMLEX.html",
+          "date": "1990"
+        }
+      ]
+    },
+    {
+      "year": 1990,
+      "date": "1990",
+      "topic": "internet memes",
+      "text": "[[Mike Godwin]] starts seeding [[Godwin's law]] on Usenet: as an online discussion grows longer, a comparison to Nazis or Hitler becomes ever more likely. He meant it as a counter-meme to careless comparisons.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Godwin's Law",
+          "site": "Know Your Meme",
+          "url": "https://knowyourmeme.com/memes/godwins-law"
+        },
+        {
+          "kind": "paper",
+          "author": "Godwin, Mike",
+          "year": 1994,
+          "title": "Meme, Counter-meme",
+          "journal": "Wired",
+          "volume": "2.10"
+        }
+      ]
+    },
+    {
+      "year": 1991,
+      "date": "1991",
+      "text": "Dennett's Consciousness Explained describes human consciousness as a huge complex of memes running as a virtual machine on the brain.",
+      "topic": "memetics",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Dennett, Daniel C.",
+          "year": 1991,
+          "title": "Consciousness Explained",
+          "publisher": "Little, Brown",
+          "place": "Boston",
+          "pages": "210"
+        }
+      ]
+    },
+    {
+      "year": 1991,
+      "date": "1991",
+      "topic": "abstraction",
+      "text": "Francisco Varela, Evan Thompson and Eleanor Rosch publish *The Embodied Mind*, an early statement of [[Embodied cognition|embodied cognition]].",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Varela, Francisco J.; Thompson, Evan; Rosch, Eleanor",
+          "year": 1991,
+          "title": "The Embodied Mind: Cognitive Science and Human Experience",
+          "publisher": "MIT Press",
+          "place": "Cambridge, Massachusetts"
+        }
+      ]
+    },
+    {
+      "year": 1991,
+      "date": "1991",
+      "topic": "cultural evolution",
+      "text": "William H. Durham publishes *Coevolution: Genes, Culture, and Human Diversity*, a set of case studies in [[Gene-culture coevolution|gene-culture coevolution]].",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Durham, William H.",
+          "year": 1991,
+          "title": "Coevolution: Genes, Culture, and Human Diversity",
+          "publisher": "Stanford University Press",
+          "place": "Stanford"
+        }
+      ]
+    },
+    {
+      "year": 1992,
+      "date": "1992-10",
+      "topic": "internet memes",
+      "text": "Sushil Bikhchandani, David Hirshleifer and Ivo Welch model fads and customs as [[Information cascade|informational cascades]], in which people rationally copy those before them and ignore their own information.",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Bikhchandani, Sushil; Hirshleifer, David; Welch, Ivo",
+          "year": 1992,
+          "title": "A theory of fads, fashion, custom, and cultural change as informational cascades",
+          "journal": "Journal of Political Economy",
+          "doi": "10.1086/261849",
+          "volume": "100",
+          "pages": "992-1026"
+        }
+      ]
+    },
+    {
+      "year": 1993,
+      "date": "1993",
+      "text": "Dawkins's essay \"Viruses of the Mind\", dated 1991, is published in Dennett and His Critics, comparing religious faith to a computer virus.",
+      "topic": "memetics",
+      "sources": [
+        {
+          "kind": "chapter",
+          "author": "Dawkins, Richard",
+          "year": 1993,
+          "title": "Viruses of the Mind",
+          "book": "Dennett and His Critics: Demystifying Mind",
+          "editor": "Dahlbom, Bo",
+          "publisher": "Blackwell",
+          "pages": "13 to 27",
+          "url": "https://www.bactra.org/Dawkins/viruses-of-the-mind.html"
+        }
+      ]
+    },
+    {
+      "year": 1993,
+      "date": "1993",
+      "topic": "warfare",
+      "text": "Mark Dery's pamphlet *Culture Jamming: Hacking, Slashing and Sniping in the Empire of Signs* spreads the term to a wider audience.",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Dery, Mark",
+          "year": 1993,
+          "title": "Culture Jamming: Hacking, Slashing and Sniping in the Empire of Signs",
+          "publisher": "Open Magazine Pamphlet Series",
+          "place": "Westfield, New Jersey"
+        }
+      ]
+    },
+    {
+      "year": 1994,
+      "date": "1994-10",
+      "topic": "internet memes",
+      "text": "Godwin's \"Meme, Counter-meme\" in Wired tells how he spread his law on purpose, one of the earliest uses of the word meme for ideas travelling on the internet.",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Godwin, Mike",
+          "year": 1994,
+          "title": "Meme, Counter-meme",
+          "journal": "Wired",
+          "volume": "2.10"
+        },
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Godwin's Law",
+          "site": "Know Your Meme",
+          "url": "https://knowyourmeme.com/memes/godwins-law"
+        }
+      ]
+    },
+    {
+      "year": 1995,
+      "date": "1995",
+      "text": "Dennett's [[Darwin's Dangerous Idea]] presents natural selection as a universal acid and asks, in its chapter \"The Cranes of Culture\", whether there could be a science of memetics.",
+      "topic": "memetics",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Dennett, Daniel C.",
+          "year": 1995,
+          "title": "Darwin's Dangerous Idea: Evolution and the Meanings of Life",
+          "publisher": "Simon and Schuster",
+          "place": "New York",
+          "isbn": "978-0-684-80290-9"
+        },
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Darwin's dangerous idea (Simon and Schuster, 1995), table of contents",
+          "site": "Open Library",
+          "url": "https://openlibrary.org/books/OL1122267M"
+        }
+      ]
+    },
+    {
+      "year": 1995,
+      "date": "1995",
+      "topic": "warfare",
+      "text": "Martin Libicki's *What Is Information Warfare?* sorts [[Information warfare|information warfare]] into seven forms, including psychological, electronic and hacker warfare, and questions whether it is one thing at all.",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Libicki, Martin C.",
+          "year": 1995,
+          "title": "What Is Information Warfare?",
+          "publisher": "National Defense University Press",
+          "place": "Washington, DC"
+        }
+      ]
+    },
+    {
+      "year": 1995,
+      "date": "1995",
+      "topic": "cybernetics",
+      "text": "The [[Cybernetic Culture Research Unit]] (Ccru) forms at the University of Warwick around [[Sadie Plant]] and [[Nick Land]]; it later continues outside the university.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "Reynolds, Simon",
+          "title": "Renegade Academia: The Cybernetic Culture Research Unit",
+          "site": "Energy Flash",
+          "url": "https://energyflashbysimonreynolds.blogspot.com/2009/11/renegade-academia-cybernetic-culture.html",
+          "date": "2009-11-03"
+        }
+      ]
+    },
+    {
+      "year": 1996,
+      "date": "1996-12",
+      "topic": "internet memes",
+      "text": "Jeffrey Rayport's Fast Company article \"The Virus of Marketing\" uses the virus as a model for spreading a brand message, an early use of what became [[Viral marketing|viral marketing]].",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Rayport, Jeffrey",
+          "year": 1996,
+          "title": "The Virus of Marketing",
+          "journal": "Fast Company"
+        },
+        {
+          "kind": "wikipedia",
+          "title": "Jeffrey Rayport",
+          "url": "https://en.wikipedia.org/wiki/Jeffrey_Rayport"
+        }
+      ]
+    },
+    {
+      "year": 1996,
+      "date": "1996",
+      "topic": "internet memes",
+      "text": "A computer-animated dancing baby, made as a sample file for the Character Studio animation software, spreads by email and later appears on the television series Ally McBeal.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Dancing Baby Creator Michael Girard Discusses Designing The First Internet Meme 26 Years After It Swept The Web Via Email Chains",
+          "site": "Know Your Meme",
+          "url": "https://knowyourmeme.com/editorials/interviews/dancing-baby-creator-michael-girard-discusses-designing-the-first-internet-meme-26-years-after-it-swept-the-web-via-email-chains"
+        },
+        {
+          "kind": "web",
+          "author": "",
+          "title": "A Brief History Of The Dancing Baby Meme",
+          "site": "TechCrunch",
+          "url": "https://techcrunch.com/2014/06/15/a-brief-history-of-the-dancing-baby-meme",
+          "date": "2014-06-15"
+        }
+      ]
+    },
+    {
+      "year": 1996,
+      "date": "1996",
+      "topic": "cultural evolution",
+      "text": "Sperber's *Explaining Culture: A Naturalistic Approach* questions whether ideas replicate faithfully enough to be memes, and argues that minds pull variants towards stable forms, the root of [[Cultural attraction theory|cultural attraction theory]].",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Sperber, Dan",
+          "year": 1996,
+          "title": "Explaining Culture: A Naturalistic Approach",
+          "publisher": "Blackwell",
+          "place": "Oxford"
+        }
+      ]
+    },
+    {
+      "year": 1996,
+      "date": "1996",
+      "text": "[[Aaron Lynch]] publishes [[Thought Contagion]], one of the first popular books on memes, sorting the ways a belief can spread itself into seven modes of transmission.",
+      "topic": "memetics",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Lynch, Aaron",
+          "year": 1996,
+          "title": "Thought Contagion: How Belief Spreads Through Society: The New Science of Memes",
+          "publisher": "Basic Books",
+          "place": "New York",
+          "isbn": "0-465-08466-4"
+        },
+        {
+          "kind": "paper",
+          "author": "Marsden, Paul",
+          "year": 1999,
+          "title": "Review of Thought Contagion: How Belief Spreads through Society by Aaron Lynch",
+          "journal": "Journal of Artificial Societies and Social Simulation",
+          "volume": "2",
+          "issue": "2",
+          "url": "https://jasss.soc.surrey.ac.uk/2/2/review4.html"
+        }
+      ]
+    },
+    {
+      "year": 1996,
+      "date": "1996",
+      "text": "[[Richard Brodie]], the original author of Microsoft Word, publishes [[Virus of the Mind]]: The New Science of the Meme.",
+      "topic": "memetics",
+      "sources": [
+        {
+          "kind": "archive",
+          "author": "Brodie, Richard",
+          "year": 2001,
+          "title": "Virus of the Mind (book page)",
+          "site": "Meme Central, Wayback Machine capture of 6 April 2001",
+          "url": "https://web.archive.org/web/20010406135528/http://www.memecentral.com/votm.htm"
+        }
+      ]
+    },
+    {
+      "year": 1997,
+      "date": "1997-04-07",
+      "topic": "internet memes",
+      "text": "Michael Goldhaber's \"The attention economy and the net\" in First Monday argues that attention, not information, is the scarce resource of the online world.",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Goldhaber, Michael H.",
+          "year": 1997,
+          "title": "The attention economy and the Net",
+          "journal": "First Monday",
+          "doi": "10.5210/fm.v2i4.519",
+          "volume": "2"
+        }
+      ]
+    },
+    {
+      "year": 1997,
+      "date": "1997-05",
+      "text": "The [[Journal of Memetics]]: Evolutionary Models of Information Transmission publishes its first issue online, hosted by the Centre for Policy Modelling at Manchester Metropolitan University.",
+      "topic": "memetics",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "The Editors",
+          "year": 1997,
+          "title": "Editorial",
+          "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+          "volume": "1",
+          "pages": "1 to 2",
+          "url": "http://cfpm.org/jom-emit/1997/vol1/editorial.html"
+        },
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Information about JoM-EMIT",
+          "site": "Journal of Memetics: Evolutionary Models of Information Transmission",
+          "url": "http://cfpm.org/jom-emit/about.html"
+        }
+      ]
+    },
+    {
+      "year": 1997,
+      "date": "1997-06-26",
+      "text": "In The New York Review of Books Stephen Jay Gould calls Darwin's Dangerous Idea an ultra-Darwinian manifesto and argues that cultural change is Lamarckian, better pictured as infection than evolution.",
+      "topic": "memetics",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "Gould, Stephen Jay",
+          "title": "Evolution: The Pleasures of Pluralism",
+          "site": "The New York Review of Books",
+          "url": "https://www.nybooks.com/articles/1997/06/26/evolution-the-pleasures-of-pluralism/",
+          "date": "1997-06-26"
+        }
+      ]
+    },
+    {
+      "year": 1997,
+      "date": "1997",
+      "topic": "cybernetics",
+      "text": "Sadie Plant publishes *Zeros + Ones: Digital Women + the New Technoculture*, linking weaving, women's work and computing.",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Plant, Sadie",
+          "year": 1997,
+          "title": "Zeros + Ones: Digital Women + the New Technoculture",
+          "publisher": "Fourth Estate",
+          "place": "London"
+        }
+      ]
+    },
+    {
+      "year": 1998,
+      "date": "1998-08",
+      "text": "The Journal of Memetics and the [[Principia Cybernetica Project]] hold a Symposium on Memetics at the International Congress on Cybernetics in Namur, Belgium.",
+      "topic": "memetics",
+      "sources": [
+        {
+          "kind": "web",
+          "title": "Symposium on Memetics: Evolutionary Models of Information Transmission, 15th International Congress on Cybernetics, Namur, 24 to 28 August 1998",
+          "site": "Principia Cybernetica Web",
+          "url": "https://pespmc1.vub.ac.be/MEMETSY.html"
+        }
+      ]
+    },
+    {
+      "year": 1998,
+      "date": "1998",
+      "topic": "internet memes",
+      "text": "Deidre LaCarte builds the Hampster Dance page on GeoCities, rows of animated hamsters set to a sped-up song; after a slow start it becomes one of the first web fads.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Hampster Dance",
+          "site": "Know Your Meme",
+          "url": "https://knowyourmeme.com/memes/hampster-dance"
+        }
+      ]
+    },
+    {
+      "year": 1998,
+      "date": "1998",
+      "text": "Paul Marsden argues in the [[Journal of Memetics]] that memetics and [[Social contagion|social contagion]] research are two sides of the same coin.",
+      "topic": "memetics",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Marsden, Paul",
+          "year": 1998,
+          "title": "Memetics and Social Contagion: Two Sides of the Same Coin?",
+          "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+          "volume": "2",
+          "url": "http://cfpm.org/jom-emit/1998/vol2/marsden_p.html"
+        }
+      ]
+    },
+    {
+      "year": 1999,
+      "date": "1999-02",
+      "topic": "warfare",
+      "text": "Two Chinese air force colonels, Qiao Liang and Wang Xiangsui, publish *Unrestricted Warfare*, arguing that future conflict will use every means, including finance, law, media and networks.",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Qiao Liang; Wang Xiangsui",
+          "year": 1999,
+          "title": "Unrestricted Warfare",
+          "publisher": "PLA Literature and Arts Publishing House",
+          "place": "Beijing"
+        },
+        {
+          "kind": "wikipedia",
+          "title": "Unrestricted Warfare",
+          "url": "https://en.wikipedia.org/wiki/Unrestricted_Warfare"
+        }
+      ]
+    },
+    {
+      "year": 1999,
+      "date": "1999-06",
+      "text": "[[Robert Aunger]] convenes the conference \"Do Memes Account for Culture?\" at King's College, Cambridge, where memeticists meet sceptical anthropologists, psychologists and biologists.",
+      "topic": "memetics",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Aunger, Robert",
+          "year": 1999,
+          "title": "A Report on the Conference \"Do Memes Account for Culture?\" Held at King's College, Cambridge",
+          "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+          "volume": "3",
+          "pages": "123 to 131",
+          "url": "http://cfpm.org/jom-emit/1999/vol3/cambridge_conference.html"
+        }
+      ]
+    },
+    {
+      "year": 1999,
+      "date": "1999",
+      "text": "John Laurent's note in the [[Journal of Memetics]] points out the closeness of Semon's [[Mneme|mneme]] to Dawkins's [[Meme|meme]].",
+      "topic": "memetics",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Laurent, John",
+          "year": 1999,
+          "title": "A Note on the Origin of 'Memes'/'Mnemes'",
+          "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+          "volume": "3",
+          "url": "http://cfpm.org/jom-emit/1999/vol3/laurent_j.html"
+        }
+      ]
+    },
+    {
+      "year": 1999,
+      "date": "1999",
+      "topic": "cultural evolution",
+      "text": "Michael Tomasello's *The Cultural Origins of Human Cognition* argues that faithful [[Social learning|social learning]] creates a ratchet effect that lets human culture build on itself, the idea of [[Cumulative culture|cumulative culture]].",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Tomasello, Michael",
+          "year": 1999,
+          "title": "The Cultural Origins of Human Cognition",
+          "publisher": "Harvard University Press",
+          "place": "Cambridge, Massachusetts"
+        }
+      ]
+    },
+    {
+      "year": 1999,
+      "date": "1999",
+      "topic": "cybernetics",
+      "text": "The Ccru issues *Digital Hyperstition* in its Abstract Culture series, a key source for [[Hyperstition|hyperstition]]: fictions that act to make themselves real.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "Ccru",
+          "title": "Digital Hyperstition (Original Edition)",
+          "site": "Urbanomic",
+          "url": "https://www.urbanomic.com/edition/digital-hyperstition-original-edition/"
+        },
+        {
+          "kind": "wikipedia",
+          "title": "Hyperstition",
+          "url": "https://en.wikipedia.org/wiki/Hyperstition"
+        }
+      ]
+    },
+    {
+      "year": 1999,
+      "date": "1999",
+      "text": "[[Susan Blackmore]]'s [[The Meme Machine]] argues that imitation is what makes humans different and offers memetic accounts of language, religion and the self.",
+      "topic": "memetics",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Blackmore, Susan",
+          "year": 1999,
+          "title": "The Meme Machine",
+          "publisher": "Oxford University Press",
+          "place": "Oxford",
+          "pages": "3",
+          "isbn": "0-19-850365-2"
+        },
+        {
+          "kind": "paper",
+          "author": "Gabora, Liane",
+          "year": 1999,
+          "title": "Review of The Meme Machine by Susan Blackmore",
+          "journal": "Journal of Artificial Societies and Social Simulation",
+          "volume": "2",
+          "issue": "2",
+          "url": "https://jasss.soc.surrey.ac.uk/2/2/review2.html"
+        }
+      ]
+    },
+    {
+      "year": 2000,
+      "date": "2000",
+      "text": "Paul Marsden's article \"Forefathers of Memetics\" in the [[Journal of Memetics]] presents [[Gabriel Tarde]]'s laws of imitation as an early selectionist theory of culture.",
+      "topic": "memetics",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Marsden, Paul",
+          "year": 2000,
+          "title": "Forefathers of Memetics: Gabriel Tarde and the Laws of Imitation",
+          "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+          "volume": "4",
+          "issue": "1",
+          "url": "http://cfpm.org/jom-emit/2000/vol4/marsden_p.html"
+        }
+      ]
+    },
+    {
+      "year": 2000,
+      "date": "2000",
+      "text": "The Cambridge proceedings appear as [[Darwinizing Culture]]: The Status of Memetics as a Science, edited by Aunger with a foreword by Dennett.",
+      "topic": "memetics",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Aunger, Robert (ed.)",
+          "year": 2000,
+          "title": "Darwinizing Culture: The Status of Memetics as a Science",
+          "publisher": "Oxford University Press",
+          "place": "Oxford",
+          "doi": "10.1093/acprof:oso/9780192632449.001.0001"
+        }
+      ]
+    },
+    {
+      "year": 2001,
+      "date": "2001-02",
+      "topic": "internet memes",
+      "text": "A Flash video built on the broken English of the video game Zero Wing, \"All your base are belong to us\", spreads from the Something Awful forums and Newgrounds into the mainstream press.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "All your base are belong to us",
+          "site": "The Register",
+          "url": "https://www.theregister.com/2001/02/22/all_your_base_are_belong/",
+          "date": "2001-02-22"
+        },
+        {
+          "kind": "web",
+          "author": "",
+          "title": "The All Your Base Are Belong To Us Video Is Now 20 Years Old",
+          "site": "Kotaku",
+          "url": "https://kotaku.com/the-all-your-base-are-belong-to-us-video-is-now-20-ye-1846281979"
+        }
+      ]
+    },
+    {
+      "year": 2001,
+      "date": "2001-05",
+      "topic": "cultural evolution",
+      "text": "[[Joseph Henrich]] and Francisco Gil-White publish \"The evolution of prestige\", explaining [[Prestige bias|prestige]] as deference that learners freely give to skilled models in return for access to copy them.",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Henrich, Joseph; Gil-White, Francisco J.",
+          "year": 2001,
+          "title": "The evolution of prestige: freely conferred deference as a mechanism for enhancing the benefits of cultural transmission",
+          "journal": "Evolution and Human Behavior",
+          "doi": "10.1016/S1090-5138(00)00071-4",
+          "volume": "22",
+          "pages": "165-196"
+        }
+      ]
+    },
+    {
+      "year": 2002,
+      "date": "2002-11-11",
+      "topic": "abstraction",
+      "text": "Joel Spolsky states the law of [[Leaky abstraction|leaky abstractions]]: \"All non-trivial abstractions, to some degree, are leaky.\"",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "Spolsky, Joel",
+          "title": "The Law of Leaky Abstractions",
+          "site": "Joel on Software",
+          "url": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/",
+          "date": "2002-11-11"
+        }
+      ]
+    },
+    {
+      "year": 2002,
+      "date": "2002",
+      "text": "[[Bruce Edmonds]] sets memetics three challenges it must meet to survive, and Aunger's [[The Electric Meme]] proposes that memes are patterns of electrical charge in the brain.",
+      "topic": "memetics",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Edmonds, Bruce",
+          "year": 2002,
+          "title": "Three Challenges for the Survival of Memetics",
+          "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+          "volume": "6",
+          "url": "http://cfpm.org/jom-emit/2002/vol6/edmonds_b_letter.html"
+        },
+        {
+          "kind": "book",
+          "author": "Aunger, Robert",
+          "year": 2002,
+          "title": "The Electric Meme: A New Theory of How We Think",
+          "publisher": "Free Press",
+          "place": "New York",
+          "isbn": "0-7432-0150-7"
+        }
+      ]
+    },
+    {
+      "year": 2003,
+      "date": "2003-10-01",
+      "topic": "internet memes",
+      "text": "Christopher Poole, a 15-year-old using the name moot, opens [[4chan]], an anonymous imageboard that becomes a main engine of internet meme culture.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "The Master of Memes",
+          "site": "Time",
+          "url": "https://time.com/archive/6685451/the-master-of-memes"
+        },
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Radical Opacity",
+          "site": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2010/08/23/200890/radical-opacity/",
+          "date": "2010-08-23"
+        }
+      ]
+    },
+    {
+      "year": 2003,
+      "date": "2003",
+      "topic": "warfare",
+      "text": "Joseph Overton of the Mackinac Center for Public Policy dies in June; colleagues later name his mid-1990s model of the range of politically acceptable policies the [[Overton window]].",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Lehman talks Overton",
+          "site": "Mackinac Center for Public Policy",
+          "url": "https://www.mackinac.org/blog/2022/lehman-talks-overton"
+        },
+        {
+          "kind": "wikipedia",
+          "title": "Overton window",
+          "url": "https://en.wikipedia.org/wiki/Overton_window"
+        }
+      ]
+    },
+    {
+      "year": 2004,
+      "date": "2004-04",
+      "topic": "cultural evolution",
+      "text": "Henrich argues from the loss of tools and skills in Tasmania after it was cut off from the mainland that the size of a population shapes how much culture it can keep.",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Henrich, Joseph",
+          "year": 2004,
+          "title": "Demography and cultural evolution: how adaptive cultural processes can produce maladaptive losses: the Tasmanian case",
+          "journal": "American Antiquity",
+          "doi": "10.2307/4128416",
+          "volume": "69",
+          "pages": "197-214"
+        }
+      ]
+    },
+    {
+      "year": 2004,
+      "date": "2004-06",
+      "topic": "warfare",
+      "text": "Timothy Thomas surveys the Soviet and Russian theory of [[Reflexive control|reflexive control]], developed from Vladimir Lefebvre's work in the 1960s: feeding an opponent information that leads it to choose what you want.",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Thomas, Timothy",
+          "year": 2004,
+          "title": "Russia's reflexive control theory and the military",
+          "journal": "Journal of Slavic Military Studies",
+          "doi": "10.1080/13518040490450529",
+          "volume": "17",
+          "pages": "237-256"
+        }
+      ]
+    },
+    {
+      "year": 2005,
+      "date": "2005",
+      "topic": "internet memes",
+      "text": "Matt Furie's frog Pepe first appears in his online comic *Boy's Club*; his catchphrase \"feels good man\" later becomes a reaction meme. See [[Pepe the Frog]].",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Pepe the Frog",
+          "site": "Anti-Defamation League",
+          "url": "https://www.adl.org/resources/hate-symbol/pepe-frog"
+        }
+      ]
+    },
+    {
+      "year": 2005,
+      "date": "2005",
+      "topic": "cultural evolution",
+      "text": "Richerson and Boyd publish [[Not by Genes Alone]]: How Culture Transformed Human Evolution, a general account of dual inheritance theory.",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Richerson, Peter J.; Boyd, Robert",
+          "year": 2005,
+          "title": "Not by Genes Alone: How Culture Transformed Human Evolution",
+          "publisher": "University of Chicago Press",
+          "place": "Chicago"
+        }
+      ]
+    },
+    {
+      "year": 2005,
+      "date": "2005",
+      "text": "The Journal of Memetics publishes its final issue, in which Edmonds argues that memetics in the narrow, gene-like sense has failed and \"will not be widely missed\".",
+      "topic": "memetics",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Edmonds, Bruce",
+          "year": 2005,
+          "title": "The revealed poverty of the gene-meme analogy: why memetics per se has failed to produce substantive results",
+          "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+          "volume": "9",
+          "url": "http://cfpm.org/jom-emit/2005/vol9/edmonds_b.html"
+        },
+        {
+          "kind": "web",
+          "title": "JoM-EMIT, 2005, Volume 9: Retrospectives and Prospectives on 8 years of JoM-EMIT and Memetics",
+          "site": "Journal of Memetics: Evolutionary Models of Information Transmission",
+          "url": "http://cfpm.org/jom-emit/2005/vol9/index.html"
+        }
+      ]
+    },
+    {
+      "year": 2006,
+      "date": "2006-08",
+      "topic": "abstraction",
+      "text": "Marcus Hutter launches the [[Hutter Prize]], 50,000 euros for compressing 100 MB of Wikipedia text, on the view that better compression requires better understanding.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "Hutter, Marcus",
+          "title": "500'000€ Prize for Compressing Human Knowledge",
+          "site": "hutter1.net",
+          "url": "http://www.hutter1.net/prize/index.htm"
+        },
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Compress Wikipedia and Win AI Prize",
+          "site": "Slashdot",
+          "url": "https://it.slashdot.org/it/06/08/13/200254.shtml",
+          "date": "2006-08-13"
+        }
+      ]
+    },
+    {
+      "year": 2006,
+      "date": "2006-08",
+      "topic": "cultural evolution",
+      "text": "[[Alex Mesoudi]], Andrew Whiten and Kevin Laland call for a unified Darwinian science of [[Cultural evolution|cultural evolution]] in Behavioral and Brain Sciences, with open peer commentary.",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Mesoudi, Alex; Whiten, Andrew; Laland, Kevin N.",
+          "year": 2006,
+          "title": "Towards a unified science of cultural evolution",
+          "journal": "Behavioral and Brain Sciences",
+          "doi": "10.1017/S0140525X06009083",
+          "volume": "29",
+          "pages": "329-347"
+        }
+      ]
+    },
+    {
+      "year": 2006,
+      "date": "2006",
+      "text": "Major Michael B. Prosser's paper \"Memetics: A Growth Industry in US Military Operations\", written at the Marine Corps School of Advanced Warfighting, proposes a Meme Warfare Center. See [[Memetic warfare]].",
+      "topic": "warfare",
+      "sources": [
+        {
+          "kind": "thesis",
+          "author": "Prosser, Michael B.",
+          "year": 2006,
+          "title": "Memetics: A Growth Industry in US Military Operations",
+          "publisher": "School of Advanced Warfighting, Marine Corps University, Quantico (Master of Operational Studies)",
+          "url": "https://web.archive.org/web/20180219200439/http://www.dtic.mil/dtic/tr/fulltext/u2/a507172.pdf"
+        },
+        {
+          "kind": "web",
+          "author": "Siegel, Jacob",
+          "title": "Is America Prepared for Meme Warfare?",
+          "site": "Vice (Motherboard)",
+          "url": "https://www.vice.com/en/article/meme-warfare/",
+          "date": "2017-01-31"
+        }
+      ]
+    },
+    {
+      "year": 2007,
+      "date": "2007-01-11",
+      "topic": "internet memes",
+      "text": "The blog I Can Has Cheezburger? begins posting captioned cat photos, making [[Lolcats|lolcats]] and the [[Image macro|image macro]] a mass format.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Cheezburger",
+          "site": "Know Your Meme",
+          "url": "https://knowyourmeme.com/memes/sites/cheezburger"
+        }
+      ]
+    },
+    {
+      "year": 2007,
+      "date": "2007-05",
+      "topic": "internet memes",
+      "text": "On 4chan, users start tricking each other into opening Rick Astley's 1987 video \"Never Gonna Give You Up\", the bait and switch called [[Rickrolling|rickrolling]].",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Rickroll",
+          "site": "Know Your Meme",
+          "url": "https://knowyourmeme.com/memes/rickroll"
+        },
+        {
+          "kind": "web",
+          "author": "",
+          "title": "First reported rickroll",
+          "site": "Guinness World Records",
+          "url": "https://guinnessworldrecords.com/world-records/108978-first-reported-rickroll"
+        }
+      ]
+    },
+    {
+      "year": 2007,
+      "date": "2007-07-26",
+      "topic": "internet memes",
+      "text": "Nicholas Christakis and James Fowler report that obesity clustered through a social network over 32 years, opening a wide and disputed literature on [[Social contagion|social contagion]].",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Christakis, Nicholas A.; Fowler, James H.",
+          "year": 2007,
+          "title": "The spread of obesity in a large social network over 32 years",
+          "journal": "New England Journal of Medicine",
+          "doi": "10.1056/NEJMsa066082",
+          "volume": "357",
+          "pages": "370-379"
+        }
+      ]
+    },
+    {
+      "year": 2007,
+      "date": "2007",
+      "topic": "cybernetics",
+      "text": "[[Douglas Hofstadter]] publishes [[I Am a Strange Loop]], arguing that a self is a [[Strange loop|strange loop]] of self-reference running in a brain.",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Hofstadter, Douglas",
+          "year": 2007,
+          "title": "I Am a Strange Loop",
+          "publisher": "Basic Books",
+          "place": "New York"
+        }
+      ]
+    },
+    {
+      "year": 2007,
+      "date": "2007",
+      "topic": "internet memes",
+      "text": "[[Know Your Meme]] begins as a video series on the Rocketboom video blog, documenting where memes come from; it grows into the main online database of internet memes.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "About",
+          "site": "Know Your Meme",
+          "url": "https://knowyourmeme.com/about"
+        },
+        {
+          "kind": "wikipedia",
+          "title": "Know Your Meme",
+          "url": "https://en.wikipedia.org/wiki/Know_Your_Meme"
+        }
+      ]
+    },
+    {
+      "year": 2008,
+      "date": "2008-04-01",
+      "topic": "internet memes",
+      "text": "For April Fools' Day, YouTube sends every featured video on its front page to \"Never Gonna Give You Up\", carrying rickrolling to a mass audience.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "First reported rickroll",
+          "site": "Guinness World Records",
+          "url": "https://guinnessworldrecords.com/world-records/108978-first-reported-rickroll"
+        }
+      ]
+    },
+    {
+      "year": 2008,
+      "date": "2008",
+      "topic": "internet memes",
+      "text": "The first Rage Guy strip appears on 4chan's /b/ board, starting [[Rage comics|rage comics]], crude stock faces that anyone can reuse to tell a story.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Rage Comics",
+          "site": "Know Your Meme",
+          "url": "https://knowyourmeme.com/memes/rage-comics"
+        }
+      ]
+    },
+    {
+      "year": 2009,
+      "date": "2009-06-28",
+      "topic": "internet memes",
+      "text": "Jure Leskovec, Lars Backstrom and Jon Kleinberg present [[Memetracker|MemeTracker]] at the KDD conference, tracking short quoted phrases as they move through news sites and blogs.",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Leskovec, Jure; Backstrom, Lars; Kleinberg, Jon",
+          "year": 2009,
+          "title": "Meme-tracking and the dynamics of the news cycle",
+          "journal": "Proceedings of the 15th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+          "doi": "10.1145/1557019.1557077",
+          "pages": "497-506"
+        }
+      ]
+    },
+    {
+      "year": 2010,
+      "date": "2010-02",
+      "topic": "cultural evolution",
+      "text": "Kevin Laland, John Odling-Smee and Sean Myles review genetic evidence that cultural practices such as dairying have driven natural selection on human genes.",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Laland, Kevin N.; Odling-Smee, John; Myles, Sean",
+          "year": 2010,
+          "title": "How culture shaped the human genome: bringing genetics and the human sciences together",
+          "journal": "Nature Reviews Genetics",
+          "doi": "10.1038/nrg2734",
+          "volume": "11",
+          "pages": "137-148"
+        }
+      ]
+    },
+    {
+      "year": 2010,
+      "date": "2010-04",
+      "topic": "internet memes",
+      "text": "A crude drawing of a sad bald man, later called [[Wojak]] or Feels Guy, spreads on the German imageboard Krautchan; the earliest archived post using it dates from April 2010.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Wojak",
+          "site": "Know Your Meme",
+          "url": "https://knowyourmeme.com/memes/wojak"
+        }
+      ]
+    },
+    {
+      "year": 2010,
+      "date": "2010",
+      "topic": "internet memes",
+      "text": "Atsuko Sato posts photos of her Shiba Inu, Kabosu, on her blog; one sideways look becomes the [[Doge (meme)|Doge]] meme and, in 2013, the face of Dogecoin.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Chatting With Atsuko Sato, The Owner Of The Internet's Favorite Shiba Inu And Meme Doge",
+          "site": "Know Your Meme",
+          "url": "https://knowyourmeme.com/editorials/interviews/chatting-with-atsuko-sato-the-owner-of-the-internets-favorite-shiba-inu-and-meme-doge"
+        },
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Internet sensation dog that inspired meme and Dogecoin has died",
+          "site": "CBS News",
+          "url": "https://www.cbsnews.com/news/internet-sensation-dog-that-inspired-meme-and-dogecoin-has-died"
+        }
+      ]
+    },
+    {
+      "year": 2010,
+      "date": "2010",
+      "topic": "cybernetics",
+      "text": "Benjamin Noys coins [[Accelerationism|accelerationism]] in *The Persistence of the Negative*, as a critical name for a strand of 1970s theory that wanted capitalism's flows to run faster.",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Noys, Benjamin",
+          "year": 2010,
+          "title": "The Persistence of the Negative: A Critique of Contemporary Continental Theory",
+          "publisher": "Edinburgh University Press",
+          "place": "Edinburgh"
+        }
+      ]
+    },
+    {
+      "year": 2011,
+      "date": "2011-03-28",
+      "topic": "internet memes",
+      "text": "The Cheezburger Network buys Know Your Meme from Rocketboom.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "When LOLs Collide: Cheezburger Network Buys Know Your Meme",
+          "site": "TechCrunch",
+          "url": "https://techcrunch.com/2011/03/28/when-lols-collide-cheezburger-network-buys-know-your-meme/",
+          "date": "2011-03-28"
+        }
+      ]
+    },
+    {
+      "year": 2011,
+      "date": "2011-07-14",
+      "topic": "warfare",
+      "text": "DARPA announces its Social Media in Strategic Communication programme to detect and counter influence and disinformation campaigns on social media.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Social Media in Strategic Communication",
+          "site": "DARPA",
+          "url": "https://www.darpa.mil/research/programs/social-media-in-strategic-communication"
+        }
+      ]
+    },
+    {
+      "year": 2011,
+      "date": "2011-07",
+      "topic": "warfare",
+      "text": "[[Adbusters]] creates the #OCCUPYWALLSTREET hashtag and calls for an occupation of Wall Street, which begins that September and spreads as the Occupy movement.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "Yardley, William",
+          "title": "The Branding of the Occupy Movement",
+          "site": "The New York Times",
+          "url": "https://www.nytimes.com/2011/11/28/business/media/the-branding-of-the-occupy-movement.html",
+          "date": "2011-11-28"
+        },
+        {
+          "kind": "wikipedia",
+          "title": "Adbusters",
+          "url": "https://en.wikipedia.org/wiki/Adbusters"
+        }
+      ]
+    },
+    {
+      "year": 2011,
+      "date": "2011-10",
+      "topic": "abstraction",
+      "text": "Bret Victor publishes [[Up and Down the Ladder of Abstraction]], an interactive essay on designing by moving between concrete examples and abstract systems.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "Victor, Bret",
+          "title": "Up and Down the Ladder of Abstraction",
+          "site": "worrydream.com",
+          "url": "https://worrydream.com/LadderOfAbstraction/"
+        }
+      ]
+    },
+    {
+      "year": 2011,
+      "date": "2011-10",
+      "topic": "warfare",
+      "text": "Robert Finkelstein gives a tutorial on \"Military Memetics\" at the Social Media for Defense Summit, proposing memetics as a science for national security after a DARPA-funded study.",
+      "sources": [
+        {
+          "kind": "archive",
+          "author": "Finkelstein, Robert",
+          "title": "Military Memetics",
+          "url": "https://archive.org/details/MilitaryMemetics",
+          "date": "2011-10"
+        },
+        {
+          "kind": "web",
+          "author": "Siegel, Jacob",
+          "title": "Is America Prepared for Meme Warfare?",
+          "site": "Vice",
+          "url": "https://www.vice.com/en/article/meme-warfare/",
+          "date": "2017-01-31"
+        }
+      ]
+    },
+    {
+      "year": 2011,
+      "date": "2011",
+      "topic": "cultural evolution",
+      "text": "Mesoudi publishes *Cultural Evolution: How Darwinian Theory Can Explain Human Culture and Synthesize the Social Sciences*, a textbook survey of the field.",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Mesoudi, Alex",
+          "year": 2011,
+          "title": "Cultural Evolution: How Darwinian Theory Can Explain Human Culture and Synthesize the Social Sciences",
+          "publisher": "University of Chicago Press",
+          "place": "Chicago"
+        }
+      ]
+    },
+    {
+      "year": 2011,
+      "date": "2011",
+      "topic": "cybernetics",
+      "text": "Urbanomic and Sequence Press publish *Fanged Noumena*, collecting [[Nick Land]]'s writings from 1987 to 2007, including his Ccru period.",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Land, Nick",
+          "year": 2011,
+          "title": "Fanged Noumena: Collected Writings 1987-2007",
+          "publisher": "Urbanomic and Sequence Press",
+          "place": "Falmouth and New York",
+          "editor": "Mackay, Robin; Brassier, Ray"
+        }
+      ]
+    },
+    {
+      "year": 2012,
+      "date": "2012-12-21",
+      "topic": "internet memes",
+      "text": "Psy's \"Gangnam Style\" becomes the first video to pass one billion views on YouTube, about five months after it was posted. See [[Virality]].",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "First video to receive one billion views on YouTube",
+          "site": "Guinness World Records",
+          "url": "https://guinnessworldrecords.com/world-records/107048-first-video-to-receive-one-billion-views"
+        },
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Gangnam Style Makes YouTube History: First Video to Hit 1 Billion Views",
+          "site": "YouTube Official Blog",
+          "url": "https://youtube.googleblog.com/2012/12/ytvev.html"
+        }
+      ]
+    },
+    {
+      "year": 2013,
+      "date": "2013-05-14",
+      "topic": "cybernetics",
+      "text": "Alex Williams and Nick Srnicek publish the \"#Accelerate\" manifesto, a left-wing case for accelerationism.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "Williams, Alex; Srnicek, Nick",
+          "title": "#ACCELERATE MANIFESTO for an Accelerationist Politics",
+          "site": "Critical Legal Thinking",
+          "url": "https://criticallegalthinking.com/2013/05/14/accelerate-manifesto-for-an-accelerationist-politics/",
+          "date": "2013-05-14"
+        }
+      ]
+    },
+    {
+      "year": 2013,
+      "date": "2013-06-20",
+      "topic": "internet memes",
+      "text": "[[Richard Dawkins]] speaks on internet memes at the Cannes Lions advertising festival, in a Saatchi and Saatchi session called \"Just for Hits\" that turns his talk into a psychedelic remix.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "Gibney, Elizabeth",
+          "title": "Dawkins memes out at festival",
+          "site": "Times Higher Education",
+          "url": "https://timeshighereducation.com/node/114064",
+          "date": "2013-06-24"
+        }
+      ]
+    },
+    {
+      "year": 2013,
+      "date": "2013-07",
+      "topic": "warfare",
+      "text": "The [[Internet Research Agency]], a Saint Petersburg troll farm, registers with the Russian government as a company.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Indictment, United States v. Internet Research Agency LLC et al.",
+          "site": "United States Department of Justice",
+          "url": "https://www.justice.gov/opa/press-release/file/1035562/download",
+          "date": "2018-02-16"
+        }
+      ]
+    },
+    {
+      "year": 2013,
+      "date": "2013-12-06",
+      "topic": "markets",
+      "text": "Billy Markus and Jackson Palmer launch [[Dogecoin]] as a joke cryptocurrency built on the [[Doge (meme)|Doge]] meme; it is often called the first [[Memecoin|memecoin]].",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "History of Dogecoin",
+          "site": "Dogecoin Foundation",
+          "url": "https://dogecoin.com/dogepedia/articles/history-of-dogecoin/"
+        }
+      ]
+    },
+    {
+      "year": 2013,
+      "date": "2013",
+      "topic": "abstraction",
+      "text": "Douglas Hofstadter and Emmanuel Sander publish [[Surfaces and Essences]]: Analogy as the Fuel and Fire of Thinking, arguing that categorising by analogy is the core of thought.",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Hofstadter, Douglas; Sander, Emmanuel",
+          "year": 2013,
+          "title": "Surfaces and Essences: Analogy as the Fuel and Fire of Thinking",
+          "publisher": "Basic Books",
+          "place": "New York"
+        }
+      ]
+    },
+    {
+      "year": 2013,
+      "date": "2013",
+      "topic": "internet memes",
+      "text": "[[Limor Shifman]]'s [[Memes in Digital Culture]], published by MIT Press in late 2013, defines internet memes as groups of items with shared features, made with awareness of each other and spread by many users.",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Shifman, Limor",
+          "year": 2013,
+          "title": "Memes in Digital Culture",
+          "publisher": "MIT Press",
+          "place": "Cambridge, Massachusetts",
+          "isbn": "978-0-262-52543-5"
+        },
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Memes in Digital Culture (The MIT Press Essential Knowledge series)",
+          "site": "MIT Press Bookstore",
+          "url": "https://mitpressbookstore.mit.edu/book/9780262525435"
+        }
+      ]
+    },
+    {
+      "year": 2014,
+      "date": "2014-05",
+      "topic": "cultural evolution",
+      "text": "Nicolas Claidière, Thomas Scott-Phillips and Dan Sperber ask \"How Darwinian is cultural evolution?\" and set out cultural attraction as an alternative to models built on replicators.",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Claidière, Nicolas; Scott-Phillips, Thomas C.; Sperber, Dan",
+          "year": 2014,
+          "title": "How Darwinian is cultural evolution?",
+          "journal": "Philosophical Transactions of the Royal Society B",
+          "doi": "10.1098/rstb.2013.0368",
+          "volume": "369"
+        }
+      ]
+    },
+    {
+      "year": 2014,
+      "date": "2014-06-17",
+      "topic": "internet memes",
+      "text": "A Facebook study in PNAS reports that changing the emotional tone of users' News Feeds slightly changed the tone of their own posts, evidence of emotional contagion that also set off a dispute over consent.",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Kramer, Adam D. I.; Guillory, Jamie E.; Hancock, Jeffrey T.",
+          "year": 2014,
+          "title": "Experimental evidence of massive-scale emotional contagion through social networks",
+          "journal": "Proceedings of the National Academy of Sciences",
+          "doi": "10.1073/pnas.1320040111",
+          "volume": "111",
+          "pages": "8788-8790"
+        }
+      ]
+    },
+    {
+      "year": 2014,
+      "date": "2014-07",
+      "topic": "internet memes",
+      "text": "The Ice Bucket Challenge spreads across social media through July and August; the ALS Association later says it raised more than 115 million dollars in 2014. See [[Social contagion]].",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Ice Bucket Challenge dramatically accelerated the fight against ALS",
+          "site": "The ALS Association",
+          "url": "https://www.als.org/stories-news/ice-bucket-challenge-dramatically-accelerated-fight-against-als"
+        },
+        {
+          "kind": "wikipedia",
+          "title": "Ice Bucket Challenge",
+          "url": "https://en.wikipedia.org/wiki/Ice_Bucket_Challenge"
+        }
+      ]
+    },
+    {
+      "year": 2014,
+      "date": "2014-09-01",
+      "topic": "warfare",
+      "text": "NATO accredits the [[NATO Strategic Communications Centre of Excellence]] in Riga, founded by Latvia, Estonia, Germany, Italy, Lithuania, Poland and the United Kingdom.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "About NATO StratCom COE",
+          "site": "NATO Strategic Communications Centre of Excellence",
+          "url": "https://stratcomcoe.org/about_us/about-nato-stratcom-coe/5"
+        }
+      ]
+    },
+    {
+      "year": 2015,
+      "date": "2015",
+      "topic": "cultural evolution",
+      "text": "Henrich publishes *The Secret of Our Success*, arguing that cumulative culture, more than individual intelligence, explains the success of the human species.",
+      "sources": [
+        {
+          "kind": "book",
+          "author": "Henrich, Joseph",
+          "year": 2015,
+          "title": "The Secret of Our Success: How Culture Is Driving Human Evolution, Domesticating Our Species, and Making Us Smarter",
+          "publisher": "Princeton University Press",
+          "place": "Princeton"
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "date": "2016",
+      "topic": "warfare",
+      "text": "[[Jeff Giesea]]'s \"It's Time to Embrace Memetic Warfare\", in the first issue of the NATO centre's journal Defence Strategic Communications (dated winter 2015, released early in 2016), defines [[Memetic warfare|memetic warfare]] as competition over narrative and ideas on social media.",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Giesea, Jeff",
+          "year": 2016,
+          "title": "It's Time to Embrace Memetic Warfare",
+          "journal": "Defence Strategic Communications",
+          "volume": "1",
+          "pages": "67 to 75",
+          "url": "https://stratcomcoe.org/publications/its-time-to-embrace-memetic-warfare/164",
+          "issue": "1",
+          "doi": "10.30966/2018.RIGA.1.4"
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "date": "2016-05-28",
+      "topic": "internet memes",
+      "text": "Harambe, a gorilla at Cincinnati Zoo, is shot after a three-year-old boy enters his enclosure; mock tributes to him become one of the year's biggest memes. See [[Harambe]].",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "McPhate, Mike",
+          "title": "Gorilla Killed After Child Enters Enclosure at Cincinnati Zoo",
+          "site": "The New York Times",
+          "url": "https://www.nytimes.com/2016/05/30/us/gorilla-killed-after-child-enters-enclosure-at-cincinnati-zoo.html",
+          "date": "2016-05-29"
+        },
+        {
+          "kind": "web",
+          "author": "Ohlheiser, Abby",
+          "title": "The Internet won't let Harambe rest in peace",
+          "site": "The Washington Post",
+          "url": "https://www.washingtonpost.com/news/the-intersect/wp/2016/07/27/the-internet-wont-let-harambe-rest-in-peace/",
+          "date": "2016-07-27"
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "date": "2016-09-27",
+      "topic": "internet memes",
+      "text": "The Anti-Defamation League adds Pepe the Frog to its online database of hate symbols after far-right users adopt the cartoon; Furie later works with the League on a campaign to reclaim it.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Pepe the Frog",
+          "site": "Anti-Defamation League",
+          "url": "https://www.adl.org/resources/hate-symbol/pepe-frog"
+        },
+        {
+          "kind": "web",
+          "author": "Smith, Jack, IV",
+          "title": "Pepe the Frog meme is now on the ADL's hate symbol database. Feels bad, man",
+          "site": "Mic",
+          "url": "https://mic.com/articles/155311/pepe-the-frog-meme-racist-adl-hate-symbol",
+          "date": "2016-09-27"
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "date": "2016",
+      "topic": "warfare",
+      "text": "Emilio Ferrara and colleagues describe the rise of [[Social bot|social bots]], automated accounts that pose as people and can distort online debate.",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Ferrara, Emilio; Varol, Onur; Davis, Clayton; Menczer, Filippo; Flammini, Alessandro",
+          "year": 2016,
+          "title": "The rise of social bots",
+          "journal": "Communications of the ACM",
+          "doi": "10.1145/2818717",
+          "volume": "59",
+          "pages": "96-104"
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "date": "2016",
+      "topic": "warfare",
+      "text": "Supporters of Donald Trump on 4chan and Reddit's The_Donald wage what they call the [[Great Meme War]] during the US presidential election, flooding social media with pro-Trump memes.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "Schreckinger, Ben",
+          "title": "World War Meme",
+          "site": "Politico Magazine",
+          "url": "https://www.politico.com/magazine/story/2017/03/memes-4chan-trump-supporters-trolls-internet-214856/",
+          "date": "2017-03"
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "date": "2017-05-06",
+      "topic": "internet memes",
+      "text": "Matt Furie kills Pepe off in a comic released on Free Comic Book Day, in protest at the character's use as a hate symbol.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "What Pepe The Frog's Death Can Teach Us About The Internet",
+          "site": "NPR",
+          "url": "https://www.npr.org/sections/alltechconsidered/2017/05/11/527590762/what-pepe-the-frogs-death-can-teach-us-about-the-internet",
+          "date": "2017-05-11"
+        },
+        {
+          "kind": "web",
+          "author": "Vincent, James",
+          "title": "Pepe the Frog is officially dead",
+          "site": "The Verge",
+          "url": "https://www.theverge.com/2017/5/8/15577340/pepe-the-frog-is-dead-matt-furie",
+          "date": "2017-05-08"
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "date": "2017-09",
+      "topic": "cultural evolution",
+      "text": "The [[Cultural Evolution Society]] holds its first conference, at the Max Planck Institute for the Science of Human History in Jena from 13 to 15 September, with about 300 researchers.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "A Turning Point in the Study of Cultural Evolution",
+          "site": "Max Planck Institute for the Science of Human History",
+          "url": "https://www.shh.mpg.de/621061/ces-conference",
+          "date": "2017-09-11"
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "date": "2018-02-16",
+      "topic": "warfare",
+      "text": "A US federal grand jury indicts the Internet Research Agency, 13 Russian nationals and two other companies for interfering in the 2016 election through fake American personas online.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Grand Jury Indicts Thirteen Russian Individuals and Three Russian Companies for Scheme to Interfere in the United States Political System",
+          "site": "United States Department of Justice",
+          "url": "https://www.justice.gov/opa/pr/grand-jury-indicts-thirteen-russian-individuals-and-three-russian-companies-scheme-interfere",
+          "date": "2018-02-16"
+        },
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Grand Jury Indicts Russians Linked To Interference In 2016 Election",
+          "site": "NPR",
+          "url": "https://www.npr.org/2018/02/16/586500591/grand-jury-indicts-russians-linked-to-interference-in-2016-election",
+          "date": "2018-02-16"
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "date": "2018-03-09",
+      "topic": "internet memes",
+      "text": "Soroush Vosoughi, Deb Roy and Sinan Aral find on Twitter that false news spread farther, faster and more widely than true news. See [[Virality]].",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Vosoughi, Soroush; Roy, Deb; Aral, Sinan",
+          "year": 2018,
+          "title": "The spread of true and false news online",
+          "journal": "Science",
+          "doi": "10.1126/science.aap9559",
+          "volume": "359",
+          "pages": "1146-1151"
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "date": "2018-03-17",
+      "topic": "warfare",
+      "text": "The Guardian and The New York Times report that Cambridge Analytica harvested data on tens of millions of Facebook users for political targeting.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "Cadwalladr, Carole; Graham-Harrison, Emma",
+          "title": "Revealed: 50 million Facebook profiles harvested for Cambridge Analytica in major data breach",
+          "site": "The Guardian",
+          "url": "https://www.theguardian.com/news/2018/mar/17/cambridge-analytica-facebook-influence-us-election",
+          "date": "2018-03-17"
+        },
+        {
+          "kind": "web",
+          "author": "Rosenberg, Matthew; Confessore, Nicholas; Cadwalladr, Carole",
+          "title": "How Trump Consultants Exploited the Facebook Data of Millions",
+          "site": "The New York Times",
+          "url": "https://www.nytimes.com/2018/03/17/us/politics/cambridge-analytica-trump-campaign.html",
+          "date": "2018-03-17"
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "date": "2018-10-28",
+      "text": "[[GRITCULT]] posts \"GRIT CULT memetic research unit.\", the first public trace of the group that became [[MADRU]].",
+      "topic": "MADRU",
+      "sources": [
+        {
+          "kind": "post",
+          "id": "1056352714525995009",
+          "q": "GRIT CULT memetic research unit."
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "date": "2018-10-31",
+      "topic": "internet memes",
+      "text": "A study of 160 million images by Savvas Zannettou and colleagues traces how memes move between communities, finding 4chan's /pol/ board a prolific source and Reddit's The_Donald the most efficient at pushing memes outward.",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Zannettou, Savvas; Caulfield, Tristan; Blackburn, Jeremy; De Cristofaro, Emiliano; Sirivianos, Michael; Stringhini, Gianluca; Suarez-Tangil, Guillermo",
+          "year": 2018,
+          "title": "On the Origins of Memes by Means of Fringe Web Communities",
+          "journal": "Proceedings of the Internet Measurement Conference 2018",
+          "doi": "10.1145/3278532.3278550",
+          "pages": "188-202"
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "date": "2018-10",
+      "topic": "internet memes",
+      "text": "The [[NPC (meme)|NPC]] meme, which mocks political opponents as grey-faced non-player characters, peaks before the US midterm elections; Twitter suspends about 1,500 accounts tied to it.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "What are NPCs and why has Twitter banned them?",
+          "site": "The Week",
+          "url": "https://www.theweek.co.uk/97291/what-are-npcs-and-why-has-twitter-banned-them"
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "date": "2018-12-21",
+      "text": "The [[Memetics Wiki]], MADRU's collaborative glossary of memetics and abstraction, is created on the wiki host Miraheze.",
+      "topic": "MADRU",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "Void (Miraheze steward)",
+          "title": "User talk:ExGenesis: Wiki created",
+          "site": "Miraheze Meta",
+          "url": "https://meta.miraheze.org/wiki/User_talk:ExGenesis",
+          "date": "2018-12-21"
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "date": "2019-02-18",
+      "text": "[[GRITCULT]] announces [[MADRU]], the Memetics and Abstraction Decentralised Research Unit, as an open source think tank on memetics and abstraction.",
+      "topic": "MADRU",
+      "sources": [
+        {
+          "kind": "post",
+          "id": "1097613094010920960",
+          "q": "The MEMETICS AND ABSTRACTION DECENTRALISED RESEARCH UNIT."
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "date": "2019-11-05",
+      "topic": "abstraction",
+      "text": "[[François Chollet]] posts \"On the Measure of Intelligence\", defining intelligence as efficiency at acquiring new skills and introducing the [[Abstraction and Reasoning Corpus]] (ARC).",
+      "sources": [
+        {
+          "kind": "paper",
+          "author": "Chollet, François",
+          "year": 2019,
+          "title": "On the Measure of Intelligence",
+          "journal": "arXiv",
+          "url": "https://arxiv.org/abs/1911.01547"
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "date": "2020-08",
+      "topic": "markets",
+      "text": "An anonymous developer called Ryoshi creates the Shiba Inu token on Ethereum, promoted as a \"Dogecoin killer\".",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "What is the Shiba Inu coin? Experts weigh in on the 'Dogecoin killer' hype",
+          "site": "Fortune",
+          "url": "https://fortune.com/2021/05/12/shiba-inu-coin-price-shib-dogecoin-killer/",
+          "date": "2021-05-12"
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "date": "2020",
+      "topic": "abstraction",
+      "text": "The Hutter Prize grows tenfold, to 500,000 euros for compressing 1 GB of Wikipedia text.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "Hutter, Marcus",
+          "title": "500'000€ Prize for Compressing Human Knowledge",
+          "site": "hutter1.net",
+          "url": "http://www.hutter1.net/prize/index.htm"
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "date": "2021-01-28",
+      "topic": "markets",
+      "text": "After small traders organised on Reddit's r/wallstreetbets drive GameStop's share price up many times over, Robinhood and other brokers restrict buying. The [[GameStop short squeeze]] popularises the term [[Meme stock|meme stock]].",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Brokerages limit trading in GameStop, sparking outcry",
+          "site": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/economy/brokerages-limit-trading-in-gamestop-sparking-outcry",
+          "date": "2021-01-28"
+        },
+        {
+          "kind": "web",
+          "author": "",
+          "title": "SEC Staff Releases Report on Equity and Options Market Structure Conditions in Early 2021",
+          "site": "US Securities and Exchange Commission",
+          "url": "https://www.sec.gov/news/press-release/2021-212",
+          "date": "2021-10-18"
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "date": "2021-10-18",
+      "topic": "markets",
+      "text": "A US Securities and Exchange Commission staff report on early 2021 calls GameStop the most famous meme stock and finds that buying driven by positive sentiment, not short sellers covering, sustained its rise.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "SEC Staff Releases Report on Equity and Options Market Structure Conditions in Early 2021",
+          "site": "US Securities and Exchange Commission",
+          "url": "https://www.sec.gov/news/press-release/2021-212",
+          "date": "2021-10-18"
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "date": "2022-05",
+      "topic": "warfare",
+      "text": "NAFO, the \"North Atlantic Fella Organization\", appears on Twitter: users with Shiba Inu cartoon avatars mock Russian propaganda about the invasion of Ukraine and raise money for Ukrainian forces.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "NAFO (North Atlantic Fella Organization)",
+          "site": "Know Your Meme",
+          "url": "https://knowyourmeme.com/memes/cultures/nafo-north-atlantic-fella-organization"
+        },
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Shitposting Shiba Inu Accounts Chased a Russian Diplomat Offline",
+          "site": "Vice",
+          "url": "https://www.vice.com/en/article/shitposting-shiba-inu-accounts-chased-a-russian-diplomat-offline/"
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "date": "2024-01",
+      "topic": "markets",
+      "text": "Pump.fun launches on Solana, letting anyone create a memecoin in minutes with a bonding curve; it soon dominates memecoin launches on that chain.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "What Is Pump.fun? The Solana Meme Coin Factory",
+          "site": "Decrypt",
+          "url": "https://decrypt.co/247825/what-is-pump-fun-the-solana-meme-coin-factory"
+        },
+        {
+          "kind": "web",
+          "author": "",
+          "title": "How Pump.fun captured 80% of Solana memecoins and can it last",
+          "site": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/how-pump-fun-captured-80-of-solana-memecoins-and-can-it-last"
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "date": "2024-04-19",
+      "text": "[[Daniel Dennett]], a leading philosophical defender of memes, dies in Portland, Maine, aged 82.",
+      "topic": "memetics",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Daniel C. Dennett, philosopher and evolution enthusiast, dies at 82",
+          "site": "National Center for Science Education",
+          "url": "https://ncse.ngo/daniel-c-dennett-philosopher-and-evolution-enthusiast-dies-82",
+          "date": "2024"
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "date": "2024-05-24",
+      "topic": "internet memes",
+      "text": "Kabosu, the dog behind Doge, dies in Japan aged 18.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Internet sensation dog that inspired meme and Dogecoin has died",
+          "site": "CBS News",
+          "url": "https://www.cbsnews.com/news/internet-sensation-dog-that-inspired-meme-and-dogecoin-has-died"
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "date": "2024-06-11",
+      "topic": "abstraction",
+      "text": "Chollet and Mike Knoop launch the ARC Prize, a competition worth more than 1 million dollars for an open system that solves the ARC benchmark.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "Knoop, Mike",
+          "title": "Announcing ARC Prize",
+          "site": "ARC Prize",
+          "url": "https://arcprize.org/blog/launch",
+          "date": "2024-06-11"
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "date": "2024-07",
+      "topic": "markets",
+      "text": "Venture capitalist Marc Andreessen sends 50,000 dollars in bitcoin to Truth Terminal, an AI chatbot account run by Andy Ayrey as an experiment in memetic contagion.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "The promise and warning of Truth Terminal, the AI bot that secured $50,000 in bitcoin from Marc Andreessen",
+          "site": "TechCrunch",
+          "url": "https://techcrunch.com/2024/12/19/the-promise-and-warning-of-truth-terminal-the-ai-bot-that-secured-50000-in-bitcoin-from-marc-andreessen/",
+          "date": "2024-12-19"
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "date": "2024-10-10",
+      "topic": "markets",
+      "text": "An anonymous user launches the Goatseus Maximus (GOAT) memecoin after a post by Truth Terminal; the bot promotes it and within days the token is worth more than 100 million dollars, an early case of an AI account driving a memecoin.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "AI Bot Pumps Meme Coin 7,000% Following $50,000 Gift from Billionaire Marc Andreessen",
+          "site": "Decrypt",
+          "url": "https://decrypt.co/286478/ai-bot-pumps-meme-coin-7000-following-50000-gift-from-billionaire-marc-andreessen"
+        },
+        {
+          "kind": "web",
+          "author": "",
+          "title": "AI bot didn't launch GOAT memecoin, did promote it",
+          "site": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/ai-bot-didnt-launch-goat-memecoin-did-promote-it"
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "date": "2024-12-20",
+      "topic": "abstraction",
+      "text": "The ARC Prize reports that a test version of OpenAI's o3 scored 75.7 per cent on the semi-private ARC-AGI set, and 87.5 per cent using about 172 times as much compute.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "Chollet, François",
+          "title": "OpenAI o3 Breakthrough High Score on ARC-AGI-Pub",
+          "site": "ARC Prize",
+          "url": "https://arcprize.org/blog/oai-o3-pub-breakthrough",
+          "date": "2024-12-20"
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "date": "2025-01-17",
+      "topic": "markets",
+      "text": "Days before his second inauguration, Donald Trump launches the $TRUMP memecoin on Solana, with most of the supply held by affiliated companies.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Trump launches his own meme coin",
+          "site": "Dawn",
+          "url": "https://www.dawn.com/news/1886189"
+        },
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Trump launched his own memecoin. What is going on?",
+          "site": "The Block",
+          "url": "https://www.theblock.co/news/ecosystems/2025-01-18-trump-launched-his-own-memecoin-what-is-going-on-335541",
+          "date": "2025-01-18"
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "date": "2025-02-14",
+      "topic": "markets",
+      "text": "Argentina's president Javier Milei promotes the $LIBRA token on X; it surges to billions in market value and collapses within hours as insiders sell, setting off a political scandal.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "Milei's meme coin woes",
+          "site": "Axios",
+          "url": "https://www.axios.com/2025/02/18/argentina-libra-meme-coin-trump",
+          "date": "2025-02-18"
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "date": "2025-03-24",
+      "topic": "abstraction",
+      "text": "ARC-AGI-2 is released as a harder test of abstraction; at launch, pure language models score 0 per cent and reasoning systems reach only single digits.",
+      "sources": [
+        {
+          "kind": "web",
+          "author": "",
+          "title": "ARC-AGI-2",
+          "site": "ARC Prize",
+          "url": "https://arcprize.org/arc-agi/2",
+          "date": "2025-03-24"
+        }
+      ]
+    },
+    {
+      "year": 2026,
+      "date": "2026",
+      "text": "Miraheze closes and then deletes the [[Memetics Wiki]]; its surviving pages, rebuilt from Internet Archive copies, are preserved on this site.",
+      "topic": "MADRU",
+      "sources": [
+        {
+          "kind": "archive",
+          "title": "Main Page (memetics.miraheze.org, archived 4 April 2026)",
+          "site": "Internet Archive",
+          "url": "https://web.archive.org/web/20260404083655/https://memetics.miraheze.org/wiki/Main_Page",
+          "date": "2026-04-04"
+        },
+        {
+          "kind": "web",
+          "title": "Wiki deleted (memetics.miraheze.org)",
+          "site": "Miraheze",
+          "url": "https://memetics.miraheze.org/wiki/Main_Page",
+          "date": "2026-12-05"
+        }
+      ]
+    }
+  ]
+}

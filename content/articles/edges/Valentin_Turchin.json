@@ -1,0 +1,122 @@
+{
+  "title": "Valentin Turchin",
+  "type": "person",
+  "short": "Soviet and American physicist and computer scientist (1931 to 2010) who created the Refal language and the theory of metasystem transitions.",
+  "aliases": [
+    "Valentin Fyodorovich Turchin",
+    "Valentin F. Turchin",
+    "Turchin"
+  ],
+  "categories": [
+    "People",
+    "Cybernetics",
+    "Computing",
+    "Systems theory"
+  ],
+  "infobox": {
+    "Born": "14 February 1931, Podolsk, Soviet Union",
+    "Died": "7 April 2010, Oakland, New Jersey, United States",
+    "Nationality": "Soviet; lived in the United States from 1977",
+    "Fields": "Physics, cybernetics, computer science",
+    "Known for": "[[Metasystem transition]], Refal, supercompilation, [[Principia Cybernetica Project]]",
+    "Notable works": "The Phenomenon of Science (1977); The Inertia of Fear and the Scientific Worldview (1981)"
+  },
+  "lead": [
+    "**Valentin Fyodorovich Turchin** (14 February 1931 to 7 April 2010) was a physicist, cybernetician and computer scientist who worked in the Soviet Union until 1977 and in the United States after that.[1][2] He created the programming language Refal and the program-transformation method called supercompilation, and he proposed the theory of the [[Metasystem transition|metasystem transition]], an account of evolution as a series of steps in which new levels of control arise.[1][2]",
+    "A dissident in the Soviet Union, Turchin was forced to emigrate to the United States in 1977, where he taught computer science at the City College of New York and co-founded the [[Principia Cybernetica Project]], one of the main homes of [[Memetics|memetics]] in the 1990s.[2][8][3]"
+  ],
+  "sections": [
+    {
+      "title": "Life",
+      "paras": [
+        "Turchin was born in Podolsk, near Moscow, and took a degree in theoretical physics at Moscow University in 1952.[1][2] From 1953 to 1964 he did research on neutrons and solid-state physics in Obninsk, at the Institute for Physics of Energy, and gained his doctorate in 1957; from 1964 to 1974 he worked in Moscow at the Keldysh Institute of Applied Mathematics.[2][8] There he wrote Refal, one of the first languages for symbolic and artificial intelligence work, which became widely used in the Soviet Union.[8][1]",
+        "In 1968 Turchin wrote The Inertia of Fear, a critique of Soviet totalitarianism that circulated in samizdat and cost him his laboratory, and in 1970 he co-signed with the physicist [[Andrei Sakharov]] and the historian [[Roy Medvedev]] an open letter to the Soviet leadership calling for democratisation.[8][1] Together with [[Andrei Tverdokhlebov|Andrey Tverdokhlebov]] he set up a Moscow branch of Amnesty International by 1973, and he was by then a close ally of Sakharov.[8][1] He lost his post in 1974, was harassed by the KGB, and in 1977, facing likely imprisonment, left the Soviet Union with his family for the United States.[8]",
+        "After two years at New York University's Courant Institute he became professor of computer science at the City College of the City University of New York, where he worked from 1979 until he retired in 1999.[2] In 1998 he co-founded a company, Supercompilers, to develop his program-transformation methods.[2] He died at his home in Oakland, New Jersey, in 2010.[1] His son [[Peter Turchin]] is a scientist known for mathematical models of historical dynamics.[1]"
+      ]
+    },
+    {
+      "title": "The Phenomenon of Science",
+      "paras": [
+        "Turchin's best-known book, The Phenomenon of Science: A Cybernetic Approach to Human Evolution, was written in the Soviet Union in the 1960s.[3] Although Soviet referees reported well on the manuscript, it was turned down because of its author's dissident activity; a copy reached the West, and Columbia University Press published an English translation in 1977, the year Turchin emigrated.[3] The book follows the growth of intelligence from the first living cells to science, reading each major step, from reflexes to learning, thinking and mathematics, as a metasystem transition in which a new level of control appears over the one below.[3] Its distinctive move is to join a cybernetic account of knowledge to the blind variation and selection of natural evolution.[3]"
+      ]
+    },
+    {
+      "title": "Computer science",
+      "paras": [
+        "Turchin applied the same idea to computing. Supercompilation, which he set out in a 1986 paper in ACM Transactions on Programming Languages and Systems, transforms and optimises a program by having a second program watch and rewrite its execution, a metasystem transition in software; he implemented it in Refal.[2][8]"
+      ]
+    },
+    {
+      "title": "Principia Cybernetica and memetics",
+      "paras": [
+        "In 1989 Turchin and [[Cliff Joslyn]] launched the Principia Cybernetica Project, joined a year later by [[Francis Heylighen]], to build a cybernetic philosophy on the basis of the metasystem transition.[4] The project's web pages included a substantial section on [[Memetics|memetics]], which defined a meme as an information pattern held in one person's memory that can be copied into another's.[5] Turchin's ladder of transitions ends with culture, in which symbols and concepts themselves evolve, so his theory gave the memetic project a place in the longer history of life.[6][3]",
+        "The MADRU wiki preserved the Principia Cybernetica 'Cybernetic Manifesto' by Turchin and Joslyn, whose section on knowledge says that cybernetic epistemology \"defines knowledge as the existence in a cybernetic system of a model of some part of reality as it is perceived by the system\".[7][9]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Metasystem transition",
+    "Principia Cybernetica Project",
+    "Francis Heylighen",
+    "Global brain",
+    "Cybernetics"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Valentin Turchin",
+      "url": "https://en.wikipedia.org/wiki/Valentin_Turchin"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "About Valentin Turchin",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/TURCHIN.html",
+      "date": "2005-12-01"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "\"The Phenomenon of Science\", a book on MSTT",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/POSBOOK.html"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Principia Cybernetica",
+      "url": "https://en.wikipedia.org/wiki/Principia_Cybernetica"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis",
+      "title": "Memetics",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/MEMES.html"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Metasystem transition",
+      "url": "https://en.wikipedia.org/wiki/Metasystem_transition"
+    },
+    {
+      "kind": "madru",
+      "page": "Cybernetic manifesto"
+    },
+    {
+      "kind": "web",
+      "author": "Joslyn, Cliff",
+      "title": "Biographical Notes on Valentin Turchin",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/TURCBIO.html",
+      "date": "1990-01-27"
+    },
+    {
+      "kind": "web",
+      "author": "Turchin, Valentin; Joslyn, Cliff",
+      "title": "The Cybernetic Manifesto",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/MANIFESTO.html"
+    }
+  ]
+}

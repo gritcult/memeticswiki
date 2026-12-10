@@ -1,0 +1,200 @@
+{
+  "title": "Aaron Lynch",
+  "type": "person",
+  "short": "American writer (1957 to 2005), author of Thought Contagion (1996) and of a mathematical theory of how ideas spread through populations.",
+  "aliases": [
+    "Aaron Lynch (writer)",
+    "Lynch"
+  ],
+  "categories": [
+    "People",
+    "Memetics",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "18 February 1957",
+    "Died": "14 November 2005",
+    "Nationality": "American",
+    "Education": "University of Illinois at Urbana-Champaign (BS physics; BA mathematics and philosophy)",
+    "Occupation": "Writer; formerly engineering physicist at Fermilab",
+    "Known for": "[[Thought Contagion]]; thought contagion theory; the mnemon",
+    "Notable works": "Thought Contagion: How Belief Spreads Through Society (1996); \"Units, Events and Dynamics in Memetic Evolution\" (1998)"
+  },
+  "lead": [
+    "**Aaron Lynch** (1957 to 2005) was an American writer and former engineering physicist at Fermilab, best known for [[Thought Contagion]] (1996), one of the first popular books on [[Meme|memes]].[1][2][3] He called beliefs that spread by prompting their holders to pass them on thought contagions, and he tried to give memetics a precise vocabulary and a set of population equations, which he set out in the [[Journal of Memetics]] in 1998.[2][4]",
+    "Lynch sat on the editorial board of the Journal of Memetics and replied at length to critics of his work, including [[Derek Gatherer]] in that journal and [[Paul Marsden (psychologist)|Paul Marsden]] in the Journal of Artificial Societies and Social Simulation.[5][6][7] He later described his work as the evolutionary epidemiology of ideas.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Life",
+      "paras": [
+        "Lynch took a BS in physics and a BA combining mathematics and philosophy at the University of Illinois at Urbana-Champaign, then worked as an engineering physicist at Fermi National Accelerator Laboratory.[2] Wikipedia's account says he joined Fermilab in 1979 and left in 1990 to write full time.[1] In the preface to Thought Contagion he wrote that he had arrived at the idea of self-spreading beliefs independently in 1978.[8]",
+        "By the late 1990s he was working from Evanston, Illinois, describing himself as a thought contagion analyst and offering consulting and public speaking.[2][5] His own site listed press coverage of his work in outlets including Newsweek, NPR, The Washington Post, Forbes, Le Monde and the Skeptical Inquirer.[2] He died in November 2005.[1]"
+      ]
+    },
+    {
+      "title": "Thought contagion theory",
+      "paras": [
+        "Lynch's first published statement of the theory, \"Thought Contagion as Abstract Evolution\", appeared in the Journal of Ideas in 1991.[9][7] His book [[Thought Contagion]], published by Basic Books in 1996, presented it for a general audience. In his own words the book dealt with ideas that program for their own retransmission, a subclass of memes, and not with culture as a whole.[7][3] It sorted the ways a belief can increase its own spread into seven modes, from encouraging its holders to have more children to urging them to proselytise or to attack rival beliefs, and applied them to religion, sexual morality, family size, health and politics.[8][3]",
+        "Its cover carried endorsements from [[Richard Dawkins]] and [[Douglas Hofstadter]], but academic reviewers were sharper.[7] [[Cosma Shalizi]], whose verdict was on balance favourable, still found very few numbers in it and judged it largely speculative; Paul Marsden went further, calling it devoid of evidence and faulting it for ignoring existing social science, including research on social contagion. Lynch answered Marsden in the Journal of Artificial Societies and Social Simulation in 1999, accusing him of misquotation and arguing that the trade-book format had forced out the mathematical appendices that would have answered him.[10][8][7]"
+      ]
+    },
+    {
+      "title": "Formal work",
+      "paras": [
+        "Lynch's main technical paper, \"Units, Events and Dynamics in Memetic Evolution\", appeared in the second volume of the [[Journal of Memetics]] in 1998.[4] It introduced the term mnemon for a memory item, a symbolic notation for transmission events, and systems of nonlinear equations for the number of hosts of a meme over time.[4] It defined a meme as a memory item whose presence depended critically on the earlier presence of the same item in someone else's nervous system, and Lynch argued that this showed memetics need not rest on metaphor.[4][7]",
+        "In a letter in the same volume, replying to [[Michael L. Best|Michael Best]], he defended mathematical modelling, proposed the broader term cultural repliconics for the study of replicators that do not live in brains, and suggested adding the word \"and\" to the journal's title so that it would read Journal of Memetics and Evolutionary Models of Information Transmission.[11]",
+        "He later applied the theory to finance, publishing on thought contagions in the stock market and in the deflating and inflating phases of the dot-com bubble in the Journal of Psychology and Financial Markets in 2000 and 2002.[12][13]"
+      ]
+    },
+    {
+      "title": "Debate with Gatherer",
+      "paras": [
+        "In 1998 the geneticist Derek Gatherer argued in the Journal of Memetics that the thought contagion metaphor was holding memetics back, and that the field should study observable behaviour, not beliefs inside heads.[14] Lynch's reply, \"Misleading Mix of Religion and Science\" (1999), argued that Gatherer's objection was driven by a wish to defend religion from what he saw as a militant atheist use of memes, and insisted that thought contagion theory was a neutral account of how both religious and secular ideas spread, not a critique of religion.[6] The exchange reflected a wider split in the field between internalists such as Lynch, who saw memes as information stored in brains, and externalists such as Gatherer, who located them in behaviour and artefacts.[6][14][15]",
+        "Wikipedia's article on memetics says that Lynch later distanced himself from the memetics community and from the words meme and memetics, while keeping the ideas of his book.[15]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Thought Contagion",
+    "Journal of Memetics",
+    "Mind virus",
+    "Social contagion",
+    "Virus of the Mind"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Aaron Lynch (writer)",
+      "url": "https://en.wikipedia.org/wiki/Aaron_Lynch_(writer)"
+    },
+    {
+      "kind": "archive",
+      "author": "Lynch, Aaron",
+      "year": 2000,
+      "title": "Aaron Lynch (author page)",
+      "site": "thoughtcontagion.com, Wayback Machine capture of 3 February 2000",
+      "url": "https://web.archive.org/web/20000203152401/http://www.thoughtcontagion.com:80/aaron.htm"
+    },
+    {
+      "kind": "book",
+      "author": "Lynch, Aaron",
+      "year": 1996,
+      "title": "Thought Contagion: How Belief Spreads Through Society: The New Science of Memes",
+      "publisher": "Basic Books",
+      "place": "New York",
+      "isbn": "0-465-08466-4"
+    },
+    {
+      "kind": "paper",
+      "author": "Lynch, Aaron",
+      "year": 1998,
+      "title": "Units, Events and Dynamics in Memetic Evolution",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "2",
+      "pages": "34-65",
+      "url": "http://cfpm.org/jom-emit/1998/vol2/lynch_a.html"
+    },
+    {
+      "kind": "web",
+      "title": "Information about JoM-EMIT",
+      "site": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "url": "http://cfpm.org/jom-emit/about.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Lynch, Aaron",
+      "year": 1999,
+      "title": "Misleading Mix of Religion and Science",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "3",
+      "pages": "38-41",
+      "url": "http://cfpm.org/jom-emit/1999/vol3/lynch_a.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Lynch, Aaron",
+      "year": 1999,
+      "title": "Thought Contagion by Aaron Lynch: A Response to Paul Marsden",
+      "journal": "Journal of Artificial Societies and Social Simulation",
+      "volume": "2",
+      "issue": "3",
+      "url": "https://jasss.soc.surrey.ac.uk/2/3/lynch.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Marsden, Paul",
+      "year": 1999,
+      "title": "Review of Thought Contagion: How Belief Spreads through Society by Aaron Lynch",
+      "journal": "Journal of Artificial Societies and Social Simulation",
+      "volume": "2",
+      "issue": "2",
+      "url": "https://jasss.soc.surrey.ac.uk/2/2/review4.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Lynch, Aaron",
+      "year": 1991,
+      "title": "Thought Contagion as Abstract Evolution",
+      "journal": "Journal of Ideas",
+      "volume": "2",
+      "pages": "3-10",
+      "url": "http://archsix.com/omega23.com/Journal_of_Ideas/Lynch-Thought_Contagion_as_Abstract_Evolution.pdf"
+    },
+    {
+      "kind": "web",
+      "author": "Shalizi, Cosma Rohilla",
+      "title": "Thought Contagion (The Bactra Review, no. 61)",
+      "site": "The Bactra Review",
+      "url": "https://bactra.org/reviews/thought-contagion/",
+      "date": "1996-12-08"
+    },
+    {
+      "kind": "paper",
+      "author": "Lynch, Aaron",
+      "year": 1998,
+      "title": "A Letter on: Rationales for Mathematical Modeling, and Points of Terminology",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "2",
+      "pages": "186-191",
+      "url": "http://cfpm.org/jom-emit/1998/vol2/lynch_a2.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Lynch, Aaron",
+      "year": 2000,
+      "title": "Thought Contagions in the Stock Market",
+      "journal": "Journal of Psychology and Financial Markets",
+      "volume": "1",
+      "issue": "1",
+      "pages": "10-23",
+      "doi": "10.1207/s15327760jpfm0101_03"
+    },
+    {
+      "kind": "paper",
+      "author": "Lynch, Aaron",
+      "year": 2002,
+      "title": "Thought Contagions in Deflating and Inflating Phases of the Bubble",
+      "journal": "Journal of Psychology and Financial Markets",
+      "volume": "3",
+      "issue": "2",
+      "pages": "112-117",
+      "doi": "10.1207/s15327760jpfm0302_06"
+    },
+    {
+      "kind": "paper",
+      "author": "Gatherer, Derek",
+      "year": 1998,
+      "title": "Why the 'Thought Contagion' Metaphor is Retarding the Progress of Memetics",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "2",
+      "pages": "135-158",
+      "url": "http://cfpm.org/jom-emit/1998/vol2/gatherer_d.html"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Memetics",
+      "url": "https://en.wikipedia.org/wiki/Memetics"
+    }
+  ]
+}

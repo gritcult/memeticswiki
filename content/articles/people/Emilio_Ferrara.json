@@ -1,0 +1,61 @@
+{
+  "title": "Emilio Ferrara",
+  "type": "person",
+  "short": "Machine learning researcher who co-wrote the 2016 review The Rise of Social Bots.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Internet culture",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Fields": "Machine learning; computational social science",
+    "Known for": "Research on social bots",
+    "Notable works": "The Rise of Social Bots (2016)"
+  },
+  "lead": [
+    "**Emilio Ferrara** is a machine learning researcher.[1] He is cited in discussions of [[Social bot|social bots]] as lead author of the 2016 review \"The Rise of Social Bots\" and as co-author of a study of bots in the 2016 US presidential election conversation.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Work on social bots",
+      "paras": [
+        "In their 2016 review in *Communications of the ACM*, Ferrara, Onur Varol, Clayton Davis, [[Filippo Menczer]] and Alessandro Flammini defined a social bot as an algorithm that automatically produces content and interacts with humans on social media, trying to emulate and possibly alter their behaviour.[2]",
+        "Alessandro Bessi and Ferrara reported in November 2016 that bots produced about one fifth of the Twitter conversation they sampled about the presidential election, and warned that they could distort public opinion.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Social bot"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Emilio Ferrara (Q40463077)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q40463077"
+    },
+    {
+      "kind": "paper",
+      "author": "Ferrara, Emilio; Varol, Onur; Davis, Clayton; Menczer, Filippo; Flammini, Alessandro",
+      "year": 2016,
+      "title": "The Rise of Social Bots",
+      "journal": "Communications of the ACM",
+      "volume": "59",
+      "issue": "7",
+      "pages": "96-104",
+      "doi": "10.1145/2818717",
+      "url": "https://arxiv.org/abs/1407.5225"
+    },
+    {
+      "kind": "paper",
+      "author": "Bessi, Alessandro; Ferrara, Emilio",
+      "year": 2016,
+      "title": "Social bots distort the 2016 U.S. Presidential election online discussion",
+      "journal": "First Monday",
+      "volume": "21",
+      "issue": "11",
+      "doi": "10.5210/fm.v21i11.7090"
+    }
+  ]
+}

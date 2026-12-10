@@ -1,0 +1,52 @@
+{
+  "title": "Roger Zelazny",
+  "type": "person",
+  "short": "American science fiction and fantasy writer (1937 to 1995), whose novel Lord of Light (1967) used the word accelerationism before it became a term in political theory.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "13 May 1937",
+    "Died": "14 June 1995",
+    "Nationality": "American",
+    "Fields": "Fantasy and science fiction",
+    "Known for": "Lord of Light; The Chronicles of Amber"
+  },
+  "lead": [
+    "**Roger Zelazny** (1937 to 1995) was an American writer and poet of fantasy and science fiction, much of whose work draws on mythology and religion.[1] He is best known for The Chronicles of Amber and for the novel Lord of Light (1967).[1] Histories of [[Accelerationism]] note that he had used the word in Lord of Light, long before [[Benjamin Noys]] applied it to a strand of political thought in 2010.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Life and work",
+      "paras": [
+        "Zelazny was born in Euclid, Ohio, and died in Santa Fe, New Mexico.[1] Lord of Light won the 1968 Hugo Award for Best Novel.[1] The Chronicles of Amber is divided into the Corwin Cycle and the Merlin Cycle.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Accelerationism"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Roger Zelazny",
+      "url": "https://en.wikipedia.org/wiki/Roger_Zelazny"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Accelerationism",
+      "url": "https://en.wikipedia.org/wiki/Accelerationism"
+    },
+    {
+      "kind": "book",
+      "author": "Noys, Benjamin",
+      "year": 2010,
+      "title": "The Persistence of the Negative: A Critique of Contemporary Continental Theory",
+      "publisher": "Edinburgh University Press",
+      "place": "Edinburgh",
+      "isbn": "978-0-7486-3863-5"
+    }
+  ]
+}

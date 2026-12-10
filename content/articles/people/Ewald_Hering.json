@@ -1,0 +1,114 @@
+{
+  "title": "Ewald Hering",
+  "type": "person",
+  "short": "German physiologist (1834 to 1918) whose 1870 lecture on memory as a function of organised matter began the organic-memory line that led to Semon's mneme.",
+  "aliases": [
+    "Karl Ewald Konstantin Hering",
+    "Karl Ewald Hering",
+    "Hering"
+  ],
+  "categories": [
+    "People",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "5 August 1834, Alt-Gersdorf, Kingdom of Saxony",
+    "Died": "26 January 1918, Leipzig",
+    "Nationality": "German",
+    "Fields": "Physiology, sensory psychology",
+    "Institutions": "Military academy of Vienna; University of Prague (Charles-Ferdinand University); Leipzig University",
+    "Known for": "Opponent colour theory; organic memory; the Hering illusion; the Hering-Breuer reflex",
+    "Notable works": "\"On Memory as a Universal Function of Organised Matter\" (lecture, 1870); Outlines of a Theory of the Light Sense (1905)"
+  },
+  "lead": [
+    "**Karl Ewald Konstantin Hering** (1834 to 1918) was a German physiologist, known in vision science for the opponent theory of colour and for studies of binocular vision and eye movements.[1][2] In the history of memetics he is remembered for a lecture to the Imperial Academy of Sciences in Vienna on 30 May 1870, \"On Memory as a Universal Function of Organised Matter\", which treated heredity and instinct as forms of memory.[3][4]",
+    "The novelist Samuel Butler translated the lecture in Unconscious Memory (1880), and [[Richard Semon]] named Hering as a forerunner when he built the idea into his theory of the [[Mneme|mneme]] (1904), the stored and inherited trace whose name later invited comparison with Dawkins's [[Meme|meme]].[3][4][5]"
+  ],
+  "sections": [
+    {
+      "title": "Life",
+      "paras": [
+        "Hering was born in Alt-Gersdorf in Saxony and studied philosophy, zoology and medicine at the University of Leipzig, taking his medical degree in 1860.[2] While practising as a physician in Leipzig he worked on binocular vision, deriving the shape of the horopter independently of Hermann von Helmholtz, with whom he quarrelled for the rest of his life.[2] He taught physiology at the military academy in Vienna until 1870, when he succeeded Jan Evangelista Purkinje at Prague, and in 1882 he became the first rector of the new German Charles-Ferdinand University there.[2] He moved to Leipzig in 1895, retired in 1915 and died in Leipzig in 1918.[2][1]"
+      ]
+    },
+    {
+      "title": "Memory as a function of organised matter",
+      "paras": [
+        "In his 1870 lecture Hering argued that the capacity to retain the effects of past events and to reproduce them later is not confined to the conscious mind but belongs to living matter in general.[3] He extended the idea to heredity: offspring reproduce the characteristics of their parents because the germ cells retain a kind of recollection of processes in which they once took part, and respond to the same stimuli in the same way.[3] Habits practised long enough could, he thought, leave a faint trace in the germ and so be inherited, so that instinct became the memory of the race, as when a newly hatched chick runs and pecks at grain with a skill it could not have learned in the egg.[3][2] An organism was, in his phrase as Butler translated it, a product of the unconscious memory of organised matter.[3] Behind this lay a subsidiary hypothesis that memory works by special vibrations of protoplasm.[3]",
+        "The lecture assumed the inheritance of acquired characteristics, and its fortunes followed those of Lamarckian heredity. [[Ernst Haeckel]] developed it in his pamphlet on the perigenesis of the plastidules, and E. Ray Lankester first praised it in Nature but later apologised for having entertained the inheritance of acquired characters.[3]"
+      ]
+    },
+    {
+      "title": "Influence on Butler and Semon",
+      "paras": [
+        "Samuel Butler had finished writing Life and Habit (1878), which argued that heredity is a form of memory, and was about to send it to press when Francis Darwin drew his attention to Hering's lecture in September 1877; Butler looked up an account of the lecture only in January 1878, after the book was out.[3][5] Butler published a translation of it as a chapter of Unconscious Memory (1880), remarking that a friend found it gave his own ideas almost in his own words; Francis Darwin later quoted the translation in his presidential address to the British Association in 1908.[3]",
+        "Richard Semon's Die Mneme (1904) credited Hering, the English physician [[Thomas Laycock]] and Butler as the founders of what came to be called organic memory, but replaced their analogies with a technical vocabulary: the mneme for the capacity to retain and revive the effects of stimulation, and the engram for the stored trace.[4][5] In his preface Semon judged that Butler had added detail to Hering's account but, on the whole, had gone backwards from it.[3]",
+        "Because Semon's mneme was a stored, reproducible unit that could pass between generations, and because the word so closely resembles meme, the Hering, Butler and Semon tradition is usually given a place in the [[History of memetics|history of memetics]], although no line of influence from it to [[Richard Dawkins]] has been shown and the meme is copied between minds by imitation, not inherited through germ cells.[5][6]"
+      ]
+    },
+    {
+      "title": "Vision research",
+      "paras": [
+        "Against the three-receptor colour theory of Thomas Young and Helmholtz, Hering proposed that colours are perceived through three opposed pairs, red against green, yellow against blue and white against black, drawing partly on the observation that some colour names cannot be combined, so that nothing is seen as reddish green.[2] Later work showed that the eye has three kinds of colour receptor whose signals are then combined in opponent channels, so that both theories are now held to be correct at different stages.[2] He also gave his name to an optical illusion, described in 1861, in which parallel lines look bowed against a radiating background, and with his student Breuer he described the reflex by which inflating the lungs triggers breathing out.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Mneme",
+    "Richard Semon",
+    "History of memetics",
+    "Ernst Haeckel",
+    "James Mark Baldwin"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Ewald Hering (Q64556)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q64556"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Ewald Hering",
+      "url": "https://en.wikipedia.org/wiki/Ewald_Hering"
+    },
+    {
+      "kind": "archive",
+      "author": "Butler, Samuel",
+      "year": 1910,
+      "title": "Unconscious Memory (new edition with an introduction by Marcus Hartog; first published 1880), chapter VI: Professor Ewald Hering \"On Memory\"",
+      "site": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/6605"
+    },
+    {
+      "kind": "book",
+      "author": "Semon, Richard",
+      "year": 1921,
+      "title": "The Mneme",
+      "publisher": "George Allen and Unwin",
+      "place": "London",
+      "pages": "9 to 14, 24, 27",
+      "url": "https://archive.org/details/cu31924100387210",
+      "note": "Translated by Louis Simon from Die Mneme als erhaltendes Prinzip im Wechsel des organischen Geschehens (1904)"
+    },
+    {
+      "kind": "paper",
+      "author": "Laurent, John",
+      "year": 1999,
+      "title": "A Note on the Origin of 'Memes'/'Mnemes'",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "3",
+      "pages": "20-21",
+      "url": "http://cfpm.org/jom-emit/1999/vol3/laurent_j.html"
+    },
+    {
+      "kind": "chapter",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "Memes: the new replicators",
+      "book": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford"
+    }
+  ]
+}

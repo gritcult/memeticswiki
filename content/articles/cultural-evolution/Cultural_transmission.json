@@ -1,0 +1,257 @@
+{
+  "title": "Cultural transmission",
+  "type": "concept",
+  "short": "The passing of information, skills, beliefs and practices from one individual to another by social learning: the inheritance step of cultural evolution.",
+  "aliases": [
+    "Vertical transmission",
+    "Oblique transmission",
+    "Horizontal transmission",
+    "Cultural inheritance"
+  ],
+  "categories": [
+    "Cultural evolution",
+    "Core concepts"
+  ],
+  "madru": "Horizontal transmission",
+  "infobox": {
+    "Field": "Cultural evolution, anthropology, psychology",
+    "Key terms": "vertical, oblique and horizontal transmission (Cavalli-Sforza and Feldman, 1981)",
+    "Related": "[[Social learning]], [[Dual inheritance theory]], [[Meme]]"
+  },
+  "lead": [
+    "**Cultural transmission** is the passing of information, skills, beliefs and practices from one individual to another through [[Social learning|social learning]]: imitation, teaching, language and other ways of learning from others. In theories of [[Cultural evolution|cultural evolution]] it plays the part that genetic inheritance plays in biology, the step that links one generation of cultural variants to the next.[1][2]",
+    "[[Luigi Luca Cavalli-Sforza]] and [[Marcus Feldman]] classified transmission by its route, as vertical (from parents), oblique (from other members of the parents' generation) or horizontal (between peers), and showed that each route has different effects on how fast culture changes.[1] In [[Memetics|memetics]] the same process is described as the copying of [[Meme|memes]] from brain to brain; much of the later debate between memetics and its rivals turned on how faithful that copying really is.[3][4]"
+  ],
+  "sections": [
+    {
+      "title": "Routes of transmission",
+      "paras": [
+        "Cavalli-Sforza and Feldman's 1981 book [[Cultural Transmission and Evolution]] introduced the classification that is still standard:[1]",
+        {
+          "list": [
+            "Vertical transmission, from parents to their children. It is the closest analogue of genetic inheritance, and it tends to change culture slowly and to preserve differences between families.[1][5]",
+            "Oblique transmission, from unrelated members of the older generation, such as teachers, elders and craft specialists.[1][5]",
+            "Horizontal transmission, between members of the same generation, such as friends and siblings. Like the spread of an infection, it can move a new trait through a population within a generation.[1][5]"
+          ]
+        },
+        "They also separated one-to-many transmission, as when one teacher or broadcaster reaches many learners, from many-to-one transmission, as when a learner is pressed to conform by the whole community. One-to-many transmission can produce rapid and uniform change; many-to-one transmission is strongly conservative.[1][5]",
+        "Field studies have measured the balance between routes. Among Aka foragers of central Africa, [[Barry Hewlett]] and Cavalli-Sforza found that most skills were learned from parents, and later fieldwork among the Aka and Bofi found learning mostly vertical in early childhood, with more oblique and horizontal learning from about age six.[5][18] A study of Stanford students and their parents found that some traits, such as religious and political affiliation, passed strongly from parents, while many others did not.[6]"
+      ]
+    },
+    {
+      "title": "Mechanisms",
+      "paras": [
+        "Researchers distinguish several ways in which one individual can learn from another, from simple social facilitation through emulation of results to true imitation of actions and deliberate teaching; these are treated under [[Social learning|social learning]].[7] In humans, language adds a channel that lets information be transmitted without demonstration, and writing and other media let it outlast the people who produced it.[2]",
+        "Transmission is also selective. People do not learn equally from everyone: they favour some variants for their content, some because they are common, and some because of who displays them. [[Robert Boyd]] and [[Peter Richerson]] called these transmission biases and treated them as forces of cultural evolution; the main cases are covered under [[Conformist transmission|conformist transmission]] and [[Prestige bias|prestige bias]].[8][2]"
+      ]
+    },
+    {
+      "title": "Fidelity and transformation",
+      "paras": [
+        "How accurately culture is transmitted is one of the central questions of the field. In the 1930s the psychologist [[Frederic Bartlett]] had people retell an unfamiliar folk tale in a chain, each person passing on what they remembered to the next, and found that the story was quickly shortened and reshaped to fit the tellers' own expectations.[9] Transmission chain experiments of this kind have since been used to test which kinds of content survive retelling.[10]",
+        "[[Dan Sperber]] argued from such evidence that cultural transmission is mostly reconstruction rather than copying, and that culture stays stable because many independent reconstructions are drawn towards the same forms, which he called attractors.[3][11] Dual inheritance theorists accept that learning is error-prone but argue that biases such as conformity can keep cultural traits stable at the level of the population even when individual copying is poor.[12][8]"
+      ]
+    },
+    {
+      "title": "In other animals",
+      "paras": [
+        "Cultural transmission is not limited to humans. Experiments have shown that chimpanzees taught one of two ways to use a tool spread that method through their group, and that wild great tits adopted and kept a foraging technique introduced to their population, in both cases with signs of conformity to the local method.[13][14] Whether any animal transmits culture with enough fidelity to build up [[Cumulative culture|cumulative culture]] remains disputed.[15]"
+      ]
+    },
+    {
+      "title": "In memetics",
+      "paras": [
+        "[[Richard Dawkins]] described memes as leaping from brain to brain by imitation, and memetic writers took over the language of epidemiology for this process, speaking of hosts, vectors and contagion.[16][4] The preserved MADRU wiki defined horizontal transmission as the cultural counterpart of horizontal gene transfer, in which genes pass between organisms other than from parent to offspring.[17]",
+        "The two traditions differ mainly in what they assume about fidelity. Memetics, following the gene analogy, needed transmission to be faithful enough for memes to act as replicators, a point [[Susan Blackmore]] made central to her account.[4] Population models of cultural evolution, and [[Cultural attraction theory|cultural attraction theory]] even more, treat transmission as noisy and transforming, and look elsewhere for the source of cultural stability.[12][11]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Social learning",
+    "Cultural Transmission and Evolution",
+    "Conformist transmission",
+    "Prestige bias",
+    "Vector (memetics)",
+    "Epidemiology of representations"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Cavalli-Sforza, L. L.; Feldman, M. W.",
+      "year": 1981,
+      "title": "Cultural Transmission and Evolution: A Quantitative Approach",
+      "publisher": "Princeton University Press",
+      "place": "Princeton",
+      "isbn": "0-691-08283-9"
+    },
+    {
+      "kind": "book",
+      "author": "Richerson, Peter J.; Boyd, Robert",
+      "year": 2005,
+      "title": "Not by Genes Alone: How Culture Transformed Human Evolution",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago",
+      "isbn": "0-226-71284-2"
+    },
+    {
+      "kind": "chapter",
+      "author": "Sperber, Dan",
+      "year": 2000,
+      "title": "An objection to the memetic approach to culture",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "editor": "Aunger, Robert",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "pages": "163-173",
+      "doi": "10.1093/acprof:oso/9780192632449.003.0008"
+    },
+    {
+      "kind": "book",
+      "author": "Blackmore, Susan",
+      "year": 1999,
+      "title": "The Meme Machine",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "isbn": "978-0-19-286212-0"
+    },
+    {
+      "kind": "paper",
+      "author": "Hewlett, Barry S.; Cavalli-Sforza, L. L.",
+      "year": 1986,
+      "title": "Cultural transmission among Aka pygmies",
+      "journal": "American Anthropologist",
+      "volume": "88",
+      "issue": "4",
+      "pages": "922-934",
+      "doi": "10.1525/aa.1986.88.4.02a00100"
+    },
+    {
+      "kind": "paper",
+      "author": "Cavalli-Sforza, L. L.; Feldman, M. W.; Chen, K. H.; Dornbusch, S. M.",
+      "year": 1982,
+      "title": "Theory and observation in cultural transmission",
+      "journal": "Science",
+      "volume": "218",
+      "issue": "4567",
+      "pages": "19-27",
+      "doi": "10.1126/science.7123211"
+    },
+    {
+      "kind": "paper",
+      "author": "Heyes, C. M.",
+      "year": 1994,
+      "title": "Social learning in animals: categories and mechanisms",
+      "journal": "Biological Reviews",
+      "volume": "69",
+      "issue": "2",
+      "pages": "207-231",
+      "doi": "10.1111/j.1469-185X.1994.tb01506.x"
+    },
+    {
+      "kind": "book",
+      "author": "Boyd, Robert; Richerson, Peter J.",
+      "year": 1985,
+      "title": "Culture and the Evolutionary Process",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago",
+      "isbn": "0-226-06931-1"
+    },
+    {
+      "kind": "book",
+      "author": "Bartlett, F. C.",
+      "year": 1932,
+      "title": "Remembering: A Study in Experimental and Social Psychology",
+      "publisher": "Cambridge University Press",
+      "place": "Cambridge"
+    },
+    {
+      "kind": "paper",
+      "author": "Mesoudi, Alex; Whiten, Andrew",
+      "year": 2008,
+      "title": "The multiple roles of cultural transmission experiments in understanding human cultural evolution",
+      "journal": "Philosophical Transactions of the Royal Society B",
+      "volume": "363",
+      "issue": "1509",
+      "pages": "3489-3501",
+      "doi": "10.1098/rstb.2008.0129"
+    },
+    {
+      "kind": "paper",
+      "author": "Claidière, Nicolas; Sperber, Dan",
+      "year": 2007,
+      "title": "The role of attraction in cultural evolution",
+      "journal": "Journal of Cognition and Culture",
+      "volume": "7",
+      "issue": "1-2",
+      "pages": "89-111",
+      "doi": "10.1163/156853707X171829"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph; Boyd, Robert; Richerson, Peter J.",
+      "year": 2008,
+      "title": "Five misunderstandings about cultural evolution",
+      "journal": "Human Nature",
+      "volume": "19",
+      "issue": "2",
+      "pages": "119-137",
+      "doi": "10.1007/s12110-008-9037-1"
+    },
+    {
+      "kind": "paper",
+      "author": "Whiten, Andrew; Horner, Victoria; de Waal, Frans B. M.",
+      "year": 2005,
+      "title": "Conformity to cultural norms of tool use in chimpanzees",
+      "journal": "Nature",
+      "volume": "437",
+      "issue": "7059",
+      "pages": "737-740",
+      "doi": "10.1038/nature04047"
+    },
+    {
+      "kind": "paper",
+      "author": "Aplin, Lucy M.; Farine, Damien R.; Morand-Ferron, Julie; Cockburn, Andrew; Thornton, Alex; Sheldon, Ben C.",
+      "year": 2015,
+      "title": "Experimentally induced innovations lead to persistent culture via conformity in wild birds",
+      "journal": "Nature",
+      "volume": "518",
+      "issue": "7540",
+      "pages": "538-541",
+      "doi": "10.1038/nature13998"
+    },
+    {
+      "kind": "paper",
+      "author": "Tennie, Claudio; Call, Josep; Tomasello, Michael",
+      "year": 2009,
+      "title": "Ratcheting up the ratchet: on the evolution of cumulative culture",
+      "journal": "Philosophical Transactions of the Royal Society B",
+      "volume": "364",
+      "issue": "1528",
+      "pages": "2405-2415",
+      "doi": "10.1098/rstb.2009.0052"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford"
+    },
+    {
+      "kind": "madru",
+      "page": "Horizontal transmission"
+    },
+    {
+      "kind": "paper",
+      "author": "Hewlett, Barry S.; Fouts, Hillary N.; Boyette, Adam H.; Hewlett, Bonnie L.",
+      "year": 2011,
+      "title": "Social learning among Congo Basin hunter-gatherers",
+      "journal": "Philosophical Transactions of the Royal Society B",
+      "volume": "366",
+      "issue": "1567",
+      "pages": "1168-1178",
+      "doi": "10.1098/rstb.2010.0373"
+    }
+  ]
+}

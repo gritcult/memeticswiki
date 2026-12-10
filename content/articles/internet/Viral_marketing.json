@@ -1,0 +1,169 @@
+{
+  "title": "Viral marketing",
+  "type": "concept",
+  "short": "Marketing that relies on customers passing a product or message on to others, named in the late 1990s by analogy with the spread of a virus.",
+  "aliases": [
+    "V-marketing",
+    "Viral advertising",
+    "Viral campaign",
+    "Viral product design",
+    "Ideavirus marketing"
+  ],
+  "categories": [
+    "Internet culture",
+    "Memes and markets"
+  ],
+  "infobox": {
+    "Named": "1996 to 1997",
+    "Early writers": "Jeffrey Rayport; Steve Jurvetson and Tim Draper; Seth Godin",
+    "Classic case": "Hotmail's email tagline (1996 to 1997)",
+    "Related": "[[Virality]], [[Social contagion]], [[Attention economy]], [[Information cascade]], [[Memetic engineering]]"
+  },
+  "lead": [
+    "**Viral marketing** is marketing that relies on customers to spread a product or message to other people, so that each new user or viewer brings in more. The name, coined in the late 1990s, compares the process to the spread of a virus through a population.[1][2] An early example discussed by its promoters was the free email service Hotmail, every message of which carried an invitation to sign up.[2] The term has since been applied both to features built into products so that users spread them and to content designed to be shared.[5][10]",
+    "Viral marketing applies the logic of [[Virality|virality]] and [[Social contagion|social contagion]] to commerce, and its vocabulary overlaps with that of [[Memetics|memetics]]. Research on large recommendation networks and online experiments has shown that some viral features do increase adoption, but that most recommendations do not spread far.[4][5]"
+  ],
+  "sections": [
+    {
+      "title": "Origins",
+      "paras": [
+        "In an article in Fast Company dated December 1996, [[Jeffrey Rayport]] proposed that marketers should \"think of a virus as the ultimate marketing program\", since viruses spread messages quickly, cheaply and with great effect, and urged them to embrace \"viral marketing or v-marketing\".[1] He set out six rules, the first of which was that stealth is the essence of market entry: like a virus, a message should get into its host under cover of some other activity. His example was a Mountain Dew promotion in which young customers could obtain pagers, on which the company reserved the right to send them weekly messages.[1]",
+        "The venture capital firm Draper Fisher Jurvetson, an early investor in Hotmail, also used the term. In an essay on the firm's website, dated 1 January 1997 but in a version that quotes sources from as late as December 1998, [[Steve Jurvetson]] and [[Tim Draper]] said they called the pattern viral marketing \"not because any traditional viruses are involved, but because of the pattern of rapid adoption through word-of-mouth networks\".[2] Its epigraph quotes the newsletter Iconocast naming viral marketing the internet marketing buzzword of the year in December 1998.[2] Earlier, the media theorist [[Douglas Rushkoff]] had described \"media viruses\", media events that carry hidden ideological content and spread through conversation and imitation, in his 1994 book Media Virus!.[6]"
+      ]
+    },
+    {
+      "title": "Hotmail",
+      "paras": [
+        "Hotmail, a free web-based email service launched in 1996 by [[Sabeer Bhatia]] and [[Jack Smith (Hotmail)|Jack Smith]], was Jurvetson and Draper's central example. According to Jurvetson and Draper, Draper suggested adding an advertisement to every email sent by a Hotmail user: \"P.S. Get your free email at Hotmail\". The idea was controversial because it altered users' private messages, so the company dropped the \"P.S.\" and marked the promotional line clearly, but each message still carried an advertisement and an implied endorsement from the sender.[2]",
+        "The essay reports that Hotmail signed up more than 12 million subscribers in its first year and a half while spending less than $500,000 on marketing, advertising and promotion, compared with more than $20 million spent on advertising by its competitor Juno. It describes adoption spreading with network and geographical locality, so that a first user in a university town or a new country would quickly be followed by many more, and Hotmail became the largest email provider in Sweden and India without marketing there.[2] Its authors argued that whenever a product involves people other than the buyer, there is an opportunity to market to new customers, citing Amazon's gift books, which carried a flyer for the service.[2]"
+      ]
+    },
+    {
+      "title": "The ideavirus",
+      "paras": [
+        "The marketer [[Seth Godin]] promoted the approach in Unleashing the Ideavirus, which he wrote in 2000 and gave away as a free ebook; he later called it, at one time, \"the most popular ebook ever\".[3][7] Godin defined an ideavirus as a concept, service or product, something noteworthy that people tell other people about, and called the people most likely to tell their friends \"sneezers\".[8] The free release was itself a test of the method: Godin said that five thousand people downloaded it on the first day.[8] The preserved MADRU wiki defined an ideavirus as the modelling of an idea through an epidemiological lens.[9]"
+      ]
+    },
+    {
+      "title": "Research",
+      "paras": [
+        "Studies of real recommendation networks have tempered the early enthusiasm. [[Jure Leskovec]], [[Lada Adamic]] and [[Bernardo Huberman]] analysed a network of 4 million people who made 16 million recommendations about half a million products. On average, recommendations were not very effective at prompting purchases and did not spread far, although the authors identified some communities, products and price categories for which viral marketing seemed to work well.[4]",
+        "In a randomised field experiment on Facebook involving 9,687 users and their 1.4 million friends, Sinan Aral and [[Dylan Walker]] tested features designed to make an application spread. Viral features did produce measurable peer influence. Passive broadcast notifications, sent automatically, produced a 246 per cent increase in peer influence and contagion, while adding active personalised invitations added only a further 98 per cent; personal invitations worked better per message, but automatic notifications were sent far more often and so produced more adoption overall.[5]",
+        "Work on content has looked at what makes people pass messages on. [[Jonah Berger]] and Katherine Milkman found that online news content evoking high-arousal emotions such as awe, anger or anxiety was shared more than content evoking sadness, and presented their findings as a guide to designing more effective viral marketing campaigns.[10] An analysis of a billion diffusion events on Twitter by Sharad Goel and colleagues found that popular content usually owed its reach mainly to a single large broadcast rather than to long chains of person-to-person sharing, which suggests that much apparently viral success still depends on reaching a large audience at once.[11]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Viral marketing is the commercial counterpart of the memetic view that ideas spread by getting their hosts to copy them. Rayport's emphasis on stealth and Rushkoff's account of messages hidden inside entertaining media echo the memetic picture of a [[Mind virus|mind virus]] that spreads whether or not it benefits its carriers, and Godin's ideavirus borrows the same epidemiological language.[1][6][8] The research record suggests the limits of the analogy: most marketing messages, like most memes, fail to spread far, and success depends heavily on network structure and on large broadcasts.[4][5][11]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Virality",
+    "Social contagion",
+    "Attention economy",
+    "Information cascade",
+    "Memetic engineering",
+    "Mind virus"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Rayport, Jeffrey",
+      "title": "The Virus of Marketing",
+      "site": "Fast Company",
+      "url": "https://www.fastcompany.com/27701/virus-marketing",
+      "date": "1996-12-31"
+    },
+    {
+      "kind": "archive",
+      "author": "Jurvetson, Steve; Draper, Tim",
+      "title": "Viral Marketing: Viral Marketing phenomenon explained",
+      "site": "Draper Fisher Jurvetson",
+      "url": "http://web.archive.org/web/20160927102420/http://dfj.com/news/article_26.shtml",
+      "date": "1997-01-01"
+    },
+    {
+      "kind": "web",
+      "author": "Godin, Seth",
+      "title": "Unleashing the Ideavirus",
+      "site": "Seth's Blog",
+      "url": "https://seths.blog/2018/04/unleashing-the-ideavirus/",
+      "date": "2018-04-19"
+    },
+    {
+      "kind": "paper",
+      "author": "Leskovec, Jure; Adamic, Lada A.; Huberman, Bernardo A.",
+      "year": 2007,
+      "title": "The dynamics of viral marketing",
+      "journal": "ACM Transactions on the Web",
+      "volume": "1",
+      "issue": "1",
+      "pages": "5",
+      "doi": "10.1145/1232722.1232727"
+    },
+    {
+      "kind": "paper",
+      "author": "Aral, Sinan; Walker, Dylan",
+      "year": 2011,
+      "title": "Creating Social Contagion Through Viral Product Design: A Randomized Trial of Peer Influence in Networks",
+      "journal": "Management Science",
+      "volume": "57",
+      "issue": "9",
+      "pages": "1623-1639",
+      "doi": "10.1287/mnsc.1110.1421"
+    },
+    {
+      "kind": "book",
+      "author": "Rushkoff, Douglas",
+      "year": 1994,
+      "title": "Media Virus! Hidden Agendas in Popular Culture",
+      "publisher": "Ballantine Books",
+      "place": "New York",
+      "isbn": "978-0-345-38276-4",
+      "url": "https://rushkoff.com/books/media-virus"
+    },
+    {
+      "kind": "book",
+      "author": "Godin, Seth",
+      "year": 2000,
+      "title": "Unleashing the Ideavirus",
+      "publisher": "Do You Zoom",
+      "isbn": "978-0-9703099-0-7"
+    },
+    {
+      "kind": "web",
+      "author": "Peters, Tom",
+      "title": "Seth Godin",
+      "site": "tompeters.com (Cool Friends interviews)",
+      "url": "https://tompeters.com/learn/cool-friends/godin-seth/"
+    },
+    {
+      "kind": "madru",
+      "page": "Ideavirus"
+    },
+    {
+      "kind": "paper",
+      "author": "Berger, Jonah; Milkman, Katherine L.",
+      "year": 2012,
+      "title": "What Makes Online Content Viral?",
+      "journal": "Journal of Marketing Research",
+      "volume": "49",
+      "issue": "2",
+      "pages": "192-205",
+      "doi": "10.1509/jmr.10.0353"
+    },
+    {
+      "kind": "paper",
+      "author": "Goel, Sharad; Anderson, Ashton; Hofman, Jake; Watts, Duncan J.",
+      "year": 2016,
+      "title": "The Structural Virality of Online Diffusion",
+      "journal": "Management Science",
+      "volume": "62",
+      "issue": "1",
+      "pages": "180-196",
+      "doi": "10.1287/mnsc.2015.2158"
+    }
+  ]
+}

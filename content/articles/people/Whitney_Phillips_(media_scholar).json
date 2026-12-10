@@ -1,0 +1,60 @@
+{
+  "title": "Whitney Phillips (media scholar)",
+  "type": "person",
+  "short": "American media scholar who studies online trolling and, with Ryan Milner, argued that the alt-right's embrace of Pepe the Frog was meant to goad journalists.",
+  "aliases": [
+    "Whitney Phillips"
+  ],
+  "categories": [
+    "People",
+    "Internet culture",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Nationality": "American",
+    "Fields": "Media studies; digital culture",
+    "Notable works": "This Is Why We Can't Have Nice Things (2015)"
+  },
+  "lead": [
+    "**Whitney Phillips** is an American media scholar who studies online trolling and its relationship to mainstream culture.[1] She appears in accounts of the [[Great Meme War]] of 2016 as a commentator who, with [[Ryan M. Milner|Ryan Milner]], read the alt-right's adoption of [[Pepe the Frog]] as a joke intended to provoke the press.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Research on trolling",
+      "paras": [
+        "Her book This Is Why We Can't Have Nice Things: Mapping the Relationship between Online Trolling and Mainstream Culture was published by MIT Press in 2015.[1] It argues that trolling is a cultural problem and not only deviant fringe behaviour, and links trolls to sensationalist corporate media, social media platforms and broader cultural norms.[1] At the time of publication she was an assistant professor at Syracuse University.[1]"
+      ]
+    },
+    {
+      "title": "The frog in 2016",
+      "paras": [
+        "Milner and Phillips argued at the time that the /pol/ board had taken up the frog as a joke, meant to goad journalists and politicians into panicking over a cartoon and so giving the alt-right a broader platform.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Great Meme War",
+    "Pepe the Frog"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Phillips, Whitney",
+      "year": 2015,
+      "title": "This Is Why We Can't Have Nice Things: Mapping the Relationship between Online Trolling and Mainstream Culture",
+      "publisher": "MIT Press",
+      "place": "Cambridge, Massachusetts",
+      "isbn": "978-0-262-32900-2"
+    },
+    {
+      "kind": "web",
+      "author": "Marwick, Alice; Lewis, Rebecca",
+      "year": 2017,
+      "title": "Media Manipulation and Disinformation Online",
+      "site": "Data & Society Research Institute",
+      "url": "https://datasociety.net/library/media-manipulation-and-disinfo-online/",
+      "date": "2017-05-15",
+      "pages": "1, 22, 36 to 37, 52, 59"
+    }
+  ]
+}

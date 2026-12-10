@@ -1,0 +1,93 @@
+{
+  "title": "Shitposting",
+  "type": "term",
+  "short": "Posting deliberately low-quality, ironic or nonsensical content online, to amuse insiders, derail discussion or provoke; from imageboard slang of the 2000s.",
+  "aliases": [
+    "Shitpost",
+    "Shitposter",
+    "Shitposts"
+  ],
+  "categories": [
+    "Internet culture",
+    "Internet memes"
+  ],
+  "infobox": {
+    "First use": "Mid to late 2000s, Something Awful and imageboards such as 4chan",
+    "Field": "Internet culture",
+    "Related": "[[Post-irony]], [[Copypasta]], [[4chan]], [[Memetic warfare]]"
+  },
+  "lead": [
+    "**Shitposting** is the practice of posting deliberately poor, ironic or absurd content to a forum or social media platform. The term arose in the forums and imageboards of the 2000s, among them [[Something Awful]] and [[4chan]], where it described posts that were knowingly off-topic or worthless and that tended to derail a thread.[1][2] It later became a broad name for a style of internet humour built on nonsense, irony and low effort, practised by anonymous users and corporate brand accounts alike.[3]",
+    "Researchers and journalists have studied shitposting both as a comic form and as a tactic. The investigative site Bellingcat described the 2019 Christchurch mosque attacker's manifesto as layered in shitposting meant to bait the press, while the education scholar Peter J. Woods has argued that some shitposting works as a form of critical media literacy.[3][4]"
+  ],
+  "sections": [
+    {
+      "title": "Meaning",
+      "paras": [
+        "In its forum sense a shitpost is a contribution whose poor quality is the point. The Daily Dot has described shitposts as web debris that is low-grade on purpose, ironically and in a trolling spirit, and the Financial Times described it as posting inane, contextless material that throws a discussion off course.[1] Writing for Bellingcat in 2019, [[Robert Evans (journalist)|Robert Evans]] described it as \"the act of throwing out huge amounts of content\", most of it ironic and low-grade, in order to provoke an emotional reaction.[4]",
+        "Shitposting overlaps with several neighbouring forms. Pasting a well-known [[Copypasta|copypasta]] into an unrelated thread is a classic shitpost, and much shitposting relies on the layered irony described as [[Post-irony|post-irony]], in which it becomes hard to tell whether the poster means anything at all.[1][4] Writing in Polygon in 2018, Sam Greszes compared it to Dada, arguing that the aim is to leave readers so puzzled by the lack of content that they laugh.[1]"
+      ]
+    },
+    {
+      "title": "Spread beyond the forums",
+      "paras": [
+        "Political shitposting drew wide attention in the 2016 US presidential campaign. The Daily Beast reported in September 2016 on Nimble America, a pro-Trump group devoted to shitposting and memes against [[Hillary Clinton]], and The Independent described shitposting as a tool used by both far-right and left-wing groups.[1] The episode is part of the wider history of the [[Great Meme War]] and of [[Memetic warfare|memetic warfare]].",
+        "The style also spread to mainstream comedy and marketing. Woods's 2023 study closely reads posts by the anonymous Twitter user dril, one of the best-known exponents of absurdist posting, and by the corporate account of the drink brand Sunny D, whose surreal posts showed brands adopting the idiom.[3]"
+      ]
+    },
+    {
+      "title": "Christchurch and extremism",
+      "paras": [
+        "On 15 March 2019 the gunman who attacked two mosques in Christchurch, New Zealand, announced the attack on an imageboard and published a manifesto full of memes and in-jokes. Evans argued that the document mixed some sincere statements of belief with heavy trolling, and that some of its references were \"bait, thrown out to attract attention on social media\", designed to draw journalists into amplifying it.[4] Evans also noted that users on the imageboard celebrated the attack, and that the attacker had presented it as a move from shitposting to action.[4]"
+      ]
+    },
+    {
+      "title": "Interpretations",
+      "paras": [
+        "Most scholarship on shitposting has focused on its use by the far right. Woods argues that this is too narrow: shitposting is a discursive practice that teaches its audience how social media works, and in some hands it can serve the democratic aims of critical media literacy, although corporate and political appropriation can blunt that potential.[3]",
+        "For memetics, shitposting is notable as a strategy that competes for attention through volume and confusion rather than quality. A flood of absurd, low-cost posts can crowd out a discussion, test which fragments get copied, and make the boundary between joke and sincere message hard to locate, a pattern relevant to the study of the [[Attention economy|attention economy]] and of online propaganda.[3][4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Post-irony",
+    "Copypasta",
+    "4chan",
+    "Great Meme War",
+    "Memetic warfare",
+    "Internet meme"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Shitposting",
+      "url": "https://en.wikipedia.org/wiki/Shitposting"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Shitposting",
+      "site": "Know Your Meme",
+      "url": "https://knowyourmeme.com/memes/shitposting"
+    },
+    {
+      "kind": "paper",
+      "author": "Woods, Peter J.",
+      "year": 2023,
+      "title": "Shitposting as public pedagogy",
+      "journal": "Curriculum Inquiry",
+      "volume": "53",
+      "issue": "4",
+      "pages": "359-380",
+      "doi": "10.1080/03626784.2023.2272988"
+    },
+    {
+      "kind": "web",
+      "author": "Evans, Robert",
+      "title": "Shitposting, Inspirational Terrorism, and the Christchurch Mosque Massacre",
+      "site": "Bellingcat",
+      "url": "https://www.bellingcat.com/news/rest-of-world/2019/03/15/shitposting-inspirational-terrorism-and-the-christchurch-mosque-massacre/",
+      "date": "2019-03-15"
+    }
+  ]
+}

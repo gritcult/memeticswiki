@@ -1,0 +1,57 @@
+{
+  "title": "Adrian Bell (anthropologist)",
+  "type": "person",
+  "short": "American anthropologist at the University of Utah who studies cultural evolution and co-authored a 2016 paper on cultural group selection.",
+  "aliases": [
+    "Adrian Bell",
+    "Adrian V. Bell",
+    "Adrian Viliami Bell"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Fields": "Anthropology, cultural evolution",
+    "Known for": "Modelling and fieldwork on cultural evolution among Tongan migrants"
+  },
+  "lead": [
+    "**Adrian Viliami Bell** is an anthropologist at the University of Utah who works on cultural evolution.[1] He is cited as a co-author, with [[Peter Richerson]] and others, of a 2016 target article on cultural group selection.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Cultural group selection",
+      "paras": [
+        "The 2016 article, 'Cultural group selection plays an essential role in explaining human cooperation: a sketch of the evidence' (Behavioral and Brain Sciences), set out the evidence that competition between groups with different cultural norms has shaped human cooperation, and drew a long series of critical commentaries.[2]"
+      ]
+    },
+    {
+      "title": "Research",
+      "paras": [
+        "Bell's faculty profile says he uses mathematical modelling, ethnographic fieldwork and experiments to test whether evolutionary theory explains cultural variation, including among Tongan migrants in Utah.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Peter Richerson",
+    "Cultural evolution"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Adrian Viliami Bell",
+      "site": "University of Utah faculty profile",
+      "url": "https://faculty.utah.edu/u0782779-ADRIAN_VILIAMI_BELL/hm/index.hml"
+    },
+    {
+      "kind": "paper",
+      "author": "Richerson, Peter; Baldini, Ryan; Bell, Adrian V.; Demps, Kathryn; Frost, Karl; Hillis, Vicken; et al.",
+      "year": 2016,
+      "title": "Cultural group selection plays an essential role in explaining human cooperation: a sketch of the evidence",
+      "journal": "Behavioral and Brain Sciences",
+      "volume": "39",
+      "pages": "e30",
+      "doi": "10.1017/S0140525X1400106X"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "title": "Jamie Wilkinson",
+  "type": "person",
+  "short": "Internet culture researcher and software engineer, one of the founders of Know Your Meme.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Internet culture",
+    "Internet memes"
+  ],
+  "infobox": {
+    "Fields": "Internet culture, software engineering",
+    "Known for": "[[Know Your Meme]]; VHX; Star Wars Uncut"
+  },
+  "lead": [
+    "**Jamie Wilkinson** is an internet culture researcher and software engineer, and one of the people who created [[Know Your Meme]], the online database of [[Internet meme|internet memes]].[1][2] The site was made at the video blog Rocketboom, together with [[Kenyatta Cheese]], Elspeth Rountree and its founder [[Andrew Baron]].[3]"
+  ],
+  "sections": [
+    {
+      "title": "Know Your Meme",
+      "paras": [
+        "Wilkinson started the meme database while working at Rocketboom in New York City.[1] The online database followed the show in 2008.[3]"
+      ]
+    },
+    {
+      "title": "Other work",
+      "paras": [
+        "He co-founded VHX, a video sharing and payment platform for independent filmmakers, which Vimeo acquired in May 2016.[1] He is a virtual research fellow of the Free Art and Technology Lab, and he collaborated on the fan project Star Wars Uncut, which won a Primetime Emmy in August 2010 for Outstanding Creative Achievement in Interactive Media, Fiction.[1] He has also taught a class called Internet Famous at Parsons The New School for Design.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Know Your Meme",
+    "Internet meme"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Jamie Wilkinson",
+      "url": "https://en.wikipedia.org/wiki/Jamie_Wilkinson"
+    },
+    {
+      "kind": "web",
+      "title": "Jamie Wilkinson (Q6147628)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q6147628"
+    },
+    {
+      "kind": "web",
+      "author": "Wilkinson, Jamie",
+      "title": "Know Your Meme",
+      "site": "jamiedubs.com",
+      "url": "https://jamiedubs.com/know-your-meme"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "title": "Michael Macy",
+  "type": "person",
+  "short": "American sociologist at Cornell University who co-wrote the 'complex contagions' paper on weak ties.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "Systems theory"
+  ],
+  "infobox": {
+    "Born": "1948",
+    "Nationality": "American",
+    "Fields": "Sociology; computational social science",
+    "Known for": "Complex Contagions and the Weakness of Long Ties (2007)"
+  },
+  "lead": [
+    "**Michael W. Macy** (born 1948) is an American sociologist, Distinguished Professor of Arts and Sciences in Sociology and director of the Social Dynamics Laboratory at Cornell University.[1][2] He is known for computational social science, and in the study of [[Social contagion|social contagion]] he is cited as co-author, with [[Damon Centola]], of \"Complex Contagions and the Weakness of Long Ties\".[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Complex contagions",
+      "paras": [
+        "Centola and Macy argued in 2007, in the American Journal of Sociology, that the long-range weak ties that speed the spread of information are less useful for complex contagions, which need reinforcement from several contacts.[3] Centola, who was one of Macy's doctoral students, tested the idea in a 2010 experiment in Science using artificial online networks, and found that sign-ups to a health forum spread further and faster in clustered networks than in random ones.[2][4]"
+      ]
+    },
+    {
+      "title": "Career",
+      "paras": [
+        "Macy took his BA and PhD at Harvard and an MA at Stanford.[2] He has used computational models, online laboratory experiments and digital traces of device-mediated interaction to study social patterns, and has also worked on political polarisation.[2] His work has appeared in Science, the American Journal of Sociology and the American Sociological Review.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Social contagion"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Michael Macy (Q90680836)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q90680836"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Michael Macy",
+      "url": "https://en.wikipedia.org/wiki/Michael_Macy"
+    },
+    {
+      "kind": "paper",
+      "author": "Centola, Damon; Macy, Michael",
+      "year": 2007,
+      "title": "Complex Contagions and the Weakness of Long Ties",
+      "journal": "American Journal of Sociology",
+      "volume": "113",
+      "issue": "3",
+      "pages": "702-734",
+      "doi": "10.1086/521848"
+    },
+    {
+      "kind": "paper",
+      "author": "Centola, Damon",
+      "year": 2010,
+      "title": "The Spread of Behavior in an Online Social Network Experiment",
+      "journal": "Science",
+      "volume": "329",
+      "issue": "5996",
+      "pages": "1194-1197",
+      "doi": "10.1126/science.1185231"
+    }
+  ]
+}

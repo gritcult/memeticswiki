@@ -1,0 +1,80 @@
+{
+  "title": "Michael Devitt",
+  "type": "person",
+  "short": "Australian-American philosopher (born 1938) who argued that the realist's problem of universals is a mirage, answering the charge of ostrich nominalism.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "29 September 1938",
+    "Nationality": "Australian-American",
+    "Fields": "Philosophy of language, metaphysics",
+    "Known for": "\"'Ostrich Nominalism' or 'Mirage Realism'?\" (1980)"
+  },
+  "lead": [
+    "**Michael Devitt** (born 1938) is an Australian-American philosopher.[1] In the debate over [[Nominalism]] and the [[Problem of universals]] he is cited for the 1980 paper \"'Ostrich Nominalism' or 'Mirage Realism'?\", in which he defended nominalism.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Ostrich nominalism",
+      "paras": [
+        "The nickname \"ostrich nominalism\" began as a jibe by David Armstrong in 1978, aimed at the view that facts of shared character need no metaphysical explanation. Quine is regarded as the view's leading exponent.[2][3] Devitt replied that the realist's supposed problem is a mirage, and Armstrong answered him in the same journal in \"Against 'Ostrich' Nominalism: A Reply to Michael Devitt\".[3][4][5]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Nominalism",
+    "Problem of universals"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Michael Devitt (Q15462718)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q15462718"
+    },
+    {
+      "kind": "web",
+      "author": "Cowling, Sam; Giberman, Daniel",
+      "title": "Nominalism in Metaphysics",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/nominalism-metaphysics/",
+      "date": "2025-04-21"
+    },
+    {
+      "kind": "paper",
+      "author": "Devitt, Michael",
+      "year": 1980,
+      "title": "'Ostrich Nominalism' or 'Mirage Realism'?",
+      "journal": "Pacific Philosophical Quarterly",
+      "volume": "61",
+      "pages": "433-439",
+      "doi": "10.1111/j.1468-0114.1980.tb00031.x"
+    },
+    {
+      "kind": "paper",
+      "author": "Armstrong, David M.",
+      "year": 1980,
+      "title": "Against 'Ostrich' Nominalism: A Reply to Michael Devitt",
+      "journal": "Pacific Philosophical Quarterly",
+      "volume": "61",
+      "issue": "4",
+      "pages": "440-449",
+      "doi": "10.1111/j.1468-0114.1980.tb00032.x"
+    },
+    {
+      "kind": "paper",
+      "author": "Armstrong, David M.",
+      "year": 1980,
+      "title": "Against 'Ostrich' Nominalism: A Reply to Michael Devitt",
+      "journal": "Pacific Philosophical Quarterly",
+      "volume": "61",
+      "issue": "4",
+      "pages": "440-449",
+      "doi": "10.1111/j.1468-0114.1980.tb00032.x"
+    }
+  ]
+}

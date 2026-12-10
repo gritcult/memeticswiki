@@ -1,0 +1,88 @@
+{
+  "title": "Wyoming Research Institute",
+  "type": "organisation",
+  "short": "MADRU project of February 2019 that seeded and logged the joke conspiracy theory that Wyoming does not exist, under #WyomingDoesntExist.",
+  "aliases": [
+    "#WyomingDoesntExist",
+    "Wyoming Doesn't Exist (MADRU)",
+    "WyomingDoesntExist"
+  ],
+  "categories": [
+    "MADRU",
+    "Internet memes",
+    "Organisations"
+  ],
+  "madru": "Wyoming Research Institute",
+  "infobox": {
+    "Parent": "[[MADRU]]",
+    "Founded": "3 February 2019",
+    "Subject": "The joke that the US state of Wyoming does not exist",
+    "Hashtag": "#WyomingDoesntExist",
+    "Related": "[[Memetic injection]], [[Vaccime]], [[Hyperstition]]"
+  },
+  "lead": [
+    "The **Wyoming Research Institute** was a [[MADRU]] project begun in February 2019 to spread, and keep a record of, the joke conspiracy theory that the US state of Wyoming does not exist, under the hashtag #WyomingDoesntExist.[1] Its page on the [[Memetics Wiki]] logged the campaign as it went: material gathered to be posted at set times, seeding on 4chan and Reddit, a paid video, and replies from people it had targeted.[1] The claims about the campaign's reach rest on the wiki page alone.[1]"
+  ],
+  "sections": [
+    {
+      "title": "The project",
+      "paras": [
+        "The page gave the institute's creation date as 3 February 2019 and described it, with mock seriousness, as researching \"Wyoming related issues\".[1] It listed the hashtag and a website, wyomingdoesnotexist.com, which it said had been made by someone outside the group.[1] Members collected \"random facts\" to be \"catalogued for proper use on/at set times/days\", including a New York Times article and reports of UFO sightings in the state.[1] The page recorded that the group had \"created a video and created artefacts in order to get people on board\" and had \"targeted high clout individuals\".[1] This is the method that MADRU's memetics called [[Memetic injection|memetic injection]]: placing a meme with a chosen group and letting it spread.[4]"
+      ]
+    },
+    {
+      "title": "Reported results",
+      "paras": [
+        "An entry dated 16 February 2019 recorded that \"4chan and reddit had been seeded\", that a video had been paid for featuring an internet actor for hire, and that [[John McAfee]] had seen it and responded.[1] An entry for 21 February 2019 read: \"wyoming doesnt meme acknowledged by govt employees in wyoming.\"[1] No independent record of either response was found for this article. The page was last edited on 21 February 2019.[1]"
+      ]
+    },
+    {
+      "title": "Hashtags and counter-memes",
+      "paras": [
+        "The campaign ran under the hashtags #WyomingDoesntExist, #Wyoming and #WyomingSituation.[3] Alongside it, MADRU's memetics proposed an anti-vaccime to inoculate people against the Wyoming conspiracy meme, using the idea of the [[Vaccime|vaccime]], a meme that confers resistance to other memes, against its own campaign.[2]"
+      ]
+    },
+    {
+      "title": "Background",
+      "paras": [
+        "The joke is older than the project. A 1989 episode of the cartoon series Garfield and Friends, \"It Must Be True\", had Garfield claim that Wyoming was invented by a mapmaker to fill a gap on the map.[5] MADRU's contribution was to treat it as a test case, logging each step of seeding the meme as field notes for its research.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "MADRU",
+    "Memetic injection",
+    "Vaccime",
+    "Hyperstition",
+    "Internet meme"
+  ],
+  "sources": [
+    {
+      "kind": "madru",
+      "page": "Wyoming Research Institute"
+    },
+    {
+      "kind": "post",
+      "id": "1092250700933926913",
+      "q": "anti-vaccime : inoculate against the Wyoming conspiracy meme"
+    },
+    {
+      "kind": "post",
+      "id": "1097091832792649734",
+      "q": "#WyomingDoesntExist #Wyoming #WyomingSituation"
+    },
+    {
+      "kind": "post",
+      "id": "1036647246727655426",
+      "q": "you have to tailor your memetic injection in order to target a small subset and then allow for the memes to take hold"
+    },
+    {
+      "kind": "web",
+      "author": "Rossi, Andrew",
+      "title": "Myth That Wyoming Doesn't Exist Began With A 1989 'Garfield' TV Cartoon",
+      "site": "Cowboy State Daily",
+      "url": "https://cowboystatedaily.com/2026/10/10/wyoming-doesnt-exist-and-it-must-be-true-because-garfield-said-so-on-tv-in-1989/",
+      "date": "2026-10-10"
+    }
+  ]
+}

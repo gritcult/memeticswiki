@@ -1,0 +1,56 @@
+{
+  "title": "Jacqueline Jarrett Goodnow",
+  "type": "person",
+  "short": "Australian psychologist (1924 to 2014), co-author with Jerome Bruner and George Austin of A Study of Thinking (1956).",
+  "aliases": [
+    "Jacqueline Goodnow",
+    "Goodnow"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "25 November 1924, Toowoomba",
+    "Died": "24 June 2014",
+    "Nationality": "Australian",
+    "Fields": "Cognitive and developmental psychology",
+    "Notable works": "A Study of Thinking (1956); Children Drawing (1977)"
+  },
+  "lead": [
+    "**Jacqueline Jarrett Goodnow** (1924 to 2014) was an Australian cognitive and developmental psychologist.[1] With Jerome Bruner and George Austin she wrote *A Study of Thinking* (1956), which treated concept attainment as active problem solving.[2]"
+  ],
+  "sections": [
+    {
+      "title": "A Study of Thinking",
+      "paras": [
+        "In the book's experiments, participants were shown cards that varied in shape, colour, number and borders and had to discover a rule. The authors classified the strategies people used to test hypotheses, such as changing one attribute at a time.[2] The work is discussed under [[Concept formation]]."
+      ]
+    },
+    {
+      "title": "Career",
+      "paras": [
+        "Goodnow studied at the University of Sydney, graduating with honours in 1944 and winning the University Medal, and took her PhD in clinical psychology at Radcliffe College, Harvard.[1] She became a Fellow of the Academy of the Social Sciences in Australia in 1976 and a Companion of the Order of Australia in 1992 for service to research into child development and education.[1]",
+        "Her later books include *Children Drawing* (1977), *Home and School: A Child's Eye View* (1985) and *Children and Families in Australia: Contemporary Issues and Problems* (1979).[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Concept formation"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Jacqueline Jarrett Goodnow",
+      "url": "https://en.wikipedia.org/wiki/Jacqueline_Jarrett_Goodnow"
+    },
+    {
+      "kind": "book",
+      "author": "Bruner, Jerome S.; Goodnow, Jacqueline J.; Austin, George A.",
+      "year": 1956,
+      "title": "A Study of Thinking",
+      "publisher": "Wiley",
+      "place": "New York"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "title": "Keith Gill",
+  "type": "person",
+  "short": "American retail investor and financial educator, known online as Roaring Kitty, a prominent bull in the 2021 GameStop short squeeze.",
+  "aliases": [
+    "Roaring Kitty"
+  ],
+  "categories": [
+    "People",
+    "Memes and markets",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Born": "8 June 1986",
+    "Nationality": "American",
+    "Fields": "Investing, financial education",
+    "Known for": "GameStop posts as Roaring Kitty"
+  },
+  "lead": [
+    "**Keith Gill** (born 1986), who posted online as **Roaring Kitty**, is an American individual investor and financial educator.[1] He became one of the best-known bulls on GameStop in the [[GameStop short squeeze]] of January 2021, a central event in the story of the [[Meme stock]].[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "GameStop",
+      "paras": [
+        "Gill, a Massachusetts investor, posted on YouTube as Roaring Kitty and on r/WallStreetBets. He began buying GameStop shares and call options in June 2019, arguing that the market was underrating the company's existing business and its potential to reinvent itself, and he shared his position and research publicly as it grew in value.[2][3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "GameStop short squeeze",
+    "Meme stock"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Keith Gill (Q105104258)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q105104258"
+    },
+    {
+      "kind": "web",
+      "author": "Committee on Financial Services, US House of Representatives",
+      "title": "Game Stopped? Who Wins and Loses When Short Sellers, Social Media, and Retail Investors Collide (hearing transcript, Serial No. 117-3)",
+      "site": "GovInfo",
+      "url": "https://www.govinfo.gov/content/pkg/CHRG-117hhrg43966/html/CHRG-117hhrg43966.htm",
+      "date": "2021-02-18"
+    },
+    {
+      "kind": "web",
+      "author": "Fitzgerald, Maggie",
+      "title": "'Roaring Kitty' Keith Gill defends GameStop posts, says he is as bullish as ever on the stock",
+      "site": "CNBC",
+      "url": "https://www.cnbc.com/2021/02/17/roaring-kitty-keith-gill-defends-gamestop-posts-says-he-is-as-as-bullish-as-ever-on-the-stock.html",
+      "date": "2021-02-17"
+    }
+  ]
+}

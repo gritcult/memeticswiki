@@ -1,0 +1,118 @@
+{
+  "title": "Mike Godwin",
+  "type": "person",
+  "short": "American lawyer and writer, first staff counsel of the Electronic Frontier Foundation, who launched Godwin's law in 1990 as a deliberate counter-meme.",
+  "aliases": [
+    "Michael Godwin"
+  ],
+  "categories": [
+    "People",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Nationality": "American",
+    "Fields": "Internet law, free speech, technology policy",
+    "Known for": "[[Godwin's law]]; first staff counsel of the Electronic Frontier Foundation",
+    "Notable works": "Cyber Rights: Defending Free Speech in the Digital Age (1998)"
+  },
+  "lead": [
+    "**Mike Godwin** is an American lawyer and writer on internet law and free speech. The newly formed [[Electronic Frontier Foundation]] took him on in 1990 as its first in-house lawyer, and from 2007 to 2010 he was general counsel of the [[Wikimedia Foundation]].[1][2] He is best known for [[Godwin's law]], the adage that a long enough online discussion will sooner or later produce a comparison to Nazis or Hitler, which he began circulating on [[Usenet]] in 1990.[3][4]",
+    "Godwin matters to memetics because he described Godwin's law as an intentional experiment in [[Memetic engineering|memetic engineering]]: a counter-meme meant to make people notice a careless habit of speech.[3][4] His 1994 Wired column on the experiment was an early piece of popular writing that applied the vocabulary of memes to online culture.[3]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Godwin took both his bachelor's degree and his law degree at the University of Texas at Austin, and on the student paper, The Daily Texan, he rose from reporter to editor-in-chief.[2] In 1990, as he was finishing law school, he helped draw public attention to a raid by the US Secret Service on Steve Jackson Games, an Austin company that published role-playing games. The Electronic Frontier Foundation (EFF), founded that year, then hired him as its first in-house lawyer.[1]",
+        "His later posts included fellowships at the Center for Democracy and Technology and at Yale Law School, a role as senior policy adviser at Internews, and the general counsel's job at the Wikimedia Foundation, the non-profit that runs Wikipedia, which he held from July 2007 to October 2010.[1][2][8] He then worked at the R Street Institute, a Washington think tank, as a senior fellow, and served on the board of trustees of the [[Internet Society]].[1][2] Reason magazine has listed him as a contributing editor since 1994.[1][2]"
+      ]
+    },
+    {
+      "title": "Writing",
+      "paras": [
+        "Godwin's book Cyber Rights: Defending Free Speech in the Digital Age was published by Times Books in 1998, and a revised and expanded edition followed from MIT Press in 2003.[1][5] It draws on his EFF casework to argue for strong free-speech protection online.[5]"
+      ]
+    },
+    {
+      "title": "Godwin's law",
+      "paras": [
+        "In 1990 Godwin began posting a mock natural law to Usenet discussions whenever someone made a casual comparison to Hitler or the Nazis. He has said the aim was to make participants see themselves as carriers of a silly and offensive meme, and so to make them think harder about the history of the Holocaust before reaching for it.[4] In his October 1994 Wired column \"Meme, Counter-meme\" he called the law \"a project in memetic engineering\" and reported that thoughtless Nazi comparisons had become rarer on the forums he used.[3][4]",
+        "The law spread far beyond Usenet and picked up a corollary he did not intend, that whoever first mentions Hitler loses the argument.[4] Godwin has said repeatedly that the law is not a ban on Nazi comparisons. In a 2017 interview he said that a comparison made after real thought is legitimate,[6] and in August 2017, after the white nationalist march in Charlottesville, Virginia, he publicly encouraged people to compare the marchers to Nazis.[7]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Godwin's law",
+    "Internet meme",
+    "History of internet memes",
+    "Memetic engineering"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Mike Godwin",
+      "site": "Internet Society",
+      "url": "https://www.internetsociety.org/author/godwin"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Mike Godwin",
+      "site": "R Street Institute",
+      "url": "https://www.rstreet.org/people/mike-godwin/"
+    },
+    {
+      "kind": "paper",
+      "author": "Godwin, Mike",
+      "year": 1994,
+      "title": "Meme, Counter-meme",
+      "journal": "Wired",
+      "volume": "2",
+      "issue": "10",
+      "url": "https://www.wired.com/1994/10/godwin-if-2/"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "The Nazis, Hitler, the Internet, and Godwin's Law",
+      "site": "Today I Found Out",
+      "url": "https://www.todayifoundout.com/index.php/2016/12/nazis-hitler-origin-godwins-law/",
+      "date": "2016-12"
+    },
+    {
+      "kind": "book",
+      "author": "Godwin, Mike",
+      "year": 2003,
+      "title": "Cyber Rights: Defending Free Speech in the Digital Age",
+      "publisher": "MIT Press",
+      "place": "Cambridge, MA",
+      "edition": "Revised and updated edition (first published by Times Books, New York, 1998)",
+      "isbn": "978-0-262-57168-5"
+    },
+    {
+      "kind": "web",
+      "author": "Hoffman, Ashley",
+      "title": "Should You Call Someone Hitler? Here's What the Man Behind Godwin's Law Thinks",
+      "site": "Time",
+      "url": "https://time.com/4837881/godwin-law-interview-2017/",
+      "date": "2017-06-29"
+    },
+    {
+      "kind": "web",
+      "author": "Mandelbaum, Ryan F.",
+      "title": "Godwin of Godwin's Law: 'By All Means, Compare These Shitheads to the Nazis'",
+      "site": "Gizmodo",
+      "url": "https://gizmodo.com/godwin-of-godwins-law-by-all-means-compare-these-shi-1797807646",
+      "date": "2017-08-13"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "News and notes: General counsel Mike Godwin leaves the Wikimedia Foundation",
+      "site": "The Signpost",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Wikipedia_Signpost/2010-10-25/News_and_notes",
+      "date": "2010-10-25"
+    }
+  ]
+}

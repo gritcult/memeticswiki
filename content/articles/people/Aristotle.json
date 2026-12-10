@@ -1,0 +1,175 @@
+{
+  "title": "Aristotle",
+  "type": "person",
+  "short": "Greek philosopher (384-322 BC) whose 'removal' (aphairesis) began the history of abstraction and whose immanent realism shaped the problem of universals.",
+  "aliases": [
+    "Aristotelian",
+    "Aristotle of Stagira",
+    "the Stagirite"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "384 BC, Stagira, Macedonia",
+    "Died": "322 BC, Chalcis, Euboea",
+    "Nationality": "Greek",
+    "Fields": "Logic, metaphysics, natural philosophy, biology, ethics, politics, rhetoric, poetics",
+    "Known for": "Founding the Lyceum; syllogistic logic; aphairesis ('removal'); immanent realism about universals",
+    "Notable works": "Categories; Posterior Analytics; Physics; De Anima; Metaphysics; Poetics"
+  },
+  "lead": [
+    "**Aristotle** (384 to 322 BC) was a Greek philosopher and scientist, a student in Plato's Academy and founder of the Lyceum in Athens, whose writings range from logic and metaphysics to biology, ethics, politics and poetry.[1][2]",
+    "He stands at the start of several histories that bear on [[Memetics|memetics]]. His word *aphairesis*, 'removal', for the way a mathematician sets aside the physical features of things, is the root of the philosophical idea of [[Abstraction (philosophy)|abstraction]].[3] His view that universals exist only in the things that have them is the model of immanent realism in the [[Problem of universals|problem of universals]], a problem that took its medieval form from an introduction to his Categories.[5][6] In the Poetics he called human beings the most imitative of animals, who learn their first lessons by imitation.[7] And [[Alfred Korzybski]] named [[General semantics|general semantics]] a 'non-Aristotelian' system, casting Aristotle's logic as the source of habits of language he wanted to break.[8]"
+  ],
+  "sections": [
+    {
+      "title": "Life",
+      "paras": [
+        "Aristotle was born in Stagira in northern Greece and went to Athens at about seventeen to study in Plato's Academy, where he remained until Plato's death in 347 BC.[2] He then worked at Assos and on Lesbos, where he began his researches in marine biology, and from 343 BC tutored the young Alexander, later Alexander the Great, at the Macedonian court.[2] Returning to Athens in 335 BC he founded his own school, the Lyceum, whose members worked across nearly every field of knowledge and collected what some ancient sources call the first great library.[2] After Alexander's death in 323 BC anti-Macedonian feeling led him to leave Athens for Chalcis on Euboea, where he died the next year.[2]"
+      ]
+    },
+    {
+      "title": "Abstraction",
+      "paras": [
+        "Aristotle called the objects of mathematics 'things from removal'. The mathematician starts from a perceptible magnitude, such as a drawn figure, and removes its particular and perceptible features to leave what geometry studies.[3] His characteristic device is the word 'qua': a bronze triangle studied qua triangle is examined only for what follows from its being a triangle, and the bronze drops out of view.[3] Mathematical objects are then treated as if they were separate substances, though Aristotle held that they are not, which Henry Mendell describes as a kind of fictionalism.[3] He also linked removal to precision, since a science that removes more properties from its objects is in a sense more exact.[3]",
+        "The main texts are in the Posterior Analytics, the Physics, De Anima and the Metaphysics, and John Cleary studied the terminology across them in 1985.[3][4] Ancient and medieval commentators read the abstracted object as a thinned-out mental representation, while most modern readers take it to be the ordinary object considered in a restricted way.[3] The English word comes instead from the Latin *abstrahere*, 'to drag away', whose first senses were physical.[11] See [[Abstraction (philosophy)]] and [[Abstract ideas]]."
+      ]
+    },
+    {
+      "title": "Universals and categories",
+      "paras": [
+        "Aristotle rejected Plato's separate Forms. On his view, universals exist in things, *in rebus*, and a universal exists only in its instances; he is the model of what is now called immanent realism.[5] Porphyry's introduction to the Categories asked whether genera and species are real or exist only in thought, whether they are bodily, and whether they exist apart from sensible things or in them, and these questions set the agenda of the medieval debate.[6] David Armstrong's Universals and Scientific Realism (1978) defended the leading modern version of Aristotle's view.[5][10]",
+        "The idea that a concept is a definition, a set of features each necessary and together sufficient for membership of a class, was assumed by many philosophers and psychologists from Aristotle onwards, until arguments such as Wittgenstein's on family resemblance undermined it.[9] See [[Concept formation]]."
+      ]
+    },
+    {
+      "title": "Imitation",
+      "paras": [
+        "Section IV of the Poetics traces poetry to two natural causes. The first is imitation, an instinct present from childhood: man differs from other animals in that \"he is the most imitative of living creatures, and through imitation learns his earliest lessons\".[7] The second is the pleasure people take in things imitated, because learning from a likeness is itself a pleasure.[7] Much later, [[Susan Blackmore]] made [[Imitation (memetics)|imitation]] the defining mechanism by which memes pass between people.[13]"
+      ]
+    },
+    {
+      "title": "Korzybski's 'non-Aristotelian' system",
+      "paras": [
+        "The full title of [[Science and Sanity]] (1933), An Introduction to Non-Aristotelian Systems and General Semantics, presented Korzybski's programme as a break with Aristotelian habits of language comparable to non-Euclidean geometry's break with Euclid.[8] Korzybski associated the subject and predicate structure of Indo-European languages with Aristotelian logic and held that it led people to identify words with things.[8] Philosophers and linguists questioned his claims about Aristotle.[12]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstraction (philosophy)",
+    "Problem of universals",
+    "Abstract ideas",
+    "General semantics",
+    "Imitation (memetics)"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Aristotle (Q868)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q868"
+    },
+    {
+      "kind": "web",
+      "author": "Shields, Christopher",
+      "title": "Aristotle",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/aristotle/",
+      "date": "2008-09-25"
+    },
+    {
+      "kind": "web",
+      "author": "Mendell, Henry",
+      "title": "Aristotle and Mathematics",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/aristotle-mathematics/",
+      "date": "2004-03-26"
+    },
+    {
+      "kind": "paper",
+      "author": "Cleary, John J.",
+      "year": 1985,
+      "title": "On the Terminology of 'Abstraction' in Aristotle",
+      "journal": "Phronesis",
+      "volume": "30",
+      "issue": "1",
+      "pages": "13-45",
+      "doi": "10.1163/156852885x00165"
+    },
+    {
+      "kind": "web",
+      "author": "Orilia, Francesco; Paolini Paoletti, Michele",
+      "title": "Properties",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/properties/",
+      "date": "1999-09-23"
+    },
+    {
+      "kind": "web",
+      "author": "Klima, Gyula",
+      "title": "The Medieval Problem of Universals",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/universals-medieval/",
+      "date": "2000-09-10"
+    },
+    {
+      "kind": "archive",
+      "author": "Aristotle",
+      "title": "Poetics, translated by S. H. Butcher, section IV",
+      "site": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/1974"
+    },
+    {
+      "kind": "book",
+      "author": "Korzybski, Alfred",
+      "year": 1994,
+      "title": "Science and Sanity: An Introduction to Non-Aristotelian Systems and General Semantics",
+      "edition": "5th",
+      "publisher": "Institute of General Semantics",
+      "place": "Englewood, New Jersey",
+      "isbn": "0-937298-01-8"
+    },
+    {
+      "kind": "web",
+      "author": "Margolis, Eric; Laurence, Stephen",
+      "title": "Concepts",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/concepts/"
+    },
+    {
+      "kind": "book",
+      "author": "Armstrong, David M.",
+      "year": 1978,
+      "title": "Universals and Scientific Realism, Volume I: Nominalism and Realism",
+      "publisher": "Cambridge University Press",
+      "place": "Cambridge"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "abstraho",
+      "site": "Wiktionary",
+      "url": "https://en.wiktionary.org/wiki/abstraho"
+    },
+    {
+      "kind": "book",
+      "author": "Gardner, Martin",
+      "year": 1957,
+      "title": "Fads and Fallacies in the Name of Science",
+      "publisher": "Dover",
+      "place": "New York"
+    },
+    {
+      "kind": "book",
+      "author": "Blackmore, Susan",
+      "year": 1999,
+      "title": "The Meme Machine",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "isbn": "978-0-19-286212-0"
+    }
+  ]
+}

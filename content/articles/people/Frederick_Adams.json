@@ -1,0 +1,49 @@
+{
+  "title": "Frederick Adams",
+  "type": "person",
+  "short": "American philosopher at the University of Delaware who, with Kenneth Aizawa, criticised the extended mind thesis.",
+  "aliases": [
+    "Frederick Adams"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Nationality": "American",
+    "Fields": "Philosophy of mind, philosophical psychology",
+    "Notable works": "The Bounds of Cognition (with Kenneth Aizawa)"
+  },
+  "lead": [
+    "**Frederick Adams** is an American philosopher, professor of linguistics and cognitive science and of philosophy at the University of Delaware, known for work in philosophical psychology.[1] In the debate over [[Embodied cognition]] he and Kenneth Aizawa are cited as critics of the extended mind thesis, arguing that it confuses causal coupling with constitution.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Extended mind critique",
+      "paras": [
+        "Adams and Aizawa argued that the objects and environment that a thinker is coupled to are causes of cognition, but that causal contact does not make them parts of the cognitive system.[2] Their book *The Bounds of Cognition* was published by Wiley.[1]",
+        "Adams took his PhD at the University of Wisconsin-Madison and his BA and MA at Southern Illinois University Edwardsville.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Embodied cognition",
+    "Andy Clark"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Frederick Adams (philosopher)",
+      "url": "https://en.wikipedia.org/wiki/Frederick_Adams_(philosopher)"
+    },
+    {
+      "kind": "web",
+      "author": "Shapiro, Lawrence",
+      "title": "Embodied Cognition",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/embodied-cognition/",
+      "date": "2026-11-21"
+    }
+  ]
+}

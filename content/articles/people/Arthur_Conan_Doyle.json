@@ -1,0 +1,53 @@
+{
+  "title": "Arthur Conan Doyle",
+  "short": "British writer and physician (1859 to 1930), creator of Sherlock Holmes, among the authors recruited for Britain's First World War propaganda bureau.",
+  "aliases": [],
+  "infobox": {
+    "Born": "22 May 1859",
+    "Died": "7 July 1930",
+    "Nationality": "British",
+    "Fields": "Fiction, medicine",
+    "Known for": "Sherlock Holmes"
+  },
+  "lead": [
+    "**Arthur Conan Doyle** (1859 to 1930) was a British writer and physician, creator of the detective Sherlock Holmes.[1] He appears in the history of [[Propaganda]] as one of the well-known authors whom Britain's wartime propaganda bureau approached in 1914.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Wartime propaganda",
+      "paras": [
+        "[[Charles Masterman]], who ran the War Propaganda Bureau from Wellington House in Westminster,[3] set out the bureau's aims on 2 September 1914 to leading British writers, among them [[H. G. Wells]], [[Thomas Hardy]], Arthur Conan Doyle and [[John Buchan]].[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Propaganda",
+    "Psychological operations"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Arthur Conan Doyle (Q35610)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q35610"
+    },
+    {
+      "kind": "archive",
+      "author": "",
+      "title": "Who's Who: Charles Masterman",
+      "site": "FirstWorldWar.com (archived by Library and Archives Canada)",
+      "url": "https://bac-lac.wayback.archive-it.org/web/20171107155659/http://firstworldwar.com/bio/masterman.htm",
+      "date": "2017-11-07"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "War Propaganda Bureau",
+      "url": "https://en.wikipedia.org/wiki/War_Propaganda_Bureau"
+    }
+  ],
+  "type": "person",
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ]
+}

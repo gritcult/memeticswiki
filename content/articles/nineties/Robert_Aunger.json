@@ -1,0 +1,184 @@
+{
+  "title": "Robert Aunger",
+  "type": "person",
+  "short": "Anthropologist who organised the 1999 Cambridge memetics conference, edited Darwinizing Culture and wrote The Electric Meme (2002).",
+  "aliases": [
+    "Robert V. Aunger",
+    "Aunger"
+  ],
+  "categories": [
+    "People",
+    "Memetics",
+    "History of memetics",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Fields": "Biological anthropology, cultural evolution, evolutionary public health",
+    "Education": "University of Southern California (master's in urban planning); University of California, Los Angeles (PhD, biological anthropology)",
+    "Institution": "London School of Hygiene and Tropical Medicine (from 2003)",
+    "Known for": "[[Darwinizing Culture]]; [[The Electric Meme]]; Behaviour Centred Design",
+    "Notable works": "Darwinizing Culture (editor, 2000); The Electric Meme (2002); Gaining Control (with Valerie Curtis, 2015)"
+  },
+  "lead": [
+    "**Robert Aunger** is an anthropologist and public health researcher, an associate professor in evolutionary public health at the London School of Hygiene and Tropical Medicine.[1] Around 2000 he was closely involved in the academic debate on [[Memetics|memetics]]: he convened the 1999 conference \"Do Memes Account for Culture?\" at King's College, Cambridge, edited its proceedings as [[Darwinizing Culture]] (2000), and set out his own neural theory of the [[Meme|meme]] in [[The Electric Meme]] (2002).[2][3][4]",
+    "He later described this work as a critical look at the idea that culture evolves when information replicates during social learning.[5] Since the 2000s his research has dealt mainly with the evolution of behaviour and with changing health behaviour such as handwashing.[1][5]"
+  ],
+  "sections": [
+    {
+      "title": "Education and early career",
+      "paras": [
+        "Aunger took a master's degree in urban planning at the University of Southern California and a PhD in biological anthropology at the University of California, Los Angeles.[1][6] His doctoral thesis dealt with the cultural evolution of food taboos among horticulturalists and foragers in what is now the Democratic Republic of the Congo.[6] He then held postdoctoral posts in the Committee on Human Development at the University of Chicago, working on culture and mental health, and at King's College, Cambridge, working on evolutionary psychology, before joining the London School of Hygiene and Tropical Medicine in 2003.[7][6]",
+        "His early methodological work defended ethnography as a science against postmodern critics, arguing that statistical methods could separate real cultural variation from variation produced by the conditions of interviewing; it led to the book Reflexive Ethnographic Science (AltaMira Press).[5][8]"
+      ]
+    },
+    {
+      "title": "Memetics",
+      "paras": [
+        "In a 1998 commentary in Behavioral and Brain Sciences, \"The 'core meme' meme\", Aunger argued that it was premature to divide memes into types while knowledge of mental representation remained as vague as knowledge of the gene had been in Darwin's time.[9]",
+        "In June 1999, while in the Department of Biological Anthropology at Cambridge, he organised the King's College conference that brought memeticists together with sceptical biologists, psychologists and social anthropologists, and he reported on it in the [[Journal of Memetics]].[2] The resulting volume, Darwinizing Culture, published by Oxford University Press in 2000 with a foreword by [[Daniel Dennett]], included his own introduction and conclusion.[3][10][11]",
+        "[[The Electric Meme]], published by the Free Press in 2002, argued that a meme is a physical pattern of electrical activity in a node of the brain, which replicates within brains and uses artefacts such as books and advertisements to reach other brains.[4][12] Wikipedia's history of memetics calls it an advanced statement of the internalist school, which locates memes in the brain.[13] In a later chapter on memes for the Oxford Handbook of Evolutionary Psychology he argued that replication requires more than the inheritance of information, and asked whether any kind of cultural reproduction meets the criteria for replication.[14]"
+      ]
+    },
+    {
+      "title": "Later work",
+      "paras": [
+        "At the London School of Hygiene and Tropical Medicine Aunger became the lead developer, with his colleague Valerie Curtis, of Behaviour Centred Design, an approach to behaviour change drawing on evolutionary biology, ecological psychology and commercial marketing, which he has applied to water, sanitation, hygiene, nutrition and HIV projects in Africa and Asia.[1][5] With Curtis he wrote Gaining Control: How Human Behaviour Evolved (Oxford University Press, 2015), which sets out stages in the evolution of the mechanisms that produce behaviour.[15][5]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Darwinizing Culture",
+    "The Electric Meme",
+    "Journal of Memetics",
+    "Cultural evolution"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Robert Aunger",
+      "site": "London School of Hygiene and Tropical Medicine (Wayback Machine capture of 19 April 2024)",
+      "url": "https://web.archive.org/web/20240419065005/https://www.lshtm.ac.uk/aboutus/people/aunger.robert"
+    },
+    {
+      "kind": "paper",
+      "author": "Aunger, Robert",
+      "year": 1999,
+      "title": "A Report on the Conference \"Do Memes Account for Culture?\" Held at King's College, Cambridge",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "3",
+      "pages": "123-131",
+      "url": "http://cfpm.org/jom-emit/1999/vol3/cambridge_conference.html"
+    },
+    {
+      "kind": "book",
+      "author": "Aunger, Robert (ed.)",
+      "year": 2000,
+      "title": "Darwinizing Culture: The Status of Memetics as a Science",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "isbn": "0-19-263244-2",
+      "doi": "10.1093/acprof:oso/9780192632449.001.0001"
+    },
+    {
+      "kind": "book",
+      "author": "Aunger, Robert",
+      "year": 2002,
+      "title": "The Electric Meme: A New Theory of How We Think",
+      "publisher": "Free Press",
+      "place": "New York",
+      "isbn": "0-7432-0150-7"
+    },
+    {
+      "kind": "archive",
+      "author": "Aunger, Robert",
+      "year": 2020,
+      "title": "Robert Aunger (personal site)",
+      "site": "Google Sites, Wayback Machine capture of 12 June 2020",
+      "url": "https://web.archive.org/web/20200612065331/https://sites.google.com/site/robertvaunger/"
+    },
+    {
+      "kind": "archive",
+      "author": "Aunger, Robert",
+      "year": 2025,
+      "title": "About me",
+      "site": "Google Sites, Wayback Machine capture of 13 October 2025",
+      "url": "https://web.archive.org/web/20251013163438/https://sites.google.com/site/robertvaunger/about-me"
+    },
+    {
+      "kind": "archive",
+      "title": "Robert Aunger PhD",
+      "site": "London School of Hygiene and Tropical Medicine, Wayback Machine capture of 30 May 2013",
+      "url": "https://web.archive.org/web/20130530213426/http://www.lshtm.ac.uk/aboutus/people/aunger.robert",
+      "year": 2013
+    },
+    {
+      "kind": "web",
+      "title": "Reflexive Ethnographic Science (editions)",
+      "site": "Open Library",
+      "url": "https://openlibrary.org/works/OL7997814W"
+    },
+    {
+      "kind": "paper",
+      "author": "Aunger, Robert",
+      "year": 1998,
+      "title": "The \"core meme\" meme",
+      "journal": "Behavioral and Brain Sciences",
+      "volume": "21",
+      "issue": "4",
+      "pages": "569-570",
+      "doi": "10.1017/S0140525X98221273"
+    },
+    {
+      "kind": "chapter",
+      "author": "Aunger, Robert",
+      "year": 2000,
+      "title": "Introduction",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "editor": "Aunger, Robert",
+      "publisher": "Oxford University Press",
+      "doi": "10.1093/acprof:oso/9780192632449.003.0001",
+      "pages": "xiv-23"
+    },
+    {
+      "kind": "chapter",
+      "author": "Aunger, Robert",
+      "year": 2000,
+      "title": "Conclusion",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "editor": "Aunger, Robert",
+      "publisher": "Oxford University Press",
+      "pages": "204-232",
+      "doi": "10.1093/acprof:oso/9780192632449.003.0011"
+    },
+    {
+      "kind": "web",
+      "title": "Publisher description for The electric meme: a new theory of how we think / Robert Aunger",
+      "site": "Library of Congress",
+      "url": "https://catdir.loc.gov/catdir/description/simon033/2002019392.html"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Memetics",
+      "url": "https://en.wikipedia.org/wiki/Memetics"
+    },
+    {
+      "kind": "chapter",
+      "author": "Aunger, Robert",
+      "year": 2012,
+      "title": "Memes",
+      "book": "Oxford Handbook of Evolutionary Psychology",
+      "publisher": "Oxford University Press",
+      "pages": "599-604",
+      "doi": "10.1093/oxfordhb/9780198568308.013.0041"
+    },
+    {
+      "kind": "book",
+      "author": "Aunger, Robert; Curtis, Valerie",
+      "year": 2015,
+      "title": "Gaining Control: How Human Behaviour Evolved",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "doi": "10.1093/acprof:oso/9780199688951.001.0001"
+    }
+  ]
+}

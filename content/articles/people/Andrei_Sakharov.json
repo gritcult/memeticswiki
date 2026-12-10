@@ -1,0 +1,55 @@
+{
+  "title": "Andrei Sakharov",
+  "short": "Soviet nuclear physicist and human rights campaigner (1921 to 1989), who co-signed a 1970 open letter with Valentin Turchin.",
+  "aliases": [],
+  "infobox": {
+    "Born": "21 May 1921",
+    "Died": "14 December 1989",
+    "Nationality": "Soviet",
+    "Fields": "Nuclear physics",
+    "Known for": "Human rights activism in the Soviet Union"
+  },
+  "lead": [
+    "**Andrei Sakharov** (1921 to 1989) was a Soviet nuclear physicist and dissident who became a leading human rights campaigner in the Soviet Union.[1] In the history of memetics and cybernetics he appears as an ally of the cyberneticist [[Valentin Turchin]].[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Association with Turchin",
+      "paras": [
+        "In 1968 Turchin wrote The Inertia of Fear, a critique of Soviet totalitarianism that circulated in samizdat and cost him his laboratory.[2][3] In 1970 he co-signed with Sakharov and the historian [[Roy Medvedev]] an open letter to the Soviet leadership calling for democratisation.[2][3]",
+        "By 1973 Turchin was a close ally of Sakharov, and Turchin's later removal from his post and emigration to the United States in 1977 followed from this dissident activity.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Valentin Turchin",
+    "Andrei Tverdokhlebov"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Andrei Sakharov (Q997)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q997"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Valentin Turchin",
+      "url": "https://en.wikipedia.org/wiki/Valentin_Turchin"
+    },
+    {
+      "kind": "web",
+      "author": "Joslyn, Cliff",
+      "title": "Biographical Notes on Valentin Turchin",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/TURCBIO.html",
+      "date": "1990-01-27"
+    }
+  ],
+  "type": "person",
+  "categories": [
+    "People",
+    "Cybernetics",
+    "Meme warfare and propaganda"
+  ]
+}

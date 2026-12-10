@@ -1,0 +1,155 @@
+{
+ "title": "Dennett's number",
+ "type": "term",
+ "short": "A supposed upper limit on the number of memes one mind can hold, modelled on Dunbar's number and named after Daniel Dennett.",
+ "aliases": [
+  "Dennetts number",
+  "Dennets number",
+  "Dunbar number of memes"
+ ],
+ "categories": [
+  "GRITCULT's concepts",
+  "Memetics"
+ ],
+ "madru": "Dennets number",
+ "infobox": {
+  "Introduced by": "[[GRITCULT]]",
+  "First use": "August 2018",
+  "Named after": "[[Daniel Dennett]]",
+  "Modelled on": "Dunbar's number",
+  "Status": "Hypothesis; no value proposed"
+ },
+ "lead": [
+  "**Dennett's number** is a supposed upper limit on the number of [[Meme|memes]] that one person's mind can hold, by analogy with Dunbar's number, the proposed limit on how many stable social relationships a person can keep.[1][2][3] The term was introduced by [[GRITCULT]] in August 2018, first as the Dunbar number of memes, and named after the philosopher [[Daniel Dennett]], who had written that minds have \"a limited capacity for memes\".[4][2][5][12] The number is hypothetical: no value has been proposed, and none has been measured.[1]"
+ ],
+ "sections": [
+  {
+   "title": "Definition",
+   "paras": [
+    "The idea was first put as a corollary of Dennett's statement that minds are in limited supply, so that memes must compete to enter them: brains are limited hardware, and so there should be a maximum number of memes they can hold.[7][4] The settled definition reads:",
+    {
+     "quote": "a hypothetical number which i am still yet to confirm with research / the number of memes, a person can hold in their brains",
+     "cite": 1,
+     "by": "GRITCULT"
+    },
+    "The name honours Dennett on the stated ground that naming a new concept after oneself would be hubris.[6] [[Blackmore's law]] was later named after Susan Blackmore in the same way.[12]"
+   ]
+  },
+  {
+   "title": "Reasoning",
+   "paras": [
+    "The argument runs from biology. The mind is limited by its biological hardware, with genes shaping its size and structure, so its capacity for memes has a ceiling, just as the size of the cortex limits the number of social connections a person can keep.[3][9] Because space is limited, similar memes must compete for it; the example given is two children's television programmes, Fireman Sam and Postman Pat, different but similar and competing for space in the mind.[8] Compression raises the effective limit, since compression is a form of abstraction in the sense of the [[Abstraction theory of mind|abstraction theory of mind]].[3]",
+    "The limit has a practical consequence for spreading ideas. Because each mind can hold only so much, a [[Memetic injection|memetic injection]] has to be aimed at a receptive subset of a group rather than at the whole.[9]"
+   ]
+  },
+  {
+   "title": "On the Memetics Wiki",
+   "paras": [
+    "The [[Memetics Wiki]] page \"Dennets number\", last edited on 12 February 2019, repeated the definition, quoted Dennett and [[Susan Blackmore]] on the competition of memes for limited minds, and presented an earlier statement of the idea as a case study of memetic injections.[10] It was later summarised as a still unknown upper limit on the number of memes held in the mind, derived from Dunbar's number.[11]"
+   ]
+  },
+  {
+   "title": "Background and assessment",
+   "paras": [
+    "[[Robin Dunbar]]'s 1992 study related neocortex size in primates to typical group size, and in 1993 he used the relation to predict a natural human group size of about 150, the figure now called Dunbar's number.[13][14] Dennett wrote in 1990 that \"each mind has a limited capacity for memes\", so that competition to enter minds is the main selective pressure on memes.[5] Dennett's number puts the two together as a single measurable limit, a version of the scarcity of attention that drives [[Memetic selection|memetic selection]].[5]",
+    "No study has measured such a limit, and a web search for this article found the name used only within MADRU."
+   ]
+  }
+ ],
+ "see_also": [
+  "Daniel Dennett",
+  "Memetic injection",
+  "Memetic entropy",
+  "Blackmore's law",
+  "MADRU"
+ ],
+ "sources": [
+  {
+   "kind": "post",
+   "id": "1036649490067939328",
+   "q": "ive coined a term : dennets number a hypothetical number which i am still yet to confirm with research the number of memes, a person can hold in their brains"
+  },
+  {
+   "kind": "post",
+   "id": "1032959361507909632",
+   "q": "dunbar number of memes or rather dennets number"
+  },
+  {
+   "kind": "post",
+   "id": "1032960112418324481",
+   "q": "why dennetts number ? mind is limited by meatware ... compression is abstraction"
+  },
+  {
+   "kind": "post",
+   "id": "1026838885396037633",
+   "q": "the above two quotes touch upon the \"dunbar number of memes\" to coin a phrase brains are limited hardware, limited wetware"
+  },
+  {
+   "kind": "paper",
+   "author": "Dennett, Daniel C.",
+   "year": 1990,
+   "title": "Memes and the Exploitation of Imagination",
+   "journal": "The Journal of Aesthetics and Art Criticism",
+   "volume": "48",
+   "issue": "2",
+   "pages": "127-135",
+   "doi": "10.2307/430902"
+  },
+  {
+   "kind": "post",
+   "id": "1032961182532083713",
+   "q": "also hubris is naming new concpets after yourself so i name it after one of my favourite philosophers who are alive"
+  },
+  {
+   "kind": "post",
+   "id": "1026838432822317056",
+   "q": "Minds are in limited supply, and each mind has a limited capacity for memes"
+  },
+  {
+   "kind": "post",
+   "id": "1034180495389732864",
+   "q": "Dunbar number of memes Or as I like to call it. Denetts number. ... Fireman Sam and postman pat Different but similar compete for space in the mind."
+  },
+  {
+   "kind": "post",
+   "id": "1036650168479821826",
+   "q": "with dunbars number: size of brain and cortex is related to amount of human connections one Is able to hold ... a case study of memetic injections"
+  },
+  {
+   "kind": "madru",
+   "page": "Dennets number"
+  },
+  {
+   "kind": "post",
+   "id": "1095504655323484162",
+   "q": "Dennetts number ... stemming from Dunbars number, as of yet a unknown upper limit number of memes that are held in the mind"
+  },
+  {
+   "kind": "post",
+   "id": "1102490584613376000",
+   "q": "But definitely appreciate alot of the work Blackmore and Dennett have done. Even coined terms after them. See Dennetts number."
+  },
+  {
+   "kind": "paper",
+   "author": "Dunbar, R. I. M.",
+   "year": 1992,
+   "title": "Neocortex size as a constraint on group size in primates",
+   "journal": "Journal of Human Evolution",
+   "volume": "22",
+   "issue": "6",
+   "pages": "469-493",
+   "doi": "10.1016/0047-2484(92)90081-J"
+  },
+  {
+   "kind": "paper",
+   "author": "Dunbar, R. I. M.",
+   "year": 1993,
+   "title": "Coevolution of neocortical size, group size and language in humans",
+   "journal": "Behavioral and Brain Sciences",
+   "volume": "16",
+   "issue": "4",
+   "pages": "681-694",
+   "doi": "10.1017/S0140525X00032325"
+  }
+ ]
+}

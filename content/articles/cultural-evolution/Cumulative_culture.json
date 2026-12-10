@@ -1,0 +1,237 @@
+{
+  "title": "Cumulative culture",
+  "type": "concept",
+  "short": "The build-up of cultural improvements over generations, so that traditions become more complex or effective than any one person could invent alone.",
+  "aliases": [
+    "Cumulative cultural evolution",
+    "CCE",
+    "Ratchet effect",
+    "Cultural ratchet"
+  ],
+  "categories": [
+    "Cultural evolution",
+    "Core concepts"
+  ],
+  "infobox": {
+    "Also called": "cumulative cultural evolution, the ratchet effect",
+    "Key figures": "[[Michael Tomasello]], [[Robert Boyd]], [[Peter Richerson]], [[Joseph Henrich]], [[Alex Mesoudi]]",
+    "Field": "Cultural evolution, comparative psychology, anthropology",
+    "Related": "[[Social learning]], [[Cultural transmission]], [[Dual inheritance theory]]"
+  },
+  "lead": [
+    "**Cumulative culture**, or cumulative cultural evolution, is the process by which modifications to a behaviour or technology are passed on and built upon over many generations, so that a tradition comes to exceed what any single individual could have invented alone. Stone tools, boats, languages, mathematics and science are standard examples.[1][2]",
+    "Many researchers regard cumulative culture as the feature that most sets humans apart from other animals and as the key to human ecological success, though how far it is unique to humans is disputed.[1][3] It matters to [[Memetics|memetics]] because it is the clearest case in which culture behaves like an evolving lineage, with improvements retained and stacked like adaptations in a gene pool; it also raised the question, central to memetics, of how faithful cultural transmission must be for this to happen.[1][4]"
+  ],
+  "sections": [
+    {
+      "title": "The ratchet",
+      "paras": [
+        "The developmental psychologist [[Michael Tomasello]] and colleagues described cumulative culture with the image of a ratchet: an innovation is not only adopted but held in place by faithful transmission, so that the next innovation can build on it rather than the group slipping back. In a 1993 paper on cultural learning, and in his book The Cultural Origins of Human Cognition (1999), Tomasello argued that the ratchet depends on human forms of social learning, including imitation and teaching, that allow learners to understand the goals behind others' actions.[5][6]",
+        "[[Claudio Tennie]], [[Josep Call]] and Tomasello later argued that the traditions of chimpanzees and other apes do not ratchet. Ape behaviours, they proposed, fall within a zone of latent solutions, behaviours that individuals could reinvent for themselves, and so do not show the stacking of improvements seen in human culture.[3]"
+      ]
+    },
+    {
+      "title": "Definitions",
+      "paras": [
+        "In 2018 [[Alex Mesoudi]] and Alex Thornton reviewed how researchers define cumulative culture and proposed a set of core criteria that together are necessary and sufficient: a change in behaviour that arises through individual learning, the transmission of that change through social learning, an improvement in performance, and the repetition of this sequence so that changes accumulate.[1] They separated these from extended criteria that are seen in human culture but not yet in other species, such as growing complexity and the combination of traits from different lineages.[1]"
+      ]
+    },
+    {
+      "title": "Theory",
+      "paras": [
+        "[[Robert Boyd]] and [[Peter Richerson]] argued that the capacity for culture is common among animals but cumulative cultural evolution is rare, because the costly psychological machinery needed for accurate social learning pays off only once there is already a body of useful culture to learn.[7][8] [[Joseph Henrich]] modelled how the size and connectedness of a population affect cumulative culture: in larger, well-connected groups, learners are more likely to find a highly skilled model and to receive rare improvements, so complex skills can be kept and improved, while in small or isolated groups they tend to decay.[9][10]",
+        "Henrich applied the model to Tasmania, which was cut off from mainland Australia by rising sea levels at the end of the last ice age. He argued that over the following 8,000 years or so the small isolated population lost skills and technologies that were probably once present, among them bone tools, cold-weather clothing, nets and fishing spears, an instance of maladaptive cultural loss.[9] The interpretation has been contested: Krist Vaesen and colleagues argued in 2016 that the models support a link between population size and complexity only under implausible conditions and conflict with the archaeological evidence.[11]"
+      ]
+    },
+    {
+      "title": "Experiments",
+      "paras": [
+        "Laboratory studies now test cumulative culture directly. Christine Caldwell and Ailsa Millen had chains of participants build paper aeroplanes or towers, each generation watching the last, and found that designs improved across generations.[12] Maxime Derex and colleagues found that players in larger groups kept more complex cultural traits in a computer game and lost fewer of them, and Marius Kempe and Mesoudi found a similar effect of group size on the accumulation of a skill.[10][13]"
+      ]
+    },
+    {
+      "title": "In other animals",
+      "paras": [
+        "Claims of cumulative culture in other species are a matter of active debate. New Caledonian crows make several distinct designs of tool from pandanus leaves, and [[Gavin R. Hunt|Gavin Hunt]] and [[Russell Gray]] argued that the designs show diversification and cumulative change.[14] Takao Sasaki and [[Dora Biro]] found that homing pigeons flying in pairs, with one bird replaced in each generation, improved their routes across generations beyond what single birds achieved.[15] Mesoudi and Thornton concluded that the core criteria may be met in some non-human species, while the extended criteria have so far been found only in humans.[1]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Memetics took cumulative culture largely for granted: if memes are replicators, adaptations can build up in culture as they do in genomes. [[Susan Blackmore]] argued that imitation was the key human capacity because it allowed memes to be copied with enough fidelity for this to happen.[4] Research on cumulative culture has turned that assumption into an empirical question, asking what kinds of social learning, population sizes and social structures are needed for improvements to accumulate, without requiring that culture come in gene-like units.[1][7] An experiment by Maxime Derex, Jean-François Bonnefon, Boyd and Mesoudi found that a physical system was improved over generations of learners even though the learners did not come to understand how it worked, suggesting that cumulative culture need not depend on individual insight.[16]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Social learning",
+    "Cultural transmission",
+    "Dual inheritance theory",
+    "Joseph Henrich",
+    "Alex Mesoudi"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Mesoudi, Alex; Thornton, Alex",
+      "year": 2018,
+      "title": "What is cumulative cultural evolution?",
+      "journal": "Proceedings of the Royal Society B",
+      "volume": "285",
+      "issue": "1880",
+      "pages": "20180712",
+      "doi": "10.1098/rspb.2018.0712"
+    },
+    {
+      "kind": "web",
+      "author": "Lewens, Tim; Buskell, Andrew",
+      "title": "Cultural Evolution",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/evolution-cultural/",
+      "date": "2023-05-22"
+    },
+    {
+      "kind": "paper",
+      "author": "Tennie, Claudio; Call, Josep; Tomasello, Michael",
+      "year": 2009,
+      "title": "Ratcheting up the ratchet: on the evolution of cumulative culture",
+      "journal": "Philosophical Transactions of the Royal Society B",
+      "volume": "364",
+      "issue": "1528",
+      "pages": "2405-2415",
+      "doi": "10.1098/rstb.2009.0052"
+    },
+    {
+      "kind": "book",
+      "author": "Blackmore, Susan",
+      "year": 1999,
+      "title": "The Meme Machine",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "isbn": "978-0-19-286212-0"
+    },
+    {
+      "kind": "paper",
+      "author": "Tomasello, Michael; Kruger, Ann Cale; Ratner, Hilary Horn",
+      "year": 1993,
+      "title": "Cultural learning",
+      "journal": "Behavioral and Brain Sciences",
+      "volume": "16",
+      "issue": "3",
+      "pages": "495-511",
+      "doi": "10.1017/S0140525X0003123X"
+    },
+    {
+      "kind": "book",
+      "author": "Tomasello, Michael",
+      "year": 1999,
+      "title": "The Cultural Origins of Human Cognition",
+      "publisher": "Harvard University Press",
+      "place": "Cambridge, MA",
+      "isbn": "0-674-00070-6"
+    },
+    {
+      "kind": "chapter",
+      "author": "Boyd, Robert; Richerson, Peter J.",
+      "year": 1996,
+      "title": "Why culture is common, but cultural evolution is rare",
+      "book": "Proceedings of the British Academy, vol. 88",
+      "publisher": "British Academy",
+      "place": "London",
+      "pages": "77-93"
+    },
+    {
+      "kind": "web",
+      "author": "Boyd, Robert",
+      "title": "Curriculum Vitae",
+      "site": "Arizona State University",
+      "url": "https://search.asu.edu/profile/1952328/cv"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph",
+      "year": 2004,
+      "title": "Demography and cultural evolution: how adaptive cultural processes can produce maladaptive losses: the Tasmanian case",
+      "journal": "American Antiquity",
+      "volume": "69",
+      "issue": "2",
+      "pages": "197-214",
+      "doi": "10.2307/4128416"
+    },
+    {
+      "kind": "paper",
+      "author": "Derex, Maxime; Beugin, Marie-Pauline; Godelle, Bernard; Raymond, Michel",
+      "year": 2013,
+      "title": "Experimental evidence for the influence of group size on cultural complexity",
+      "journal": "Nature",
+      "volume": "503",
+      "issue": "7476",
+      "pages": "389-391",
+      "doi": "10.1038/nature12774"
+    },
+    {
+      "kind": "paper",
+      "author": "Vaesen, Krist; Collard, Mark; Cosgrove, Richard; Roebroeks, Wil",
+      "year": 2016,
+      "title": "Population size does not explain past changes in cultural complexity",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "113",
+      "issue": "16",
+      "doi": "10.1073/pnas.1520288113",
+      "pages": "E2241-E2247"
+    },
+    {
+      "kind": "paper",
+      "author": "Caldwell, Christine A.; Millen, Ailsa E.",
+      "year": 2008,
+      "title": "Experimental models for testing hypotheses about cumulative cultural evolution",
+      "journal": "Evolution and Human Behavior",
+      "volume": "29",
+      "issue": "3",
+      "pages": "165-171",
+      "doi": "10.1016/j.evolhumbehav.2007.12.001"
+    },
+    {
+      "kind": "paper",
+      "author": "Kempe, Marius; Mesoudi, Alex",
+      "year": 2014,
+      "title": "An experimental demonstration of the effect of group size on cultural accumulation",
+      "journal": "Evolution and Human Behavior",
+      "volume": "35",
+      "issue": "4",
+      "pages": "285-290",
+      "doi": "10.1016/j.evolhumbehav.2014.02.009"
+    },
+    {
+      "kind": "paper",
+      "author": "Hunt, Gavin R.; Gray, Russell D.",
+      "year": 2003,
+      "title": "Diversification and cumulative evolution in New Caledonian crow tool manufacture",
+      "journal": "Proceedings of the Royal Society B",
+      "volume": "270",
+      "issue": "1517",
+      "pages": "867-874",
+      "doi": "10.1098/rspb.2002.2302"
+    },
+    {
+      "kind": "paper",
+      "author": "Sasaki, Takao; Biro, Dora",
+      "year": 2017,
+      "title": "Cumulative culture can emerge from collective intelligence in animal groups",
+      "journal": "Nature Communications",
+      "volume": "8",
+      "pages": "15049",
+      "doi": "10.1038/ncomms15049"
+    },
+    {
+      "kind": "paper",
+      "author": "Derex, Maxime; Bonnefon, Jean-François; Boyd, Robert; Mesoudi, Alex",
+      "year": 2019,
+      "title": "Causal understanding is not necessary for the improvement of culturally evolving technology",
+      "journal": "Nature Human Behaviour",
+      "volume": "3",
+      "issue": "5",
+      "pages": "446-452",
+      "doi": "10.1038/s41562-019-0567-9"
+    }
+  ]
+}

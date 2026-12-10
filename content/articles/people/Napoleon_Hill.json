@@ -1,0 +1,66 @@
+{
+  "title": "Napoleon Hill",
+  "type": "person",
+  "short": "American self-help author (1883 to 1970), whose Think and Grow Rich is cited in modern writing on egregores.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Occult and esoteric"
+  ],
+  "infobox": {
+    "Born": "26 October 1883",
+    "Died": "1970",
+    "Nationality": "American",
+    "Fields": "Self-help writing",
+    "Notable works": "Think and Grow Rich (1937)"
+  },
+  "lead": [
+    "**Napoleon Hill** (1883 to 1970) was an American self-help author, best known for Think and Grow Rich (1937), one of the best-selling self-help books of all time.[1][2] Mark Stavish lists him among the writers in the twentieth-century tradition of the [[Egregore|egregore]], the idea of a collective thought-entity.[3][4]"
+  ],
+  "sections": [
+    {
+      "title": "Work and reception",
+      "paras": [
+        "Hill's books insisted that fervid expectation is essential to improving one's life, and most were promoted as setting out principles for achieving success.[2] He is a controversial figure: he faced criminal charges and fraud accusations, and historians doubt many of his claims, such as that he met Andrew Carnegie and that he was an attorney.[2]"
+      ]
+    },
+    {
+      "title": "Place in the egregore literature",
+      "paras": [
+        "Stavish's survey of the egregore runs from [[Éliphas Lévi]] through Martinism to twentieth-century groups and writers, among them Lovecraft, [[Julius Evola]] and Hill.[3][4] Stavish's book was published by Inner Traditions in 2018.[4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Egregore"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Napoleon Hill (Q311644)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q311644"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Napoleon Hill",
+      "url": "https://en.wikipedia.org/wiki/Napoleon_Hill"
+    },
+    {
+      "kind": "web",
+      "author": "Smoley, Richard",
+      "title": "Egregores: The Occult Entities That Watch over Human Destiny (review)",
+      "site": "Quest Magazine, Theosophical Society in America",
+      "url": "https://www.theosophical.org/publications/quest-magazine/egregores-the-occult-entities-that-watch-over-human-destiny"
+    },
+    {
+      "kind": "book",
+      "author": "Stavish, Mark",
+      "year": 2018,
+      "title": "Egregores: The Occult Entities That Watch Over Human Destiny",
+      "publisher": "Inner Traditions",
+      "place": "Rochester, Vermont",
+      "isbn": "978-1-62055-577-4"
+    }
+  ]
+}

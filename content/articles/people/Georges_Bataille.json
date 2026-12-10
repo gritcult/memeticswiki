@@ -1,0 +1,56 @@
+{
+  "title": "Georges Bataille",
+  "type": "person",
+  "short": "French intellectual and writer (1897 to 1962), the subject of Nick Land's first book, The Thirst for Annihilation (1992).",
+  "aliases": [
+    "Georges Bataille"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Occult and esoteric"
+  ],
+  "infobox": {
+    "Born": "10 September 1897, Billom",
+    "Died": "8 July 1962, Paris",
+    "Nationality": "French",
+    "Fields": "Philosophy, literature, sociology, anthropology",
+    "Notable works": "Story of the Eye (1928); Inner Experience (1943); The Accursed Share (1949)"
+  },
+  "lead": [
+    "**Georges Bataille** (1897 to 1962) was a French intellectual who worked across philosophy, literature, sociology, anthropology and art history.[1] He is of interest to memetics because [[Nick Land]]'s first book, *The Thirst for Annihilation: Georges Bataille and Virulent Nihilism*, published by Routledge in 1992, was a study of his thought.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Life and works",
+      "paras": [
+        "Bataille worked at the Bibliothèque Nationale, where his work was with the medallion collections. His books include *Story of the Eye* (1928, under the pseudonym Lord Auch), *Inner Experience* (1943) and *The Accursed Share* (1949).[1]",
+        "He founded the secret society Acéphale, named after a headless man, and the journal *Critique*, and was a member of the College of Sociology.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Nick Land",
+    "Accelerationism"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Georges Bataille",
+      "url": "https://en.wikipedia.org/wiki/Georges_Bataille"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Nick Land",
+      "url": "https://en.wikipedia.org/wiki/Nick_Land"
+    },
+    {
+      "kind": "book",
+      "author": "Land, Nick",
+      "year": 1992,
+      "title": "The Thirst for Annihilation: Georges Bataille and Virulent Nihilism",
+      "publisher": "Routledge",
+      "place": "London and New York"
+    }
+  ]
+}

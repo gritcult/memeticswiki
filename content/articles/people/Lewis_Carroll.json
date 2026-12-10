@@ -1,0 +1,54 @@
+{
+  "title": "Lewis Carroll",
+  "type": "person",
+  "short": "English author and mathematician (1832 to 1898), whose Sylvie and Bruno Concluded contains the map of a country on the scale of a mile to the mile.",
+  "aliases": [
+    "Charles Dodgson",
+    "Charles Lutwidge Dodgson",
+    "Carroll"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "1832",
+    "Died": "1898",
+    "Nationality": "English",
+    "Occupation": "Author, poet, mathematician, photographer",
+    "Notable works": "Alice's Adventures in Wonderland (1865); Through the Looking-Glass (1871); The Hunting of the Snark (1876); Sylvie and Bruno (1889, 1893)"
+  },
+  "lead": [
+    "**Lewis Carroll** was the pen name of Charles Lutwidge Dodgson (1832 to 1898), an English author, poet, mathematician, photographer and Anglican deacon, best known for Alice's Adventures in Wonderland (1865) and Through the Looking-Glass (1871).[1]",
+    "In the literature on [[Map and territory]] he is cited for Sylvie and Bruno Concluded (1893), in which the character Mein Herr boasts that his country made a map on the scale of a mile to the mile; it was never unrolled because farmers complained it would block the sunlight, so the country is now used as its own map.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Mathematics and other works",
+      "paras": [
+        "Dodgson held the Christ Church Mathematical Lectureship for 26 years from 1855, working on geometry, algebra, determinants and mathematical logic.[1] His Symbolic Logic Part II introduced an early truth-tree method, and he devised Dodgson's method for elections.[1] Sylvie and Bruno (1889, with a second volume in 1893) blends a fairy kingdom with a satire of English academia; it was largely poorly received and is regarded as a lesser work.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Map and territory"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Lewis Carroll",
+      "url": "https://en.wikipedia.org/wiki/Lewis_Carroll"
+    },
+    {
+      "kind": "book",
+      "author": "Carroll, Lewis",
+      "year": 1893,
+      "title": "Sylvie and Bruno Concluded",
+      "publisher": "Macmillan",
+      "place": "London",
+      "pages": "chapter XI",
+      "url": "https://gutenberg.org/cache/epub/48795/pg48795.txt"
+    }
+  ]
+}

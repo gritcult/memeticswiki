@@ -1,0 +1,153 @@
+{
+  "title": "Jure Leskovec",
+  "type": "person",
+  "short": "Slovenian computer scientist (born 1980) at Stanford, who measured how memes, cascades and recommendations spread through online networks.",
+  "aliases": [
+    "Leskovec"
+  ],
+  "categories": [
+    "People",
+    "Computing",
+    "Internet memes"
+  ],
+  "infobox": {
+    "Born": "May 1980, Ljubljana",
+    "Nationality": "Slovenian",
+    "Fields": "Computer science, data mining, network science, machine learning",
+    "Institutions": "Stanford University",
+    "Education": "University of Ljubljana (diploma, 2004); Carnegie Mellon University (PhD, 2008)",
+    "Known for": "[[Memetracker]]; studies of information cascades and [[Viral marketing|viral marketing]]; Stanford Network Analysis Project (SNAP)",
+    "Notable works": "\"The dynamics of viral marketing\" (2007); \"Meme-tracking and the dynamics of the news cycle\" (2009)"
+  },
+  "lead": [
+    "**Jure Leskovec** (born 1980) is a Slovenian computer scientist and professor of computer science at Stanford University, who works on machine learning and data mining for large networks.[1][2][3] His research group, the Stanford Network Analysis Project (SNAP), distributes a general-purpose library for analysing very large graphs and a public collection of more than 50 large network datasets.[3][4]",
+    "In memetics he is best known as the lead author of [[Memetracker]], built with [[Lars Backstrom]] and [[Jon Kleinberg]], which followed short quoted phrases, treated as [[Meme|memes]], as they spread and mutated through online news and blogs. His earlier studies of blog cascades and product recommendations were among the first to measure on a large scale how far ideas and products actually travel by word of mouth.[5][6][7]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Leskovec was born in Ljubljana in 1980 and took a diploma in computer science at the University of Ljubljana in 2004. He completed a PhD at Carnegie Mellon University in 2008, with a thesis titled \"Dynamics of Large Networks\" supervised by Christos Faloutsos, and spent a year as a postdoctoral researcher with Kleinberg at Cornell.[1][2] He joined Stanford's computer science department as an assistant professor in 2009 and received tenure in 2016.[2] Outside the university he has been chief scientist at Pinterest, which bought a start-up he co-founded, and a co-founder of the graph machine learning company Kumo.[2] His awards include a Sloan Fellowship in 2012 and the ACM SIGKDD Innovation Award in 2023.[2]"
+      ]
+    },
+    {
+      "title": "Contribution to memetics",
+      "paras": [
+        "With Lada Adamic and [[Bernardo Huberman]], Leskovec analysed a network of 4 million people who made 16 million recommendations about half a million products. Recommendations were on average not very effective at prompting purchases and did not spread far, although the authors identified some communities, products and price ranges in which [[Viral marketing|viral marketing]] seemed to work well.[6]",
+        "A 2007 study with Mary McGlohon, Christos Faloutsos, Natalie Glance and Matthew Hurst followed links between some 2.2 million posts on 45,000 blogs to map how information cascades through blogspace. The popularity of a post fell off as a power law, not exponentially, the sizes of cascades followed a Zipf distribution, and the commonest cascade was a star, one post cited by several others that were not themselves cited. A simple epidemic-style model reproduced these patterns.[7] In the same year he and colleagues showed that choosing which blogs to read in order to catch important stories early is the same problem as placing sensors in a water network to detect contamination, and gave a fast algorithm with near-optimal guarantees for both.[8]",
+        "The [[Memetracker]] study of 2009 used quotations as tracers. Leskovec, Backstrom and Kleinberg followed distinctive phrases through 90 million articles from 1.6 million news sites and blogs over the last three months of the 2008 United States presidential campaign. They found a typical lag of about 2.5 hours between the peak of attention to a phrase in the mainstream media and its peak in blogs, and showed that a model combining imitation of other sources with a preference for recent stories reproduced the rise and fall of phrases, new ones constantly displacing old in the competition for [[Attention economy|attention]].[5] The SNAP group distributes the MemeTracker dataset, which runs from August 2008 to April 2009 and covers more than 17 million distinct phrases.[9]",
+        "With Jaewon Yang he then clustered the time courses of attention in 580 million tweets and 170 million blog posts and news articles, and found that online content gains and loses attention in six main temporal shapes.[10] He later co-wrote, with Kleinberg, [[Lada Adamic]] and others, studies asking whether cascades can be predicted and whether they recur.[11]"
+      ]
+    },
+    {
+      "title": "Other work",
+      "paras": [
+        "Since the mid-2010s much of his research has concerned representation learning on graphs, including node2vec (2016, with Aditya Grover) and inductive representation learning on large graphs (2017, with William L. Hamilton and Rex Ying), with applications in recommender systems, computational social science and drug discovery.[2][3][12] He co-authors the textbook Mining of Massive Datasets with Anand Rajaraman and Jeffrey Ullman, and has released software and benchmarks for graph machine learning such as PyG and the Open Graph Benchmark.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetracker",
+    "Jon Kleinberg",
+    "Viral marketing",
+    "Virality",
+    "Information cascade"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Jure Leskovec (Q23770313)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q23770313"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Jure Leskovec",
+      "url": "https://en.wikipedia.org/wiki/Jure_Leskovec"
+    },
+    {
+      "kind": "web",
+      "author": "Leskovec, Jure",
+      "title": "Jure Leskovec (home page)",
+      "site": "Stanford University, Computer Science",
+      "url": "https://cs.stanford.edu/people/jure/"
+    },
+    {
+      "kind": "web",
+      "title": "Stanford Network Analysis Project",
+      "site": "Stanford University",
+      "url": "https://snap.stanford.edu/"
+    },
+    {
+      "kind": "paper",
+      "author": "Leskovec, Jure; Backstrom, Lars; Kleinberg, Jon",
+      "year": 2009,
+      "title": "Meme-tracking and the dynamics of the news cycle",
+      "journal": "Proceedings of the 15th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+      "pages": "497-506",
+      "doi": "10.1145/1557019.1557077"
+    },
+    {
+      "kind": "paper",
+      "author": "Leskovec, Jure; Adamic, Lada A.; Huberman, Bernardo A.",
+      "year": 2007,
+      "title": "The dynamics of viral marketing",
+      "journal": "ACM Transactions on the Web",
+      "volume": "1",
+      "issue": "1",
+      "pages": "5",
+      "doi": "10.1145/1232722.1232727"
+    },
+    {
+      "kind": "paper",
+      "author": "Leskovec, Jure; McGlohon, Mary; Faloutsos, Christos; Glance, Natalie; Hurst, Matthew",
+      "year": 2007,
+      "title": "Patterns of cascading behavior in large blog graphs",
+      "journal": "Proceedings of the 2007 SIAM International Conference on Data Mining",
+      "pages": "551-556",
+      "doi": "10.1137/1.9781611972771.60",
+      "url": "https://cs.stanford.edu/people/jure/pubs/blogs-sdm07.pdf"
+    },
+    {
+      "kind": "paper",
+      "author": "Leskovec, Jure; Krause, Andreas; Guestrin, Carlos; Faloutsos, Christos; VanBriesen, Jeanne; Glance, Natalie",
+      "year": 2007,
+      "title": "Cost-effective outbreak detection in networks",
+      "journal": "Proceedings of the 13th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+      "pages": "420-429",
+      "doi": "10.1145/1281192.1281239"
+    },
+    {
+      "kind": "web",
+      "author": "Leskovec, Jure; Backstrom, Lars; Kleinberg, Jon",
+      "title": "MemeTracker data",
+      "site": "Stanford Network Analysis Project",
+      "url": "https://snap.stanford.edu/data/memetracker9.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Yang, Jaewon; Leskovec, Jure",
+      "year": 2011,
+      "title": "Patterns of temporal variation in online media",
+      "journal": "Proceedings of the Fourth ACM International Conference on Web Search and Data Mining",
+      "pages": "177-186",
+      "doi": "10.1145/1935826.1935863"
+    },
+    {
+      "kind": "web",
+      "author": "Kleinberg, Jon",
+      "title": "Jon Kleinberg (home page)",
+      "site": "Cornell University, Department of Computer Science",
+      "url": "https://www.cs.cornell.edu/home/kleinber/"
+    },
+    {
+      "kind": "paper",
+      "author": "Grover, Aditya; Leskovec, Jure",
+      "year": 2016,
+      "title": "node2vec: Scalable Feature Learning for Networks",
+      "journal": "Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+      "pages": "855-864",
+      "doi": "10.1145/2939672.2939754"
+    }
+  ]
+}

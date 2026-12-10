@@ -1,0 +1,44 @@
+{
+  "title": "Donna Haraway",
+  "type": "person",
+  "short": "American philosopher and science and technology studies scholar who proposed sympoiesis, 'making-with', against autopoiesis.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Systems theory",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "6 September 1944",
+    "Nationality": "American",
+    "Fields": "Science and technology studies; philosophy",
+    "Known for": "Sympoiesis; the cyborg"
+  },
+  "lead": [
+    "**Donna Haraway** (born 1944) is an American philosopher and scholar in the field of science and technology studies.[1] In systems theory she is cited for proposing sympoiesis, or making-with, as a replacement for [[Autopoiesis]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "Sympoiesis",
+      "paras": [
+        "Haraway argued that nothing truly makes itself, and so proposed sympoiesis in place of the self-making that autopoiesis describes.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Autopoiesis"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Donna Haraway (Q253407)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q253407"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Autopoiesis",
+      "url": "https://en.wikipedia.org/wiki/Autopoiesis"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Graham Wallas",
+  "type": "person",
+  "short": "English socialist, social psychologist and educationalist (1858 to 1932), author of Human Nature in Politics (1908) and The Great Society (1914).",
+  "aliases": [
+    "Wallas"
+  ],
+  "categories": [
+    "People",
+    "History of memetics",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "31 May 1858, Sunderland",
+    "Died": "9 August 1932, Cornwall",
+    "Nationality": "English",
+    "Fields": "Social psychology; political science; education",
+    "Notable works": "Human Nature in Politics (1908); The Great Society (1914); The Art of Thought (1926)"
+  },
+  "lead": [
+    "**Graham Wallas** (1858 to 1932) was an English socialist, social psychologist and educationalist, a co-founder of the London School of Economics and the author of *Human Nature in Politics* (1908).[1] His work on the psychology of public opinion was among those that [[Edward Bernays]] named in *Propaganda* (1928), where Bernays listed Wallas alongside [[Wilfred Trotter]], [[Gustave Le Bon]] and [[Walter Lippmann]] as thinkers on crowd and group psychology.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Wallas lectured at the London School of Economics from 1895 and was a member of the Fabian Society from 1886 until he resigned in 1904.[1] He sat on the London School Board from 1894 and served as president of the Rationalist Press Association and of what is now Humanists UK.[1]"
+      ]
+    },
+    {
+      "title": "Ideas",
+      "paras": [
+        "He held that social psychology could explain problems created by the Industrial Revolution, and that human progress depends more on improving upbringing and education than on inherited traits.[1] He also argued for stronger international cooperation.[1]",
+        "In *The Art of Thought* (1926) he described creative thinking as passing through four stages: preparation, incubation, illumination and verification.[1] His other books include *The Great Society: A Psychological Analysis* (1914), *Our Social Heritage* (1921) and *Social Judgment* (1934).[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Propaganda (book)",
+    "Crowd psychology",
+    "Walter Lippmann"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Graham Wallas",
+      "url": "https://en.wikipedia.org/wiki/Graham_Wallas"
+    },
+    {
+      "kind": "book",
+      "author": "Bernays, Edward L.",
+      "year": 1928,
+      "title": "Propaganda",
+      "publisher": "Horace Liveright",
+      "place": "New York",
+      "pages": "9",
+      "url": "https://www.gutenberg.org/ebooks/78634"
+    }
+  ]
+}

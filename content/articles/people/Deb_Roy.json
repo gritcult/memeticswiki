@@ -1,0 +1,51 @@
+{
+  "title": "Deb Roy",
+  "type": "person",
+  "short": "Canadian computer scientist, co-author of the 2018 Science study that found false news spreads farther and faster than true news.",
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Nationality": "Canadian",
+    "Fields": "Computer science",
+    "Known for": "\"The spread of true and false news online\" (2018, with Soroush Vosoughi and Sinan Aral)"
+  },
+  "lead": [
+    "**Deb Roy** is a Canadian computer scientist and engineer.[1] He is co-author, with Soroush Vosoughi and Sinan Aral, of \"The spread of true and false news online\", published in Science in 2018.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Contribution to the study of virality",
+      "paras": [
+        "The study followed about 126,000 rumour cascades on Twitter from 2006 to 2017 and found that false stories spread farther and faster than true ones.[2] False stories were about 70 per cent more likely to be retweeted, and removing bots did not change the result, which suggested that people, not automated accounts, did most of the spreading.[2]",
+        "The result is widely cited in work on [[Disinformation]] and [[Virality]] as evidence of how falsehoods spread online."
+      ]
+    }
+  ],
+  "see_also": [
+    "Disinformation",
+    "Virality",
+    "Duncan J. Watts"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Deb Roy (Q16875165)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q16875165"
+    },
+    {
+      "kind": "paper",
+      "author": "Vosoughi, Soroush; Roy, Deb; Aral, Sinan",
+      "year": 2018,
+      "title": "The spread of true and false news online",
+      "journal": "Science",
+      "volume": "359",
+      "issue": "6380",
+      "pages": "1146 to 1151",
+      "doi": "10.1126/science.aap9559"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "title": "Kelly C. Smith",
+  "type": "person",
+  "short": "Philosopher of biology at Clemson University, co-author of \"The extended replicator\" (1996), which proposed widening the replicator to include non-genetic resources.",
+  "aliases": [
+    "Kelly Smith"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Affiliation": "Clemson University",
+    "Fields": "Philosophy of biology",
+    "Known for": "\"The extended replicator\" (1996, with Kim Sterelny and Michael Dickison)"
+  },
+  "lead": [
+    "**Kelly C. Smith** is a philosopher of biology at Clemson University.[3] With Kim Sterelny and Michael Dickison, Smith wrote \"The extended replicator\" (Biology and Philosophy, 1996), which argued for an extended [[Replicator]] that includes some non-genetic developmental resources adapted to carry similarity across generations.[1][2]"
+  ],
+  "sections": [
+    {
+      "title": "The extended replicator",
+      "paras": [
+        "In the debate over units of selection, Sterelny, Smith and Dickison proposed widening the replicator to cover non-genetic resources, a move that sits beside [[James R. Griesemer|James Griesemer]]'s proposal of the reproducer as a more basic unit.[1][2]",
+        "[[John S. Wilkins|John Wilkins]] and Pierrick Bourrat conclude in the Stanford Encyclopedia of Philosophy that the memetic approach has by and large been abandoned.[2] See [[Replicator and vehicle]]."
+      ]
+    }
+  ],
+  "see_also": [
+    "Replicator",
+    "Replicator and vehicle",
+    "James R. Griesemer"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Sterelny, Kim; Smith, Kelly C.; Dickison, Michael",
+      "year": 1996,
+      "title": "The extended replicator",
+      "journal": "Biology and Philosophy",
+      "volume": "11",
+      "issue": "3",
+      "pages": "377-403",
+      "doi": "10.1007/BF00128788"
+    },
+    {
+      "kind": "web",
+      "author": "Wilkins, John S.; Bourrat, Pierrick",
+      "title": "Replication and Reproduction",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/replication/",
+      "date": "2022-10-27"
+    },
+    {
+      "kind": "web",
+      "title": "Curriculum vitae of Kelly C. Smith (updated 9/19)",
+      "site": "Clemson University",
+      "url": "http://media.clemson.edu/caah/upload/files/542.CV.2019.10.09.2.04.06.pdf"
+    }
+  ]
+}

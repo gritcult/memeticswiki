@@ -1,0 +1,60 @@
+{
+  "title": "Johann Sebastian Bach",
+  "type": "person",
+  "short": "German composer (1685 to 1750) whose canons are among the three works of art braided together in Hofstadter's Gödel, Escher, Bach.",
+  "aliases": [
+    "J. S. Bach",
+    "Bach"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "1685, Eisenach",
+    "Died": "28 July 1750, Leipzig",
+    "Nationality": "German",
+    "Fields": "Music (composer, organist)",
+    "Known for": "Fugues and canons; the Musical Offering"
+  },
+  "lead": [
+    "**Johann Sebastian Bach** (1685 to 1750) was a German composer and organist of the Baroque period.[1] In the literature on self-reference he appears through Douglas Hofstadter's book [[Gödel, Escher, Bach]] (1979), which links his music with the mathematics of [[Kurt Gödel]] and the drawings of [[M. C. Escher]].[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Role in Gödel, Escher, Bach",
+      "paras": [
+        "Hofstadter used Bach's music as one of three illustrations of self-reference and formal systems, arguing that minds and selves arise from self-referential patterns.[2][4] The example that gave the book its best-known concept is a canon by Bach that rises in key until it returns to its starting key. Hofstadter took it as a model of a cycle through levels of a hierarchy that ends where it began, which he called a [[Strange loop]].[3] The book won the Pulitzer Prize for General Nonfiction in 1980.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Gödel, Escher, Bach",
+    "Strange loop",
+    "Douglas Hofstadter"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Johann Sebastian Bach (Q1339)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1339"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Gödel, Escher, Bach",
+      "url": "https://en.wikipedia.org/wiki/G%C3%B6del,_Escher,_Bach"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Strange loop",
+      "url": "https://en.wikipedia.org/wiki/Strange_loop"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Douglas Hofstadter",
+      "url": "https://en.wikipedia.org/wiki/Douglas_Hofstadter"
+    }
+  ]
+}

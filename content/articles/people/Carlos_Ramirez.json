@@ -1,0 +1,42 @@
+{
+  "title": "Carlos Ramirez",
+  "type": "person",
+  "short": "Creator of Trollface, drawn in Microsoft Paint in 2008 and the best-known character of the rage comic genre.",
+  "aliases": [
+    "Trollface creator"
+  ],
+  "categories": [
+    "People",
+    "Internet memes",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Known for": "Drawing Trollface (2008)"
+  },
+  "lead": [
+    "**Carlos Ramirez** is the person who drew Trollface, the grinning face that became the best-known character of the [[Rage comics|rage comic]] genre.[1]"
+  ],
+  "sections": [
+    {
+      "title": "Trollface",
+      "paras": [
+        "Ramirez drew Trollface in Microsoft Paint in 2008, for a comic posted to the video game board of 4chan.[1] The comic mocked people who used trolling as an excuse after making fools of themselves.[1]",
+        "Kotaku reported on the creator in 2015 under the title \"The Maker Of The Trollface Meme Is Counting His Money\".[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Rage comics",
+    "Internet meme"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Klepek, Patrick",
+      "title": "The Maker Of The Trollface Meme Is Counting His Money",
+      "site": "Kotaku",
+      "url": "https://kotaku.com/the-maker-of-the-trollface-meme-is-counting-his-money-1696228810",
+      "date": "2015-04-08"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Rick Astley",
+  "type": "person",
+  "short": "English singer (born 1966) whose 1987 hit Never Gonna Give You Up is the song behind the Rickroll prank.",
+  "aliases": [
+    "Richard Paul Astley"
+  ],
+  "categories": [
+    "People",
+    "Internet memes",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Born": "6 February 1966",
+    "Nationality": "English",
+    "Fields": "Music",
+    "Known for": "Never Gonna Give You Up (1987)"
+  },
+  "lead": [
+    "**Rick Astley** (born Richard Paul Astley, 1966) is an English singer, songwriter, radio DJ and podcaster.[1] His debut single Never Gonna Give You Up, released in 1987 through the production trio Stock Aitken Waterman, reached number one in more than 25 countries and won the 1988 Brit Award for Best British Single.[1]",
+    "The song is the subject of [[Rickrolling]], an internet prank in which someone is tricked into watching its music video, usually by clicking a link that promises something else.[2]"
+  ],
+  "sections": [],
+  "see_also": [
+    "Rickrolling"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Rick Astley",
+      "url": "https://en.wikipedia.org/wiki/Rick_Astley"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Rickrolling",
+      "url": "https://en.wikipedia.org/wiki/Rickrolling"
+    }
+  ]
+}

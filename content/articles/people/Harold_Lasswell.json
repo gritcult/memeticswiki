@@ -1,0 +1,87 @@
+{
+  "title": "Harold Lasswell",
+  "type": "person",
+  "short": "American political scientist (1902 to 1978) who defined propaganda in 1927 as the management of collective attitudes by manipulating significant symbols.",
+  "aliases": [
+    "Lasswell",
+    "Harold D. Lasswell",
+    "Harold Dwight Lasswell"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "13 February 1902, Donnellson, Illinois",
+    "Died": "18 December 1978, New York City",
+    "Nationality": "American",
+    "Fields": "Political science; communication theory; policy sciences",
+    "Known for": "Definition of propaganda (1927); Lasswell's model of communication",
+    "Notable works": "Propaganda Technique in the World War (1927); Politics: Who Gets What, When, How (1936)"
+  },
+  "lead": [
+    "**Harold Dwight Lasswell** (1902 to 1978) was an American political scientist and communication theorist, whose work concerned [[Propaganda]].[1][2] In 1927 he defined propaganda as the management of collective attitudes by the manipulation of significant symbols, in a paper in the American Political Science Review.[3]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Lasswell taught at the University of Chicago and Yale University, and at the City University of New York and Temple University, and he also worked at the Library of Congress.[1] His field combined political science, political psychology and communication, with a later interest in what he called the policy sciences.[1]"
+      ]
+    },
+    {
+      "title": "Propaganda and communication",
+      "paras": [
+        "His book *Propaganda Technique in the World War* (1927), studied the propaganda of the First World War, and in the same year he published \"The Theory of Political Propaganda\" in the American Political Science Review.[1][3] He is listed among the key theorists of propaganda alongside Walter Lippmann, Edward Bernays and Jacques Ellul.[2]",
+        "Lasswell's model of communication, first published in *The Structure and Function of Communication in Society* (1948), asks five questions: who says what, to whom, in what channel, and with what effect.[1]"
+      ]
+    },
+    {
+      "title": "Selected works",
+      "paras": [
+        {
+          "list": [
+            "Propaganda Technique in the World War (1927)",
+            "Psychopathology and Politics (1930)",
+            "Politics: Who Gets What, When, How (1936)",
+            "The Decision Process: Seven Categories of Functional Analysis (1956)",
+            "A Pre-View of the Policy Sciences (1971)"
+          ]
+        }
+      ]
+    }
+  ],
+  "see_also": [
+    "Propaganda",
+    "Walter Lippmann",
+    "Edward Bernays",
+    "Jacques Ellul"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Harold Lasswell",
+      "url": "https://en.wikipedia.org/wiki/Harold_Lasswell"
+    },
+    {
+      "kind": "book",
+      "author": "Bernays, Edward L.",
+      "year": 1928,
+      "title": "Propaganda",
+      "publisher": "Horace Liveright",
+      "place": "New York",
+      "url": "https://www.gutenberg.org/ebooks/78634"
+    },
+    {
+      "kind": "paper",
+      "author": "Lasswell, Harold D.",
+      "year": 1927,
+      "title": "The Theory of Political Propaganda",
+      "journal": "American Political Science Review",
+      "volume": "21",
+      "issue": "3",
+      "pages": "627 to 631",
+      "doi": "10.2307/1945515"
+    }
+  ]
+}

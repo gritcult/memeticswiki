@@ -1,0 +1,73 @@
+{
+  "title": "Michael L. Best",
+  "type": "person",
+  "short": "American computer scientist, editor of the Journal of Memetics and author of a 1997 model of competing memes.",
+  "aliases": [
+    "Michael Best"
+  ],
+  "categories": [
+    "People",
+    "History of memetics",
+    "Computing"
+  ],
+  "infobox": {
+    "Nationality": "American",
+    "Fields": "Computer science; information and communication technologies for development",
+    "Known for": "Models for Interacting Populations of Memes (1997)"
+  },
+  "lead": [
+    "**Michael L. Best** is an American computer scientist and international development specialist, now a professor at the Georgia Institute of Technology.[1][2] In the 1990s, as a researcher at the MIT Media Lab, he was an editor of the [[Journal of Memetics]] and published a mathematical model of competing memes.[3][4]"
+  ],
+  "sections": [
+    {
+      "title": "Memetics",
+      "paras": [
+        "Best's doctoral work at the MIT Media Lab, supervised by Pattie Maes, applied evolutionary theory to problems in text analysis and retrieval.[2] His 1997 paper in the Journal of Memetics, \"Models for Interacting Populations of Memes: Competition and Niche Behavior\", used text analysis of Usenet posts to track competing clusters of memes.[4] He was listed among the journal's editors, and with Bruce Edmonds he edited the special issue on computational memetics in volume 4 (2000 to 2001).[3][5]"
+      ]
+    },
+    {
+      "title": "Later career",
+      "paras": [
+        "After his PhD in 2000 Best directed the eDevelopment Group at the MIT Media Lab and joined Georgia Tech in 2008, where he directs the Technologies and International Development Lab.[2] He co-founded the journal Information Technologies and International Development and was founding director of the United Nations University Institute on Computing and Society.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Journal of Memetics"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Michael L. Best (Q18344421)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q18344421"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Michael L. Best",
+      "url": "https://en.wikipedia.org/wiki/Michael_L._Best"
+    },
+    {
+      "kind": "web",
+      "title": "Information about JoM-EMIT",
+      "site": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "url": "http://cfpm.org/jom-emit/about.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Best, Michael L.",
+      "year": 1997,
+      "title": "Models for Interacting Populations of Memes: Competition and Niche Behavior",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "1",
+      "pages": "80-96",
+      "url": "http://cfpm.org/jom-emit/1997/vol1/best_ml.html"
+    },
+    {
+      "kind": "web",
+      "title": "JoM-Emit, 2000/1, Volume 4",
+      "site": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "url": "http://cfpm.org/jom-emit/2000/vol4/index.html"
+    }
+  ]
+}

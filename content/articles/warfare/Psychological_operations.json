@@ -1,0 +1,166 @@
+{
+  "title": "Psychological operations",
+  "type": "concept",
+  "short": "Military use of selected information to change the emotions, reasoning and behaviour of foreign audiences, from wartime leaflets to fake social media accounts.",
+  "aliases": [
+    "PSYOP",
+    "Psyops",
+    "Psychological warfare",
+    "Military information support operations",
+    "MISO"
+  ],
+  "categories": [
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Also called": "psychological warfare; PSYOP; military information support operations (US, 2010 to 2025)",
+    "Field": "Military strategy, [[Information warfare]]",
+    "Related": "[[Propaganda]], [[Disinformation]], [[Memetic warfare]]"
+  },
+  "lead": [
+    "**Psychological operations** (**PSYOP**), also called psychological warfare, are military activities that use selected information to influence the emotions, motives and reasoning of foreign audiences, and through them the behaviour of governments, armed forces, groups and individuals.[1] They range from leaflets dropped over enemy trenches and loudspeaker broadcasts to radio stations, television and, since the 2010s, accounts on social media.[6][7][10]",
+    "In United States doctrine psychological operations were one of the core capabilities of [[Information warfare|information operations]].[1] The US Department of Defense renamed them \"military information support operations\" in 2010 because the old name suggested propaganda and manipulation, and in December 2025 ordered a return to the old name.[2][4] Writers on propaganda sort such messages by how honestly they show their source, as white, grey or black.[5]"
+  ],
+  "sections": [
+    {
+      "title": "Definition and names",
+      "paras": [
+        "The 2006 edition of the US joint doctrine on information operations defined psychological operations as planned operations that convey selected truthful information and indicators to foreign audiences \"to influence their emotions, motives, objective reasoning, and ultimately, the behavior of their governments, organizations, groups, and individuals\". The same publication listed them as one of five core capabilities of information operations, with electronic warfare, computer network operations, military deception and operations security.[1] The definition limits the activity to foreign audiences.[1]",
+        "In 2010 the Department of Defense replaced the term with \"military information support operations\" (MISO). A memorandum from Defense Secretary Robert Gates explained that, although the work relied on truthful information, the old name tended \"to connote propaganda, brainwashing, manipulation, and deceit\".[2][4] The change caused confusion inside the Army and with allies such as the United Kingdom and NATO, which kept the older term, and in October 2017 US Army Special Operations Command returned its units to the PSYOP name.[3][2] On 2 December 2025 Defense Secretary Pete Hegseth signed a memorandum ordering that military information support operations be renamed psychological operations, saying the change would reduce confusion.[4]"
+      ]
+    },
+    {
+      "title": "White, grey and black",
+      "paras": [
+        "Writers on wartime propaganda classify messages by attribution. White material clearly identifies its source, as the BBC and Voice of America did in the Second World War. Grey material leaves its source unclear. Black material claims to come from someone other than its real author.[5]"
+      ]
+    },
+    {
+      "title": "History",
+      "paras": []
+    },
+    {
+      "title": "First World War",
+      "level": 3,
+      "paras": [
+        "Mass leaflet campaigns began in the First World War. In February 1918 the British newspaper owner [[Alfred Harmsworth, 1st Viscount Northcliffe|Viscount Northcliffe]] was made Director of Propaganda in Enemy Countries, and his department moved to Crewe House in London that July. British units sent leaflets over the German lines by paper balloon, launching more than 35,000 balloons and dropping over 20 million leaflets by the Armistice.[6] The German army offered soldiers cash for every leaflet they handed in, and in August 1918 Field Marshal Paul von Hindenburg warned his troops that the enemy was trying to \"poison our will to fight\".[6]"
+      ]
+    },
+    {
+      "title": "Second World War",
+      "level": 3,
+      "paras": [
+        "Radio added a new channel. Alongside openly identified services such as the BBC, the British ran stations aimed at German listeners that hid where they came from. Gustav Siegfried Eins, which first broadcast on 23 May 1941, left its source unclear, while stations such as Atlantiksender (from March 1943) and Soldatensender Calais (1943 to 1944) presented themselves as something they were not, which places them in the black category.[5]"
+      ]
+    },
+    {
+      "title": "Vietnam War",
+      "level": 3,
+      "paras": [
+        "During the Vietnam War the United States printed more than six billion leaflets, many urging enemy soldiers to defect or surrender.[7] American units also broadcast from loudspeakers, some mounted on helicopters. The best-known recording, Ghost Tape Number 10, was central to Operation Wandering Soul: it played distorted voices and eerie sounds at night to exploit the belief that the souls of the unburied dead roam among the living. A former commander of the Army's 6th Psychological Operations Battalion later said crews were told not to play it near South Vietnamese troops, who were just as likely to be frightened by it.[7]"
+      ]
+    },
+    {
+      "title": "Social media",
+      "level": 3,
+      "paras": [
+        "In 2015 the British Army set up the 77th Brigade, a unit focused on information warfare and on \"non-lethal\" methods of waging war; its annual running cost rose from about 7.6 million pounds in 2015 to 2016 to about 14.5 million pounds in 2023 to 2024.[8][9]",
+        "In August 2022 the research firm Graphika and the Stanford Internet Observatory reported a network of fake accounts promoting pro-Western views to audiences in Central Asia and the Middle East. In November 2022 Meta said its own investigation had found links to individuals associated with the US military. The accounts posted in Arabic, Farsi and Russian about sport, culture and the US armed forces, and criticised Iran, China and Russia, but Meta reported that most of the posts drew little or no engagement from real users.[10]"
+      ]
+    },
+    {
+      "title": "Relation to memes",
+      "paras": [
+        "The 2022 takedown showed psychological operations carried out through ordinary-looking social media posts about sport, culture and politics, and also the limits of that approach, since most of the covert posts reached almost no real users.[10] The use of shareable internet content such as memes for influence is the subject of [[Memetic warfare|memetic warfare]], which treats it as a new front of the same contest."
+      ]
+    }
+  ],
+  "see_also": [
+    "Information warfare",
+    "Propaganda",
+    "Disinformation",
+    "Memetic warfare",
+    "Reflexive control",
+    "Computational propaganda",
+    "Astroturfing"
+  ],
+  "sources": [
+    {
+      "kind": "archive",
+      "author": "Joint Chiefs of Staff",
+      "year": 2006,
+      "title": "Joint Publication 3-13: Information Operations (13 February 2006)",
+      "url": "https://edocs.nps.edu/dodpubs/topic/jointpubs/JP3/JP3_13_060213.pdf"
+    },
+    {
+      "kind": "web",
+      "author": "Cook, Chaveso; Cowen, David",
+      "title": "Psychological Operations versus Military Information Support Operations and an Analysis of Organizational Change (Military Review, 6 March 2018)",
+      "site": "Psywarrior (reprint)",
+      "url": "https://psywarrior.com/PSYOPvsMiso.htm",
+      "date": "2018-03-06"
+    },
+    {
+      "kind": "web",
+      "author": "Myers, Meghann",
+      "title": "The Army's psychological operations community is getting its name back",
+      "site": "Army Times",
+      "url": "https://www.armytimes.com/news/your-army/2017/11/06/the-armys-psychological-operations-community-is-getting-its-name-back/",
+      "date": "2017-11-06"
+    },
+    {
+      "kind": "web",
+      "author": "Lawrence, Drew F.",
+      "title": "Hegseth memo renames military information support operations back to psychological operations",
+      "site": "DefenseScoop",
+      "url": "https://defensescoop.com/2025/12/09/hegseth-memo-psyop-miso-psychological-operations/",
+      "date": "2025-12-09"
+    },
+    {
+      "kind": "web",
+      "author": "Rowen, Robert",
+      "title": "Gray and Black Radio Propaganda against Nazi Germany",
+      "site": "New York Military Affairs Symposium",
+      "url": "https://archive.nymas.org/text_resources/Gray+and+Black+Radio+Propaganda+against+Nazi+Germany/radioproppaper.htm",
+      "date": "2003-04-18"
+    },
+    {
+      "kind": "web",
+      "author": "Friedman, Herbert A.",
+      "title": "Allied PSYOP of WWI",
+      "site": "Psywarrior",
+      "url": "http://www.psywarrior.com/WWIAllies.html"
+    },
+    {
+      "kind": "web",
+      "author": "Humphrey, Kit",
+      "title": "The Ghostly Legacies of America's War in Vietnam",
+      "site": "Foreign Policy",
+      "url": "https://foreignpolicy.com/2023/09/16/vietnam-war-psyops-ghosts/",
+      "date": "2023-09-16"
+    },
+    {
+      "kind": "web",
+      "author": "Haddad, Tareq",
+      "title": "Twitter Exec Revealed to be Soldier Linked to Spreading Disinformation",
+      "site": "Newsweek",
+      "url": "https://www.newsweek.com/twitter-executive-revealed-psyops-soldier-spreading-disinformation-across-social-media-1462406"
+    },
+    {
+      "kind": "web",
+      "author": "Allison, George",
+      "title": "Costs of British Army 77th Brigade nearly double",
+      "site": "UK Defence Journal",
+      "url": "https://ukdefencejournal.org.uk/costs-of-british-army-77th-brigade-nearly-double/",
+      "date": "2024-08-16"
+    },
+    {
+      "kind": "web",
+      "author": "VOA News",
+      "title": "Meta Report: US Military Behind Online Influence Campaign Targeting Central Asia, Middle East",
+      "site": "Voice of America",
+      "url": "https://www.voanews.com/a/meta-report-us-military-behind-online-influence-campaign-targeting-central-asia-middle-east/6848112.html",
+      "date": "2022-11-23"
+    }
+  ]
+}

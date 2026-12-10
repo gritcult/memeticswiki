@@ -1,0 +1,129 @@
+{
+  "title": "Strange loop",
+  "type": "concept",
+  "short": "Douglas Hofstadter's term for a cycle through the levels of a hierarchy that returns to its starting point; his model of self-reference and the self.",
+  "aliases": [
+    "Strange loops",
+    "Tangled hierarchy",
+    "Heterarchy"
+  ],
+  "categories": [
+    "Philosophy",
+    "Cognitive science",
+    "Abstraction",
+    "Cybernetics"
+  ],
+  "madru": "Strange loop",
+  "infobox": {
+    "Coined by": "[[Douglas Hofstadter]]",
+    "First use": "[[Gödel, Escher, Bach]] (1979)",
+    "Field": "Philosophy of mind, logic, cognitive science",
+    "Related": "[[I Am a Strange Loop]], self-reference, [[Second-order cybernetics]]"
+  },
+  "lead": [
+    "A **strange loop** is a cycle through the levels of a hierarchical system in which, by moving only upwards or only downwards, one ends up back where one began.[1][2] The term was coined by the cognitive scientist [[Douglas Hofstadter]] in [[Gödel, Escher, Bach]] (1979), where his examples include [[Kurt Gödel]]'s self-referential formula, [[M. C. Escher]]'s drawings of hands drawing each other and a canon by [[Johann Sebastian Bach|J. S. Bach]] that rises in key until it returns to its starting key.[1][2] A hierarchy that contains such a loop, with no clear top or bottom, Hofstadter called a tangled hierarchy.[2]",
+    "Hofstadter's central claim, developed in [[I Am a Strange Loop]] (2007), is that the human self, the 'I', is a strange loop: a pattern of symbols in the brain that comes to represent itself.[3][2] Because the idea treats the self as a pattern that can be partly copied into other brains, it lies close to [[Memetics|memetics]], a field that Hofstadter's 1983 Scientific American column on Dawkins's memes helped to launch.[3][4]"
+  ],
+  "sections": [
+    {
+      "title": "Definition and examples",
+      "paras": [
+        "In a normal hierarchy, levels are clearly ordered: a rule governs the moves of a game, and the moves do not change the rule. A strange loop occurs when this order folds back on itself, so that a lower level comes to act on or describe a higher one.[1][2] Hofstadter's examples in Gödel, Escher, Bach come from three fields:[1]",
+        {
+          "list": [
+            "Logic: Kurt Gödel's 1931 incompleteness proof built, inside the formal system of arithmetic, a formula that in effect says of itself that it cannot be proved in that system. Statements about numbers thus turn out to make statements about the system that describes them.[5][1]",
+            "Art: Escher's Drawing Hands, in which each hand draws the other, and his prints of waterfalls and staircases that rise or fall forever while returning to the same place.[1][2]",
+            "Music: the 'endlessly rising canon' in Bach's Musical Offering, which modulates upwards through several keys and ends where it started.[2]"
+          ]
+        },
+        "He also pointed to the relation between DNA and the enzymes that copy and read it, in which the code produces the machinery that reproduces the code.[2] Hofstadter called a strange loop, in short, a paradoxical feedback loop that crosses levels.[2]"
+      ]
+    },
+    {
+      "title": "The self as a strange loop",
+      "paras": [
+        "Hofstadter's interest in strange loops was mainly an interest in minds. He argued that a brain is not born with an 'I'. As experience builds up a rich web of active symbols, the system eventually includes a symbol for itself, and the resulting loop of self-perception is what we experience as a self.[2][3] In I Am a Strange Loop he compares this with the way a camera pointed at its own monitor produces video feedback, but argues that a brain's loop works on categories and meanings rather than raw signals.[3]",
+        "Hofstadter draws a parallel with Gödel's result: just as high-level meaning in a formal system can seem to reach down and determine what lower-level rules can prove, so a self seems to cause the very neural events from which it is built.[2][3] He calls the self a kind of hallucination, but a necessary and useful one.[3] The philosopher [[Slavoj Žižek]] objected, in Less Than Nothing, that this picture of the self as an illusion produced by self-referencing loops leaves out the 'downward causality' that a subject needs.[8]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Hofstadter is a link between the strange loop and the meme. In his January 1983 column for Scientific American on viral sentences and self-replicating structures, later collected in [[Metamagical Themas]], he discussed sentences that contain instructions for their own copying and took up Richard Dawkins's idea of the meme; the column is often named among the texts that started memetics.[4][9] A self-replicating sentence is itself a small strange loop: a string of symbols that refers to itself in order to get itself reproduced.[4][1] Gödel, Escher, Bach already devoted a chapter to self-reference and self-reproduction, from quines to DNA.[1]",
+        "In I Am a Strange Loop Hofstadter went further, arguing that because a self is a pattern rather than a substance, versions of a person's pattern live on in the brains of those who knew them well.[3] That view treats the self much as memetics treats a [[Memeplex|memeplex]]: as a structure of information that can be copied, with loss, from host to host.[3][6] The MADRU wiki's strange loop page made a related point, describing the observer of memes as caught in a strange loop with them, because people both perceive symbols and, by copying and changing them, produce the lineages of memes they are perceiving.[7]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Gödel, Escher, Bach",
+    "I Am a Strange Loop",
+    "Douglas Hofstadter",
+    "Viral sentence",
+    "Second-order cybernetics"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Hofstadter, Douglas R.",
+      "year": 1979,
+      "title": "Gödel, Escher, Bach: An Eternal Golden Braid",
+      "publisher": "Basic Books",
+      "place": "New York"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Strange loop",
+      "url": "https://en.wikipedia.org/wiki/Strange_loop"
+    },
+    {
+      "kind": "book",
+      "author": "Hofstadter, Douglas R.",
+      "year": 2007,
+      "title": "I Am a Strange Loop",
+      "publisher": "Basic Books",
+      "place": "New York",
+      "isbn": "978-0-465-03078-1"
+    },
+    {
+      "kind": "book",
+      "author": "Hofstadter, Douglas R.",
+      "year": 1985,
+      "title": "Metamagical Themas: Questing for the Essence of Mind and Pattern",
+      "publisher": "Basic Books",
+      "place": "New York"
+    },
+    {
+      "kind": "paper",
+      "author": "Gödel, Kurt",
+      "year": 1931,
+      "title": "Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I",
+      "journal": "Monatshefte für Mathematik und Physik",
+      "volume": "38",
+      "pages": "173-198",
+      "doi": "10.1007/BF01700692"
+    },
+    {
+      "kind": "book",
+      "author": "Blackmore, Susan",
+      "year": 1999,
+      "title": "The Meme Machine",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "isbn": "978-0-19-286212-0"
+    },
+    {
+      "kind": "madru",
+      "page": "Strange loop"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "I Am a Strange Loop",
+      "url": "https://en.wikipedia.org/wiki/I_Am_a_Strange_Loop"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Memetics",
+      "url": "https://en.wikipedia.org/wiki/Memetics"
+    }
+  ]
+}

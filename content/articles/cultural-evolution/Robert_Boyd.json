@@ -1,0 +1,187 @@
+{
+  "title": "Robert Boyd",
+  "type": "person",
+  "short": "American anthropologist and evolutionary theorist who, with Peter Richerson, founded dual inheritance theory and the modern study of cultural evolution.",
+  "aliases": [
+    "Robert T. Boyd",
+    "Rob Boyd"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "11 February 1948, San Francisco, California",
+    "Nationality": "American",
+    "Fields": "Anthropology, evolutionary ecology, cultural evolution",
+    "Known for": "Dual inheritance theory, biased transmission models, cultural group selection",
+    "Notable works": "Culture and the Evolutionary Process (1985); Not by Genes Alone (2005); A Different Kind of Animal (2018)"
+  },
+  "lead": [
+    "**Robert Boyd** (born 1948) is an American evolutionary anthropologist. With the ecologist [[Peter Richerson]] he built the mathematical theory of [[Dual inheritance theory|dual inheritance]], which treats human behaviour as the product of two linked systems of inheritance, genes and culture. Their book [[Culture and the Evolutionary Process]] (1985) is one of the two founding texts of the modern field of [[Cultural evolution|cultural evolution]].[1][2]",
+    "Boyd's models introduced much of the field's working vocabulary: biased transmission, [[Conformist transmission|conformist transmission]], [[Prestige bias|prestige bias]] and [[Cultural group selection|cultural group selection]]. He has also been a prominent critic of [[Memetics|memetics]] from within the Darwinian camp, arguing that culture evolves in a Darwinian way without needing discrete, faithfully copied [[Meme|memes]].[1][3]"
+  ],
+  "sections": [
+    {
+      "title": "Life and career",
+      "paras": [
+        "Boyd was born in San Francisco on 11 February 1948. He took a BA in physics at the University of California, San Diego, in 1970 and a PhD in ecology at the University of California, Davis, in 1975.[1] He worked for California energy agencies and as a research ecologist at Davis before teaching at Duke University (1980 to 1984) and Emory University (1984 to 1986).[1]",
+        "He joined the anthropology department of the University of California, Los Angeles, in 1986 and stayed until 2012, latterly as a distinguished professor. In 2012 he moved to the School of Human Evolution and Social Change at Arizona State University. He was also Cowan Professor at the Santa Fe Institute from 2011 to 2014.[1] He and Richerson received the J. I. Staley Prize in 1989 for Culture and the Evolutionary Process, and he gave the Tanner Lectures at Princeton in 2016.[1]"
+      ]
+    },
+    {
+      "title": "Dual inheritance and biased transmission",
+      "paras": [
+        "Boyd took his doctorate at Davis, where Richerson was on the faculty,[1][11] and in the 1970s the two began to write population models in which cultural traits are inherited alongside genes. A 1978 paper set out the basic postulates of what they called a dual inheritance model of the human evolutionary process.[4] Their 1985 book worked the idea out in detail, borrowing the methods of population genetics to ask how different ways of learning from others change the frequency of cultural variants over time.[2]",
+        "The book's central contribution was a set of transmission biases. Learners may favour some variants because of their content, because they are common, or because of who displays them. These biases act like natural selection on culture, and they can push cultural evolution in directions that genetic fitness alone would not predict.[2][5]"
+      ]
+    },
+    {
+      "title": "Cooperation and group selection",
+      "paras": [
+        "From the late 1980s Boyd turned to the puzzle of large-scale human cooperation. A 1992 paper with Richerson showed that once punishment of defectors is possible, almost any norm can be stabilised in large groups, cooperative or not.[6] With Herbert Gintis, [[Samuel Bowles]] and Richerson he later modelled the evolution of altruistic punishment, and with Joseph Soltis and Richerson he tested whether cultural group selection could be fast enough to matter, using ethnographic data from New Guinea.[7][8] With [[Joseph Henrich]] and others he took part in the cross-cultural economic experiments in fifteen small-scale societies reported in 2001.[9]"
+      ]
+    },
+    {
+      "title": "On memes",
+      "paras": [
+        "Boyd and Richerson's chapter \"Memes: universal acid or a better mousetrap?\" appeared in [[Darwinizing Culture]] (2000), the volume that assessed [[Memetics|memetics]] as a science.[3] They accepted that culture is information that varies, is transmitted and is selectively retained, but they argued that the particulate, gene-like meme was an unnecessary and probably misleading assumption. Their models work with continuous traits, blending and imperfect learning, and they do not require that a cultural unit be copied whole.[3][5]",
+        "Later work by Henrich, Boyd and Richerson made the same point under the heading of common misunderstandings: cultural evolution is Darwinian in the sense of being a population process with inheritance and selection, but it does not depend on replicators.[5]"
+      ]
+    },
+    {
+      "title": "Books",
+      "paras": [
+        {
+          "list": [
+            "Culture and the Evolutionary Process (1985), with Peter Richerson, University of Chicago Press.[1]",
+            "How Humans Evolved (1997), with [[Joan B. Silk]], W. W. Norton; a textbook revised through many editions.[1]",
+            "The Origin and Evolution of Cultures (2005), with Peter Richerson, Oxford University Press, a collection of their papers.[1]",
+            "[[Not by Genes Alone]]: How Culture Transformed Human Evolution (2005), with Peter Richerson, University of Chicago Press.[1]",
+            "Mathematical Models of Social Evolution: A Guide for the Perplexed (2007), with [[Richard McElreath]], University of Chicago Press.[1]",
+            "A Different Kind of Animal: How Culture Transformed Our Species (2018), Princeton University Press, based on his Tanner Lectures.[1][10]"
+          ]
+        }
+      ]
+    }
+  ],
+  "see_also": [
+    "Peter Richerson",
+    "Dual inheritance theory",
+    "Culture and the Evolutionary Process",
+    "Not by Genes Alone",
+    "Cultural group selection",
+    "Joseph Henrich"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Boyd, Robert",
+      "title": "Curriculum Vitae",
+      "site": "Arizona State University",
+      "url": "https://search.asu.edu/profile/1952328/cv"
+    },
+    {
+      "kind": "book",
+      "author": "Boyd, Robert; Richerson, Peter J.",
+      "year": 1985,
+      "title": "Culture and the Evolutionary Process",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago",
+      "isbn": "0-226-06931-1"
+    },
+    {
+      "kind": "chapter",
+      "author": "Boyd, Robert; Richerson, Peter J.",
+      "year": 2000,
+      "title": "Memes: universal acid or a better mousetrap?",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "editor": "Aunger, Robert",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "doi": "10.1093/acprof:oso/9780192632449.003.0007"
+    },
+    {
+      "kind": "paper",
+      "author": "Richerson, Peter J.; Boyd, Robert",
+      "year": 1978,
+      "title": "A dual inheritance model of the human evolutionary process I: basic postulates and a simple model",
+      "journal": "Journal of Social and Biological Structures",
+      "volume": "1",
+      "issue": "2",
+      "pages": "127-154",
+      "doi": "10.1016/S0140-1750(78)80002-5"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph; Boyd, Robert; Richerson, Peter J.",
+      "year": 2008,
+      "title": "Five misunderstandings about cultural evolution",
+      "journal": "Human Nature",
+      "volume": "19",
+      "issue": "2",
+      "pages": "119-137",
+      "doi": "10.1007/s12110-008-9037-1"
+    },
+    {
+      "kind": "paper",
+      "author": "Boyd, Robert; Richerson, Peter J.",
+      "year": 1992,
+      "title": "Punishment allows the evolution of cooperation (or anything else) in sizable groups",
+      "journal": "Ethology and Sociobiology",
+      "volume": "13",
+      "issue": "3",
+      "pages": "171-195",
+      "doi": "10.1016/0162-3095(92)90032-Y"
+    },
+    {
+      "kind": "paper",
+      "author": "Boyd, Robert; Gintis, Herbert; Bowles, Samuel; Richerson, Peter J.",
+      "year": 2003,
+      "title": "The evolution of altruistic punishment",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "100",
+      "issue": "6",
+      "pages": "3531-3535",
+      "doi": "10.1073/pnas.0630443100"
+    },
+    {
+      "kind": "paper",
+      "author": "Soltis, Joseph; Boyd, Robert; Richerson, Peter J.",
+      "year": 1995,
+      "title": "Can group-functional behaviors evolve by cultural group selection? An empirical test",
+      "journal": "Current Anthropology",
+      "volume": "36",
+      "issue": "3",
+      "pages": "473-494",
+      "doi": "10.1086/204381"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph; Boyd, Robert; Bowles, Samuel; Camerer, Colin; Fehr, Ernst; Gintis, Herbert; McElreath, Richard",
+      "year": 2001,
+      "title": "In search of Homo economicus: behavioral experiments in 15 small-scale societies",
+      "journal": "American Economic Review",
+      "volume": "91",
+      "issue": "2",
+      "pages": "73-78",
+      "doi": "10.1257/aer.91.2.73"
+    },
+    {
+      "kind": "book",
+      "author": "Boyd, Robert",
+      "year": 2018,
+      "title": "A Different Kind of Animal: How Culture Transformed Our Species",
+      "publisher": "Princeton University Press",
+      "place": "Princeton",
+      "isbn": "978-0-691-17773-1"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Richerson, Peter J. 1943-",
+      "site": "Encyclopedia.com (Contemporary Authors)",
+      "url": "https://www.encyclopedia.com/arts/educational-magazines/richerson-peter-j-1943"
+    }
+  ]
+}

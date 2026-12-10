@@ -1,0 +1,58 @@
+{
+  "title": "Edward N. Zalta",
+  "type": "person",
+  "short": "American philosopher whose axiomatic theory of abstract objects (1983) separates objects that encode properties from those that exemplify them.",
+  "aliases": [
+    "Edward Zalta"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "16 March 1952",
+    "Nationality": "American",
+    "Fields": "Metaphysics; logic; philosophy of mathematics",
+    "Known for": "Axiomatic metaphysics; theory of abstract objects",
+    "Notable works": "Abstract Objects: An Introduction to Axiomatic Metaphysics (1983)"
+  },
+  "lead": [
+    "**Edward N. Zalta** (born 1952) is an American philosopher.[1] He is known for an axiomatic theory of [[Abstract object|abstract objects]], first set out in 1983.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Theory of abstract objects",
+      "paras": [
+        "Zalta's theory distinguishes ordinary from abstract objects by a modal criterion, and lets abstract objects 'encode' properties as well as exemplify them.[2][3] He is also grouped with Bernard Linsky and Mark Balaguer as arguing that a principle of plenitude for abstract objects makes knowledge of them unproblematic, against the worry raised by [[Kurt Gödel]]'s appeal to a special kind of intuition and by [[Penelope Maddy]]'s naturalistic accounts of mathematical knowledge.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstract object"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Edward N. Zalta (Q4355172)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4355172"
+    },
+    {
+      "kind": "web",
+      "author": "Falguera, José L.; Martínez-Vidal, Concha; Rosen, Gideon",
+      "title": "Abstract Objects",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/abstract-objects/",
+      "date": "2001-07-19"
+    },
+    {
+      "kind": "book",
+      "author": "Zalta, Edward N.",
+      "year": 1983,
+      "title": "Abstract Objects: An Introduction to Axiomatic Metaphysics",
+      "publisher": "D. Reidel",
+      "place": "Dordrecht"
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "title": "Memetic immunity",
+  "type": "concept",
+  "short": "A person's or a population's resistance to being taken over by memes, from the vaccimes of the Memetic Lexicon to inoculation research on misinformation.",
+  "aliases": [
+    "Memetic immune system",
+    "Meme immunity",
+    "Mental immune system",
+    "Immuno-depressant",
+    "Immuno-depressants",
+    "Memetic herd immunity"
+  ],
+  "categories": [
+    "Memetics",
+    "Core concepts"
+  ],
+  "madru": "Memetic immunity",
+  "infobox": {
+    "Defined in": "Glenn Grant, [[Memetic Lexicon]] (1990), under immuno-depressant and vaccime",
+    "Mechanisms": "[[Vaccime|Vaccimes]], scepticism, faith, tolerance",
+    "Related research": "Inoculation theory (William McGuire, 1961)",
+    "Related": "[[Mind virus]], [[Memetic hazard]], [[Host (memetics)]]"
+  },
+  "lead": [
+    "**Memetic immunity** is resistance to infection by [[Meme|memes]]: the capacity of a person, or of a population, to be exposed to an idea without taking it up and passing it on. The term belongs to the epidemiological vocabulary of [[Memetics|memetics]]. Glenn Grant's [[Memetic Lexicon]] (1990) used it without separate definition, describing a vaccime as a meme that confers resistance or immunity to other memes and an immuno-depressant as \"anything that tends to reduce a person's memetic immunity\".[1]",
+    "The idea fits the [[Mind virus|mind virus]] picture of culture, in which harmful memes spread like infections and existing beliefs act as defences.[2][3] Social psychology reached a similar metaphor by a separate route, in the inoculation theory of resistance to persuasion begun by [[William McGuire]] in 1961, which has since been applied to misinformation.[4][5]"
+  ],
+  "sections": [
+    {
+      "title": "In the Memetic Lexicon",
+      "paras": [
+        "Grant's lexicon built several entries around immunity.[1]",
+        {
+          "list": [
+            "[[Vaccime]]: any meta-meme that lets a person be exposed to a meme without acquiring an active infection, also called an immuno-meme. Its common examples were faith, loyalty, scepticism and tolerance. Every scheme, or [[Memeplex|meme-complex]], was said to carry a vaccime against rival memes, from conservatism, which resists all new memes, to science, which tests them and accepts any scheme only conditionally.",
+            "Tolerance: a meta-meme that confers resistance to a wide range of memes without conferring meme-allergies, allowing its host to meet rival memes repeatedly without either infection or a hostile reaction. Without it, the lexicon warned, a scheme often becomes exo-toxic.",
+            "Meme-allergy: a form of intolerance that makes a person react in an unusually extreme way to a particular stimulus. Exo-toxic meme-complexes typically confer such allergies on their hosts, and the reactions Grant listed include censorship, vandalism, verbal abuse and violence. See [[Memetic hazard]].",
+            "Immuno-depressants: conditions that lower memetic immunity, among them travel, disorientation, exhaustion, emotional shock, isolation, loneliness, repeated exposure, respect for authority and hypnosis. Grant noted that cult recruiters often work airports and bus terminals because travellers are likely to be affected by several of these."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Faith and scepticism",
+      "paras": [
+        "[[Richard Dawkins]]'s meme chapter of 1976 described faith, blind trust in the absence of evidence, as another member of the religious meme complex. Nothing is more lethal for certain kinds of meme, he wrote, than a tendency to look for evidence, and the meme for blind faith secures its own survival \"by the simple unconscious expedient of discouraging rational inquiry\".[2] In his 1989 notes to the chapter he added that faith can immunise people against appeals to pity and forgiveness, and even against fear, when they believe that martyrdom leads straight to heaven.[6]",
+        "In \"Viruses of the Mind\" (1993) Dawkins argued that children, whose brains are built to absorb what adults tell them, are like immune-deficient patients, open to mental infections that adults might brush off without effort.[3] [[Susan Blackmore]] put the other side of the analogy: the threats and promises of viral memes, such as chain letters, compete for limited human attention \"in the face of experience and skepticism (which, in the viral metaphor, act as a kind of immune system)\".[7]",
+        "[[Francis Heylighen]]'s selection criteria described the same defences from the meme's side. A new meme is more easily understood and accepted if it coheres with what its host already remembers, and a meme gains a stable place in memory through intolerance, the degree to which it excludes rival memes from being assimilated or retained.[8] On this view the memes a person already holds act as a filter on the ones they can acquire; see [[Memetic selection]]."
+      ]
+    },
+    {
+      "title": "Inoculation research",
+      "paras": [
+        "Inoculation theory, developed by the social psychologist William McGuire from 1961, uses medical inoculation as an analogy for making attitudes and beliefs resistant to persuasion. Exposure to weak counterarguments, paired with refutations, is held to strengthen a belief against a later and stronger attack.[4] Early tests of the theory were limited to cultural truisms that are rarely challenged, such as the value of brushing one's teeth.[4] McGuire's papers of 1961 included one with Papageorgis comparing how well different kinds of prior belief-defence produce immunity against persuasion.[9]",
+        "The approach was later turned against misinformation. In 2019 Jon Roozenbeek and Sander van der Linden reported on Bad News, an online game in which players take the role of a fake news producer and learn six common techniques of misinformation, among them polarisation, appeals to emotion, conspiracy theories and impersonation. Drawing explicitly on the inoculation metaphor, they described the aim as conferring cognitive immunity, and in a pre-post evaluation with 15,151 participants found that players' ability to spot and resist misinformation improved after playing.[5]",
+        "Follow-up experiments by Rakoen Maertens and colleagues, published in 2021, found that the effect remained stable for at least three months when participants were tested at regular intervals, but decayed over two months without regular testing, so that the long-term effect was no longer significant.[10]"
+      ]
+    },
+    {
+      "title": "Later memetic use",
+      "paras": [
+        "The memetics writer Tim Tyler argued in 2013 that memetic hazards are not necessarily harmful to everyone, because some people have strong memetic immune systems, and some may even benefit from spreading them.[11] Critics of memetics have questioned the picture on which the vocabulary rests: [[Derek Gatherer]] argued that the split between meme and host underlying talk of thought contagion is suspect, and that the idea of a transmitted belief, as opposed to transmitted information, is highly problematic; see [[Criticism of memetics]].[12]"
+      ]
+    },
+    {
+      "title": "In the MADRU wiki",
+      "paras": [
+        "The preserved MADRU wiki's page on memetic immunity, last edited in December 2019, held that full immunity is generally impossible, since anything will influence us given enough time and enough use by the people around us, and referred readers to the vaccime as the way to build a strong defence out of particular counter-memes.[13] Its page on herd immunity applied the epidemiological idea to memes: a host surrounded by people who are not easily infected, or who do not spread toxic memes, has a smaller chance of being infected.[14] Its page on immuno-depressants reproduced Grant's entry.[15]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Vaccime",
+    "Mind virus",
+    "Memetic hazard",
+    "Host (memetics)",
+    "Disinformation",
+    "Propaganda"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Grant, Glenn",
+      "title": "Memetic Lexicon",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/MEMLEX.html",
+      "date": "1990"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "chapter": "11, Memes: the new replicators"
+    },
+    {
+      "kind": "chapter",
+      "author": "Dawkins, Richard",
+      "year": 1993,
+      "title": "Viruses of the Mind",
+      "book": "Dennett and His Critics: Demystifying Mind",
+      "editor": "Bo Dahlbom",
+      "publisher": "Blackwell",
+      "place": "Cambridge, Mass.",
+      "url": "http://web.archive.org/web/20120716195923/http://cscs.umich.edu/~crshalizi/Dawkins/viruses-of-the-mind.html"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Inoculation theory",
+      "url": "https://en.wikipedia.org/wiki/Inoculation_theory"
+    },
+    {
+      "kind": "paper",
+      "author": "Roozenbeek, Jon; van der Linden, Sander",
+      "year": 2019,
+      "title": "Fake news game confers psychological resistance against online misinformation",
+      "journal": "Palgrave Communications",
+      "volume": "5",
+      "pages": "65",
+      "doi": "10.1057/s41599-019-0279-9"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1989,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "edition": "2nd edition",
+      "chapter": "endnotes to chapter 11"
+    },
+    {
+      "kind": "paper",
+      "author": "Blackmore, Susan",
+      "year": 2000,
+      "title": "The Power of Memes",
+      "journal": "Scientific American",
+      "volume": "283",
+      "issue": "4",
+      "pages": "64-73",
+      "doi": "10.1038/scientificamerican1000-64",
+      "url": "https://www.susanblackmore.uk/articles/the-power-of-memes/"
+    },
+    {
+      "kind": "paper",
+      "author": "Heylighen, Francis",
+      "year": 1998,
+      "title": "What makes a meme successful? Selection criteria for cultural evolution",
+      "journal": "Proceedings of the 15th International Congress on Cybernetics, Namur",
+      "url": "https://pespmc1.vub.ac.be/Papers/MemeticsNamur.html"
+    },
+    {
+      "kind": "paper",
+      "author": "McGuire, W. J.; Papageorgis, D.",
+      "year": 1961,
+      "title": "The relative efficacy of various types of prior belief-defense in producing immunity against persuasion",
+      "journal": "Journal of Abnormal and Social Psychology",
+      "volume": "62",
+      "issue": "2",
+      "pages": "327-337",
+      "doi": "10.1037/h0042026"
+    },
+    {
+      "kind": "paper",
+      "author": "Maertens, Rakoen; Roozenbeek, Jon; Basol, Melisa; van der Linden, Sander",
+      "year": 2021,
+      "title": "Long-term effectiveness of inoculation against misinformation: Three longitudinal experiments",
+      "journal": "Journal of Experimental Psychology: Applied",
+      "volume": "27",
+      "issue": "1",
+      "pages": "1-16",
+      "doi": "10.1037/xap0000315"
+    },
+    {
+      "kind": "web",
+      "author": "Tyler, Tim",
+      "title": "Memetic hazard",
+      "site": "On Memetics",
+      "url": "https://on-memetics.blogspot.com/2013/10/memetic-hazard.html",
+      "date": "2013-10-27"
+    },
+    {
+      "kind": "paper",
+      "author": "Gatherer, Derek",
+      "year": 1998,
+      "title": "Why the 'Thought Contagion' Metaphor is Retarding the Progress of Memetics",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "2",
+      "pages": "135-158",
+      "url": "http://cfpm.org/jom-emit/1998/vol2/gatherer_d.html"
+    },
+    {
+      "kind": "madru",
+      "page": "Memetic immunity"
+    },
+    {
+      "kind": "madru",
+      "page": "Herd immunity"
+    },
+    {
+      "kind": "madru",
+      "page": "Immuno-depressant"
+    }
+  ]
+}

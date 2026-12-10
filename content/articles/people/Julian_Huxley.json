@@ -1,0 +1,56 @@
+{
+  "title": "Julian Huxley",
+  "type": "person",
+  "short": "English evolutionary biologist (1887 to 1975), first director of UNESCO and a popular writer on science, who introduced Teilhard de Chardin's The Phenomenon of Man.",
+  "aliases": [
+    "Sir Julian Huxley"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Born": "22 June 1887",
+    "Died": "14 February 1975",
+    "Nationality": "English",
+    "Fields": "Evolutionary biology",
+    "Known for": "The modern synthesis; first director of UNESCO; popularising science"
+  },
+  "lead": [
+    "Sir **Julian Sorell Huxley** (1887 to 1975) was an English evolutionary biologist and internationalist, a proponent of natural selection and a leading figure in the modern synthesis of the mid-twentieth century.[1] He was secretary of the Zoological Society of London from 1935 to 1942, the first director of UNESCO, and a founding member of the World Wildlife Fund.[1]",
+    "Memetics meets him through [[Pierre Teilhard de Chardin]]: he wrote the introduction to the English edition of The Phenomenon of Man (1959), praising its attempt to set human development within a universal evolution while admitting he could not follow the author all the way.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Public science",
+      "paras": [
+        "Huxley was well known for presenting science in books, articles, radio and television, and he directed an Oscar-winning wildlife film.[1] He received UNESCO's Kalinga Prize for the popularisation of science in 1953, the Royal Society's Darwin Medal in 1956 and the Linnean Society's Darwin-Wallace Medal in 1958, and was knighted in 1958.[1] He was president of the British Eugenics Society from 1959 to 1962 and the first president of the British Humanist Association.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Pierre Teilhard de Chardin",
+    "Cultural evolution"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Julian Huxley",
+      "url": "https://en.wikipedia.org/wiki/Julian_Huxley"
+    },
+    {
+      "kind": "book",
+      "author": "Teilhard de Chardin, Pierre",
+      "year": 1959,
+      "title": "The Phenomenon of Man",
+      "publisher": "Collins",
+      "place": "London"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Pierre Teilhard de Chardin",
+      "url": "https://en.wikipedia.org/wiki/Pierre_Teilhard_de_Chardin"
+    }
+  ]
+}

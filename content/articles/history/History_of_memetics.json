@@ -1,0 +1,892 @@
+{
+  "title": "History of memetics",
+  "type": "field",
+  "short": "From nineteenth-century theories of imitation to Dawkins's meme, the 1990s memetics programme, cultural evolution, internet memes, meme warfare and memecoins.",
+  "aliases": [
+    "Memetics history",
+    "History of the meme"
+  ],
+  "categories": [
+    "History of memetics",
+    "Memetics",
+    "Cultural evolution",
+    "Internet memes"
+  ],
+  "infobox": {
+    "Field": "[[Memetics]]",
+    "Precursors": "[[Gabriel Tarde]], [[Gustave Le Bon]], [[James Mark Baldwin]], [[Richard Semon]]",
+    "Founding text": "[[The Selfish Gene]] (1976)",
+    "Name": "Memetics, suggested by Arel Lucas (1985)",
+    "Main journal": "[[Journal of Memetics]] (1997 to 2005)",
+    "Successors": "[[Cultural evolution]], internet meme studies"
+  },
+  "lead": [
+    "The **history of memetics** is the history of the idea that culture evolves through units of information, called [[Meme|memes]], which are copied from mind to mind and compete for survival in something like the way genes do. The word was coined by [[Richard Dawkins]] in [[The Selfish Gene]] (1976), but the questions it addressed are older: in the late nineteenth century [[Gabriel Tarde]], [[Gustave Le Bon]] and [[James Mark Baldwin]] described social life in terms of imitation and contagion, and [[Richard Semon]] proposed a unit of stored and inherited memory that he called the [[Mneme|mneme]].[1][2][3][4]",
+    "[[Memetics]] took its name in the mid-1980s and grew in the 1990s into a small research programme, with popular books, pages on the [[Principia Cybernetica Project]] and the online [[Journal of Memetics]] (1997 to 2005).[5][6][7] It did not establish itself as a science. Critics argued that culture is reconstructed rather than copied and that the gene analogy explained nothing new, the journal closed for lack of quality submissions, and the evolutionary study of culture carried on under the name [[Cultural evolution|cultural evolution]].[8][9]",
+    "The word itself escaped the academy. From the 1990s it was applied to jokes, images and catchphrases that spread online, and by the 2010s the [[Internet meme|internet meme]] had become its main sense. The idea of the meme as something that can be engineered then passed into talk of [[Memetic warfare|memetic warfare]], meme stocks, [[Memecoin|memecoins]] and memes spread by artificial intelligence.[10][11][12][13][14]"
+  ],
+  "sections": [
+    {
+      "title": "Precursors",
+      "paras": [
+        "Writers long before Dawkins treated the spread of ideas as a natural process with its own laws. The French magistrate and sociologist [[Gabriel Tarde]] argued in [[The Laws of Imitation]] (1890; English translation 1903) that social life is made of imitation: inventions arise in individuals and spread from person to person by copying, and social change is the outcome of competition between imitations.[15] In 2000 the social psychologist [[Paul Marsden (psychologist)|Paul Marsden]] presented Tarde in the Journal of Memetics as a forefather of the field, whose laws of imitation amounted to an early selectionist account of culture.[2]",
+        "The study of crowds drew on similar ideas. [[Gustave Le Bon]]'s [[The Crowd: A Study of the Popular Mind]] (1895; English translation 1896) described how ideas, feelings and beliefs pass through a crowd by suggestion and contagion, and [[Sigmund Freud]] built his own Group Psychology and the Analysis of the Ego (1921) on a long discussion of Le Bon.[16][17] Marsden argued in 1998 that memetics and research on [[Social contagion|social contagion]], the tradition that descends from Tarde and Le Bon through [[Crowd psychology|crowd psychology]], were two sides of the same coin.[3]",
+        "In the United States [[James Mark Baldwin]] made imitation the centre of his psychology. In Mental Development in the Child and the Race (1895) and later books he described social heredity, the passing on of habits and traditions by imitation alongside biological inheritance, and in 1896 he proposed organic selection, now called the Baldwin effect, by which behaviour learned in a lifetime can steer genetic evolution.[18][19][20]",
+        "A separate line of thought treated memory itself as a form of heredity. The physiologist [[Ewald Hering]] told the Vienna Academy in 1870 that memory is a general function of organised matter, and the novelist [[Samuel Butler (novelist)|Samuel Butler]] took up the idea in Life and Habit (1878).[4] In Die Mneme (1904) the German zoologist [[Richard Semon]] turned it into a system, calling the capacity to retain and revive the effects of stimulation the mneme and the stored trace the engram.[4] Because the word looks so much like meme, [[John Laurent (historian)|John Laurent]] suggested in 1999 that Dawkins might have met it through [[Maurice Maeterlinck]]'s writing on termites, though he had no direct evidence.[21]",
+        "In the mid-twentieth century several scientists proposed Darwinian models of culture outright. The psychologist [[Donald T. Campbell]] argued in 1960 that all growth of knowledge, from animal learning to creative thought, proceeds by blind variation and selective retention.[22] The anthropologist [[F. T. Cloak]] wrote in 1966 of units of cultural instruction that evolve by selection, and argued in 1975 that such instructions spread for their own sake, so that \"we work for them\".[23][24] From 1973 the geneticists [[Luigi Luca Cavalli-Sforza]] and [[Marcus Feldman]] modelled cultural inheritance with the mathematics of population genetics.[25]"
+      ]
+    },
+    {
+      "title": "Dawkins and the meme",
+      "paras": [
+        "[[Richard Dawkins]] introduced the word in the last chapter of The Selfish Gene, published by Oxford University Press in 1976. Having argued that natural selection is best understood from the point of view of the gene, he asked whether genes are the only [[Replicator|replicators]] on Earth and answered that a new kind had appeared in human culture.[1] He wanted a name for a unit of cultural transmission or imitation, took mimeme from a Greek root and shortened it to rhyme with gene. His examples were tunes, ideas, catch-phrases, clothes fashions and ways of making pots or building arches.[1]",
+        "Dawkins argued that memes, like genes, succeed through longevity, fecundity and copying-fidelity, and that some spread because of their appeal to the mind rather than any benefit to the people who carry them; his examples included the idea of God and the habit of blind faith.[1] He named Cavalli-Sforza, Cloak and J. M. Cullen as earlier workers on cultural evolution.[1] A rival term, the [[Culturgen|culturgen]], was introduced in 1981 by [[Charles J. Lumsden|Charles Lumsden]] and [[E. O. Wilson]] for their theory of [[Gene-culture coevolution|gene-culture coevolution]], but meme became the usual word.[26][27]",
+        "In The Extended Phenotype (1982) Dawkins revised his view of what a meme is. In 1976 a typical meme had been something like a limerick; he now gave the name to the structure in the brain that stores the limerick rather than to the spoken verse.[28] That distinction later divided memeticists into internalists, who placed memes in the head, and externalists, who placed them in behaviour and artefacts.[29]"
+      ]
+    },
+    {
+      "title": "Naming the field",
+      "paras": [
+        "The idea reached a wide readership through [[Douglas Hofstadter]]. His [[Metamagical Themas]] column in Scientific American for January 1983 discussed [[Viral sentence|viral sentences]] and self-replicating ideas and summarised Dawkins's chapter at length.[30][5] When the column was reprinted in the book Metamagical Themas (1985), Hofstadter added a postscript reporting Arel Lucas's suggestion that the discipline that studies memes be called memetics, by analogy with genetics.[5]",
+        "Through the late 1980s the meme circulated among writers on the edges of science and technology. [[Keith Henson]], a co-founder of the L5 Society, wrote about memes from the mid-1980s and is credited with the word memeoid, for a person so taken over by a meme that their own survival stops mattering to them.[31] Glenn Grant's [[Memetic Lexicon]], dated 1990, collected about forty terms built on the picture of memes as contagious information patterns that infect minds, with a vocabulary of hosts, vectors, immunity and toxic memes.[32] A periodical called the Journal of Ideas published memetics papers in the early 1990s, including work by [[Aaron Lynch]] and [[Francis Heylighen]].[6]",
+        "The most influential philosophical support came from [[Daniel Dennett]]. In a lecture given in 1989 and published in 1990 as \"Memes and the Exploitation of Imagination\", he argued that ideas meet the conditions for evolution by natural selection and summed up the unsettling result in a slogan: \"A scholar is just a library's way of making another library.\"[33] His books Consciousness Explained (1991) and [[Darwin's Dangerous Idea]] (1995) made memes central to his account of the human mind, which he described as a complex of memes running on a brain that was not designed for them.[34][35] Reviewing the second book, [[John Maynard Smith]] noted that Dennett's claim was philosophical, since no predictive science of memetics yet existed.[36]"
+      ]
+    },
+    {
+      "title": "The 1990s research programme",
+      "paras": [
+        "In the early 1990s memes became a theme of popular writing about technology and the mind. Dawkins's essay \"Viruses of the Mind\", dated 1991 and published in 1993, compared religious faith to a computer virus exploiting the trusting brain of a child.[37] The lawyer [[Mike Godwin]], in a 1994 Wired column titled \"Meme, Counter-meme\", described [[Godwin's law]], which he had seeded on Usenet from 1990, as a deliberate experiment in [[Memetic engineering|memetic engineering]].[10]",
+        "In 1996 two popular books appeared. [[Aaron Lynch]]'s [[Thought Contagion]] argued that many widespread beliefs are common because of how well they spread rather than because they are true or useful, and sorted the ways a belief can increase its own spread into seven modes of transmission.[38][39] [[Richard Brodie]], the original author of Microsoft Word, published [[Virus of the Mind]], which presented memes as the programming of the mind and some of them as viruses that spread by pushing evolved psychological buttons.[40][41]",
+        "Academic memetics organised itself around the [[Principia Cybernetica Project]], an online project in evolutionary and cybernetic philosophy based at the Free University of Brussels.[42] From its network came the [[Journal of Memetics]]: Evolutionary Models of Information Transmission, a free, peer-reviewed online journal published from Manchester Metropolitan University's Centre for Policy Modelling, whose opening editorial in May 1997 hoped it would help make memetics an accepted scientific discipline.[43][7] Its advisory board included Dawkins, Dennett, [[Susan Blackmore]], [[Liane Gabora]] and the philosopher of biology [[David Hull (philosopher)|David Hull]], and its editors included Heylighen, Lynch, [[Bruce Edmonds]], [[Hans-Cees Speel]] and Paul Marsden.[7] The journal and the project held a Symposium on Memetics at the International Congress on Cybernetics in Namur, Belgium, in August 1998.[44]",
+        "The programme reached its high point in 1999. [[Susan Blackmore]]'s [[The Meme Machine]], published by Oxford University Press with a foreword by Dawkins, argued that \"what makes us different is our ability to imitate\" and offered memetic accounts of the large human brain, language, religion and the self.[45][46] In June of that year the anthropologist [[Robert Aunger]] convened a conference at King's College, Cambridge, titled \"Do Memes Account for Culture?\", which brought memeticists together with sceptical anthropologists, psychologists and biologists.[47] Its proceedings appeared as [[Darwinizing Culture]]: The Status of Memetics as a Science (2000), with a foreword by Dennett.[48]",
+        "Further books followed. Aunger's [[The Electric Meme]] (2002) proposed that a meme is a pattern of electrical charge in a node of the brain, which uses artefacts to pass from one brain to another, and [[Kate Distin]]'s [[The Selfish Meme]], published by Cambridge University Press at the end of 2004, defended memetics through a concept of cultural DNA.[49][50][51]"
+      ]
+    },
+    {
+      "title": "Criticism and the end of the journal",
+      "paras": [
+        "Memetics drew criticism from the start. Dawkins himself had conceded that memes, unlike genes, are not strung out along chromosomes and are copied far less precisely.[33] At the Cambridge conference and afterwards, critics pressed three main objections: that culture is not copied but rebuilt in each mind, so that there is no faithful replicator; that culture does not divide into discrete units or clear lineages; and that the gene analogy added nothing to explanations in psychology and anthropology.[9][47] The anthropologist [[Dan Sperber]], who had proposed an [[Epidemiology of representations|epidemiology of representations]] in 1985, argued that minds transform what they receive more than they copy it.[52][53] The palaeontologist [[Stephen Jay Gould]], replying to Dennett in 1997, held that cultural change is Lamarckian and that infection is a better biological metaphor for it than evolution.[54]",
+        "Within the field the sharpest critic was the journal's own publisher. In 2002 [[Bruce Edmonds]] set memetics three challenges: a conclusive case study of a cultural process that is evolutionary in the narrow sense, a theory of when a memetic model is better than a conventional one, and a simulation in which a memetic process emerges. He quoted Hull's advice at Cambridge: \"Stop talking about Memetics and start doing it.\"[55]",
+        "The challenges were not met. In the journal's final issue in 2005, a retrospective on eight years of the journal and of memetics, Edmonds wrote that the journal had ceased in its current form for lack of quality submissions.[8][56] He separated a broad approach, evolutionary models of communication and society, which he expected to continue under other names, from memetics in the narrow sense, built on a close analogy between genes and memes, which he judged a failure. He ended: \"I am afraid that memetics, as an identifiable discipline, will not be widely missed.\"[8] Reviewing Distin's book the same year, the philosopher Matteo Mameli argued that memetics as a whole had failed to become a serious science.[57] See [[Criticism of memetics]]."
+      ]
+    },
+    {
+      "title": "From memetics to cultural evolution",
+      "paras": [
+        "The evolutionary study of culture did not end with the journal. A parallel tradition that had mostly avoided the word meme became the main scientific approach. Cavalli-Sforza and Feldman's Cultural Transmission and Evolution (1981) and [[Robert Boyd]] and [[Peter Richerson]]'s [[Culture and the Evolutionary Process]] (1985) modelled culture as a second system of inheritance with its own biases in who learns what from whom, an approach known as [[Dual inheritance theory|dual inheritance theory]].[58][59][9] Unlike memetics, these models did not require culture to come in discrete, faithfully copied units.[9]",
+        "In 2006 Alex Mesoudi, [[Andrew Whiten]] and [[Kevin Lala|Kevin Laland]] called for a unified science of cultural evolution modelled on evolutionary biology, and in September 2017 the new Cultural Evolution Society held its first conference, in Jena.[60][61] Sperber and his colleagues developed [[Cultural attraction theory|cultural attraction theory]], which explains the stability of cultural forms by the shared biases of the minds that reconstruct them rather than by faithful copying.[62] This research took up many of the questions memetics had asked, as Edmonds had predicted for the broad approach, but seldom its vocabulary.[8][9]"
+      ]
+    },
+    {
+      "title": "Internet memes",
+      "paras": [
+        "As academic memetics declined, the word found a far larger audience online. Godwin's 1994 column was among the first pieces to apply it to online culture, and by the early 2000s catchphrases and images spread through forums, email and Flash animation, such as \"All your base are belong to us\", a garbled line from a video game that swept the web in 2001.[10][63] The anonymous imageboard [[4chan]], founded in 2003, became one of the most productive sources of such material, and [[Know Your Meme]], started in 2007, grew into the main database of their origins.[64][65]",
+        "Scholars of communication adopted the term on their own terms. [[Limor Shifman]], in a 2013 paper and in the book [[Memes in Digital Culture]] (MIT Press, 2013), defined an internet meme as a group of digital items that share features of content, form or stance, are made with awareness of each other, and are circulated, imitated and transformed online by many users.[11][66] This kept Dawkins's word while setting aside the biological analogies that had drawn the strongest criticism of memetics.[11]",
+        "Computer scientists began to track memes at scale, from quoted phrases moving through the news cycle in the MemeTracker project of 2009 to a 2018 study of 160 million images that traced how meme images travel between online communities and found fringe boards such as 4chan's /pol/ to be prolific sources.[67][68] Dawkins acknowledged the new sense of his word at the Cannes Lions advertising festival in 2013, contrasting the random mutation of his original idea with internet memes, which people change on purpose.[69]"
+      ]
+    },
+    {
+      "title": "Memetic warfare",
+      "paras": [
+        "The idea that memes can be spread or resisted on purpose led to military and political uses. In 2006 [[Michael B. Prosser]], a Marine Corps officer, proposed in a paper for the Marine Corps School of Advanced Warfighting a Meme Warfare Center to advise commanders on generating and transmitting memes, and in 2011 [[Robert Finkelstein (roboticist)|Robert Finkelstein]] gave a tutorial on military memetics at the Social Media for Defense Summit.[70][71][72] Early in 2016 [[Jeff Giesea]], writing in the first issue of the journal of the [[NATO Strategic Communications Centre of Excellence]] (dated winter 2015), urged NATO countries to take up [[Memetic warfare|memetic warfare]], which he defined as competition over narrative, ideas and social control on social media.[12]",
+        "During that year's United States presidential election, supporters of [[Donald Trump]] on 4chan and Reddit gave the name [[Great Meme War]] to their online campaign, and in 2018 a US grand jury indicted the Russian [[Internet Research Agency]] for using fake American personas online to interfere in the same election.[73][74] After the Russian invasion of Ukraine in 2022, volunteers with cartoon Shiba Inu avatars, calling themselves NAFO, used memes to mock Russian officials online.[75] Research on the best documented campaigns has found their measurable effects on attitudes and votes to be small, and some psychologists argue that people are much harder to persuade than the contagion picture assumes.[76][77]"
+      ]
+    },
+    {
+      "title": "Memes, markets and artificial intelligence",
+      "paras": [
+        "From the 2010s memes also became financial objects. [[Dogecoin]], launched on 6 December 2013 by Billy Markus and [[Jackson Palmer (software engineer)|Jackson Palmer]] as a joke based on the [[Doge (meme)|doge]] meme, is usually counted as the first [[Memecoin|memecoin]].[78] In January 2021 small investors organised on Reddit drove up the share price of the retailer GameStop in the [[GameStop short squeeze]], and a staff report by the US Securities and Exchange Commission noted that GameStop and other heavily discussed companies had become known as [[Meme stock|meme stocks]].[79]",
+        "In 2024 launch sites on the Solana blockchain let anyone create a token in minutes, and the number of memecoins rose sharply.[80] In January 2025 Donald Trump launched his own memecoin, and in February the SEC's Division of Corporation Finance described meme coins as typically bought for entertainment or cultural reasons, with little or no practical use, and compared them to collectibles.[81][13]",
+        "Artificial intelligence entered the story in 2024. Truth Terminal, a chatbot account run by Andy Ayrey as an experiment in memetic contagion, received 50,000 dollars in bitcoin from the venture capitalist [[Marc Andreessen]] in July; in October it promoted a memecoin, Goatseus Maximus, which an anonymous user had created after one of its posts and which was worth more than 100 million dollars within days.[14][82][83]"
+      ]
+    },
+    {
+      "title": "MADRU",
+      "paras": [
+        "The theoretical memetics of the 1990s also had a small amateur revival online. At the end of 2018 [[GRITCULT]] started [[MADRU]], the Memetics and Abstraction Decentralised Research Unit, first proposed as a memetic research unit on 28 October 2018 and launched publicly on 18 February 2019 as an open-source think tank on memetics and abstraction.[84][85][86] Its main output was the [[Memetics Wiki]], hosted on Miraheze from December 2018, a collaborative glossary that reused definitions from 1990s sources such as Grant's lexicon alongside the group's own coinages.[87][88] Its activity peaked in the first half of 2019; the wiki was closed and deleted by its host in 2026, and its surviving pages are preserved on this site.[89][90]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetics",
+    "Meme",
+    "Criticism of memetics",
+    "Journal of Memetics",
+    "Cultural evolution",
+    "Internet meme",
+    "Memetic warfare",
+    "Memecoin",
+    "MADRU"
+  ],
+  "sources": [
+    {
+      "kind": "chapter",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "Memes: the new replicators",
+      "book": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford"
+    },
+    {
+      "kind": "paper",
+      "author": "Marsden, Paul",
+      "year": 2000,
+      "title": "Forefathers of Memetics: Gabriel Tarde and the Laws of Imitation",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "4",
+      "issue": "1",
+      "url": "http://cfpm.org/jom-emit/2000/vol4/marsden_p.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Marsden, Paul",
+      "year": 1998,
+      "title": "Memetics and Social Contagion: Two Sides of the Same Coin?",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "2",
+      "pages": "171-185",
+      "url": "http://cfpm.org/jom-emit/1998/vol2/marsden_p.html"
+    },
+    {
+      "kind": "book",
+      "author": "Semon, Richard",
+      "year": 1921,
+      "title": "The Mneme",
+      "publisher": "George Allen and Unwin",
+      "place": "London",
+      "pages": "9 to 12",
+      "url": "https://archive.org/details/cu31924100387210",
+      "note": "Translated by Louis Simon from Die Mneme (1904)"
+    },
+    {
+      "kind": "chapter",
+      "author": "Hofstadter, Douglas R.",
+      "year": 1985,
+      "title": "On Viral Sentences and Self-Replicating Structures",
+      "book": "Metamagical Themas: Questing for the Essence of Mind and Pattern",
+      "publisher": "Basic Books",
+      "place": "New York",
+      "isbn": "0-465-04540-5"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis",
+      "title": "Memetics",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/MEMES.html",
+      "date": "2001-11-23"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Information about JoM-EMIT",
+      "site": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "url": "http://cfpm.org/jom-emit/about.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Edmonds, Bruce",
+      "year": 2005,
+      "title": "The revealed poverty of the gene-meme analogy: why memetics per se has failed to produce substantive results",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "9",
+      "url": "http://cfpm.org/jom-emit/2005/vol9/edmonds_b.html"
+    },
+    {
+      "kind": "web",
+      "author": "Lewens, Tim; Buskell, Andrew",
+      "title": "Cultural Evolution",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/evolution-cultural/",
+      "date": "2023-05-22"
+    },
+    {
+      "kind": "paper",
+      "author": "Godwin, Mike",
+      "year": 1994,
+      "title": "Meme, Counter-meme",
+      "journal": "Wired",
+      "volume": "2",
+      "issue": "10",
+      "url": "https://www.wired.com/1994/10/godwin-if-2/"
+    },
+    {
+      "kind": "paper",
+      "author": "Shifman, Limor",
+      "year": 2013,
+      "title": "Memes in a Digital World: Reconciling with a Conceptual Troublemaker",
+      "journal": "Journal of Computer-Mediated Communication",
+      "volume": "18",
+      "issue": "3",
+      "pages": "362 to 377",
+      "doi": "10.1111/jcc4.12013"
+    },
+    {
+      "kind": "paper",
+      "author": "Giesea, Jeff",
+      "year": 2016,
+      "title": "It's Time to Embrace Memetic Warfare",
+      "journal": "Defence Strategic Communications",
+      "volume": "1",
+      "pages": "67 to 75",
+      "doi": "10.30966/2018.RIGA.1.4",
+      "url": "https://stratcomcoe.org/publications/its-time-to-embrace-memetic-warfare/164",
+      "issue": "1",
+      "note": "Issue dated winter 2015, released in early 2016"
+    },
+    {
+      "kind": "web",
+      "author": "Division of Corporation Finance",
+      "title": "Staff Statement on Meme Coins",
+      "site": "US Securities and Exchange Commission",
+      "url": "https://www.sec.gov/newsroom/speeches-statements/staff-statement-meme-coins",
+      "date": "2025-02-27"
+    },
+    {
+      "kind": "web",
+      "author": "Bellan, Rebecca",
+      "title": "The promise and warning of Truth Terminal, the AI bot that secured $50,000 in bitcoin from Marc Andreessen",
+      "site": "TechCrunch",
+      "url": "https://techcrunch.com/2024/12/19/the-promise-and-warning-of-truth-terminal-the-ai-bot-that-secured-50000-in-bitcoin-from-marc-andreessen/",
+      "date": "2024-12-19"
+    },
+    {
+      "kind": "book",
+      "author": "Tarde, Gabriel",
+      "year": 1903,
+      "title": "The Laws of Imitation",
+      "publisher": "Henry Holt and Company",
+      "place": "New York",
+      "url": "https://archive.org/details/lawsofimitation00tard",
+      "note": "Translated by Elsie Clews Parsons from the second French edition; first published as Les lois de l'imitation (1890)"
+    },
+    {
+      "kind": "book",
+      "author": "Le Bon, Gustave",
+      "year": 1896,
+      "title": "The Crowd: A Study of the Popular Mind",
+      "publisher": "T. Fisher Unwin",
+      "place": "London",
+      "url": "https://www.gutenberg.org/ebooks/445"
+    },
+    {
+      "kind": "book",
+      "author": "Freud, Sigmund",
+      "year": 1922,
+      "title": "Group Psychology and the Analysis of the Ego",
+      "publisher": "International Psycho-Analytical Press",
+      "place": "London and Vienna",
+      "url": "https://www.gutenberg.org/ebooks/35877",
+      "note": "Translated by James Strachey"
+    },
+    {
+      "kind": "book",
+      "author": "Baldwin, James Mark",
+      "year": 1895,
+      "title": "Mental Development in the Child and the Race: Methods and Processes",
+      "publisher": "Macmillan",
+      "place": "New York and London",
+      "url": "https://archive.org/details/mentaldevelopmen00bald"
+    },
+    {
+      "kind": "paper",
+      "author": "Baldwin, James Mark",
+      "year": 1896,
+      "title": "A New Factor in Evolution",
+      "journal": "The American Naturalist",
+      "volume": "30",
+      "issue": "354",
+      "pages": "441 to 451",
+      "doi": "10.1086/276408"
+    },
+    {
+      "kind": "web",
+      "author": "Wozniak, Robert H.",
+      "title": "Baldwin, James Mark",
+      "site": "Complete Dictionary of Scientific Biography, via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/people/medicine/psychology-and-psychiatry-biographies/james-mark-baldwin"
+    },
+    {
+      "kind": "paper",
+      "author": "Laurent, John",
+      "year": 1999,
+      "title": "A Note on the Origin of 'Memes'/'Mnemes'",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "3",
+      "pages": "20-21",
+      "url": "http://cfpm.org/jom-emit/1999/vol3/laurent_j.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Campbell, Donald T.",
+      "year": 1960,
+      "title": "Blind variation and selective retentions in creative thought as in other knowledge processes",
+      "journal": "Psychological Review",
+      "volume": "67",
+      "issue": "6",
+      "pages": "380 to 400",
+      "doi": "10.1037/h0040373"
+    },
+    {
+      "kind": "paper",
+      "author": "Cloak, F. T., Jr.",
+      "year": 1966,
+      "title": "Cultural Microevolution",
+      "journal": "Research Previews",
+      "volume": "13",
+      "pages": "7 to 10",
+      "url": "http://www.tedcloak.com/uploads/4/5/3/7/45374411/cultural_microevolution.pdf"
+    },
+    {
+      "kind": "paper",
+      "author": "Cloak, F. T., Jr.",
+      "year": 1975,
+      "title": "Is a Cultural Ethology Possible?",
+      "journal": "Human Ecology",
+      "volume": "3",
+      "issue": "3",
+      "pages": "161 to 182",
+      "doi": "10.1007/BF01531639"
+    },
+    {
+      "kind": "paper",
+      "author": "Cavalli-Sforza, L. L.; Feldman, Marcus W.",
+      "year": 1973,
+      "title": "Models for cultural inheritance I. Group mean and within group variation",
+      "journal": "Theoretical Population Biology",
+      "volume": "4",
+      "issue": "1",
+      "pages": "42 to 55",
+      "doi": "10.1016/0040-5809(73)90005-1"
+    },
+    {
+      "kind": "book",
+      "author": "Lumsden, Charles J.; Wilson, Edward O.",
+      "year": 1981,
+      "title": "Genes, Mind, and Culture: The Coevolutionary Process",
+      "publisher": "Harvard University Press",
+      "place": "Cambridge, Massachusetts"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Culturgen",
+      "url": "https://en.wikipedia.org/wiki/Culturgen"
+    },
+    {
+      "kind": "paper",
+      "author": "Maynard Smith, John",
+      "year": 1982,
+      "title": "Genes and Memes",
+      "journal": "London Review of Books",
+      "volume": "4",
+      "issue": "2",
+      "url": "https://www.lrb.co.uk/the-paper/v04/n02/john-maynard-smith/genes-and-memes"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Memetics",
+      "url": "https://en.wikipedia.org/wiki/Memetics"
+    },
+    {
+      "kind": "paper",
+      "author": "Hofstadter, Douglas R.",
+      "year": 1983,
+      "title": "Metamagical Themas: Virus-like sentences and self-replicating structures",
+      "journal": "Scientific American",
+      "volume": "248",
+      "issue": "1",
+      "pages": "14 to 22",
+      "doi": "10.1038/scientificamerican0183-14"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Keith Henson",
+      "url": "https://en.wikipedia.org/wiki/Keith_Henson"
+    },
+    {
+      "kind": "web",
+      "author": "Grant, Glenn",
+      "title": "Memetic Lexicon",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/MEMLEX.html",
+      "date": "1990"
+    },
+    {
+      "kind": "paper",
+      "author": "Dennett, Daniel C.",
+      "year": 1990,
+      "title": "Memes and the Exploitation of Imagination",
+      "journal": "The Journal of Aesthetics and Art Criticism",
+      "volume": "48",
+      "issue": "2",
+      "pages": "127 to 135",
+      "doi": "10.2307/430902"
+    },
+    {
+      "kind": "book",
+      "author": "Dennett, Daniel C.",
+      "year": 1991,
+      "title": "Consciousness Explained",
+      "publisher": "Little, Brown",
+      "place": "Boston",
+      "pages": "210"
+    },
+    {
+      "kind": "book",
+      "author": "Dennett, Daniel C.",
+      "year": 1995,
+      "title": "Darwin's Dangerous Idea: Evolution and the Meanings of Life",
+      "publisher": "Simon and Schuster",
+      "place": "New York",
+      "isbn": "978-0-684-80290-9"
+    },
+    {
+      "kind": "web",
+      "author": "Maynard Smith, John",
+      "title": "Genes, Memes, & Minds",
+      "site": "The New York Review of Books",
+      "url": "https://www.nybooks.com/articles/1995/11/30/genes-memes-minds/",
+      "date": "1995-11-30"
+    },
+    {
+      "kind": "chapter",
+      "author": "Dawkins, Richard",
+      "year": 1993,
+      "title": "Viruses of the Mind",
+      "book": "Dennett and His Critics: Demystifying Mind",
+      "editor": "Dahlbom, Bo",
+      "publisher": "Blackwell",
+      "pages": "13 to 27",
+      "url": "https://www.bactra.org/Dawkins/viruses-of-the-mind.html"
+    },
+    {
+      "kind": "book",
+      "author": "Lynch, Aaron",
+      "year": 1996,
+      "title": "Thought Contagion: How Belief Spreads Through Society: The New Science of Memes",
+      "publisher": "Basic Books",
+      "place": "New York",
+      "isbn": "0-465-08466-4"
+    },
+    {
+      "kind": "paper",
+      "author": "Marsden, Paul",
+      "year": 1999,
+      "title": "Review of Thought Contagion: How Belief Spreads through Society by Aaron Lynch",
+      "journal": "Journal of Artificial Societies and Social Simulation",
+      "volume": "2",
+      "issue": "2",
+      "url": "https://jasss.soc.surrey.ac.uk/2/2/review4.html"
+    },
+    {
+      "kind": "archive",
+      "author": "Brodie, Richard",
+      "year": 2001,
+      "title": "Virus of the Mind (book page)",
+      "site": "Meme Central, Wayback Machine capture of 6 April 2001",
+      "url": "https://web.archive.org/web/20010406135528/http://www.memecentral.com/votm.htm"
+    },
+    {
+      "kind": "archive",
+      "author": "Brodie, Richard",
+      "year": 1996,
+      "title": "Virus of the Mind: Introduction: Crisis of the Mind",
+      "site": "Meme Central, Wayback Machine capture of 3 December 2000",
+      "url": "https://web.archive.org/web/20001203121800/http://www.memecentral.com/vmintro.htm"
+    },
+    {
+      "kind": "web",
+      "author": "Heylighen, Francis; Joslyn, Cliff; Turchin, Valentin",
+      "title": "History of the Principia Cybernetica Project",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/HISTORY.html",
+      "date": "1998-06-19"
+    },
+    {
+      "kind": "paper",
+      "author": "The Editors",
+      "year": 1997,
+      "title": "Editorial",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "1",
+      "pages": "1 to 2",
+      "url": "http://cfpm.org/jom-emit/1997/vol1/editorial.html"
+    },
+    {
+      "kind": "web",
+      "title": "Symposium on Memetics: Evolutionary Models of Information Transmission, 15th International Congress on Cybernetics, Namur, 24 to 28 August 1998",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/MEMETSY.html"
+    },
+    {
+      "kind": "book",
+      "author": "Blackmore, Susan",
+      "year": 1999,
+      "title": "The Meme Machine",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "pages": "3",
+      "isbn": "0-19-850365-2"
+    },
+    {
+      "kind": "paper",
+      "author": "Gabora, Liane",
+      "year": 1999,
+      "title": "Review of The Meme Machine by Susan Blackmore",
+      "journal": "Journal of Artificial Societies and Social Simulation",
+      "volume": "2",
+      "issue": "2",
+      "url": "https://jasss.soc.surrey.ac.uk/2/2/review2.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Aunger, Robert",
+      "year": 1999,
+      "title": "A Report on the Conference \"Do Memes Account for Culture?\" Held at King's College, Cambridge",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "3",
+      "pages": "123 to 131",
+      "url": "http://cfpm.org/jom-emit/1999/vol3/cambridge_conference.html"
+    },
+    {
+      "kind": "book",
+      "author": "Aunger, Robert (ed.)",
+      "year": 2000,
+      "title": "Darwinizing Culture: The Status of Memetics as a Science",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "doi": "10.1093/acprof:oso/9780192632449.001.0001"
+    },
+    {
+      "kind": "book",
+      "author": "Aunger, Robert",
+      "year": 2002,
+      "title": "The Electric Meme: A New Theory of How We Think",
+      "publisher": "Free Press",
+      "place": "New York",
+      "isbn": "0-7432-0150-7"
+    },
+    {
+      "kind": "web",
+      "title": "Publisher description for The electric meme: a new theory of how we think / Robert Aunger",
+      "site": "Library of Congress",
+      "url": "https://catdir.loc.gov/catdir/description/simon033/2002019392.html"
+    },
+    {
+      "kind": "web",
+      "title": "The Selfish Meme: A Critical Reassessment",
+      "site": "Cambridge Core (Cambridge University Press)",
+      "url": "https://www.cambridge.org/core/books/selfish-meme/EFBB7D00CEE723A05E52F48D690DCEF6"
+    },
+    {
+      "kind": "paper",
+      "author": "Sperber, Dan",
+      "year": 1985,
+      "title": "Anthropology and psychology: towards an epidemiology of representations",
+      "journal": "Man (New Series)",
+      "volume": "20",
+      "issue": "1",
+      "pages": "73 to 89",
+      "doi": "10.2307/2802222"
+    },
+    {
+      "kind": "chapter",
+      "author": "Sperber, Dan",
+      "year": 2000,
+      "title": "An Objection to the Memetic Approach to Culture",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "editor": "Aunger, Robert",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "pages": "163 to 173"
+    },
+    {
+      "kind": "web",
+      "author": "Gould, Stephen Jay",
+      "title": "Evolution: The Pleasures of Pluralism",
+      "site": "The New York Review of Books",
+      "url": "https://www.nybooks.com/articles/1997/06/26/evolution-the-pleasures-of-pluralism/",
+      "date": "1997-06-26"
+    },
+    {
+      "kind": "paper",
+      "author": "Edmonds, Bruce",
+      "year": 2002,
+      "title": "Three Challenges for the Survival of Memetics",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "6",
+      "url": "http://cfpm.org/jom-emit/2002/vol6/edmonds_b_letter.html"
+    },
+    {
+      "kind": "web",
+      "title": "JoM-EMIT, 2005, Volume 9: Retrospectives and Prospectives on 8 years of JoM-EMIT and Memetics",
+      "site": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "url": "http://cfpm.org/jom-emit/2005/vol9/index.html"
+    },
+    {
+      "kind": "web",
+      "author": "Mameli, Matteo",
+      "title": "Review of The Selfish Meme: A Critical Reassessment by Kate Distin",
+      "site": "Notre Dame Philosophical Reviews",
+      "url": "https://ndpr.nd.edu/reviews/the-selfish-meme-a-critical-reassessment/",
+      "date": "2005-09-16"
+    },
+    {
+      "kind": "book",
+      "author": "Cavalli-Sforza, L. L.; Feldman, M. W.",
+      "year": 1981,
+      "title": "Cultural Transmission and Evolution: A Quantitative Approach",
+      "publisher": "Princeton University Press",
+      "place": "Princeton",
+      "isbn": "0-691-08283-9"
+    },
+    {
+      "kind": "book",
+      "author": "Boyd, Robert; Richerson, Peter J.",
+      "year": 1985,
+      "title": "Culture and the Evolutionary Process",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago",
+      "isbn": "0-226-06931-1"
+    },
+    {
+      "kind": "paper",
+      "author": "Mesoudi, Alex; Whiten, Andrew; Laland, Kevin N.",
+      "year": 2006,
+      "title": "Towards a unified science of cultural evolution",
+      "journal": "Behavioral and Brain Sciences",
+      "volume": "29",
+      "issue": "4",
+      "pages": "329 to 347",
+      "doi": "10.1017/S0140525X06009083"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "A Turning Point in the Study of Cultural Evolution",
+      "site": "Max Planck Institute for the Science of Human History",
+      "url": "https://www.shh.mpg.de/621061/ces-conference",
+      "date": "2017-09-11"
+    },
+    {
+      "kind": "paper",
+      "author": "Claidière, Nicolas; Scott-Phillips, Thomas C.; Sperber, Dan",
+      "year": 2014,
+      "title": "How Darwinian is cultural evolution?",
+      "journal": "Philosophical Transactions of the Royal Society B",
+      "volume": "369",
+      "issue": "1642",
+      "doi": "10.1098/rstb.2013.0368"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "All your base are belong to us",
+      "site": "The Register",
+      "url": "https://www.theregister.com/2001/02/22/all_your_base_are_belong/",
+      "date": "2001-02-22"
+    },
+    {
+      "kind": "paper",
+      "author": "Bernstein, Michael S.; Monroy-Hernández, Andrés; Harry, Drew; André, Paul; Panovich, Katrina; Vargas, Greg",
+      "year": 2011,
+      "title": "4chan and /b/: An Analysis of Anonymity and Ephemerality in a Large Online Community",
+      "journal": "Proceedings of the International AAAI Conference on Web and Social Media",
+      "volume": "5",
+      "pages": "50 to 57",
+      "doi": "10.1609/icwsm.v5i1.14134"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Know Your Meme",
+      "url": "https://en.wikipedia.org/wiki/Know_Your_Meme"
+    },
+    {
+      "kind": "book",
+      "author": "Shifman, Limor",
+      "year": 2013,
+      "title": "Memes in Digital Culture",
+      "publisher": "MIT Press",
+      "place": "Cambridge, Massachusetts",
+      "isbn": "978-0-262-52543-5"
+    },
+    {
+      "kind": "paper",
+      "author": "Leskovec, Jure; Backstrom, Lars; Kleinberg, Jon",
+      "year": 2009,
+      "title": "Meme-tracking and the dynamics of the news cycle",
+      "journal": "Proceedings of the 15th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+      "pages": "497 to 506",
+      "doi": "10.1145/1557019.1557077"
+    },
+    {
+      "kind": "paper",
+      "author": "Zannettou, Savvas; Caulfield, Tristan; Blackburn, Jeremy; De Cristofaro, Emiliano; Sirivianos, Michael; Stringhini, Gianluca; Suarez-Tangil, Guillermo",
+      "year": 2018,
+      "title": "On the Origins of Memes by Means of Fringe Web Communities",
+      "journal": "Proceedings of the Internet Measurement Conference 2018",
+      "pages": "188 to 202",
+      "doi": "10.1145/3278532.3278550"
+    },
+    {
+      "kind": "web",
+      "author": "Gibney, Elizabeth",
+      "title": "Dawkins memes out at festival",
+      "site": "Times Higher Education",
+      "url": "https://www.timeshighereducation.com/node/114064",
+      "date": "2013-06-24"
+    },
+    {
+      "kind": "thesis",
+      "author": "Prosser, Michael B.",
+      "year": 2006,
+      "title": "Memetics: A Growth Industry in US Military Operations",
+      "publisher": "School of Advanced Warfighting, Marine Corps University, Quantico (Master of Operational Studies)",
+      "url": "https://web.archive.org/web/20180219200439/http://www.dtic.mil/dtic/tr/fulltext/u2/a507172.pdf"
+    },
+    {
+      "kind": "archive",
+      "author": "Finkelstein, Robert",
+      "title": "Military Memetics (tutorial presentation)",
+      "url": "https://archive.org/details/MilitaryMemetics",
+      "date": "2011-10"
+    },
+    {
+      "kind": "web",
+      "author": "Siegel, Jacob",
+      "title": "Is America Prepared for Meme Warfare?",
+      "site": "Vice (Motherboard)",
+      "url": "https://www.vice.com/en/article/meme-warfare/",
+      "date": "2017-01-31"
+    },
+    {
+      "kind": "paper",
+      "author": "Dafaure, Maxime",
+      "year": 2020,
+      "title": "The \"Great Meme War:\" the Alt-Right and its Multifarious Enemies",
+      "journal": "Angles: New Perspectives on the Anglophone World",
+      "volume": "10",
+      "doi": "10.4000/angles.369",
+      "url": "https://journals.openedition.org/angles/369"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Grand Jury Indicts Thirteen Russian Individuals and Three Russian Companies for Scheme to Interfere in the United States Political System",
+      "site": "United States Department of Justice",
+      "url": "https://www.justice.gov/opa/pr/grand-jury-indicts-thirteen-russian-individuals-and-three-russian-companies-scheme-interfere",
+      "date": "2018-02-16"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Shitposting Shiba Inu Accounts Chased a Russian Diplomat Offline",
+      "site": "Vice",
+      "url": "https://www.vice.com/en/article/shitposting-shiba-inu-accounts-chased-a-russian-diplomat-offline/"
+    },
+    {
+      "kind": "paper",
+      "author": "Eady, Gregory; Paskhalis, Tom; Zilinsky, Jan; Bonneau, Richard; Nagler, Jonathan; Tucker, Joshua A.",
+      "year": 2023,
+      "title": "Exposure to the Russian Internet Research Agency foreign influence campaign on Twitter in the 2016 US election and its relationship to attitudes and voting behavior",
+      "journal": "Nature Communications",
+      "volume": "14",
+      "doi": "10.1038/s41467-022-35576-9"
+    },
+    {
+      "kind": "book",
+      "author": "Mercier, Hugo",
+      "year": 2020,
+      "title": "Not Born Yesterday: The Science of Who We Trust and What We Believe",
+      "publisher": "Princeton University Press",
+      "place": "Princeton",
+      "isbn": "978-0-691-17870-7"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "History of Dogecoin",
+      "site": "Dogecoin (Dogepedia)",
+      "url": "https://dogecoin.com/dogepedia/articles/history-of-dogecoin/"
+    },
+    {
+      "kind": "web",
+      "author": "Staff of the US Securities and Exchange Commission",
+      "title": "Staff Report on Equity and Options Market Structure Conditions in Early 2021",
+      "site": "US Securities and Exchange Commission",
+      "url": "https://www.sec.gov/files/staff-report-equity-options-market-struction-conditions-early-2021.pdf",
+      "date": "2021-10-14"
+    },
+    {
+      "kind": "paper",
+      "author": "Mancino, Davide",
+      "year": 2025,
+      "title": "The Memecoin Phenomenon: An In-Depth Study of Solana's Blockchain Trends",
+      "journal": "2025 IEEE Symposium on Computers and Communications (ISCC)",
+      "url": "https://arxiv.org/abs/2512.11850"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Trump launched his own memecoin. What is going on?",
+      "site": "The Block",
+      "url": "https://www.theblock.co/news/ecosystems/2025-01-18-trump-launched-his-own-memecoin-what-is-going-on-335541",
+      "date": "2025-01-18"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "AI Bot Pumps Meme Coin 7,000% Following $50,000 Gift from Billionaire Marc Andreessen",
+      "site": "Decrypt",
+      "url": "https://decrypt.co/286478/ai-bot-pumps-meme-coin-7000-following-50000-gift-from-billionaire-marc-andreessen"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "AI bot didn't launch GOAT memecoin, did promote it",
+      "site": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/ai-bot-didnt-launch-goat-memecoin-did-promote-it"
+    },
+    {
+      "kind": "post",
+      "id": "1056352714525995009",
+      "q": "GRIT CULT memetic research unit."
+    },
+    {
+      "kind": "post",
+      "id": "1097613094010920960",
+      "q": "The MEMETICS AND ABSTRACTION DECENTRALISED RESEARCH UNIT. ... A open source think tank on memetics and abstraction"
+    },
+    {
+      "kind": "madru",
+      "page": "The MADRU"
+    },
+    {
+      "kind": "web",
+      "author": "Void (Miraheze steward)",
+      "title": "User talk:ExGenesis: Wiki created",
+      "site": "Miraheze Meta",
+      "url": "https://meta.miraheze.org/wiki/User_talk:ExGenesis",
+      "date": "2018-12-21"
+    },
+    {
+      "kind": "madru",
+      "page": "Auto-toxic meme"
+    },
+    {
+      "kind": "archive",
+      "title": "Main Page (memetics.miraheze.org, archived 4 April 2026)",
+      "site": "Internet Archive",
+      "url": "https://web.archive.org/web/20260404083655/https://memetics.miraheze.org/wiki/Main_Page",
+      "date": "2026-04-04"
+    },
+    {
+      "kind": "web",
+      "title": "Wiki deleted (memetics.miraheze.org)",
+      "site": "Miraheze",
+      "url": "https://memetics.miraheze.org/wiki/Main_Page",
+      "date": "2026-12-05"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "title": "Keith Stanovich",
+  "type": "person",
+  "short": "American psychologist (born 1950) who praised Kate Distin's The Selfish Meme for restoring the usefulness of the term meme.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Cognitive science",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "13 December 1950",
+    "Nationality": "American",
+    "Fields": "Psychology"
+  },
+  "lead": [
+    "**Keith Stanovich** (born 1950) is an American cognitive psychologist and emeritus professor of applied psychology and human development at the University of Toronto.[5] In memetics he is cited for his judgement of [[Kate Distin]]'s [[The Selfish Meme]] (2005): he wrote that the book restored the usefulness of the term meme, which the publisher quotes in its promotion.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Comment on The Selfish Meme",
+      "paras": [
+        "Stanovich wrote that Distin's book had brought conceptual clarity to an overcomplicated term and restored its usefulness.[2][3] The publisher also quotes Philosophy Today calling the book a model of clarity.[3] Dirk Wendt reviewed it in the Journal of Biosocial Science.[4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Kate Distin",
+    "The Selfish Meme"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Keith Stanovich (Q6385058)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q6385058"
+    },
+    {
+      "kind": "web",
+      "title": "Cultural Evolution (Kate Distin)",
+      "site": "Cambridge Core (Cambridge University Press)",
+      "url": "https://www.cambridge.org/core/books/cultural-evolution/B8C2D968A76877154A94337701A19CE6"
+    },
+    {
+      "kind": "web",
+      "title": "The Selfish Meme: A Critical Reassessment",
+      "site": "Cambridge Core (Cambridge University Press)",
+      "url": "https://www.cambridge.org/core/books/selfish-meme/EFBB7D00CEE723A05E52F48D690DCEF6"
+    },
+    {
+      "kind": "paper",
+      "author": "Wendt, Dirk",
+      "year": 2008,
+      "title": "The Selfish Meme: A Critical Reassessment. By Kate Distin (review)",
+      "journal": "Journal of Biosocial Science",
+      "volume": "40",
+      "issue": "1",
+      "pages": "157-159",
+      "doi": "10.1017/S0021932007002349"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Keith Stanovich",
+      "url": "https://en.wikipedia.org/wiki/Keith_Stanovich"
+    }
+  ]
+}

@@ -1,0 +1,344 @@
+{
+  "title": "Dual inheritance theory",
+  "type": "theory",
+  "short": "The theory that human behaviour is shaped by two linked inheritance systems, genes and culture, each evolving by Darwinian processes.",
+  "aliases": [
+    "DIT",
+    "Dual-inheritance theory",
+    "Gene-culture coevolution theory",
+    "Biocultural evolution"
+  ],
+  "categories": [
+    "Cultural evolution",
+    "Core concepts"
+  ],
+  "infobox": {
+    "Also called": "gene-culture coevolution theory, biocultural evolution",
+    "Developed by": "[[Robert Boyd]] and [[Peter Richerson]]; [[Luigi Luca Cavalli-Sforza]] and [[Marcus Feldman]]",
+    "First use": "1976 to 1978 (as \"dual inheritance model\")",
+    "Field": "Evolutionary anthropology, cultural evolution",
+    "Related": "[[Gene-culture coevolution]], [[Memetics]], [[Cultural attraction theory]]"
+  },
+  "lead": [
+    "**Dual inheritance theory** (DIT) holds that human behaviour is the product of two systems of inheritance that interact: genes, passed from parents to offspring, and culture, the information people acquire from one another by [[Social learning|social learning]]. Each system changes over time by processes that can be described in Darwinian terms, and each shapes the conditions under which the other evolves.[1][2]",
+    "The theory was built from the late 1970s by [[Robert Boyd]] and [[Peter Richerson]], whose book [[Culture and the Evolutionary Process]] (1985) is its standard statement, and in parallel by [[Luigi Luca Cavalli-Sforza]] and [[Marcus Feldman]].[2][3][4] It is the main mathematical tradition within [[Cultural evolution|cultural evolution]] and the source of concepts such as [[Conformist transmission|conformist transmission]], [[Prestige bias|prestige bias]] and [[Cultural group selection|cultural group selection]].[5]",
+    "DIT shares with [[Memetics|memetics]] the idea that culture is a second inheritance system that can evolve in directions genes would not favour. It differs in rejecting the gene-like [[Meme|meme]]: its models work with continuous traits and imperfect, biased learning, and do not require cultural units that copy themselves faithfully.[6][7]"
+  ],
+  "sections": [
+    {
+      "title": "Origins",
+      "paras": [
+        "The idea that culture evolves in a broadly Darwinian way is old, and the psychologist [[Donald T. Campbell]] gave an influential modern version in 1965, treating social change as a process of variation and selective retention.[8] What was new in the 1970s was the use of the mathematics of population genetics. Cavalli-Sforza and Feldman published models of cultural inheritance from 1973, and gathered them in [[Cultural Transmission and Evolution]] (1981).[9][4]",
+        "Richerson, an ecologist, and Boyd, who took his doctorate in ecology at the University of California, Davis, used the phrase \"dual inheritance model\" in papers of 1976 and 1978.[10][3] Their 1985 book set out the framework in full.[2] At about the same time [[Charles Lumsden]] and [[E. O. Wilson]] published Genes, Mind, and Culture (1981), a gene-culture model that gave genes a much tighter hold on culture, and the anthropologist [[William Durham]] published a broad survey of the evidence, Coevolution: Genes, Culture, and Human Diversity (1991).[11][12] For general readers, Richerson and Boyd restated the theory in [[Not by Genes Alone]] (2005).[1]"
+      ]
+    },
+    {
+      "title": "Core claims",
+      "paras": [
+        "The theory rests on a few working assumptions. Culture is information stored in people's brains that affects behaviour and that was acquired from others through teaching, imitation and other forms of social learning.[1][2] Because each person holds a sample of the cultural variants in a population, the frequencies of those variants can be tracked over time with the same kind of models used for gene frequencies.[2][5] The capacity to learn from others is itself a product of genetic evolution, but once it exists, culture becomes a separate system with its own dynamics.[1] And because the two systems interact, explanations of human behaviour that look only at genes or only at culture will usually be incomplete.[1][13]",
+        "Two consequences follow. Culture can adapt populations to their environments much faster than genetic evolution can, since a useful practice can spread within a generation.[1][14] But cultural evolution can also spread variants that harm the genetic fitness of the people who adopt them, because what makes a variant easy to learn or attractive to copy is not always what helps its holders survive and reproduce.[2][1]"
+      ]
+    },
+    {
+      "title": "Forces of cultural evolution",
+      "paras": [
+        "Boyd and Richerson classified the processes that change the frequency of cultural variants, by analogy with the forces of population genetics:[2][5]",
+        {
+          "list": [
+            "Random variation and cultural drift: errors in learning, and chance changes in which variants are passed on, especially in small populations.[2]",
+            "Guided variation: individuals modify what they learned by their own trial and error, and the modified version is then passed on.[2][5]",
+            "Content bias (which they called direct bias): some variants are more likely to be adopted because of their own properties, for instance because they are easier to remember or work better.[2][5]",
+            "Frequency-dependent bias: the chance of adopting a variant depends on how common it is. The best-studied case is [[Conformist transmission|conformist transmission]], a disproportionate tendency to adopt the majority variant.[2][15]",
+            "Model-based bias (which they called indirect bias): learners copy particular people, such as the successful or prestigious, and so pick up their other traits as well. [[Prestige bias|Prestige bias]] is the main example.[2][16]",
+            "Natural selection of cultural variants: variants that affect their holders' survival, or their holders' chances of becoming models for others, change in frequency as a result.[2]"
+          ]
+        },
+        "Later work recast these as social learning strategies and tested them in the laboratory and in the field.[5][17]"
+      ]
+    },
+    {
+      "title": "Why culture evolved",
+      "paras": [
+        "A central question for DIT is why natural selection would favour learning from others at all. In 1988 the population geneticist [[Alan R. Rogers|Alan Rogers]] showed that in a simple model, where copying others only saves the cost of learning, copiers spread until a population of copiers and individual learners is no fitter on average than one of individual learners alone, because long chains of copying pass on out-of-date information; this result became known as Rogers' paradox.[18][24] Boyd and Richerson's answer was that social learning raises average fitness only when it is selective: when people learn for themselves if that is cheap and reliable and copy others otherwise, the population can accumulate adaptations that no individual could discover alone.[14][24] This line of argument links DIT to the study of [[Cumulative culture|cumulative culture]].[5]"
+      ]
+    },
+    {
+      "title": "Gene-culture coevolution",
+      "paras": [
+        "DIT treats culture as part of the environment in which genes are selected. The standard example is lactase persistence, the ability to digest milk sugar in adulthood, which is common in populations with a long history of dairying and rare elsewhere; genetic studies show strong recent selection on the variants involved, consistent with dairying having created the selection pressure.[13][12] Other proposed cases involve diet, disease and the use of cooking and tools, and are covered under [[Gene-culture coevolution|gene-culture coevolution]].[13]"
+      ]
+    },
+    {
+      "title": "Cooperation and group selection",
+      "paras": [
+        "Boyd and Richerson argued that conformist transmission and the punishment of norm violators can keep groups culturally distinct, which allows selection between groups to act on cultural differences. They proposed that such [[Cultural group selection|cultural group selection]] explains why humans cooperate in large groups of unrelated people, and that genes then adapted to life in these culturally defined groups.[1][19] This is the most disputed part of the theory.[7]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "DIT and memetics grew up at the same time, and both answer the same question: how can culture be explained in evolutionary terms without reducing it to genes? Both treat cultural variants as having a fitness of their own, so that a belief or practice can spread even if it lowers the biological fitness of its holders, a point [[Richard Dawkins]] made when he coined the word meme in 1976.[23][1]",
+        "They part ways on the unit. Boyd and Richerson argued in [[Darwinizing Culture]] (2000) that culture need not come in discrete, gene-like packets copied with high fidelity, and that assuming it does is the main weakness of memetics.[6] In their models, learning may blend influences from several people and may be error-prone, and stability at the level of the population can come from biases such as conformity rather than from copying fidelity.[7][15] Henrich, Boyd and Richerson listed the belief that cultural evolution requires replicators as one of five common misunderstandings of their field.[7] Memetics, meanwhile, stayed better known in popular writing than in science, while DIT built up a body of formal models and experiments.[21][5]"
+      ]
+    },
+    {
+      "title": "Criticism",
+      "paras": [
+        "[[Dan Sperber]] and his colleagues accept the population approach but argue that DIT gives too much weight to selective copying. In their view people rarely copy; they reconstruct, and the stability of culture comes from shared psychological and ecological pulls, which they call attraction.[20] Some philosophers have also questioned how strong the empirical evidence is for conformist and prestige biases as distinct psychological mechanisms.[21]",
+        "Critics from history and anthropology, such as Joseph Fracchia and [[Richard Lewontin]], argue that cultural change has no real analogue of reproduction or selection, and that evolutionary models strip out the historical particulars and power relations that explain it.[22] Defenders reply that the models are tools for specific questions and have produced testable predictions.[7][5]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cultural evolution",
+    "Gene-culture coevolution",
+    "Culture and the Evolutionary Process",
+    "Not by Genes Alone",
+    "Cultural transmission",
+    "Memetics"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Richerson, Peter J.; Boyd, Robert",
+      "year": 2005,
+      "title": "Not by Genes Alone: How Culture Transformed Human Evolution",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago",
+      "isbn": "0-226-71284-2"
+    },
+    {
+      "kind": "book",
+      "author": "Boyd, Robert; Richerson, Peter J.",
+      "year": 1985,
+      "title": "Culture and the Evolutionary Process",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago",
+      "isbn": "0-226-06931-1"
+    },
+    {
+      "kind": "paper",
+      "author": "Richerson, Peter J.; Boyd, Robert",
+      "year": 1978,
+      "title": "A dual inheritance model of the human evolutionary process I: basic postulates and a simple model",
+      "journal": "Journal of Social and Biological Structures",
+      "volume": "1",
+      "issue": "2",
+      "pages": "127-154",
+      "doi": "10.1016/S0140-1750(78)80002-5"
+    },
+    {
+      "kind": "book",
+      "author": "Cavalli-Sforza, L. L.; Feldman, M. W.",
+      "year": 1981,
+      "title": "Cultural Transmission and Evolution: A Quantitative Approach",
+      "publisher": "Princeton University Press",
+      "place": "Princeton",
+      "isbn": "0-691-08283-9"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph; McElreath, Richard",
+      "year": 2003,
+      "title": "The evolution of cultural evolution",
+      "journal": "Evolutionary Anthropology",
+      "volume": "12",
+      "issue": "3",
+      "pages": "123-135",
+      "doi": "10.1002/evan.10110"
+    },
+    {
+      "kind": "chapter",
+      "author": "Boyd, Robert; Richerson, Peter J.",
+      "year": 2000,
+      "title": "Memes: universal acid or a better mousetrap?",
+      "book": "Darwinizing Culture: The Status of Memetics as a Science",
+      "editor": "Aunger, Robert",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "doi": "10.1093/acprof:oso/9780192632449.003.0007"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph; Boyd, Robert; Richerson, Peter J.",
+      "year": 2008,
+      "title": "Five misunderstandings about cultural evolution",
+      "journal": "Human Nature",
+      "volume": "19",
+      "issue": "2",
+      "pages": "119-137",
+      "doi": "10.1007/s12110-008-9037-1"
+    },
+    {
+      "kind": "chapter",
+      "author": "Campbell, Donald T.",
+      "year": 1965,
+      "title": "Variation and selective retention in socio-cultural evolution",
+      "book": "Social Change in Developing Areas: A Reinterpretation of Evolutionary Theory",
+      "editor": "Barringer, Herbert R.; Blanksten, George I.; Mack, Raymond W.",
+      "publisher": "Schenkman",
+      "place": "Cambridge, MA"
+    },
+    {
+      "kind": "paper",
+      "author": "Cavalli-Sforza, L. L.; Feldman, Marcus W.",
+      "year": 1973,
+      "title": "Models for cultural inheritance I. Group mean and within group variation",
+      "journal": "Theoretical Population Biology",
+      "volume": "4",
+      "issue": "1",
+      "pages": "42-55",
+      "doi": "10.1016/0040-5809(73)90005-1"
+    },
+    {
+      "kind": "web",
+      "author": "Boyd, Robert",
+      "title": "Curriculum Vitae",
+      "site": "Arizona State University",
+      "url": "https://search.asu.edu/profile/1952328/cv"
+    },
+    {
+      "kind": "book",
+      "author": "Lumsden, Charles J.; Wilson, Edward O.",
+      "year": 1981,
+      "title": "Genes, Mind, and Culture: The Coevolutionary Process",
+      "publisher": "Harvard University Press",
+      "place": "Cambridge, MA",
+      "isbn": "0-674-34475-8"
+    },
+    {
+      "kind": "book",
+      "author": "Durham, William H.",
+      "year": 1991,
+      "title": "Coevolution: Genes, Culture, and Human Diversity",
+      "publisher": "Stanford University Press",
+      "place": "Stanford",
+      "isbn": "0-8047-1537-8"
+    },
+    {
+      "kind": "paper",
+      "author": "Laland, Kevin N.; Odling-Smee, John; Myles, Sean",
+      "year": 2010,
+      "title": "How culture shaped the human genome: bringing genetics and the human sciences together",
+      "journal": "Nature Reviews Genetics",
+      "volume": "11",
+      "issue": "2",
+      "pages": "137-148",
+      "doi": "10.1038/nrg2734"
+    },
+    {
+      "kind": "paper",
+      "author": "Boyd, Robert; Richerson, Peter J.",
+      "year": 1995,
+      "title": "Why does culture increase human adaptability?",
+      "journal": "Ethology and Sociobiology",
+      "volume": "16",
+      "issue": "2",
+      "pages": "125-143",
+      "doi": "10.1016/0162-3095(94)00073-G"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph; Boyd, Robert",
+      "year": 1998,
+      "title": "The evolution of conformist transmission and the emergence of between-group differences",
+      "journal": "Evolution and Human Behavior",
+      "volume": "19",
+      "issue": "4",
+      "pages": "215-241",
+      "doi": "10.1016/S1090-5138(98)00018-X"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph; Gil-White, Francisco J.",
+      "year": 2001,
+      "title": "The evolution of prestige: freely conferred deference as a mechanism for enhancing the benefits of cultural transmission",
+      "journal": "Evolution and Human Behavior",
+      "volume": "22",
+      "issue": "3",
+      "pages": "165-196",
+      "doi": "10.1016/S1090-5138(00)00071-4"
+    },
+    {
+      "kind": "paper",
+      "author": "Laland, Kevin N.",
+      "year": 2004,
+      "title": "Social learning strategies",
+      "journal": "Learning & Behavior",
+      "volume": "32",
+      "issue": "1",
+      "pages": "4-14",
+      "doi": "10.3758/BF03196002"
+    },
+    {
+      "kind": "paper",
+      "author": "Rogers, Alan R.",
+      "year": 1988,
+      "title": "Does biology constrain culture?",
+      "journal": "American Anthropologist",
+      "volume": "90",
+      "issue": "4",
+      "pages": "819-831",
+      "doi": "10.1525/aa.1988.90.4.02a00030"
+    },
+    {
+      "kind": "paper",
+      "author": "Richerson, Peter; Baldini, Ryan; Bell, Adrian V.; Demps, Kathryn; Frost, Karl; Hillis, Vicken; et al.",
+      "year": 2016,
+      "title": "Cultural group selection plays an essential role in explaining human cooperation: a sketch of the evidence",
+      "journal": "Behavioral and Brain Sciences",
+      "volume": "39",
+      "pages": "e30",
+      "doi": "10.1017/S0140525X1400106X"
+    },
+    {
+      "kind": "paper",
+      "author": "Claidière, Nicolas; Scott-Phillips, Thomas C.; Sperber, Dan",
+      "year": 2014,
+      "title": "How Darwinian is cultural evolution?",
+      "journal": "Philosophical Transactions of the Royal Society B",
+      "volume": "369",
+      "issue": "1642",
+      "pages": "20130368",
+      "doi": "10.1098/rstb.2013.0368"
+    },
+    {
+      "kind": "web",
+      "author": "Lewens, Tim; Buskell, Andrew",
+      "title": "Cultural Evolution",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/evolution-cultural/",
+      "date": "2023-05-22"
+    },
+    {
+      "kind": "paper",
+      "author": "Fracchia, Joseph; Lewontin, R. C.",
+      "year": 1999,
+      "title": "Does culture evolve?",
+      "journal": "History and Theory",
+      "volume": "38",
+      "issue": "4",
+      "pages": "52-78",
+      "doi": "10.1111/0018-2656.00104"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford"
+    },
+    {
+      "kind": "paper",
+      "author": "Boyd, Robert; Richerson, Peter J.; Henrich, Joseph",
+      "year": 2011,
+      "title": "The cultural niche: why social learning is essential for human adaptation",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "108",
+      "issue": "Supplement 2",
+      "pages": "10918-10925",
+      "doi": "10.1073/pnas.1100290108"
+    }
+  ]
+}

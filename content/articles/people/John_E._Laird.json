@@ -1,0 +1,59 @@
+{
+  "title": "John E. Laird",
+  "type": "person",
+  "short": "American computer scientist at the University of Michigan, co-creator with Allen Newell and Paul Rosenbloom of the Soar cognitive architecture.",
+  "aliases": [
+    "John Laird"
+  ],
+  "categories": [
+    "People",
+    "Artificial intelligence",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "16 March 1954",
+    "Nationality": "American",
+    "Fields": "Artificial intelligence, cognitive architecture",
+    "Known for": "The Soar cognitive architecture",
+    "Notable works": "The Soar Cognitive Architecture (2012)"
+  },
+  "lead": [
+    "**John E. Laird** (born 1954) is an American computer scientist on the faculty of the University of Michigan, who created the Soar cognitive architecture at Carnegie Mellon University with Paul Rosenbloom and [[Allen Newell]].[1] In the study of [[Chunking (psychology)]] he is cited because in Soar chunking is the single general learning method: whenever the system solves a sub-problem, it stores the result as a new rule, a chunk, that can be applied directly next time.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Laird was a researcher at Xerox PARC from 1984 to 1986, and then joined the Michigan faculty.[1] He wrote The Soar Cognitive Architecture (MIT Press, 2012).[1] He is a fellow of the ACM, the AAAI, the Cognitive Science Society and the AAAS.[1]"
+      ]
+    },
+    {
+      "title": "Chunking in Soar",
+      "paras": [
+        "With Rosenbloom and Newell he wrote \"Chunking in Soar: The anatomy of a general learning mechanism\" (1986), which sets out how the mechanism works.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Chunking (psychology)",
+    "Allen Newell"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "John E. Laird",
+      "url": "https://en.wikipedia.org/wiki/John_E._Laird"
+    },
+    {
+      "kind": "paper",
+      "author": "Laird, John E.; Rosenbloom, Paul S.; Newell, Allen",
+      "year": 1986,
+      "title": "Chunking in Soar: The anatomy of a general learning mechanism",
+      "journal": "Machine Learning",
+      "volume": "1",
+      "issue": "1",
+      "pages": "11-46",
+      "doi": "10.1007/BF00116249"
+    }
+  ]
+}

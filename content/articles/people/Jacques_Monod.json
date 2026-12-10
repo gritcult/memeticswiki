@@ -1,0 +1,58 @@
+{
+  "title": "Jacques Monod",
+  "type": "person",
+  "short": "French biochemist and molecular biologist (1910 to 1976), Nobel laureate and author of Chance and Necessity (1970), cited as a forerunner of the idea of competing ideas.",
+  "aliases": [
+    "Monod"
+  ],
+  "categories": [
+    "People",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "9 February 1910, Paris",
+    "Died": "31 May 1976, Cannes",
+    "Nationality": "French",
+    "Fields": "Biochemistry; genetics; molecular biology",
+    "Known for": "The lac operon; Chance and Necessity (1970)",
+    "Notable works": "Le hasard et la nécessité (1970)"
+  },
+  "lead": [
+    "**Jacques Monod** (1910 to 1976) was a French biochemist and molecular biologist at the Pasteur Institute who shared the 1965 Nobel Prize in Physiology or Medicine.[1] Douglas Hofstadter's 1983 column on self-replicating ideas traced the notion of competing self-replicating ideas back through the neuroscientist [[Roger Sperry]] (1965) and Monod (1970).[2]"
+  ],
+  "sections": [
+    {
+      "title": "Scientific work",
+      "paras": [
+        "Monod joined the Pasteur Institute in 1943.[1] He shared the 1965 Nobel Prize with François Jacob and André Lwoff for work on the genetic control of enzyme and virus synthesis.[1] With Jacob he studied how the bacterium *E. coli* controls the genes for digesting lactose, in the lac operon, the first model of gene regulation of its kind.[1]"
+      ]
+    },
+    {
+      "title": "Chance and Necessity",
+      "paras": [
+        "*Le hasard et la nécessité* appeared in French in 1970 and in English in 1971, based on lectures given at Pomona College in 1969.[1] Its central argument is that random mutations preserved by selection explain biological complexity without supernatural causes.[1] Hofstadter's chapter \"On Viral Sentences and Self-Replicating Structures\" in *Metamagical Themas* (1985) traces the idea of competing self-replicating ideas back through Monod (1970).[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetics",
+    "Douglas Hofstadter"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Jacques Monod",
+      "url": "https://en.wikipedia.org/wiki/Jacques_Monod"
+    },
+    {
+      "kind": "chapter",
+      "author": "Hofstadter, Douglas R.",
+      "year": 1985,
+      "title": "On Viral Sentences and Self-Replicating Structures",
+      "book": "Metamagical Themas: Questing for the Essence of Mind and Pattern",
+      "publisher": "Basic Books",
+      "place": "New York",
+      "chapter": "3"
+    }
+  ]
+}

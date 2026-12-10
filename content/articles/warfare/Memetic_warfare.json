@@ -1,0 +1,340 @@
+{
+  "title": "Memetic warfare",
+  "type": "concept",
+  "short": "The deliberate use of memes, jokes, slogans and other shareable media to win a contest over narrative, ideas and morale, especially online.",
+  "aliases": [
+    "Meme warfare",
+    "Meme war",
+    "Meme wars",
+    "Memetic war"
+  ],
+  "categories": [
+    "Meme warfare and propaganda",
+    "Memetics",
+    "Internet culture"
+  ],
+  "madru": "Memetic warfare",
+  "infobox": {
+    "Also called": "meme warfare, meme wars",
+    "Field": "Information warfare, strategic communications, memetics",
+    "Early military uses": "Prosser (2006); Hancock (2010); Giesea (2015)",
+    "Related": "[[Information warfare]], [[Psychological operations]], [[Propaganda]], [[Culture jamming]], [[Computational propaganda]]"
+  },
+  "lead": [
+    "**Memetic warfare** is the deliberate use of [[Meme|memes]] (catchphrases, images, jokes, hashtags, symbols and other units of culture that people copy and pass on) to gain an advantage in a conflict over narratives, beliefs and morale. The term joins the vocabulary of [[Memetics|memetics]], which treats ideas as replicators that compete for space in human minds, to the military language of [[Information warfare|information warfare]] and [[Psychological operations|psychological operations]].[1][2]",
+    "The phrase took shape in military writing in the 2000s. A 2006 paper by a United States Marine Corps officer, [[Michael B. Prosser]], proposed a \"Meme Warfare Center\" for military commanders, and in 2015 [[Jeff Giesea]] urged NATO countries to take up memetic warfare in an essay published by the [[NATO Strategic Communications Centre of Excellence]], defining it as competition over narrative, ideas and social control on social media.[1][2] Since then the term has been applied to the online propaganda of the Islamic State, Russian influence operations, the meme campaigns of the 2016 United States presidential election and the information war around Russia's invasion of Ukraine.[3][9][11][18]",
+    "Critics question how much memes actually change minds, note that the word \"meme\" is used loosely, and raise legal and ethical objections to states covertly shaping online culture. Research on the best documented campaigns has found that their measurable effects on attitudes and votes were often small.[13][21]"
+  ],
+  "sections": [
+    {
+      "title": "Definitions",
+      "paras": [
+        "There is no agreed definition. Prosser, writing for the Marine Corps School of Advanced Warfighting, took the word meme from [[Richard Dawkins]], who coined it in [[The Selfish Gene]] (1976) for a unit of cultural transmission or imitation, and argued that ideas could be used as means to attack ideologies, so that meme warfare would be fought in the minds of enemies and, above all, of the undecided.[1][6] Giesea defined memetic warfare as competition over narrative, ideas and social control on a social media battlefield. He described it as a branch of information operations suited to social media and as a digital form of psychological warfare: in his scheme, [[Propaganda|propaganda]] and public diplomacy are its conventional forms, while trolling and PSYOPs are its guerrilla forms.[2] He contrasted it with cyber warfare, which seeks control of data, whereas memetic warfare seeks control of dialogue, narrative and psychological space.[2]",
+        "In ordinary use the term covers a wider range: state propaganda that uses internet humour, covert networks of fake accounts, volunteer campaigns of mockery, and activist attempts to replace one set of slogans with another. Writers differ on whether the word meme is meant in the strict sense of memetic theory, in the looser sense of an [[Internet meme|internet meme]], or simply as a fashionable name for propaganda. The communication scholar [[Limor Shifman]] defines an internet meme as a group of digital items that share content, form or stance, are made with awareness of one another, and are circulated, imitated and changed online by many users, a definition much narrower than Dawkins's.[22]"
+      ]
+    },
+    {
+      "title": "Origins of the term",
+      "paras": [
+        "The notion that ideas spread like contagions, and so could be spread or resisted on purpose, was popularised in the 1990s by books on memetics such as [[Richard Brodie]]'s *[[Virus of the Mind]]* (see [[Mind virus]]). Prosser's bibliography drew on Dawkins, on Brodie and on articles by [[Susan Blackmore]].[1]",
+        "Activists used the language of meme war before military writers did. In *Culture Jam* (1999), [[Kalle Lasn]], co-founder of [[Adbusters]], wrote of \"the meme wars\", argued that whoever has the memes has the power, and called a well-made subversive television spot guerrilla meme warfare.[7] He later used the phrase as the title of an alternative economics textbook, *Meme Wars: The Creative Destruction of Neoclassical Economics* (2012).[8] This activist strand, which descends from [[Culture jamming|culture jamming]] and the [[Détournement|détournement]] of the [[Situationist International]], treats meme war as a way for citizens to fight advertising and corporate media.[7]"
+      ]
+    },
+    {
+      "title": "Military treatments",
+      "paras": [
+        "Prosser's paper, \"Memetics: A Growth Industry in US Military Operations\", was submitted to the School of Advanced Warfighting at Marine Corps University, Quantico, for the degree of Master of Operational Studies in the academic year 2005 to 2006, and is dated 2006 in its report documentation.[1] Its thesis was that the US military needed an alternative mindset that would use all elements of national power to influence the ideological spheres of future enemies by means of memes.[1] It treated insurgent ideology as an epidemic, suggesting that memes could be used like medicine to inoculate populations, and proposed a Meme Warfare Center: a staff organisation that would advise the commander on generating and transmitting memes, backed by analysis of enemy, friendly and non-combatant populations, and that would sit alongside existing information operations, psychological operations and strategic communications.[1] *Vice*'s Motherboard, which reported the paper in 2017, noted that it was a student assignment reflecting only its author's views.[3]",
+        "Interest in tracking memes also reached US defence research. In July 2011 the Defense Advanced Research Projects Agency (DARPA) announced its Social Media in Strategic Communication programme, with more than $40 million set aside, among whose aims was tracking memes across online communities.[4] Motherboard reported that about a year after Prosser's paper DARPA commissioned a four-year memetics study led by [[Robert Finkelstein (roboticist)|Robert Finkelstein]], a researcher with a background in physics and cybernetics, who described a military meme as information that propagates, has impact and persists.[3] Finkelstein presented the subject in a 2011 presentation titled \"Military Memetics\".[5]",
+        "Giesea's essay \"It's Time to Embrace Memetic Warfare\" appeared in the first volume of the NATO centre's journal *Defence Strategic Communications*, dated winter 2015. He wrote that the term had been used on the fringes of foreign policy thinking for about five years, and cited a 2010 article by Brian J. Hancock in the US Army's *Military Intelligence Professional Bulletin* as the first use he had found.[2] He argued that NATO was losing the social media contest with the Islamic State and Russia, and called on the alliance to develop the concept, fund it, adopt a \"memetic mindset\" and clear legal and bureaucratic obstacles. He also asked openly whether juvenile or offensive memes could be justified against a violent enemy, and pointed to US laws against domestic propaganda as a problem on platforms that ignore borders.[2] Giesea himself went on to organise online support for [[Donald Trump]] in 2016, which Motherboard's 2017 coverage of his essay stressed.[3]",
+        "Giesea placed memetic warfare inside existing doctrine, as a form of information operations and of psychological warfare.[2] Related ideas include the Russian concept of [[Reflexive control|reflexive control]] and the popular label [[Fifth-generation warfare|fifth-generation warfare]]; see also [[Information warfare]], [[Psychological operations]] and [[NATO Strategic Communications Centre of Excellence]]."
+      ]
+    },
+    {
+      "title": "Case studies",
+      "paras": []
+    },
+    {
+      "title": "Islamic State online propaganda",
+      "level": 3,
+      "paras": [
+        "The online propaganda of the Islamic State (ISIS) was the problem Giesea's essay set out to answer. In a study published by the Brookings Institution in March 2015, [[J. M. Berger]] and Jonathon Morgan estimated that at least 46,000 Twitter accounts were used by ISIS supporters between September and December 2014, with about 1,000 followers each on average.[9] Giesea argued that official counter-messaging such as the US State Department's \"Think Again, Turn Away\" campaign had failed, and he held up the Japanese users who answered a 2015 ISIS hostage image with parody pictures as an example of mockery blunting propaganda.[2]"
+      ]
+    },
+    {
+      "title": "Russian operations",
+      "level": 3,
+      "paras": [
+        "Journalists described Russian state-linked trolling before the 2016 election. In June 2015 *The New York Times Magazine* reported on the [[Internet Research Agency]] in St Petersburg and its role in hoaxes such as a fabricated chemical plant explosion in Louisiana, spread in September 2014 under the hashtag #ColumbianChemicals.[10] Giesea cited such hoaxes, along with Russian [[Disinformation|disinformation]] about the war in Ukraine, as evidence that the Kremlin was already waging memetic warfare.[2]",
+        "The Mueller report later set out how the agency built fake American accounts and pages across the political spectrum and, by early 2016, favoured Trump and disparaged [[Hillary Clinton]]; Facebook estimated that up to 126 million people might have seen its content.[11] A report for the US Senate by the Oxford Computational Propaganda Project and Graphika found that most of the agency's reach came from unpaid posts rather than advertisements, and that it urged African American voters to boycott the election or to follow wrong voting procedures.[12] See also [[Computational propaganda]] and [[Social bot]]."
+      ]
+    },
+    {
+      "title": "The 2016 US election",
+      "level": 3,
+      "paras": [
+        "Pro-Trump users of [[4chan]]'s /pol/ board and Reddit's r/The_Donald called their own campaign of memes, jokes and harassment during the 2016 election the [[Great Meme War]].[24] Researchers at Data & Society described how these subcultures used memes, trolling and bots to draw the attention of mainstream news media, and how [[Pepe the Frog]], adopted by parts of the alt-right, became news when Hillary Clinton's campaign published an explainer about it and the Anti-Defamation League added it to its database of hate symbols in September 2016.[14][17] A 2018 measurement study of about 160 million images found that /pol/ and r/The_Donald had an outsized influence on which memes spread to larger platforms.[15] In September 2016 The Daily Beast reported that [[Palmer Luckey]], founder of the virtual reality company Oculus, had funded Nimble America, a group that promoted anti-Clinton memes.[16] Book-length accounts include *Meme Wars* (2022) by [[Joan Donovan]], Emily Dreyfuss and Brian Friedberg.[23]"
+      ]
+    },
+    {
+      "title": "The war in Ukraine",
+      "level": 3,
+      "paras": [
+        "After Russia's full-scale invasion of Ukraine in February 2022, memes became an open part of Ukraine's communications. A 2025 study of Ukrainian memetic warfare on Twitter examined the official accounts @Ukraine and @DefenceU alongside the volunteer account @uamemesforces, noting that official state accounts taking part in meme warfare was new for a full-scale war between states; it found that the narrative framing of a meme mattered: tweets with a victim narrative received about twice as many retweets as others, and the response to particular narratives varied with how much assistance a country had given Ukraine.[18]",
+        "Volunteers formed the North Atlantic Fella Organization (NAFO) in May 2022, a loose online group whose members use cartoon Shiba Inu dogs (\"fellas\") as avatars and answer Russian officials and their supporters with mockery rather than point-by-point rebuttal. Custom fella images were sold to raise money for Ukrainian units, and the group drew praise from Ukraine's defence ministry.[19] A Russian diplomat's exasperated reply to one fella in June 2022 was itself turned into a meme.[19]"
+      ]
+    },
+    {
+      "title": "Western covert campaigns",
+      "level": 3,
+      "paras": [
+        "Covert meme campaigns have not been limited to rival powers. In 2022 researchers from Graphika and the Stanford Internet Observatory described a network of fake accounts promoting pro-Western messages in Central Asia and the Middle East, and Meta reported that its investigation had found links to individuals associated with the US military. Most of the posts drew little or no engagement from real users.[20]"
+      ]
+    },
+    {
+      "title": "Criticism",
+      "paras": [
+        "The strongest objection concerns effects. A 2023 study in *Nature Communications* that linked survey responses to Twitter data found that exposure to Internet Research Agency accounts in 2016 was concentrated among a small group of mostly strongly Republican users and was dwarfed by content from domestic media and politicians; it found no evidence of a meaningful relationship between exposure and changes in attitudes, polarisation or voting.[13] The cognitive scientist [[Hugo Mercier]] argues more generally that most attempts at mass persuasion, from propaganda to political advertising, fail, because people check new messages against what they already believe and whom they trust.[21]",
+        "Others object to the vagueness of the concept. The word meme is used for anything from a slogan to a cartoon to a whole ideology, and Prosser's Dawkinsian meme, Finkelstein's broad military definition and Shifman's narrower internet meme do not describe the same thing.[1][3][22] The meme concept itself has long been disputed among scholars of culture (see [[Criticism of memetics]]), so the term can borrow scientific authority that the underlying theory does not have.[22]",
+        "There are also legal and ethical objections. Giesea acknowledged that covert campaigns on global platforms could breach US rules against propaganda aimed at domestic audiences and could backfire, and he asked whether offensive memes could ever be justified.[2] Covert campaigns depend on deception and on imitating genuine grassroots voices (see [[Astroturfing]]); the 2022 takedown of accounts linked to the US military showed that such campaigns can be exposed and may achieve little.[20] Scholars of the alt-right have also noted that framing memes as weapons was part of the self-image of the online groups that harassed opponents in 2016.[24]"
+      ]
+    },
+    {
+      "title": "In MADRU",
+      "paras": [
+        "The MADRU Memetics Wiki presented memetic warfare as the most practical application of memetics: a framework for understanding which factors transfer norms between people, how memes are transplanted, and how to judge whether a propaganda campaign is working. It took the subject to include any conflict in which groups try to introduce new norms or ways of thinking, from wartime propaganda to cultural conflict, and listed topics for study such as which subcultures are open to which memes, how arguments are layered so that they become gradually more extreme, how to defend against such campaigns, and which influential people pass influence on to others.[25] MADRU's idea of [[Memetic transference|memetic transference]] gives one side of it: restricting the transference of memes is a way of controlling the narrative.[26]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Memetic warfare borrows its central assumption from [[Memetics|memetics]]: that ideas compete for limited attention and memory, and that some spread because of properties of the idea, such as simplicity, humour or emotional force, rather than because they are true. Prosser's proposal applied the epidemiological side of memetics, with its talk of infection and inoculation, to counter-insurgency.[1] Later practice owes more to internet culture than to memetic theory: the material is the image macro, the hashtag and the in-joke, and the measures are shares and retweets.[18] The idea links the theoretical study of the [[Meme|meme]] with older concerns of propaganda research and with [[Memetic engineering|memetic engineering]], the deliberate design of ideas meant to spread.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Information warfare",
+    "Psychological operations",
+    "Propaganda",
+    "Great Meme War",
+    "Internet Research Agency",
+    "Computational propaganda",
+    "Culture jamming",
+    "Memetic engineering",
+    "Mind virus",
+    "Jeff Giesea"
+  ],
+  "sources": [
+    {
+      "kind": "thesis",
+      "author": "Prosser, Michael B.",
+      "year": 2006,
+      "title": "Memetics: A Growth Industry in US Military Operations",
+      "publisher": "School of Advanced Warfighting, Marine Corps University, Quantico (Master of Operational Studies)",
+      "url": "https://web.archive.org/web/20180219200439/http://www.dtic.mil/dtic/tr/fulltext/u2/a507172.pdf"
+    },
+    {
+      "kind": "paper",
+      "author": "Giesea, Jeff",
+      "year": 2015,
+      "title": "It's Time to Embrace Memetic Warfare",
+      "journal": "Defence Strategic Communications",
+      "volume": "1",
+      "pages": "67 to 75",
+      "doi": "10.30966/2018.RIGA.1.4",
+      "url": "https://stratcomcoe.org/publications/download/jeff_gisea.pdf"
+    },
+    {
+      "kind": "web",
+      "author": "Siegel, Jacob",
+      "title": "Is America Prepared for Meme Warfare?",
+      "site": "Vice (Motherboard)",
+      "url": "https://www.vice.com/en/article/meme-warfare/",
+      "date": "2017-01-31"
+    },
+    {
+      "kind": "web",
+      "author": "Tarran, Brian",
+      "title": "DARPA sees social media as new theatre of information war",
+      "site": "Research Live",
+      "url": "https://www.research-live.com/article/news/darpa-sees-social-media-as-new-theatre-of-information-war/id/4005667",
+      "date": "2011-07-22"
+    },
+    {
+      "kind": "archive",
+      "author": "Finkelstein, Robert",
+      "title": "Military Memetics (tutorial presentation)",
+      "url": "https://archive.org/details/MilitaryMemetics",
+      "date": "2011-10"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford"
+    },
+    {
+      "kind": "book",
+      "author": "Lasn, Kalle",
+      "year": 2000,
+      "title": "Culture Jam: How to Reverse America's Suicidal Consumer Binge, and Why We Must",
+      "publisher": "Quill (HarperCollins)",
+      "place": "New York",
+      "url": "https://archive.org/stream/media_Culture_Jam/Culture_Jam_djvu.txt"
+    },
+    {
+      "kind": "book",
+      "author": "Lasn, Kalle; Adbusters",
+      "year": 2012,
+      "title": "Meme Wars: The Creative Destruction of Neoclassical Economics",
+      "publisher": "Seven Stories Press",
+      "place": "New York",
+      "url": "https://www.sevenstories.com/books/3305-meme-wars"
+    },
+    {
+      "kind": "web",
+      "author": "Berger, J. M.; Morgan, Jonathon",
+      "title": "The ISIS Twitter Census: Defining and describing the population of ISIS supporters on Twitter",
+      "site": "Brookings Institution",
+      "url": "https://www.brookings.edu/articles/the-isis-twitter-census-defining-and-describing-the-population-of-isis-supporters-on-twitter/",
+      "date": "2015-03-05"
+    },
+    {
+      "kind": "web",
+      "author": "Chen, Adrian",
+      "title": "The Agency",
+      "site": "The New York Times Magazine",
+      "url": "https://www.nytimes.com/2015/06/07/magazine/the-agency.html",
+      "date": "2015-06-02"
+    },
+    {
+      "kind": "web",
+      "author": "Mueller, Robert S., III",
+      "title": "Report on the Investigation into Russian Interference in the 2016 Presidential Election, Volume I",
+      "site": "U.S. Department of Justice",
+      "url": "https://www.justice.gov/archives/sco/file/1373816/dl",
+      "date": "2019-03"
+    },
+    {
+      "kind": "web",
+      "author": "Howard, Philip N.; Ganesh, Bharath; Liotsiou, Dimitra; Kelly, John; François, Camille",
+      "title": "The IRA, Social Media and Political Polarization in the United States, 2012-2018",
+      "site": "Computational Propaganda Research Project, University of Oxford, for the US Senate Select Committee on Intelligence",
+      "url": "https://www.intelligence.senate.gov/sites/default/files/documents/The-IRA-Social-Media-and-Political-Polarization.pdf",
+      "date": "2018-12-17"
+    },
+    {
+      "kind": "paper",
+      "author": "Eady, Gregory; Paskhalis, Tom; Zilinsky, Jan; Bonneau, Richard; Nagler, Jonathan; Tucker, Joshua A.",
+      "year": 2023,
+      "title": "Exposure to the Russian Internet Research Agency foreign influence campaign on Twitter in the 2016 US election and its relationship to attitudes and voting behavior",
+      "journal": "Nature Communications",
+      "volume": "14",
+      "doi": "10.1038/s41467-022-35576-9"
+    },
+    {
+      "kind": "web",
+      "author": "Marwick, Alice; Lewis, Rebecca",
+      "title": "Media Manipulation and Disinformation Online",
+      "site": "Data & Society Research Institute",
+      "url": "https://datasociety.net/library/media-manipulation-and-disinfo-online/",
+      "date": "2017-05-15"
+    },
+    {
+      "kind": "paper",
+      "author": "Zannettou, Savvas; Caulfield, Tristan; Blackburn, Jeremy; De Cristofaro, Emiliano; Sirivianos, Michael; Stringhini, Gianluca; Suarez-Tangil, Guillermo",
+      "year": 2018,
+      "title": "On the Origins of Memes by Means of Fringe Web Communities",
+      "journal": "Proceedings of the Internet Measurement Conference 2018",
+      "pages": "188 to 202",
+      "doi": "10.1145/3278532.3278550"
+    },
+    {
+      "kind": "web",
+      "author": "Collins, Ben; Resnick, Gideon",
+      "title": "Palmer Luckey: The Facebook Near-Billionaire Secretly Funding Trump's Meme Machine",
+      "site": "The Daily Beast",
+      "url": "https://www.thedailybeast.com/articles/2016/09/22/palmer-luckey-the-facebook-billionaire-secretly-funding-trump-s-meme-machine.html",
+      "date": "2016-09-22"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Pepe the Frog meme added to ADL hate database",
+      "site": "Jewish Telegraphic Agency",
+      "url": "https://www.jta.org/2016/09/28/default/pepe-the-frog-meme-added-to-adl-hate-database",
+      "date": "2016-09-28"
+    },
+    {
+      "kind": "paper",
+      "author": "Mejova, Yelena; Capozzi, Arthur; Monti, Corrado; De Francisci Morales, Gianmarco",
+      "year": 2025,
+      "title": "Narratives of War: Ukrainian Memetic Warfare on Twitter",
+      "journal": "Proceedings of the ACM on Human-Computer Interaction",
+      "volume": "9",
+      "issue": "2",
+      "doi": "10.1145/3711037",
+      "url": "https://arxiv.org/abs/2309.08363"
+    },
+    {
+      "kind": "web",
+      "author": "Smalley, Suzanne",
+      "title": "How one group of 'fellas' is winning the meme war in support of Ukraine",
+      "site": "CyberScoop",
+      "url": "https://cyberscoop.com/nafo-fellas-and-their-memes-ukraine/",
+      "date": "2022-10-05"
+    },
+    {
+      "kind": "web",
+      "author": "VOA News",
+      "title": "Meta Report: US Military Behind Online Influence Campaign Targeting Central Asia, Middle East",
+      "site": "Voice of America",
+      "url": "https://www.voanews.com/a/meta-report-us-military-behind-online-influence-campaign-targeting-central-asia-middle-east/6848112.html",
+      "date": "2022-11-23"
+    },
+    {
+      "kind": "book",
+      "author": "Mercier, Hugo",
+      "year": 2020,
+      "title": "Not Born Yesterday: The Science of Who We Trust and What We Believe",
+      "publisher": "Princeton University Press",
+      "place": "Princeton",
+      "isbn": "978-0-691-17870-7"
+    },
+    {
+      "kind": "book",
+      "author": "Shifman, Limor",
+      "year": 2014,
+      "title": "Memes in Digital Culture",
+      "publisher": "MIT Press",
+      "place": "Cambridge, Massachusetts",
+      "isbn": "978-0-262-52543-5"
+    },
+    {
+      "kind": "book",
+      "author": "Donovan, Joan; Dreyfuss, Emily; Friedberg, Brian",
+      "year": 2022,
+      "title": "Meme Wars: The Untold Story of the Online Battles Upending Democracy in America",
+      "publisher": "Bloomsbury Publishing"
+    },
+    {
+      "kind": "paper",
+      "author": "Dafaure, Maxime",
+      "year": 2020,
+      "title": "The \"Great Meme War:\" the Alt-Right and its Multifarious Enemies",
+      "journal": "Angles: New Perspectives on the Anglophone World",
+      "doi": "10.4000/angles.369",
+      "url": "https://journals.openedition.org/angles/369"
+    },
+    {
+      "kind": "madru",
+      "page": "Memetic warfare"
+    },
+    {
+      "kind": "post",
+      "id": "1032302284884123648",
+      "q": "restricting memetic transference => controlling narrative"
+    }
+  ]
+}

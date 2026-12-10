@@ -1,0 +1,172 @@
+{
+  "title": "Stephen Shennan",
+  "type": "person",
+  "short": "British archaeologist (born 1949) at UCL, a founder of Darwinian archaeology and author of Genes, Memes and Human History (2002).",
+  "aliases": [
+    "Stephen J. Shennan",
+    "Shennan"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "9 May 1949",
+    "Nationality": "British",
+    "Fields": "Archaeology, cultural evolution",
+    "Institutions": "UCL Institute of Archaeology",
+    "Education": "Fitzwilliam College, Cambridge (BA 1971, PhD 1977)",
+    "Known for": "Darwinian archaeology; neutral models of cultural change; evolutionary study of the European Neolithic",
+    "Notable works": "Genes, Memes and Human History (2002); \"Random drift and culture change\" (2004, with Bentley and Hahn); The First Farmers of Europe (2018)"
+  },
+  "lead": [
+    "**Stephen Shennan** (born 1949) is a British archaeologist, professor of theoretical archaeology at University College London since 1996 and director of the UCL Institute of Archaeology from 2005 to 2014, whose research applies evolutionary theory to the archaeological record.[1][2]",
+    "His book Genes, Memes and Human History: Darwinian Archaeology and Cultural Evolution (2002) treated culture as an inheritance system and set out how archaeologists could study its evolution, while rejecting the strict gene-like model of the [[Meme|meme]].[3][4] He has also modelled random [[Memetic drift|drift]] in the choice of pottery decoration, and philosophers of [[Cultural evolution|cultural evolution]] single out his work on cultural transmission as significant research that takes the [[Meme's-eye view|meme's-eye view]].[5][6]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Shennan was born on 9 May 1949. He studied archaeology at Fitzwilliam College, Cambridge, taking a BA in 1971 and a PhD in 1977.[2][1] He became professor of theoretical archaeology at UCL in 1996 and directed its Institute of Archaeology from 2005 to 2014.[2] He was elected a Fellow of the British Academy in 2006 and received the Royal Anthropological Institute's Huxley Medal in 2021.[2] His research applies evolutionary ecology and the cladistic methods of biology to archaeology, and his books include the textbook Quantifying Archaeology and The First Farmers of Europe: An Evolutionary Perspective (2018).[2][11]"
+      ]
+    },
+    {
+      "title": "Genes, Memes and Human History",
+      "paras": [
+        "Published by Thames & Hudson in 2002, the book argued that archaeology should explain human history with Darwinian principles of inheritance, competition and response to changing resources, and criticised the explanations centred on individual agency that had prevailed among prehistorians since the 1980s.[3][4] Shennan treated culture as an inheritance system in which people acquire behaviour from others by teaching or imitation, and used life history theory to connect what individuals do with patterns in whole populations.[4]",
+        "Despite its title, the book did not adopt [[Richard Dawkins]]'s memes as gene-like [[Replicator|replicators]]. Because information can change as it is passed on, Shennan proposed instead several modes of transmission, each able to alter the rate and tempo of cultural change.[4] Its case studies ranged over gender and sexual selection, the origins of inequality and property, inter-group violence, and the late Linear Pottery culture of Neolithic Europe, where he argued that communities reaching local population limits changed their social strategies and their pottery.[4] The reviewer Paul Pettitt called it \"required reading for archaeologists of all levels\"; the philosopher [[Kim Sterelny]] reviewed it in Mind & Language.[4][12]"
+      ]
+    },
+    {
+      "title": "Drift and cultural transmission",
+      "paras": [
+        "With R. Alexander Bentley and Matthew Hahn, Shennan extended a neutral model of [[Memetic drift|cultural drift]] in 2004 to archaeological pottery decoration and technology patents, and concluded that many cultural and economic choices reflect value-neutral decisions.[5]",
+        "In a 2011 review he described archaeology's \"inverse problem\": where experimenters and modellers can observe transmission directly, archaeologists see only its residues and must infer the processes that produced them, much as population geneticists look for traces of selection against a background of drift, and he stressed the role of demography in those processes.[8] He also edited Pattern and Process in Cultural Evolution (2009) and reviewed [[Peter Richerson]] and [[Robert Boyd]]'s [[Not by Genes Alone]] for Biology and Philosophy.[10][9]"
+      ]
+    },
+    {
+      "title": "Reception",
+      "paras": [
+        "In their 2023 survey of cultural evolution, the philosophers [[Tim Lewens]] and Andrew Buskell, while noting that memetics had not become well established in scientific circles, named Shennan's 2008 paper on canoes and cultural evolution and his 2011 review as significant work that takes the meme's-eye view.[6][7][8]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cultural evolution",
+    "Memetic drift",
+    "Meme's-eye view",
+    "Dual inheritance theory",
+    "Not by Genes Alone"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Stephen Shennan (Q7610510)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q7610510"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Stephen Shennan",
+      "url": "https://en.wikipedia.org/wiki/Stephen_Shennan"
+    },
+    {
+      "kind": "book",
+      "author": "Shennan, Stephen",
+      "year": 2002,
+      "title": "Genes, Memes and Human History: Darwinian Archaeology and Cultural Evolution",
+      "publisher": "Thames & Hudson",
+      "place": "London",
+      "isbn": "0-500-05118-6"
+    },
+    {
+      "kind": "web",
+      "author": "Pettitt, Paul",
+      "title": "Look to Darwin, not skeletons",
+      "site": "Times Higher Education",
+      "url": "https://www.timeshighereducation.com/node/85321",
+      "date": "2003-07-25"
+    },
+    {
+      "kind": "paper",
+      "author": "Bentley, R. Alexander; Hahn, Matthew W.; Shennan, Stephen J.",
+      "year": 2004,
+      "title": "Random drift and culture change",
+      "journal": "Proceedings of the Royal Society of London. Series B: Biological Sciences",
+      "volume": "271",
+      "issue": "1547",
+      "pages": "1443-1450",
+      "doi": "10.1098/rspb.2004.2746"
+    },
+    {
+      "kind": "web",
+      "author": "Lewens, Tim; Buskell, Andrew",
+      "title": "Cultural Evolution",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/evolution-cultural/",
+      "date": "2023-05-22"
+    },
+    {
+      "kind": "paper",
+      "author": "Shennan, Stephen",
+      "year": 2008,
+      "title": "Canoes and cultural evolution",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "105",
+      "issue": "9",
+      "pages": "3175-3176",
+      "doi": "10.1073/pnas.0800666105"
+    },
+    {
+      "kind": "paper",
+      "author": "Shennan, Stephen",
+      "year": 2011,
+      "title": "Descent with modification and the archaeological record",
+      "journal": "Philosophical Transactions of the Royal Society B: Biological Sciences",
+      "volume": "366",
+      "issue": "1567",
+      "pages": "1070-1079",
+      "doi": "10.1098/rstb.2010.0380"
+    },
+    {
+      "kind": "paper",
+      "author": "Shennan, Stephen",
+      "year": 2008,
+      "title": "Not by Genes Alone: How Culture Transformed Human Evolution, by Peter J. Richerson and Robert Boyd",
+      "journal": "Biology and Philosophy",
+      "volume": "23",
+      "issue": "2",
+      "pages": "293-299",
+      "doi": "10.1007/s10539-005-9007-5"
+    },
+    {
+      "kind": "book",
+      "author": "Shennan, Stephen (ed.)",
+      "year": 2009,
+      "title": "Pattern and Process in Cultural Evolution",
+      "publisher": "University of California Press",
+      "place": "Berkeley",
+      "isbn": "978-0-520-25599-9"
+    },
+    {
+      "kind": "book",
+      "author": "Shennan, Stephen",
+      "year": 2018,
+      "title": "The First Farmers of Europe: An Evolutionary Perspective",
+      "publisher": "Cambridge University Press",
+      "place": "Cambridge",
+      "isbn": "978-1-108-42292-5"
+    },
+    {
+      "kind": "paper",
+      "author": "Sterelny, Kim",
+      "year": 2004,
+      "title": "Genes, Memes and Human History",
+      "journal": "Mind & Language",
+      "volume": "19",
+      "issue": "2",
+      "pages": "249-257",
+      "doi": "10.1111/j.1468-0017.2004.00257.x"
+    }
+  ]
+}

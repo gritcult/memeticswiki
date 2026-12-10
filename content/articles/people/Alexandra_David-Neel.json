@@ -1,0 +1,67 @@
+{
+  "title": "Alexandra David-Néel",
+  "short": "French explorer and writer (1868 to 1969) whose 1929 book on Tibet did most to shape the Western idea of the tulpa.",
+  "aliases": [
+    "Alexandra David-Neel"
+  ],
+  "infobox": {
+    "Born": "24 October 1868",
+    "Died": "8 September 1969",
+    "Nationality": "French",
+    "Fields": "Exploration, Buddhism, writing",
+    "Known for": "Popularising the tulpa in the West; Magic and Mystery in Tibet"
+  },
+  "lead": [
+    "**Alexandra David-Néel** (1868 to 1969) was a French explorer, Buddhist, anarchist and writer.[1] She is central to the history of the [[Tulpa]], an entity said to be created by thought, because her account of Tibetan magic did the most to fix the idea in Western minds.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "The tulpa in Western writing",
+      "paras": [
+        "The word tulpa is borrowed from Tibetan, but scholars have shown that the idea as it is known in the West was built mainly by European and American writers of the early twentieth century, above all David-Néel, and not taken directly from Tibetan Buddhist teaching.[2][3]",
+        "The modern idea comes chiefly from her Mystiques et magiciens du Thibet (1929), translated as Magic and Mystery in Tibet.[4][3] She described tulpas as magical formations produced by powerful concentration of thought, and told how she had tried the practice herself, creating the phantom of a jolly monk in the manner of Friar Tuck.[4][3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Tulpa"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Alexandra David-Néel (Q230456)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q230456"
+    },
+    {
+      "kind": "paper",
+      "author": "Mikles, Natasha L.; Laycock, Joseph P.",
+      "year": 2015,
+      "title": "Tracking the Tulpa: Exploring the 'Tibetan' Origins of a Contemporary Paranormal Idea",
+      "journal": "Nova Religio",
+      "volume": "19",
+      "issue": "1",
+      "pages": "87-97",
+      "doi": "10.1525/nr.2015.19.1.87"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Tulpa",
+      "url": "https://en.wikipedia.org/wiki/Tulpa"
+    },
+    {
+      "kind": "book",
+      "author": "David-Néel, Alexandra",
+      "year": 2000,
+      "title": "Magic and Mystery in Tibet",
+      "publisher": "Book Tree",
+      "place": "Escondido, California",
+      "isbn": "1-58509-097-2"
+    }
+  ],
+  "type": "person",
+  "categories": [
+    "People",
+    "Occult and esoteric"
+  ]
+}

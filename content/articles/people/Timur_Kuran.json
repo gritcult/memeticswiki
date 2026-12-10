@@ -1,0 +1,60 @@
+{
+  "title": "Timur Kuran",
+  "type": "person",
+  "short": "Turkish-American economist and political scientist (born 1954) who coined preference falsification and co-developed the availability cascade.",
+  "aliases": [
+    "Kuran"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "Memes and markets"
+  ],
+  "infobox": {
+    "Born": "1954",
+    "Nationality": "Turkish-American",
+    "Fields": "Economics; political science; Islamic studies",
+    "Known for": "Preference falsification; availability cascades",
+    "Notable works": "Private Truths, Public Lies (1995); Availability Cascades and Risk Regulation (1999, with Cass Sunstein)"
+  },
+  "lead": [
+    "**Timur Kuran** (born 1954) is a Turkish-American economist and political scientist at Duke University.[1] In memetics he is cited for the [[Availability cascade]], a self-reinforcing process of collective belief formation that he and the legal scholar [[Cass Sunstein]] described in 1999, as an extension of the [[Information cascade]] to public opinion.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Kuran was born in New York City, took a BA at Princeton in 1977 and a PhD at Stanford in 1982, and has taught at Duke since 2007, after teaching at the University of Southern California.[1] His work covers political economy, economic history and Middle East and Islamic studies.[1]"
+      ]
+    },
+    {
+      "title": "Preference falsification and availability cascades",
+      "paras": [
+        "Kuran coined the term preference falsification in a 1987 article, and his book Private Truths, Public Lies (1995) is the main statement of the idea.[1] With Sunstein he described availability cascades: a claim gains credibility as it is repeated more often in public discourse, partly because people learn from others' apparent beliefs and partly because they adjust what they say in public to protect their reputations.[2] Their paper discusses how such cascades can drive mass concern over minor risks.[1][2]",
+        "His later books include Islam and Mammon (2004) and The Long Divergence (2011).[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Information cascade",
+    "Cass Sunstein"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Timur Kuran",
+      "url": "https://en.wikipedia.org/wiki/Timur_Kuran"
+    },
+    {
+      "kind": "paper",
+      "author": "Kuran, Timur; Sunstein, Cass R.",
+      "year": 1999,
+      "title": "Availability Cascades and Risk Regulation",
+      "journal": "Stanford Law Review",
+      "volume": "51",
+      "issue": "4",
+      "pages": "683-768",
+      "doi": "10.2307/1229439"
+    }
+  ]
+}

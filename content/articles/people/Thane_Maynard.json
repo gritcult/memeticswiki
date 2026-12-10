@@ -1,0 +1,58 @@
+{
+  "title": "Thane Maynard",
+  "type": "person",
+  "short": "American zoologist and director of the Cincinnati Zoo and Botanical Garden, who explained the zoo's decision to shoot the gorilla Harambe.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Internet memes"
+  ],
+  "infobox": {
+    "Nationality": "American",
+    "Fields": "Zoology; broadcasting",
+    "Known for": "Director of the Cincinnati Zoo and Botanical Garden"
+  },
+  "lead": [
+    "**Thane Maynard** is an American zookeeper and author who has directed the Cincinnati Zoo and Botanical Garden since 2007.[1] He appears in the history of the [[Harambe]] meme as the zoo's spokesman after the gorilla was shot.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Harambe",
+      "paras": [
+        "Maynard said the decision to shoot was made because a child's life was in danger.[2] The boy was treated for minor injuries, and the county prosecutor decided that no charges were warranted.[3]"
+      ]
+    },
+    {
+      "title": "Other work",
+      "paras": [
+        "He hosts the syndicated radio programme The 90-Second Naturalist and co-wrote Hope for Animals and Their World with Jane Goodall and Gail Hudson.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Harambe"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Thane Maynard",
+      "url": "https://en.wikipedia.org/wiki/Thane_Maynard"
+    },
+    {
+      "kind": "web",
+      "author": "Brown, Keely; Ogwude, Haadiza",
+      "title": "How did Harambe die? Remembering the Cincinnati Zoo gorilla 7 years after his death",
+      "site": "FOX19",
+      "url": "https://www.fox19.com/2023/05/28/how-did-harambe-die-remembering-cincinnati-zoo-gorilla-7-years-after-his-death/",
+      "date": "2023-05-28"
+    },
+    {
+      "kind": "web",
+      "author": "Associated Press",
+      "title": "Not amused by Harambe memes, Cincinnati Zoo pulls its Twitter accounts",
+      "site": "MPR News",
+      "url": "https://www.mprnews.org/story/2016/08/23/cincinnati-zoo-twitter-accounts-gone-amid-harambe-comments",
+      "date": "2016-08-23"
+    }
+  ]
+}

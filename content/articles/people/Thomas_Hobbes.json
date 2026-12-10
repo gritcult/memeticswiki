@@ -1,0 +1,61 @@
+{
+  "title": "Thomas Hobbes",
+  "type": "person",
+  "short": "English philosopher (1588 to 1679) whose Leviathan states a blunt nominalism about universals.",
+  "aliases": [
+    "Hobbes"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "5 April 1588",
+    "Died": "4 December 1679",
+    "Nationality": "English",
+    "Fields": "Political philosophy, metaphysics",
+    "Known for": "Leviathan; nominalism about universals",
+    "Notable works": "Leviathan (1651); De Cive; De Corpore"
+  },
+  "lead": [
+    "**Thomas Hobbes** (1588 to 1679) was an English philosopher, born at Westport near Malmesbury and educated at the University of Oxford, best known for *Leviathan* (1651).[1] He appears in the history of [[Nominalism]] for his plain statement of the view that universals are only names.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Nominalism",
+      "paras": [
+        "Hobbes wrote in *Leviathan* (1651) that there is 'nothing in the world Universall but Names', since the things named are each individual and singular.[2] [[John Locke]] agreed that generality belongs only to words and ideas but explained general ideas by abstraction, while [[George Berkeley]] and [[David Hume]] kept the particularism and rejected abstract ideas.[3] The remark is a standard citation in the [[Problem of universals]].[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Nominalism",
+    "Problem of universals",
+    "Abstract ideas"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Thomas Hobbes (Q37621)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q37621"
+    },
+    {
+      "kind": "archive",
+      "author": "Hobbes, Thomas",
+      "year": 1651,
+      "title": "Leviathan, chapter 4: Of Speech",
+      "site": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/3207"
+    },
+    {
+      "kind": "archive",
+      "author": "Locke, John",
+      "year": 1689,
+      "title": "An Essay Concerning Human Understanding, Book III, chapter iii: Of General Terms",
+      "site": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10616"
+    }
+  ]
+}

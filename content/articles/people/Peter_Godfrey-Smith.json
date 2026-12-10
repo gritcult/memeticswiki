@@ -1,0 +1,117 @@
+{
+  "title": "Peter Godfrey-Smith",
+  "type": "person",
+  "short": "Australian philosopher of biology and mind (born 1965) who argued that replicators are a special case of natural selection and analysed when culture evolves.",
+  "aliases": [
+    "Godfrey-Smith",
+    "P. Godfrey-Smith"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "1965, Sydney",
+    "Nationality": "Australian",
+    "Fields": "Philosophy of biology, philosophy of mind, philosophy of science",
+    "Institutions": "Stanford University; Australian National University; Harvard University; CUNY Graduate Center; University of Sydney",
+    "Education": "University of California, San Diego (PhD, 1991)",
+    "Known for": "Darwinian populations; critique of the [[Replicator|replicator]] concept; work on cephalopod minds",
+    "Notable works": "\"The Replicator in Retrospect\" (2000); Darwinian Populations and Natural Selection (2009); \"Darwinism and cultural change\" (2012); Other Minds (2016)"
+  },
+  "lead": [
+    "**Peter Godfrey-Smith** (born 1965) is an Australian philosopher of science, professor of history and philosophy of science at the University of Sydney, who works on the philosophy of biology and the evolution of the mind and is known to a wide public for Other Minds (2016), on the octopus and the origins of consciousness.[1][2]",
+    "In the theory behind memetics he is one of the leading critics of the [[Replicator|replicator]] framework. He argued that evolution by natural selection needs only variation, differences in fitness and heritability, so that the replicators of [[Richard Dawkins]] and David Hull describe a special case, and he distinguished several possible modes of cultural evolution resting on different empirical assumptions.[3][4][5][6]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Godfrey-Smith was born in Sydney in 1965.[1] He took a PhD in philosophy at the University of California, San Diego, in 1991, with a thesis on teleonomy and the philosophy of mind supervised by Philip Kitcher.[2] He has taught at Stanford, the Australian National University, Harvard, where he became a professor of philosophy in 2006, and the Graduate Center of the City University of New York, before returning to the University of Sydney.[2] He was elected to the American Philosophical Society in 2022.[2]",
+        "His books include Complexity and the Function of Mind in Nature (1996), the textbook Theory and Reality (2003), Darwinian Populations and Natural Selection (2009), which won the Lakatos Award, Philosophy of Biology (2014), and a trilogy for general readers on animal minds and the history of life: Other Minds (2016), Metazoa (2020) and Living on Earth (2024).[2]"
+      ]
+    },
+    {
+      "title": "Replicators and Darwinian populations",
+      "paras": [
+        "In \"The Replicator in Retrospect\" (2000) Godfrey-Smith set the replicator approach, which explains evolution through entities that make copies of themselves, against an older recipe for natural selection that asks only for a population with variation, fitness differences and heritability, the conditions given by [[Richard Lewontin]] in 1970.[3][4] On his view replication is one way of meeting the heritability condition, not a requirement, and evolution can occur without it, so that replicator-based accounts of [[Universal Darwinism|universal Darwinism]] and of the [[Replicator and vehicle|replicator and vehicle]] distinction describe a special case.[3][4]",
+        "Darwinian Populations and Natural Selection (2009) developed the point. He treated the replicator and interactor analysis as \"picking out a special case\" of what the classical view covers, and held that paradigm cases of selection involve a population of entities that reproduce.[4][5] He also proposed a taxonomy of reproducers as simple, collective or scaffolded, and placed sociocultural change in the scaffolded category.[4][5]"
+      ]
+    },
+    {
+      "title": "Cultural evolution",
+      "paras": [
+        "In \"Darwinism and cultural change\" (2012) Godfrey-Smith argued that both friends and critics of evolutionary approaches to culture had underestimated how much depends on the grain of analysis: different patterns of explanation apply at different scales, and he distinguished three possible modes of cultural evolution, each with its own empirical assumptions.[6]",
+        "He also took up a point from [[Robert Boyd]] and [[Peter Richerson]]'s criticism of memes. A copy of a gene can be traced to a single parent, but people rarely copy an idea from one source; a belief in God is usually acquired from many believers, not from one earlier token. Where cultural variants have many parents in this way, there are no clear lineages, and nothing like Mendel's laws should be expected for culture.[7][6] The argument is one of the standard objections in the [[Criticism of memetics|criticism of memetics]].[7]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Replicator",
+    "Replicator and vehicle",
+    "Universal Darwinism",
+    "Criticism of memetics",
+    "Richard Lewontin"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Peter Godfrey-Smith (Q7174267)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q7174267"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Peter Godfrey-Smith",
+      "url": "https://en.wikipedia.org/wiki/Peter_Godfrey-Smith"
+    },
+    {
+      "kind": "paper",
+      "author": "Godfrey-Smith, Peter",
+      "year": 2000,
+      "title": "The Replicator in Retrospect",
+      "journal": "Biology and Philosophy",
+      "volume": "15",
+      "issue": "3",
+      "pages": "403-423",
+      "doi": "10.1023/A:1006704301415"
+    },
+    {
+      "kind": "web",
+      "author": "Wilkins, John S.; Bourrat, Pierrick",
+      "title": "Replication and Reproduction",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/replication/",
+      "date": "2022-10-27"
+    },
+    {
+      "kind": "book",
+      "author": "Godfrey-Smith, Peter",
+      "year": 2009,
+      "title": "Darwinian Populations and Natural Selection",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "isbn": "978-0-19-955204-7"
+    },
+    {
+      "kind": "paper",
+      "author": "Godfrey-Smith, Peter",
+      "year": 2012,
+      "title": "Darwinism and cultural change",
+      "journal": "Philosophical Transactions of the Royal Society B: Biological Sciences",
+      "volume": "367",
+      "issue": "1599",
+      "pages": "2160-2170",
+      "doi": "10.1098/rstb.2012.0118"
+    },
+    {
+      "kind": "web",
+      "author": "Lewens, Tim; Buskell, Andrew",
+      "title": "Cultural Evolution",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/evolution-cultural/",
+      "date": "2023-05-22"
+    }
+  ]
+}

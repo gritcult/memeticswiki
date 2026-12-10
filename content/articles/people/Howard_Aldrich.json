@@ -1,0 +1,57 @@
+{
+  "title": "Howard Aldrich",
+  "type": "person",
+  "short": "American sociologist (born 1943), emeritus professor at the University of North Carolina at Chapel Hill and co-author of a 2008 defence of generalized Darwinism.",
+  "aliases": [
+    "Howard E. Aldrich",
+    "Aldrich"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Born": "1943",
+    "Nationality": "American",
+    "Fields": "Sociology; entrepreneurship; evolutionary theory in organisations",
+    "Notable works": "Organizations and Environments (1979); Organizations Evolving (1999)"
+  },
+  "lead": [
+    "**Howard E. Aldrich** (born 1943) is an American sociologist, Kenan Professor of Sociology Emeritus at the University of North Carolina at Chapel Hill, who studies entrepreneurship, team formation and the evolution of organisations.[1] He is one of the six authors of \"In defence of generalized Darwinism\" (2008), an argument for applying Darwinian explanation to social and economic entities.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Generalized Darwinism",
+      "paras": [
+        "Aldrich, [[Geoffrey Hodgson]], David Hull and others defended a generalised Darwinism for social and economic entities in the Journal of Evolutionary Economics in 2008, arguing that critics confuse generalisation with analogy and wrongly assume that it implies biological reductionism.[2] The other authors were Thorbjørn Knudsen, Joel Mokyr and Viktor Vanberg.[2] The argument belongs to the wider debate over [[Universal Darwinism]]."
+      ]
+    },
+    {
+      "title": "Other work",
+      "paras": [
+        "Aldrich taught at Cornell University before moving to North Carolina, and is a research associate at Duke University's Fuqua School of Business.[1] His books include *Organizations and Environments* (1979) and *Organizations Evolving*, whose first edition appeared in 1999, with later editions in 2006 with Martin Ruef and in 2020 with Ruef and Stephen Lippmann.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Universal Darwinism"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Howard E. Aldrich",
+      "url": "https://en.wikipedia.org/wiki/Howard_E._Aldrich"
+    },
+    {
+      "kind": "paper",
+      "author": "Aldrich, Howard E.; Hodgson, Geoffrey M.; Hull, David L.; Knudsen, Thorbjørn; Mokyr, Joel; Vanberg, Viktor J.",
+      "year": 2008,
+      "title": "In defence of generalized Darwinism",
+      "journal": "Journal of Evolutionary Economics",
+      "volume": "18",
+      "issue": "5",
+      "pages": "577-596",
+      "doi": "10.1007/s00191-008-0110-z"
+    }
+  ]
+}

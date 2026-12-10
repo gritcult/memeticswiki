@@ -1,0 +1,51 @@
+{
+  "title": "Vladimir Putin",
+  "type": "person",
+  "short": "President of Russia, named in studies of Russian influence operations and of Prigozhin's Internet Research Agency.",
+  "aliases": [
+    "President Vladimir Putin"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "7 October 1952",
+    "Nationality": "Russian",
+    "Fields": "Politics",
+    "Known for": "President of Russia"
+  },
+  "lead": [
+    "**Vladimir Putin** (born 1952) is a Russian politician, born in Leningrad, who has served as President of the Russian Federation and earlier worked for the KGB.[1] He is named in work on [[Meme warfare]] and online influence operations because the [[Internet Research Agency]], a Russian organisation, was financed by [[Yevgeny Prigozhin]], who was widely reported to have ties to him.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Role in the literature",
+      "paras": [
+        "The Mueller report describes the Internet Research Agency as a Russian organisation funded until at least February 2018 by Prigozhin and two Concord companies, and notes that Prigozhin was widely reported to have ties to President Putin.[2] The agency's 2016 campaign on social media is a standard case in studies of [[Computational propaganda]] and [[Memetic warfare]].[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Internet Research Agency",
+    "Memetic warfare",
+    "Computational propaganda"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Vladimir Putin (Q7747)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q7747"
+    },
+    {
+      "kind": "web",
+      "author": "Mueller, Robert S., III",
+      "title": "Report on the Investigation into Russian Interference in the 2016 Presidential Election, Volume I",
+      "site": "U.S. Department of Justice",
+      "url": "https://www.justice.gov/archives/sco/file/1373816/dl",
+      "date": "2019-03",
+      "pages": "4, 14 to 29"
+    }
+  ]
+}

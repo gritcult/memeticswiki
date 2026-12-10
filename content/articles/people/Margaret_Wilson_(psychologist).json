@@ -1,0 +1,50 @@
+{
+  "title": "Margaret Wilson (psychologist)",
+  "type": "person",
+  "short": "Psychologist who wrote the 2002 review \"Six views of embodied cognition\" at the University of California, Santa Cruz.",
+  "aliases": [
+    "Margaret Wilson",
+    "Margaret Wilson (cognitive scientist)"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Fields": "Psychology; embodied cognition",
+    "Notable works": "\"Six views of embodied cognition\" (2002)"
+  },
+  "lead": [
+    "**Margaret Wilson** is a psychologist known for \"Six views of embodied cognition\", published in Psychonomic Bulletin and Review in 2002, which she wrote in the Department of Psychology at the University of California, Santa Cruz.[1][2] The review is much cited in the literature on [[Embodied cognition]] because it separates the several claims that are made under that banner."
+  ],
+  "sections": [
+    {
+      "title": "Six views of embodied cognition",
+      "paras": [
+        "Wilson separated six distinct claims: that cognition is situated in a real environment; that it is time-pressured; that people off-load cognitive work onto the environment; that the environment is part of the cognitive system; that cognition is for action; and that offline cognition, such as memory and imagination, is body-based.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Embodied cognition"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Wilson, Margaret",
+      "year": 2002,
+      "title": "Six views of embodied cognition",
+      "journal": "Psychonomic Bulletin and Review",
+      "volume": "9",
+      "issue": "4",
+      "pages": "625-636",
+      "doi": "10.3758/BF03196322"
+    },
+    {
+      "kind": "web",
+      "title": "Six views of embodied cognition (PMID 12613670)",
+      "site": "PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12613670/"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "title": "Hans-Cees Speel",
+  "type": "person",
+  "short": "Delft policy analyst and Journal of Memetics editor who applied memetics to policy making and wrote an early account of the memeplex.",
+  "aliases": [
+    "Hans Cees Speel",
+    "Hans-cees Speel",
+    "H-C. Speel",
+    "Speel"
+  ],
+  "categories": [
+    "People",
+    "History of memetics",
+    "Papers and journals"
+  ],
+  "infobox": {
+    "Fields": "Policy analysis, memetics",
+    "Institutions": "Department of Policy Analysis, Delft University of Technology",
+    "Known for": "A memetic framework for policy making; 'weaseling' and concept-locking; an early written use of the word memeplex",
+    "Notable works": "\"Memetics: On a conceptual framework for cultural evolution\" (1996); \"A Memetic Analysis of Policy Making\" (1997); \"On Memetics and Memes as Brain-Entities\" (1999)"
+  },
+  "lead": [
+    "**Hans-Cees Speel** is a policy analyst who worked in the Department of Policy Analysis at Delft University of Technology in the Netherlands and was one of the editors of the [[Journal of Memetics]].[1][4]",
+    "He was among the first to apply memetics to public administration, treating policy making as a process in which competing proposals are selected, copied and changed.[4] An essay he wrote in 1996, after a talk at the Free University of Brussels, describes religions as groups of mutually supporting memes and calls such a group a [[Memeplex|memeplex]], an early written use of the term that [[Susan Blackmore]] later made standard.[2][9] He also took part in the journal's open debate on what a meme is, arguing against [[Derek Gatherer]] that memes have to be understood as brain entities as well as cultural artefacts.[6]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "In 1995 Speel was a doctoral researcher in policy analysis at Delft, and in January 1996 he described himself as a research assistant in policy analysis at the university's School of Systems Engineering, Policy Analysis and Management.[3][2] His 1997 paper in the Journal of Memetics gives his address as the Department of Policy Analysis in the same faculty.[4] The journal's information page lists him among its editors, alongside his Delft colleague Martin de Jong, [[Francis Heylighen]], [[Bruce Edmonds]], Paul Marsden and [[Aaron Lynch]].[1]"
+      ]
+    },
+    {
+      "title": "Memetics and interdisciplinary language",
+      "paras": [
+        "At the 'Einstein meets Magritte' symposium in Brussels in June 1995 Speel argued that memetics could act as a shared language between disciplines. He defined a meme very broadly, as any replicable object of culture that can spread among people, including ideas, institutions, tacit knowledge, pictures and rules of behaviour, and proposed borrowing three metaphors from biology, evolution, ecology and self-organisation, to connect theories in the social sciences.[3]",
+        "The longer essay that grew out of the talk, dated 12 January 1996, built on the replicator analogy of [[Richard Dawkins]] and [[David Hull]].[2] Using Dawkins's discussion of religion, Speel noted that two kinds of rule recur in many faiths: rules that make believers work to bring others in, and rules that discourage them from questioning. Such co-adapted memes spread better together than apart, and he called the combined group a memeplex.[2] He added that a religion could also spread without competing against rivals, since many believers never choose among faiths at all.[2]"
+      ]
+    },
+    {
+      "title": "Policy making as memetic selection",
+      "paras": [
+        "\"A Memetic Analysis of Policy Making\", in the first volume of the Journal of Memetics (1997), set out a framework based on three ideas from evolutionary biology: interaction, replication and lineage.[4] Proposals for action, together with the people who back them, compete to get into policy plans, and rational, non-rational and other forces all act as selection pressures. Speel presented this as extending [[Herbert A. Simon|Herbert Simon]]'s idea of bounded rationality by limiting still further the part that deliberate reasoning plays.[4]",
+        "His case study was a three-year debate at the University of Nijmegen, ending in 1993, over changes to its regulations that members of the University Council regarded as less democratic; more than 80 documents from the debate served as data.[4] From it he drew a mechanism he called 'weaseling': a word such as 'democracy' can be copied faithfully from a national parliament to a university council while its meaning shifts, so that the same meme carries different senses. Against this he set 'concept-locking', the social means by which people level their interpretations and stabilise a term's meaning.[4] He also distinguished levels of retention, the different status that memes can have once retained: some imply actions that will be taken, while others are only descriptions or arguments.[4]"
+      ]
+    },
+    {
+      "title": "Debates on the meme",
+      "paras": [
+        "In 1997 Speel published a short comment on William Benzon's essay on culture as an evolutionary arena in the Journal of Social and Evolutionary Systems, presenting it as a comment from a biologist.[5] When Derek Gatherer's 1998 paper argued that memes should be treated only as observable cultural artefacts, Speel was one of the commentators, with Aaron Lynch, Francis Heylighen, Paul Marsden, David Hales and [[John S. Wilkins|John Wilkins]].[7] His reply accepted that the memes he studied in policy were almost always texts and phrases, and agreed that memetics needed more empirical work.[6] But he held that cultural artefacts such as words have meaning only by reference to the brain entities that interpret them, so that a word in a text and its counterpart in a mind belong to the same lineage, and he denied that his own definition was limited to memes in the brain.[6]",
+        "With Martin de Jong he gave a paper on \"Mimicry behaviour in social and organisational life\" at the symposium on memetics held within the 15th International Congress on Cybernetics in Namur, Belgium, in August 1998.[8]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Memeplex",
+    "Journal of Memetics",
+    "Derek Gatherer",
+    "Principia Cybernetica Project"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Information about JoM-EMIT",
+      "site": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "url": "http://cfpm.org/jom-emit/about.html"
+    },
+    {
+      "kind": "web",
+      "author": "Speel, Hans-Cees",
+      "title": "Memetics: On a conceptual framework for cultural evolution",
+      "site": "Delft University of Technology (archived)",
+      "url": "http://web.archive.org/web/20000829065840/http://www.sepa.tudelft.nl/webstaf/hanss/einst.asc",
+      "date": "1996-01-12"
+    },
+    {
+      "kind": "web",
+      "author": "Speel, Hans Cees",
+      "title": "Memetics, the way a new worldview can act as an overall-language to promote communication between disciplines (abstract)",
+      "site": "The Evolution of Complexity: Abstracts, Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/Einmag_abstr/HCSpeel.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Speel, Hans-Cees",
+      "year": 1997,
+      "title": "A Memetic Analysis of Policy Making",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "1",
+      "url": "http://cfpm.org/jom-emit/1997/vol1/speel_h-c.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Speel, Hans-Cees",
+      "year": 1997,
+      "title": "Part I: A short comment from a biologist",
+      "journal": "Journal of Social and Evolutionary Systems",
+      "volume": "20",
+      "issue": "3",
+      "pages": "309-314",
+      "doi": "10.1016/s1061-7361(97)90018-7"
+    },
+    {
+      "kind": "paper",
+      "author": "Speel, Hans-Cees",
+      "year": 1999,
+      "title": "On Memetics and Memes as Brain-Entities: a commentary on Gatherer's paper",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "3",
+      "url": "http://cfpm.org/jom-emit/1999/vol3/speel_h-c.html"
+    },
+    {
+      "kind": "web",
+      "title": "JoM-Emit, 1998, Volume 2",
+      "site": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "url": "http://cfpm.org/jom-emit/1998/vol2/index.html"
+    },
+    {
+      "kind": "web",
+      "title": "Symposium on Memetics: Evolutionary Models of Information Transmission, 15th International Congress on Cybernetics, Namur, August 24-28, 1998",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/MEMETSY.html"
+    },
+    {
+      "kind": "book",
+      "author": "Blackmore, Susan",
+      "year": 1999,
+      "title": "The Meme Machine",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "isbn": "0-19-850365-2"
+    }
+  ]
+}

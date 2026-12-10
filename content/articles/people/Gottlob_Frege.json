@@ -1,0 +1,132 @@
+{
+  "title": "Gottlob Frege",
+  "type": "person",
+  "short": "German logician and philosopher (1848 to 1925), founder of modern logic, who held that thoughts are public objects, not private ideas.",
+  "aliases": [
+    "Friedrich Ludwig Gottlob Frege",
+    "Frege"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "8 November 1848, Wismar, Mecklenburg-Schwerin",
+    "Died": "26 July 1925, Bad Kleinen, Germany",
+    "Nationality": "German",
+    "Fields": "Logic, philosophy of mathematics, philosophy of language",
+    "Institutions": "University of Jena",
+    "Education": "University of Jena; University of Göttingen (doctorate, 1873)",
+    "Known for": "Predicate logic; logicism; sense and reference; abstraction principles; thoughts as objects of a third domain",
+    "Notable works": "Begriffsschrift (1879); Die Grundlagen der Arithmetik (1884); \"Über Sinn und Bedeutung\" (1892); Grundgesetze der Arithmetik (1893 and 1903); \"Der Gedanke\" (1918)"
+  },
+  "lead": [
+    "**Friedrich Ludwig Gottlob Frege** (1848 to 1925) was a German logician, mathematician and philosopher who taught mathematics at the University of Jena and is often regarded as the father of analytic philosophy.[1][2] His Begriffsschrift (1879) laid the foundations of modern predicate logic, and his attempt to derive arithmetic from logic led to his distinction between the sense and the reference of expressions.[2][3]",
+    "Frege argued that numbers are neither physical things nor ideas in anyone's mind, and that the thoughts expressed by sentences are likewise objective: shared by everyone who grasps them, unlike the private ideas of each person.[4][5] [[Karl Popper]] later extended this domain of objective contents to cultural products, and the question it raises, whether what passes between minds is a mental state or an abstract content, recurs in debates over the [[Meme|meme]].[4][6]"
+  ],
+  "sections": [
+    {
+      "title": "Life",
+      "paras": [
+        "Frege was born in Wismar, in Mecklenburg-Schwerin, and studied at the University of Jena from 1869, where the physicist Ernst Abbe was his most important teacher, and from 1871 at the University of Göttingen, where he took his doctorate in 1873.[2] He returned to Jena, became an extraordinary professor there in 1879 and taught until he retired in 1918.[2] His work was largely ignored in his lifetime and reached later philosophers mainly through [[Bertrand Russell]], Giuseppe Peano, [[Ludwig Wittgenstein]] and his student Rudolf Carnap.[2]",
+        "A diary from the last year of his life, published in 1994, showed that he then held extreme right-wing and antisemitic opinions, a discovery that had shocked the Frege scholar Michael Dummett when he first read the manuscript in the 1950s.[2] Frege died at Bad Kleinen in 1925.[1][2]"
+      ]
+    },
+    {
+      "title": "Logic and arithmetic",
+      "paras": [
+        "The Begriffsschrift, or concept-script, was a formal notation for pure thought modelled on arithmetic.[3] It introduced quantified variables and with them the core of the predicate calculus, which can express statements of multiple generality, such as \"every boy loves some girl\", that the syllogistic logic of [[Aristotle]] could not handle.[2][3] Its two-dimensional notation found few readers.[3]",
+        "Frege's aim was logicism, the view that arithmetic is a branch of logic. Die Grundlagen der Arithmetik (1884) argued that a statement of number is a claim about a concept, and stated the context principle: the meaning of a word should be sought only in the context of a sentence.[3] In it he noted that expressions such as \"the direction of line a\" are governed by equivalences, so that the direction of a is the direction of b just in case a is parallel to b, a pattern now called an abstraction principle.[4][7] The Grundgesetze der Arithmetik (1893 and 1903) tried to derive arithmetic within his logic using an axiom about the extensions of concepts, Basic Law V.[7][2] In June 1902 Russell wrote to him showing that the law led to a contradiction, now known as Russell's paradox; Frege added a hasty appendix to the second volume proposing a repair, which also failed.[3][2]",
+        "Frege used Basic Law V to derive Hume's principle, which says that the number of Fs equals the number of Gs just in case the Fs and the Gs can be paired off one to one, and his further derivation of arithmetic from that principle made no essential use of the law; the result is called Frege's theorem.[7][2] Since the 1980s philosophers have revived abstraction principles of this kind as a foundation for arithmetic: [[Crispin Wright]] carried out most of the derivation from Hume's principle in 1983, and [[Richard G. Heck Jr.|Richard Heck]] showed in 1993 how little Frege's own proofs depended on Basic Law V.[7][4]"
+      ]
+    },
+    {
+      "title": "Sense, reference and thoughts",
+      "paras": [
+        "In \"Über Sinn und Bedeutung\" (1892) Frege distinguished the reference of an expression, the thing it stands for, from its sense, the way in which that thing is presented.[2][3] \"The morning star\" and \"the evening star\" refer to the same planet, Venus, but have different senses, which explains why \"the morning star is the evening star\" can tell someone something new while \"the morning star is the morning star\" cannot.[3] The sense of a whole sentence he called a thought.[3]",
+        "In the essay \"Der Gedanke\" (1918), translated into English as \"The Thought: A Logical Inquiry\" in 1956, Frege argued against idealism and psychologism that ideas are private to each mind, while thoughts are public and belong to a third domain, distinct both from the external world of the senses and from the inner world of consciousness.[5][4][8] Frege himself did not call such entities abstract; the label was applied as his realism was absorbed into English-language philosophy.[4]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Frege's third domain has a later counterpart in the \"third world\" of [[Karl Popper]], whose objective entities include cultural products such as arguments, theories and works of art.[4] Popper presented this World 3 as the world of culture, the product of the evolution of human minds, which acts back on them through learning.[9]",
+        "The same question of where a shared idea lives arises for the [[Meme|meme]]. [[Richard Dawkins]] proposed in 1982 that a meme should be regarded as a unit of information residing in a brain, and [[Derek Gatherer]] argued in 1998 that memes so defined would have to be abstractions, inferred only from their products, so that memetics should study observable behaviour and artefacts instead.[6] Frege's own answer for thoughts was that they are not in any head: an idea belongs to one person, while a thought can be grasped by many.[5]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstract object",
+    "Abstraction (philosophy)",
+    "Bertrand Russell",
+    "Karl Popper",
+    "Crispin Wright"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Gottlob Frege (Q60028)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q60028"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Gottlob Frege",
+      "url": "https://en.wikipedia.org/wiki/Gottlob_Frege"
+    },
+    {
+      "kind": "web",
+      "author": "Zalta, Edward N.",
+      "title": "Gottlob Frege",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/frege/",
+      "date": "1995-09-14"
+    },
+    {
+      "kind": "web",
+      "author": "Falguera, José L.; Martínez-Vidal, Concha; Rosen, Gideon",
+      "title": "Abstract Objects",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/abstract-objects/",
+      "date": "2001-07-19"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Thought (essay)",
+      "url": "https://en.wikipedia.org/wiki/Thought_(essay)"
+    },
+    {
+      "kind": "paper",
+      "author": "Gatherer, Derek",
+      "year": 1998,
+      "title": "Why the Thought Contagion Metaphor is Retarding the Progress of Memetics",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "2",
+      "url": "http://cfpm.org/jom-emit/1998/vol2/gatherer_d.html"
+    },
+    {
+      "kind": "web",
+      "author": "Zalta, Edward N.",
+      "title": "Frege's Theorem and Foundations for Arithmetic",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/frege-theorem/",
+      "date": "1998-06-10"
+    },
+    {
+      "kind": "paper",
+      "author": "Frege, Gottlob",
+      "year": 1956,
+      "title": "The Thought: A Logical Inquiry",
+      "journal": "Mind",
+      "volume": "65",
+      "pages": "289-311",
+      "doi": "10.1093/mind/65.1.289"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Popper's three worlds",
+      "url": "https://en.wikipedia.org/wiki/Popper%27s_three_worlds"
+    }
+  ]
+}

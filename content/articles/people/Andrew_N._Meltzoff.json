@@ -1,0 +1,88 @@
+{
+  "title": "Andrew N. Meltzoff",
+  "type": "person",
+  "short": "American developmental psychologist known for research on imitation in infants, including the 1977 newborn imitation study.",
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Memetics"
+  ],
+  "infobox": {
+    "Born": "9 February 1950",
+    "Nationality": "American",
+    "Fields": "Developmental psychology",
+    "Known for": "Research on infant imitation",
+    "Notable works": "\"Imitation of Facial and Manual Gestures by Human Neonates\" (1977, with M. Keith Moore)"
+  },
+  "lead": [
+    "**Andrew N. Meltzoff** (born 1950) is an American developmental psychologist who studies how infants and children learn by imitating others.[1][2] Memetics draws on his work because imitation is the means by which, on many accounts, memes are copied from one person to another."
+  ],
+  "sections": [
+    {
+      "title": "Contribution to memetics",
+      "paras": [
+        "In 1977 Meltzoff and M. Keith Moore reported in Science that human newborns imitate facial and manual gestures, a result that was widely taken to show that imitation is an innate capacity.[3] The claim was challenged in 2016 by a longitudinal study led by Janine Oostenbroek, which found newborns as likely to produce non-matching gestures as matching ones.[4] Meltzoff and a group of colleagues re-analysed that study's data in 2018 and argued that it did show imitation of tongue protrusion.[5] The dispute is covered in the article [[Imitation (memetics)]].",
+        "Meltzoff also contributed to the 2011 volume Mimesis and Science, edited by Scott Garrels, which brought researchers on imitation together with followers of [[Mimetic theory]] and its account of imitation in culture and religion.[6]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Imitation (memetics)",
+    "Mimetic theory",
+    "Social learning"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Andrew N. Meltzoff (Q4758101)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4758101"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Andrew N. Meltzoff",
+      "url": "https://en.wikipedia.org/wiki/Andrew_N._Meltzoff"
+    },
+    {
+      "kind": "paper",
+      "author": "Meltzoff, Andrew N.; Moore, M. Keith",
+      "year": 1977,
+      "title": "Imitation of Facial and Manual Gestures by Human Neonates",
+      "journal": "Science",
+      "volume": "198",
+      "issue": "4312",
+      "pages": "75-78",
+      "doi": "10.1126/science.198.4312.75"
+    },
+    {
+      "kind": "paper",
+      "author": "Oostenbroek, Janine; Suddendorf, Thomas; Nielsen, Mark; Redshaw, Jonathan; Kennedy-Costantini, Siobhan; Davis, Jacqueline; Clark, Sally; Slaughter, Virginia",
+      "year": 2016,
+      "title": "Comprehensive Longitudinal Study Challenges the Existence of Neonatal Imitation in Humans",
+      "journal": "Current Biology",
+      "volume": "26",
+      "issue": "10",
+      "pages": "1334-1338",
+      "doi": "10.1016/j.cub.2016.03.047"
+    },
+    {
+      "kind": "paper",
+      "author": "Meltzoff, Andrew N.; Murray, Lynne; Simpson, Elizabeth; Heimann, Mikael; Nagy, Emese; Nadel, Jacqueline; Pedersen, Eric J.; Brooks, Rechele; Messinger, Daniel S.; De Pascalis, Leonardo; Subiaul, Francys; Paukner, Annika; Ferrari, Pier F.",
+      "year": 2018,
+      "title": "Re-examination of Oostenbroek et al. (2016): evidence for neonatal imitation of tongue protrusion",
+      "journal": "Developmental Science",
+      "volume": "21",
+      "issue": "4",
+      "doi": "10.1111/desc.12609"
+    },
+    {
+      "kind": "book",
+      "author": "Garrels, Scott R. (ed.)",
+      "year": 2011,
+      "title": "Mimesis and Science: Empirical Research on Imitation and the Mimetic Theory of Culture and Religion",
+      "publisher": "Michigan State University Press",
+      "place": "East Lansing",
+      "doi": "10.14321/j.ctt7zt5kb"
+    }
+  ]
+}

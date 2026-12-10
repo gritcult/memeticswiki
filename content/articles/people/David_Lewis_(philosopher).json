@@ -1,0 +1,127 @@
+{
+  "title": "David Lewis (philosopher)",
+  "type": "person",
+  "short": "American philosopher (1941 to 2001) known for modal realism, his analysis of convention, and his classification of the ways to define abstract objects.",
+  "aliases": [
+    "David Lewis",
+    "David K. Lewis",
+    "David Kellogg Lewis"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "28 September 1941, Oberlin, Ohio",
+    "Died": "14 October 2001, Princeton, New Jersey",
+    "Nationality": "American",
+    "Fields": "Metaphysics, philosophy of language, philosophical logic",
+    "Institutions": "University of California, Los Angeles; Princeton University",
+    "Known for": "Modal realism; the analysis of convention and common knowledge; sparse and abundant properties",
+    "Notable works": "Convention (1969); Counterfactuals (1973); \"New Work for a Theory of Universals\" (1983); On the Plurality of Worlds (1986)"
+  },
+  "lead": [
+    "**David Kellogg Lewis** (1941 to 2001) was an American philosopher who taught at Princeton University from 1970 until his death and is best known for modal realism, the view that other possible worlds are as real as our own.[1][2] He enters the study of abstraction through his survey, in On the Plurality of Worlds (1986), of the four ways philosophers draw the line between abstract and concrete objects, including the traditional \"way of abstraction\", and through his 1983 distinction between sparse and abundant properties in the debate over the [[Problem of universals|problem of universals]].[3][4][5]",
+    "His first book, Convention (1969), explained social conventions as self-sustaining solutions to coordination problems that spread by precedent and rest on common knowledge, an account that later evolutionary game theorists turned into models of how conventions of meaning arise and spread in a population.[2][6]"
+  ],
+  "sections": [
+    {
+      "title": "Life",
+      "paras": [
+        "Lewis was born in Oberlin, Ohio, studied at Swarthmore College and spent a year at Oxford, which helped decide him on philosophy.[2][1] He took his PhD at Harvard University in 1967 under [[Willard Van Orman Quine|W. V. O. Quine]], taught at the University of California, Los Angeles, from 1966, and moved to Princeton in 1970, where he spent the rest of his career.[2] He visited Australia almost every year for more than thirty years and worked closely with Australian philosophers, particularly [[David Armstrong (philosopher)|David Armstrong]].[2] He died in 2001.[1]"
+      ]
+    },
+    {
+      "title": "Convention",
+      "paras": [
+        "Convention: A Philosophical Study (1969), based on his doctoral dissertation, used game theory to analyse social conventions such as driving on the right.[2] Lewis treated a convention as an arbitrary, self-perpetuating solution to a recurring coordination problem, a situation in which people share an interest in acting alike but could do so in more than one way. Following Thomas Schelling, he held that people settle on a salient solution, and that precedent makes a solution ever more salient until it becomes a convention, a regularity that everyone conforms to, expects others to conform to, and knows that the others know about.[6][2] He introduced the notion of common knowledge for this state, and he applied the analysis to signalling, treating language itself as a system of conventions of truthfulness and trust.[6][2]",
+        "Later work in evolutionary game theory took up Lewis's signalling problems. Brian Skyrms used replicator dynamics, a model taken from biology of how strategies spread through a population, to argue that conventions of meaning can emerge without any appeal to salience, so that which signalling system a population ends up with is a matter of chance.[6] Critics such as H. Peyton Young doubted that a biological model fits human behaviour, but experiments have found that people's choices in some signalling games match its predictions.[6]"
+      ]
+    },
+    {
+      "title": "Abstract objects and universals",
+      "paras": [
+        "In On the Plurality of Worlds (1986), while working out what possible worlds are, Lewis sorted the available accounts of the abstract and concrete distinction into four \"ways\".[3][7] The way of example lists paradigm cases and hopes the distinction emerges from them; the way of conflation identifies it with another distinction, such as sets against individuals or universals against particulars; the way of negation defines abstract objects by what they lack, such as location in space and time or causal power; and the way of abstraction describes them as what we reach by ignoring the distinguishing features of concrete things.[3] Lewis argued that none of the four quite fits the paradigm cases, and he was pessimistic about drawing the distinction cleanly.[3] Later surveys of [[Abstract object|abstract objects]] still extend his scheme to classify newer accounts. The way of abstraction, which ties the metaphysics of abstract objects to the older idea of [[Abstraction (philosophy)|abstraction]] as a mental act, is now usually treated as bound up with an outdated philosophy of mind.[3]",
+        "In \"New Work for a Theory of Universals\" (1983) Lewis distinguished a sparse conception of properties, on which there are relatively few, those that make for objective resemblance and causal power, from an abundant conception, with a property for every meaningful predicate.[4][5] He argued that some such distinction is needed, whether it is drawn with universals or with a primitive division among classes into natural and unnatural ones.[4][5]"
+      ]
+    },
+    {
+      "title": "Selected works",
+      "paras": [
+        {
+          "list": [
+            "Convention: A Philosophical Study (Harvard University Press, 1969).[2]",
+            "Counterfactuals (Harvard University Press, 1973).[2]",
+            "\"New Work for a Theory of Universals\", Australasian Journal of Philosophy 61 (4) (1983): 343 to 377.[5]",
+            "On the Plurality of Worlds (Blackwell, 1986).[7]",
+            "Parts of Classes (Blackwell, 1991).[2]"
+          ]
+        }
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstract object",
+    "Problem of universals",
+    "Abstraction (philosophy)",
+    "David Armstrong (philosopher)",
+    "Cultural evolution"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "David Lewis (Q384522)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q384522"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "David Lewis (philosopher)",
+      "url": "https://en.wikipedia.org/wiki/David_Lewis_(philosopher)"
+    },
+    {
+      "kind": "web",
+      "author": "Falguera, José L.; Martínez-Vidal, Concha; Rosen, Gideon",
+      "title": "Abstract Objects",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/abstract-objects/",
+      "date": "2001-07-19"
+    },
+    {
+      "kind": "web",
+      "author": "Orilia, Francesco; Paolini Paoletti, Michele",
+      "title": "Properties",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/properties/",
+      "date": "1999-09-23"
+    },
+    {
+      "kind": "paper",
+      "author": "Lewis, David",
+      "year": 1983,
+      "title": "New Work for a Theory of Universals",
+      "journal": "Australasian Journal of Philosophy",
+      "volume": "61",
+      "issue": "4",
+      "pages": "343-377",
+      "doi": "10.1080/00048408312341131"
+    },
+    {
+      "kind": "web",
+      "title": "Convention",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/convention/",
+      "date": "2007-09-06"
+    },
+    {
+      "kind": "book",
+      "author": "Lewis, David",
+      "year": 1986,
+      "title": "On the Plurality of Worlds",
+      "publisher": "Blackwell",
+      "place": "Oxford",
+      "pages": "81-86"
+    }
+  ]
+}

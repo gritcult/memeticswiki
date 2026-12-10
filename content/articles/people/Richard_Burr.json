@@ -1,0 +1,41 @@
+{
+  "title": "Richard Burr",
+  "type": "person",
+  "short": "American politician, United States senator for North Carolina from 2005 to 2023, who made public the case of two opposing Russian-run Facebook pages in 2017.",
+  "aliases": [
+    "Senator Richard Burr"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "30 November 1955",
+    "Nationality": "American",
+    "Fields": "Politics",
+    "Known for": "Chairing the Senate Intelligence Committee (2015 to 2020)"
+  },
+  "lead": [
+    "**Richard Mauze Burr** (born 1955) is an American politician who served as a Republican United States senator from North Carolina from 2005 to 2023, and as a member of the House of Representatives from 1995 to 2005.[1] He chaired the Senate Intelligence Committee from 2015 to 2020.[1]",
+    "In November 2017 he made public, at a Senate Intelligence Committee hearing, the case of a Russian Facebook page that organised a protest in Texas while a different Russian page launched the counterprotest, an episode associated with the [[Internet Research Agency]].[2]"
+  ],
+  "sections": [],
+  "see_also": [
+    "Internet Research Agency"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Richard Burr",
+      "url": "https://en.wikipedia.org/wiki/Richard_Burr"
+    },
+    {
+      "kind": "web",
+      "author": "Allbright, Claire",
+      "title": "A Russian Facebook page organized a protest in Texas. A different Russian page launched the counterprotest.",
+      "site": "The Texas Tribune",
+      "url": "https://www.texastribune.org/2017/11/01/russian-facebook-page-organized-protest-texas-different-russian-page-l/",
+      "date": "2017-11-01"
+    }
+  ]
+}

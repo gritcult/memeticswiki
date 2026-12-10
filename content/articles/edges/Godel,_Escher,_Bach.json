@@ -1,0 +1,125 @@
+{
+  "title": "Gödel, Escher, Bach",
+  "type": "work",
+  "short": "Douglas Hofstadter's 1979 Pulitzer-winning book on self-reference, formal systems and how minds arise, which introduced the strange loop.",
+  "aliases": [
+    "Godel, Escher, Bach",
+    "GEB",
+    "Gödel, Escher, Bach: An Eternal Golden Braid",
+    "An Eternal Golden Braid"
+  ],
+  "categories": [
+    "Books",
+    "Philosophy",
+    "Cognitive science",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Author": "[[Douglas Hofstadter]]",
+    "Published": "1979",
+    "Publisher": "Basic Books",
+    "ISBN": "0-465-02656-7 (twentieth anniversary edition, 1999)",
+    "Awards": "Pulitzer Prize for General Nonfiction; National Book Award for Science (1980)"
+  },
+  "lead": [
+    "**Gödel, Escher, Bach: An Eternal Golden Braid** (1979), often called GEB, is a book in which the cognitive scientist [[Douglas Hofstadter]] weaves together the mathematics of [[Kurt Gödel]], the prints of [[M. C. Escher]] and the music of [[Johann Sebastian Bach|J. S. Bach]] to explore self-reference, formal systems, meaning and the emergence of minds.[1][2] In 1980 it received both the National Book Award for Science and the Pulitzer Prize for General Nonfiction.[2]",
+    "The book introduced the idea of the [[Strange loop|strange loop]], a cycle through levels of a hierarchy that returns to its start, which Hofstadter later developed in [[I Am a Strange Loop]] (2007).[2][3] Its treatment of self-replicating patterns, from self-describing sentences to DNA, anticipated the 1983 Scientific American column in which Hofstadter took up Richard Dawkins's idea of the meme, an early landmark of memetics.[1][4]"
+  ],
+  "sections": [
+    {
+      "title": "Structure",
+      "paras": [
+        "GEB alternates expository chapters with dialogues between fictional characters, chiefly Achilles and the Tortoise, a pair taken from Zeno's paradoxes by way of [[Lewis Carroll]]'s 'What the Tortoise Said to Achilles'; later dialogues add others, such as the Crab.[2] The dialogues often mirror in their form the idea discussed in the chapter that follows: one is a crab canon that reads the same forwards and backwards from its midpoint, and their titles pun on Bach, as in 'SHRDLU, Toy of Man's Designing'.[2] In one dialogue a record player is destroyed by a record called 'I Cannot Be Played on Record Player X', an image of Gödel's theorem.[2]",
+        "The chapters move through formal systems (starting with the MU puzzle), recursion, Gödel's incompleteness theorem, computation and artificial intelligence, molecular biology and the structure of the brain.[2][1]"
+      ]
+    },
+    {
+      "title": "Themes",
+      "paras": [
+        "The book's underlying question is how meaning and selves can arise from meaningless parts. Hofstadter explains how a formal system of rules for pushing symbols can come to mirror, through isomorphism, something outside itself, and how, in Gödel's proof, statements about numbers turn out to speak about the very system that contains them.[2][5] He argues that minds involve the same kind of level-crossing self-reference, so that an 'I' emerges from neural activity that has no 'I' in it.[2][3]",
+        "In the preface to the twentieth anniversary edition (1999), Hofstadter complained that many readers had taken the book as a collection of clever puzzles with no central theme, and restated its aim: 'GEB is a very personal attempt to say how it is that animate beings can come out of inanimate matter.'[3]"
+      ]
+    },
+    {
+      "title": "Reception",
+      "paras": [
+        "In his Scientific American column of July 1979, [[Martin Gardner]] greeted the book as a major literary event.[2] Its awards and wide readership made it one of the most influential popular books on mind, computing and mathematics of its time; in the summer of 2007 MIT ran a course on it for secondary school students, and in 2019 the mathematician [[Marcus du Sautoy]] organised a programme at the Barbican Centre in London to mark its fortieth anniversary.[2] Translating its puns and self-referential structures was a large task: Hofstadter annotated a copy for translators, and some editions, such as the Chinese, invented new wordplay of their own.[2]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "GEB is part of the prehistory of [[Memetics|memetics]]. It spends a chapter on self-reference and self-reproduction, comparing sentences that describe themselves, programs that print themselves and the copying of DNA, and it introduces 'Typogenetics', a toy model of how strings of symbols can code for the machinery that copies them.[1][2] These are the same replicator ideas that [[Richard Dawkins]] had applied to culture in The Selfish Gene (1976).[6]",
+        "Hofstadter took up Dawkins's word directly when he succeeded Martin Gardner as a columnist at Scientific American: his January 1983 column on virus-like sentences and self-replicating structures, reprinted in [[Metamagical Themas]] (1985), discussed memes at length and is often named as one of the texts that started memetics as a field.[4][7] He and [[Daniel Dennett]] also edited The Mind's I (1981), an anthology on mind and self that reprinted work by Dawkins among others.[8] The strange loop itself, a pattern that refers to itself in order to sustain itself, has been taken up by memetic writers as a model of how ideas and selves are built.[9]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Strange loop",
+    "I Am a Strange Loop",
+    "Douglas Hofstadter",
+    "Metamagical Themas",
+    "Viral sentence"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Hofstadter, Douglas R.",
+      "year": 1979,
+      "title": "Gödel, Escher, Bach: An Eternal Golden Braid",
+      "publisher": "Basic Books",
+      "place": "New York"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Gödel, Escher, Bach",
+      "url": "https://en.wikipedia.org/wiki/G%C3%B6del,_Escher,_Bach"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "I Am a Strange Loop",
+      "url": "https://en.wikipedia.org/wiki/I_Am_a_Strange_Loop"
+    },
+    {
+      "kind": "book",
+      "author": "Hofstadter, Douglas R.",
+      "year": 1985,
+      "title": "Metamagical Themas: Questing for the Essence of Mind and Pattern",
+      "publisher": "Basic Books",
+      "place": "New York",
+      "isbn": "0-465-04566-9"
+    },
+    {
+      "kind": "paper",
+      "author": "Gödel, Kurt",
+      "year": 1931,
+      "title": "Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I",
+      "journal": "Monatshefte für Mathematik und Physik",
+      "volume": "38",
+      "pages": "173-198",
+      "doi": "10.1007/BF01700692"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Douglas Hofstadter",
+      "url": "https://en.wikipedia.org/wiki/Douglas_Hofstadter"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "The Mind's I",
+      "url": "https://en.wikipedia.org/wiki/The_Mind%27s_I"
+    },
+    {
+      "kind": "madru",
+      "page": "Strange loop"
+    }
+  ]
+}

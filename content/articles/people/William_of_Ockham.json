@@ -1,0 +1,107 @@
+{
+  "title": "William of Ockham",
+  "type": "person",
+  "short": "English Franciscan philosopher (c. 1287 to 1347), a leading medieval nominalist, whose name is attached to the principle of parsimony known as Ockham's razor.",
+  "aliases": [
+    "Ockham",
+    "William of Occam",
+    "Occam"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "c. 1287, probably Ockham, Surrey",
+    "Died": "9 or 10 April 1347, Munich",
+    "Nationality": "English",
+    "Fields": "Logic, metaphysics, theology, political philosophy",
+    "Known for": "Nominalism; Ockham's razor; mental language",
+    "Notable works": "Commentary on the Sentences (1317 to 1318); Summa of Logic (c. 1323 to 1325); Work of Ninety Days (1332 to 1334); Dialogue (c. 1334 to 1346)"
+  },
+  "lead": [
+    "**William of Ockham** (c. 1287 to 1347) was an English Franciscan friar, philosopher and theologian, a leading medieval nominalist and later a polemicist against the papacy.[1][2][3]",
+    "He matters to the study of [[Abstraction (philosophy)|abstraction]] because he denied that anything general exists outside the mind: only individuals are real, and a universal is a concept or word that applies to many of them.[2][4] The principle of parsimony that bears his name, Ockham's razor, was later formalised in [[Ray Solomonoff]]'s theory of inductive inference, and the [[Hutter Prize]] for compressing human knowledge begins its history of the idea with him.[5][6][7]"
+  ],
+  "sections": [
+    {
+      "title": "Life",
+      "paras": [
+        "William was probably born in late 1287 or early 1288 in the village of Ockham in Surrey, and was given to the Franciscan order as a boy.[2] He studied theology from about 1310 and lectured on Peter Lombard's Sentences at Oxford in 1317 to 1318, but never became a fully qualified master, which earned him the name Venerabilis Inceptor, the Venerable Beginner.[2][3]",
+        "In 1324 he was summoned to the papal court at Avignon to answer charges of heresy arising from his commentary; his views were never officially condemned.[2] At Avignon he was drawn into the dispute between the Franciscans and Pope John XXII over the poverty of Christ and the apostles, and concluded that the pope was himself a heretic.[2] On the night of 26 May 1328 he fled Avignon with the Franciscan minister general Michael of Cesena and others, and was excommunicated on 6 June.[2][3] He spent the rest of his life under the protection of the emperor Louis IV of Bavaria, mostly in Munich, writing political works against papal power, and died there in April 1347.[2][3]"
+      ]
+    },
+    {
+      "title": "Nominalism",
+      "paras": [
+        "Ockham held that only singular things exist. There is no common nature, such as a single felinity shared by all cats; a universal concept is a single act of the mind that is predicable of many things, and it is universal because it represents each of them indifferently.[2][4] Concepts, on his view, are natural signs whose meaning is fixed by nature, while spoken and written words signify by convention, and thought itself is a kind of mental language.[2]",
+        "He accepted [[Aristotle]]'s ten categories as ways of classifying terms but admitted only two kinds of being, substance and quality, treating relative terms such as \"similar\" or \"mother\" as connotative terms that can be paraphrased away.[2] He also rejected as unnecessary the intelligible species that earlier scholastics had used to explain how the intellect forms universal concepts.[2] When he spoke of abstractive cognition he meant knowledge that abstracts from whether its object exists, not the forming of general ideas.[2] His approach, systematised by [[John Buridan]], became the nominalist via moderna of the later medieval universities.[4] See [[Nominalism]] and [[Problem of universals]]."
+      ]
+    },
+    {
+      "title": "Ockham's razor",
+      "paras": [
+        "The slogan that entities must not be multiplied beyond necessity does not appear in any of Ockham's surviving writings; the formulation is later, though the sentiment is his.[2][3] What he did state was a cautious methodological rule: nothing should be posited without a reason unless it is self-evident, known by experience or proved by the authority of Scripture.[3][2]",
+        "The principle had a long afterlife in the theory of induction. Solomonoff's theory, founded around 1960 and published in 1964, gives higher prior probability to theories with shorter descriptions and is described as a formalisation of Occam's razor.[6] The Hutter Prize, launched by [[Marcus Hutter]] in 2006, opens its history with the razor, dated only to the fourteenth century, followed by Solomonoff's algorithmic probability and Hutter's own compression-based model of a universal intelligent agent, which became the AIXI model of his book Universal Artificial Intelligence (2005).[5][7] Its premise is that the ability to compress well is closely related to intelligence.[5] See [[Hutter Prize]]."
+      ]
+    }
+  ],
+  "see_also": [
+    "Nominalism",
+    "Problem of universals",
+    "Abstraction (philosophy)",
+    "Hutter Prize",
+    "Ray Solomonoff"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "William of Ockham (Q43936)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q43936"
+    },
+    {
+      "kind": "web",
+      "author": "Spade, Paul Vincent; Panaccio, Claude; Pelletier, Jenny",
+      "title": "William of Ockham",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/ockham/",
+      "date": "2002-08-16"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "William of Ockham",
+      "url": "https://en.wikipedia.org/wiki/William_of_Ockham"
+    },
+    {
+      "kind": "web",
+      "author": "Klima, Gyula",
+      "title": "The Medieval Problem of Universals",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/universals-medieval/",
+      "date": "2000-09-10"
+    },
+    {
+      "kind": "web",
+      "author": "Hutter, Marcus",
+      "title": "500'000 euro Prize for Compressing Human Knowledge",
+      "site": "Hutter Prize",
+      "url": "http://prize.hutter1.net/"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Solomonoff's theory of inductive inference",
+      "url": "https://en.wikipedia.org/wiki/Solomonoff%27s_theory_of_inductive_inference"
+    },
+    {
+      "kind": "book",
+      "author": "Hutter, Marcus",
+      "year": 2005,
+      "title": "Universal Artificial Intelligence: Sequential Decisions Based on Algorithmic Probability",
+      "publisher": "Springer",
+      "place": "Berlin",
+      "doi": "10.1007/b138233"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "title": "Thought Contagion",
+  "type": "work",
+  "short": "Aaron Lynch's 1996 book on how beliefs spread like contagions, with seven modes of transmission; an early popular book on memes.",
+  "aliases": [
+    "Thought Contagion: How Belief Spreads Through Society",
+    "Thought contagion"
+  ],
+  "categories": [
+    "Books",
+    "Memetics",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Author": "[[Aaron Lynch]]",
+    "Full title": "Thought Contagion: How Belief Spreads Through Society: The New Science of Memes",
+    "Published": "1996 (paperback 1998)",
+    "Publisher": "Basic Books, New York",
+    "ISBN": "0-465-08466-4 (cloth); 0-465-08467-2 (paper)"
+  },
+  "lead": [
+    "**Thought Contagion: How Belief Spreads Through Society** is a book by the American writer [[Aaron Lynch]], published by Basic Books in 1996 with the further subtitle The New Science of Memes.[1][2] Written for a general audience, it argues that many widespread beliefs about family, sex, religion, politics, health and war are common because of how well they spread, not because they are true or useful, and it sorts the ways an idea can increase its own spread into seven modes of transmission.[2][3]",
+    "Lynch called such self-spreading ideas thought contagions. Published in the same year as Richard Brodie's [[Virus of the Mind]], it was one of the first popular books on memes, and its title gave a name to the epidemiological strand of memetics that the biologist [[Derek Gatherer]] attacked in the [[Journal of Memetics]] in 1998.[4][5][6]"
+  ],
+  "sections": [
+    {
+      "title": "Argument",
+      "paras": [
+        "Lynch took the word [[Meme|meme]] from [[Richard Dawkins]] and focused on what he called actively contagious ideas, those whose content helps them spread.[3][4] In the book's framing the key question is how ideas acquire people, not how people acquire ideas, and the ideas that win are those that out-propagate their rivals, which need not be the truest or most helpful.[2] His opening example is the crash diet: rapid weight loss prompts others to ask how it was done, and they try the diet and pass it on.[2] Lynch wrote that his aim was to put memetics on a more serious scientific footing, and said that he had independently arrived at the idea in 1978.[3]",
+        "The book lists seven modes by which a belief can raise the number of its holders.[3][4]",
+        {
+          "list": [
+            "Quantity parental: the belief leads its holders to have more children, who are likely to inherit it.[3]",
+            "Efficiency parental: the belief raises the rate at which parents pass it to their children.[3][4]",
+            "Proselytic: the belief urges holders to spread it to people outside the family.[3]",
+            "Preservational: the belief helps holders keep it, for example by making it a subject not to be discussed.[3]",
+            "Adversative: the belief encourages holders to attack, silence or sabotage rival beliefs.[3]",
+            "Cognitive: the belief seems well founded to those who hear it.[3]",
+            "Motivational: people adopt the belief because they expect to gain from it.[3][4]"
+          ]
+        },
+        "Lynch applied these modes to topics including family size and birth control, sexual morality, religious movements, health fads, gun ownership and abortion, and he argued for example that taboos against homosexuality had spread in ancient times partly because their adherents had more children.[3][4][7]"
+      ]
+    },
+    {
+      "title": "Reception",
+      "paras": [
+        "The physicist and statistician [[Cosma Shalizi]], reviewing it in 1996, praised its detached tone and some of its insights but criticised its near absence of numbers and citations, its neglect of official sources of belief such as churches, schools, governments and journalists, and its assumption that ideas are stable replicators.[4] He concluded that memetics now needed empirical tests: \"The time has come, in other words, to put up or shut up.\"[4]",
+        "[[Paul Marsden (psychologist)|Paul Marsden]], reviewing it for the Journal of Artificial Societies and Social Simulation in 1999, found it accessible and entertaining and credited it with showing how a memetic stance can generate new hypotheses, but said it ignored more than a century of work on social contagion and cultural evolution, from [[Gabriel Tarde]] and [[Gustave Le Bon]] to dual inheritance theory, and that its definitions were confused.[3] Lynch replied in the same journal that the trade-book format had forced him to drop the mathematical and technical appendices he had written, including his formal definition of a meme as a memory item caused by an earlier instance of the same memory item.[7]",
+        "In the [[Journal of Memetics]], Gatherer's 1998 paper \"Why the 'Thought Contagion' Metaphor is Retarding the Progress of Memetics\" argued that the idea of beliefs passing from mind to mind like infections rested on a doubtful split between memes and their hosts, and that memetics should study observable behaviour instead.[6] [[Hiram Caton]] reviewed the book together with [[Susan Blackmore]]'s [[The Meme Machine]] in Politics and the Life Sciences in 2000.[8]"
+      ]
+    },
+    {
+      "title": "Technical companion",
+      "paras": [
+        "Lynch published the formal side of his theory separately, first in the Journal of Ideas in 1991 and then as \"Units, Events and Dynamics in Memetic Evolution\" in the Journal of Memetics in 1998, which introduced the term mnemon for a memory item and differential equations for the number of hosts of competing memes over time.[7][9]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Aaron Lynch",
+    "Mind virus",
+    "Social contagion",
+    "Virus of the Mind",
+    "The Meme Machine"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Lynch, Aaron",
+      "year": 1996,
+      "title": "Thought Contagion: How Belief Spreads Through Society: The New Science of Memes",
+      "publisher": "Basic Books",
+      "place": "New York",
+      "isbn": "0-465-08466-4"
+    },
+    {
+      "kind": "web",
+      "title": "Thought Contagion by Aaron Lynch",
+      "site": "Hachette Book Group",
+      "url": "https://www.hachettebookgroup.com/titles/aaron-lynch/thought-contagion/9780465084678/"
+    },
+    {
+      "kind": "paper",
+      "author": "Marsden, Paul",
+      "year": 1999,
+      "title": "Review of Thought Contagion: How Belief Spreads through Society by Aaron Lynch",
+      "journal": "Journal of Artificial Societies and Social Simulation",
+      "volume": "2",
+      "issue": "2",
+      "url": "https://jasss.soc.surrey.ac.uk/2/2/review4.html"
+    },
+    {
+      "kind": "web",
+      "author": "Shalizi, Cosma Rohilla",
+      "title": "Thought Contagion (The Bactra Review, no. 61)",
+      "site": "The Bactra Review",
+      "url": "https://bactra.org/reviews/thought-contagion/",
+      "date": "1996-12-08"
+    },
+    {
+      "kind": "paper",
+      "author": "Gabora, Liane",
+      "year": 1999,
+      "title": "Review of The Meme Machine by Susan Blackmore",
+      "journal": "Journal of Artificial Societies and Social Simulation",
+      "volume": "2",
+      "issue": "2",
+      "url": "https://jasss.soc.surrey.ac.uk/2/2/review2.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Gatherer, Derek",
+      "year": 1998,
+      "title": "Why the 'Thought Contagion' Metaphor is Retarding the Progress of Memetics",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "2",
+      "pages": "135-158",
+      "url": "http://cfpm.org/jom-emit/1998/vol2/gatherer_d.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Lynch, Aaron",
+      "year": 1999,
+      "title": "Thought Contagion by Aaron Lynch: A Response to Paul Marsden",
+      "journal": "Journal of Artificial Societies and Social Simulation",
+      "volume": "2",
+      "issue": "3",
+      "url": "https://jasss.soc.surrey.ac.uk/2/3/lynch.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Caton, Hiram",
+      "year": 2000,
+      "title": "Review of The Meme Machine (Blackmore) and Thought Contagion (Lynch)",
+      "journal": "Politics and the Life Sciences",
+      "volume": "19",
+      "issue": "2",
+      "pages": "272-275",
+      "doi": "10.1017/S0730938400014891"
+    },
+    {
+      "kind": "paper",
+      "author": "Lynch, Aaron",
+      "year": 1998,
+      "title": "Units, Events and Dynamics in Memetic Evolution",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "2",
+      "pages": "34-65",
+      "url": "http://cfpm.org/jom-emit/1998/vol2/lynch_a.html"
+    }
+  ]
+}

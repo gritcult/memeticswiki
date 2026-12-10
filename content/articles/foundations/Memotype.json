@@ -1,0 +1,166 @@
+{
+  "title": "Memotype",
+  "type": "term",
+  "short": "The information content of a meme, as distinct from its outward expression (its sociotype or phemotype); the memetic counterpart of the genotype.",
+  "aliases": [
+    "Memotypes",
+    "Phemotype",
+    "Phemotypes",
+    "Sociotype",
+    "Meme-phenotype",
+    "i-meme",
+    "e-meme"
+  ],
+  "categories": [
+    "Memetics",
+    "Core concepts"
+  ],
+  "madru": "Memotype",
+  "infobox": {
+    "Also called": "genotypic meme; contrasted with sociotype, phemotype, meme product",
+    "Coined by": "Glenn Grant (memotype, in his 1990 Memetic Lexicon)",
+    "Field": "[[Memetics]]",
+    "Related": "Genotype and phenotype, [[Replicator and vehicle]], [[Extended phenotype]]"
+  },
+  "lead": [
+    "A **memotype** is the information content of a [[Meme|meme]], considered apart from the behaviour, speech, objects or institutions in which that information shows itself. The word is modelled on genotype, and it is paired with terms for the meme's outward expression: Glenn Grant's [[Memetic Lexicon]] (1990) set the memotype against the sociotype, and later writers set it against the phemotype, a contraction of meme-phenotype.[1][2][3]",
+    "The terms belong to one of the longest-running disputes in [[Memetics|memetics]]: whether memes are patterns stored in brains, whose effects are words, artefacts and actions, or whether memes are those observable words, artefacts and actions themselves. Different authors gave opposite answers, and some, such as [[Susan Blackmore]], rejected the distinction as it applied to most of human history.[4][5][6]"
+  ],
+  "sections": [
+    {
+      "title": "Background: replicator and expression",
+      "paras": [
+        "In genetics the genotype is the inherited information and the phenotype is the body and behaviour it helps produce; selection acts on phenotypes, but only genes are passed on. [[Richard Dawkins]]'s first account of the meme in 1976 did not separate the two: his examples, tunes, ideas, catch-phrases and ways of making pots, mixed mental items with behaviour and objects.[7] In The Extended Phenotype (1982) he wrote that he had been insufficiently clear about the distinction between the meme as replicator and its \"phenotypic effects\" or \"meme products\". He now defined the meme as a unit of information residing in a brain and treated words, music, images, clothing styles and skills as its phenotypic effects, through which it is perceived and copied.[8]",
+        "Dawkins credited the distinction to the anthropologist [[F. T. Cloak]], who in 1975 had separated cultural instructions carried in the nervous system, his \"i-culture\", from the behaviour and material culture they produce, his \"m-culture\".[8][9]"
+      ]
+    },
+    {
+      "title": "Memotype and sociotype",
+      "paras": [
+        "Grant's Memetic Lexicon, dated 1990 and hosted by the Principia Cybernetica Project, gave memotype two senses. In the first it is the information a meme really carries, set against the sociotype; in the second it is a group of memes that resemble one another.[1] Its sociotype was the social expression of a memotype, in the way a body expresses its genes; Grant's example was that the Protestant Church is one sociotype of the Bible's memotype.[1] The pairing put the expression of memes at the level of organisations and institutions as well as individual behaviour."
+      ]
+    },
+    {
+      "title": "Phemotype",
+      "paras": [
+        "By the late 1990s memeticists were using phemotype for the memetic analogue of the phenotype. [[Robert Aunger]]'s report on the June 1999 conference \"Do Memes Account for Culture?\" at King's College, Cambridge, recorded that working out how the genotype and phenotype distinction applies to memes had troubled many in the field for a long time, and concluded that memeticists needed a notion of a memetic phenotype or \"phemotype\", for which there were several candidates and no agreement.[2]",
+        "The same report summarised a criterion proposed by the philosopher [[David Hull]]: a replicator can be told from its interactor by how hard it is to reconstitute the replicator from the interactor, a generalisation of the principle that one cannot work backwards from protein to gene. Information is lost in the move from meme to phemotype, which is why inferring instructions from a finished product is difficult; but a meme on paper can be photocopied with almost no loss, which blurs the line.[2]",
+        "In a 2005 paper on memetic theories of technology, Asunción Álvarez used the two terms as a pair, describing the memotype or genotypic meme as the cultural analogue of the genotype and the phemotype or phenotypic meme as the analogue of the phenotype. She described three main currents in memetics that differ in how they define memotype and phemotype, above all in whether artefacts count as one or the other.[3]"
+      ]
+    },
+    {
+      "title": "Where is the meme?",
+      "paras": [
+        "Two camps formed. Internalists followed Dawkins's 1982 definition: memes are in brains, and artefacts and behaviour are their phemotypes. Álvarez took [[Daniel Dennett]] as the paradigm of this view.[3] Externalists, or behaviourists, took the opposite line. [[Derek Gatherer]] argued in the Journal of Memetics in 1998 that the brain-based definition, which he called \"Dawkins B\", had become orthodox but was a step back from the broader 1976 usage, \"Dawkins A\", because neural memes could not be observed or counted. He proposed restricting the word meme to observable cultural phenomena, behaviours, artefacts and objective information, that are copied and may replicate within a cultural system, and said his definition was essentially the one given by William Benzon in 1996.[4]",
+        "[[Susan Blackmore]] rejected both camps. In a 2010 essay she wrote that by definition whatever is copied is the meme, and suggested that until recently there had been no meme-phemotype distinction at all, because memes had been too new and too poorly copied to build stable vehicles. Songs, recipes and clothing styles can be stored and passed on by voice, gesture, brain or paper without any clear line between replicator and vehicle. Factories and printing presses changed this: the mass-produced cars and books are not themselves copied, so they behave like vehicles, while the designs behind them behave like replicators.[5]",
+        "Later writers kept the distinction under new labels. The neuroscientist [[Adam McNamara]] proposed in 2011 calling memes represented in the nervous system i-memes and those represented in the environment e-memes, and argued that neuroimaging could now be used to track i-memes as they change.[6]"
+      ]
+    },
+    {
+      "title": "In the MADRU wiki",
+      "paras": [
+        "The preserved MADRU wiki reproduced Grant's two senses of memotype.[10] Its page on the phemotype described an abstracted version of a meme, the difference between a person's own version of a meme and the social consensus about it, likened that gap to qualia, and quoted Blackmore's 2010 passage on the meme-phenotype problem.[11]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Replicator and vehicle",
+    "Extended phenotype",
+    "Meme",
+    "Criticism of memetics"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Grant, Glenn",
+      "title": "Memetic Lexicon",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/MEMLEX.html",
+      "date": "1990"
+    },
+    {
+      "kind": "paper",
+      "author": "Aunger, Robert",
+      "year": 1999,
+      "title": "A report on the conference \"Do memes account for culture?\" held at King's College, Cambridge",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "3",
+      "pages": "123-131",
+      "url": "http://cfpm.org/jom-emit/1999/vol3/cambridge_conference.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Álvarez, Asunción",
+      "year": 2005,
+      "title": "Three Memetic Theories of Technology",
+      "journal": "Techné: Research in Philosophy and Technology",
+      "volume": "9",
+      "issue": "2",
+      "url": "https://scholar.lib.vt.edu/ejournals/SPT/v9n2/alvarez.html"
+    },
+    {
+      "kind": "paper",
+      "author": "Gatherer, Derek",
+      "year": 1998,
+      "title": "Why the 'Thought Contagion' Metaphor is Retarding the Progress of Memetics",
+      "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
+      "volume": "2",
+      "pages": "135-158",
+      "url": "http://cfpm.org/jom-emit/1998/vol2/gatherer_d.html"
+    },
+    {
+      "kind": "web",
+      "author": "Blackmore, Susan",
+      "title": "The Third Replicator",
+      "site": "The New York Times (Opinionator)",
+      "url": "https://opinionator.blogs.nytimes.com/2010/08/22/the-third-replicator/",
+      "date": "2010-08-22"
+    },
+    {
+      "kind": "paper",
+      "author": "McNamara, Adam",
+      "year": 2011,
+      "title": "Can We Measure Memes?",
+      "journal": "Frontiers in Evolutionary Neuroscience",
+      "volume": "3",
+      "doi": "10.3389/fnevo.2011.00001"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "chapter": "11, Memes: the new replicators"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1999,
+      "title": "The Extended Phenotype: The Long Reach of the Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "pages": "109"
+    },
+    {
+      "kind": "paper",
+      "author": "Cloak, F. T.",
+      "year": 1975,
+      "title": "Is a cultural ethology possible?",
+      "journal": "Human Ecology",
+      "volume": "3",
+      "issue": "3",
+      "pages": "161-182",
+      "doi": "10.1007/BF01531639"
+    },
+    {
+      "kind": "madru",
+      "page": "Memotype"
+    },
+    {
+      "kind": "madru",
+      "page": "Phemotype"
+    }
+  ]
+}

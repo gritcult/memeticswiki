@@ -1,0 +1,63 @@
+{
+  "title": "Gerald J. Popek",
+  "type": "person",
+  "short": "American computer scientist (1946 to 2008) who with Robert Goldberg set out formal conditions for virtualisation.",
+  "aliases": [
+    "Gerald Popek",
+    "Jerry Popek"
+  ],
+  "categories": [
+    "People",
+    "Computing",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "22 September 1946",
+    "Died": "20 July 2008",
+    "Nationality": "American",
+    "Fields": "Operating systems, virtualisation",
+    "Known for": "Popek and Goldberg virtualisation requirements; LOCUS"
+  },
+  "lead": [
+    "**Gerald J. \"Jerry\" Popek** (1946 to 2008) was an American computer scientist known for research on operating systems and virtualisation.[1] With Robert Goldberg he set out formal conditions under which a machine can host a virtual machine monitor that gives programs an efficient, faithful copy of the real hardware while keeping control of its resources, an example discussed under [[Abstraction layer]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Popek took a BS in nuclear engineering at New York University (1968) and an MS and PhD in applied mathematics at Harvard (1970 and 1973), then joined UCLA, where he became director of the Center for Experimental Computer Science.[1] The conditions are known as the Popek and Goldberg virtualisation requirements, after their paper \"Formal requirements for virtualizable third generation architectures\", presented at the ACM Symposium on Operating System Principles in 1973 and published in Communications of the ACM in July 1974.[1][2][3]",
+        "Around 1980 he worked on the LOCUS distributed operating system, an early implementation of the single-system image idea, and in 1982 he founded Locus Computing Corporation.[1] He was posthumously given the 2009 USENIX Lifetime Achievement Award.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstraction layer"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Gerald J. Popek",
+      "url": "https://en.wikipedia.org/wiki/Gerald_J._Popek"
+    },
+    {
+      "kind": "paper",
+      "author": "Popek, Gerald J.; Goldberg, Robert P.",
+      "year": 1974,
+      "title": "Formal requirements for virtualizable third generation architectures",
+      "journal": "Communications of the ACM",
+      "volume": "17",
+      "issue": "7",
+      "pages": "412-421",
+      "doi": "10.1145/361011.361073"
+    },
+    {
+      "kind": "paper",
+      "author": "Popek, Gerald J.; Goldberg, Robert P.",
+      "year": 1973,
+      "title": "Formal requirements for virtualizable third generation architectures",
+      "journal": "Proceedings of the Fourth ACM Symposium on Operating System Principles (SOSP '73)",
+      "pages": "121",
+      "doi": "10.1145/800009.808061"
+    }
+  ]
+}

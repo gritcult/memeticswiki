@@ -1,0 +1,103 @@
+{
+  "title": "Steven Pinker",
+  "type": "person",
+  "short": "Canadian-American cognitive psychologist (born 1954) whose critiques of Lakoff's metaphor theory and of cultural group selection figure in cultural evolution debates.",
+  "aliases": [
+    "Pinker"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science",
+    "Criticism"
+  ],
+  "infobox": {
+    "Born": "18 September 1954, Montreal",
+    "Nationality": "Canadian and American",
+    "Fields": "Experimental psychology, psycholinguistics, evolutionary psychology",
+    "Institutions": "Massachusetts Institute of Technology; Stanford University; Harvard University",
+    "Education": "McGill University (BA, 1976); Harvard University (PhD, 1979)",
+    "Known for": "Language as an adaptation; computational theory of mind; critiques of [[Conceptual metaphor|conceptual metaphor]] theory and of [[Cultural group selection|cultural group selection]]",
+    "Notable works": "The Language Instinct (1994); How the Mind Works (1997); The Blank Slate (2002); The Stuff of Thought (2007); The Better Angels of Our Nature (2011)"
+  },
+  "lead": [
+    "**Steven Pinker** (born 1954) is a Canadian-American cognitive psychologist and author, Johnstone Family Professor of Psychology at Harvard University, known for his work on language and for popular books defending the computational theory of mind and evolutionary psychology.[1][2]",
+    "In debates about cultural evolution and abstraction he appears as a critic. He argued in 2006 that [[George Lakoff]]'s theory of [[Conceptual metaphor|conceptual metaphor]] overstates what metaphor in language shows about thought, and in 2012 that [[Cultural group selection|cultural group selection]] is a loose metaphor rather than a genuine application of natural selection.[4][5]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Pinker was born in Montreal on 18 September 1954. He took a BA in psychology at McGill University in 1976 and a PhD in experimental psychology at Harvard in 1979, supervised by Stephen Kosslyn.[2][1] He taught in the Department of Brain and Cognitive Sciences at the Massachusetts Institute of Technology from 1982 to 2003, directing its Center for Cognitive Neuroscience from 1994 to 1999, and moved to Harvard in 2003.[2]",
+        "His books for general readers include The Language Instinct (1994), How the Mind Works (1997), Words and Rules (1999), The Blank Slate (2002), The Stuff of Thought (2007), The Better Angels of Our Nature (2011), Enlightenment Now (2018) and Rationality (2021).[2] In a 1990 paper with Paul Bloom, \"Natural language and natural selection\", he argued against [[Noam Chomsky]] and [[Stephen Jay Gould]] that the human language faculty shows complex design for communication and so is best explained as an adaptation shaped by natural selection.[3][2]"
+      ]
+    },
+    {
+      "title": "Critique of conceptual metaphor",
+      "paras": [
+        "Reviewing Lakoff's Whose Freedom? (2006) in The New Republic under the title \"Block That Metaphor!\", Pinker accepted that metaphor runs through ordinary language but denied that this shows thought itself to be concrete.[4] Many familiar metaphors, he argued, are stored as fixed expressions and are not processed as metaphors at all.[4] He also held that Lakoff's portrait of conservatives and progressives failed on its own terms.[4] The theory under attack was the one Lakoff had founded with the philosopher [[Mark Johnson (philosopher)|Mark Johnson]] in [[Metaphors We Live By]] (1980).[6] See [[Conceptual metaphor]]."
+      ]
+    },
+    {
+      "title": "Critique of cultural group selection",
+      "paras": [
+        "In \"The false allure of group selection\", an essay published by Edge in June 2012, Pinker argued that group selection applied to cultural traits such as religions, norms and political systems is not a faithful extension of natural selection.[5] Natural selection counts copies in a finite population, whereas successful groups grow in size, wealth, power or territory; the variation among groups is not random but designed by leaders and innovators in response to needs; and groups do not reproduce with fidelity, since an empire spreads by conquest, not by founding daughter empires that outnumber their rivals.[5] Cultural group selection, he concluded, is \"a loose metaphor, more like the struggle among kinds of tires or telephones\", and explaining a group's success by its culture adds nothing to ordinary history, which already points to its wealth, governance, ideology and military strength.[5]",
+        "Pinker allowed that the evolution of social and moral intuitions remains worth studying.[5] See [[Cultural evolution]] and [[Criticism of memetics]]."
+      ]
+    }
+  ],
+  "see_also": [
+    "Cultural group selection",
+    "Conceptual metaphor",
+    "George Lakoff",
+    "Cultural evolution",
+    "Criticism of memetics"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Steven Pinker (Q212730)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q212730"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Steven Pinker",
+      "url": "https://en.wikipedia.org/wiki/Steven_Pinker"
+    },
+    {
+      "kind": "paper",
+      "author": "Pinker, Steven; Bloom, Paul",
+      "year": 1990,
+      "title": "Natural language and natural selection",
+      "journal": "Behavioral and Brain Sciences",
+      "volume": "13",
+      "issue": "4",
+      "pages": "707-727",
+      "doi": "10.1017/S0140525X00081061"
+    },
+    {
+      "kind": "web",
+      "author": "Pinker, Steven",
+      "title": "Block That Metaphor! Review of Whose Freedom? by George Lakoff",
+      "site": "The New Republic",
+      "url": "https://newrepublic.com/article/77730/block-metaphor-steven-pinker-whose-freedom-george-lakoff",
+      "date": "2006-10-09"
+    },
+    {
+      "kind": "web",
+      "author": "Pinker, Steven",
+      "title": "The false allure of group selection",
+      "site": "Edge",
+      "url": "https://www.edge.org/conversation/steven_pinker-the-false-allure-of-group-selection",
+      "date": "2012-06-18"
+    },
+    {
+      "kind": "web",
+      "author": "Simonsen, Hanne Gram; Eiesland, Eli Anne",
+      "title": "George Lakoff",
+      "site": "Store norske leksikon",
+      "url": "https://snl.no/George_Lakoff",
+      "date": "2025-07-07"
+    }
+  ]
+}

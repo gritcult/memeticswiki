@@ -1,0 +1,64 @@
+{
+  "title": "Elon Musk",
+  "type": "person",
+  "short": "Businessman whose posts and appearances in 2021 were linked to a surge in the price of the joke cryptocurrency Dogecoin.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Internet memes",
+    "Memes and markets"
+  ],
+  "infobox": {
+    "Born": "28 June 1971",
+    "Fields": "Business; technology",
+    "Known for": "In memetics: his public promotion of Dogecoin"
+  },
+  "lead": [
+    "**Elon Musk** (born 1971) is a businessman.[1] He appears in memetics as a public figure whose posts and appearances helped drive the 2021 rise of [[Dogecoin]], a currency that began as an internet joke.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Role in the Dogecoin episode",
+      "paras": [
+        "Dogecoin gained a lasting following on Reddit as a tipping currency and for charity drives, and in 2021 its market value rose into the tens of billions of dollars, driven in part by posts and public appearances by Musk.[2][4] Musk, who had repeatedly posted about the coin, hosted the American comedy programme *Saturday Night Live* on 8 May 2021; during the broadcast, in which he joked that Dogecoin was \"a hustle\", its price fell by as much as 30 per cent, from $0.64 to $0.49, erasing close to $20 billion in market value.[3] A 2023 study in *Technological Forecasting and Social Change* examined how his Twitter activity moved cryptocurrency markets.[4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Dogecoin",
+    "Memecoin"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Elon Musk (Q317521)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q317521"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "History of Dogecoin",
+      "site": "Dogecoin (Dogepedia)",
+      "url": "https://dogecoin.com/dogepedia/articles/history-of-dogecoin/"
+    },
+    {
+      "kind": "web",
+      "author": "Hackett, Robert",
+      "title": "Dogecoin price tumbles 30% as Elon Musk delivers crypto jokes on Saturday Night Live",
+      "site": "Fortune",
+      "url": "https://fortune.com/2021/05/09/dogecoin-price-stock-buy-elon-musk-snl-host/",
+      "date": "2021-05-09"
+    },
+    {
+      "kind": "paper",
+      "author": "Ante, Lennart",
+      "year": 2023,
+      "title": "How Elon Musk's Twitter activity moves cryptocurrency markets",
+      "journal": "Technological Forecasting and Social Change",
+      "volume": "186",
+      "pages": "122112",
+      "doi": "10.1016/j.techfore.2022.122112"
+    }
+  ]
+}

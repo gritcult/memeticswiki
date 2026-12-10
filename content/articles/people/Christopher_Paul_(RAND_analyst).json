@@ -1,0 +1,41 @@
+{
+  "title": "Christopher Paul (RAND analyst)",
+  "type": "person",
+  "short": "RAND Corporation analyst who argued in 2019 that the term information operations had become ambiguous.",
+  "aliases": [
+    "Christopher Paul",
+    "Christopher Paul (RAND)"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Affiliation": "RAND Corporation",
+    "Known for": "\"Is It Time to Abandon the Term Information Operations?\" (2019)"
+  },
+  "lead": [
+    "**Christopher Paul** is a senior social scientist at the RAND Corporation who has written on information operations.[1] He is cited in discussions of [[Information warfare]] for a 2019 commentary on the vocabulary of the field."
+  ],
+  "sections": [
+    {
+      "title": "On the term information operations",
+      "paras": [
+        "In \"Is It Time to Abandon the Term Information Operations?\", first published by The Strategy Bridge and republished by RAND on 13 March 2019, Paul argued that \"information operations\" had itself become an ambiguous term.[1] Its everyday sense differs from its narrow doctrinal meaning as a staff function for planning and coordination.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Information warfare"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Paul, Christopher",
+      "title": "Is It Time to Abandon the Term Information Operations?",
+      "site": "RAND Corporation (first published by The Strategy Bridge)",
+      "url": "https://www.rand.org/pubs/commentary/2019/03/is-it-time-to-abandon-the-term-information-operations.html",
+      "date": "2019-03-13"
+    }
+  ]
+}

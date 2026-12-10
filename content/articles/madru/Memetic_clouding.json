@@ -1,0 +1,115 @@
+{
+ "title": "Memetic clouding",
+ "type": "concept",
+ "short": "Flooding a space with a high density of memetic content as a scorched-earth tactic, so that rival messages are hard to make out.",
+ "aliases": [
+  "Deliberate memetic clouding"
+ ],
+ "categories": [
+  "GRITCULT's concepts",
+  "Memetics",
+  "Meme warfare and propaganda"
+ ],
+ "infobox": {
+  "Introduced by": "[[GRITCULT]]",
+  "First use": "24 August 2018",
+  "Field": "[[Memetics]], [[Information warfare]]",
+  "Related": "[[Mirror meme]], [[Memetic injection]], [[Memetic imposition]]"
+ },
+ "lead": [
+  "**Memetic clouding** is the deliberate filling of a space with a high density of memetic content, a scorched-earth tactic that makes rival messages hard to make out.[1] The term was introduced by [[GRITCULT]] in 2018, in an account of non-linear information warfare that also described [[Mirror meme|mirror memes]].[1][2] The tactic is associated with [[4chan]].[1]"
+ ],
+ "sections": [
+  {
+   "title": "The tactic",
+   "paras": [
+    "Clouding is one of a set of tactics for contesting toxic memes, which start from the observation that repressing a meme can increase its spread.[2] Its means are noise injections: content that enters the memesphere and clouds out the market with noise, chaos and confusion. The strategy is attributed to [[Vladimir Putin]] and the GRU, and its aim is to lose less rather than to win.[3] The term's definition reads:",
+    {
+     "quote": "deliberate memetic clouding / high density of memetic content / scorched earth tactic / dont know how long tis wiil remain effectvie / 4chan man like to do this",
+     "cite": 1,
+     "by": "GRITCULT"
+    },
+    "The idea rests on a view of information warfare as the creation of noise, a muddying of the waters.[4] It extends to non-human targets, through noise that corrupts the data sets on which algorithms run, and it equates noise with the fog of war, a state in which observers cannot tell who is who.[5][6]"
+   ]
+  },
+  {
+   "title": "Related ideas",
+   "paras": [
+    "A RAND Corporation study of Russian propaganda published in 2016 called the model a \"firehose of falsehood\", marked by high volume across many channels and by rapid, repeated messaging, and argued that such volume can drown out competing messages.[7] In [[Information theory|information theory]], noise is what limits how much information a channel can carry reliably.[8] The memetic account borrows that frame, treating communication as information transfer in which information has signal, noise and filters.[9][11]",
+    "The MADRU wiki's page on [[Memetic imposition|memetic imposition]] described a nearby strategy: repeated exposure to one meme, \"essentially a brute force strategy\", in which that meme wins through exposure and time.[10] Imposition pushes a single meme; clouding raises the density of content in general so that the field becomes harder to read."
+   ]
+  }
+ ],
+ "see_also": [
+  "Mirror meme",
+  "Memetic injection",
+  "Memetic imposition",
+  "Shitposting",
+  "Information warfare"
+ ],
+ "sources": [
+  {
+   "kind": "post",
+   "id": "1032991323626905600",
+   "q": "deliberate memetic clouding high density of memetic content scorched earth tactic"
+  },
+  {
+   "kind": "post",
+   "id": "1032946620395139072",
+   "q": "current repressions actually increase virality of strains"
+  },
+  {
+   "kind": "post",
+   "id": "1032947588876705792",
+   "q": "noise injections enter memesphere => cloud out market with noise...goal is to lose less not to win"
+  },
+  {
+   "kind": "post",
+   "id": "1027298064787271681",
+   "q": "muddying the waters is a strategy informational warfare => creating noise"
+  },
+  {
+   "kind": "post",
+   "id": "1030922329101099009",
+   "q": "non human memetic cyber warfare *corrupting* data sets of systemic algos via noise gen"
+  },
+  {
+   "kind": "post",
+   "id": "1035828059193176064",
+   "q": "noise aka fog of war a problem exists when you cannot distinguish who is who"
+  },
+  {
+   "kind": "web",
+   "author": "Paul, Christopher; Matthews, Miriam",
+   "title": "The Russian \"Firehose of Falsehood\" Propaganda Model: Why It Might Work and Options to Counter It",
+   "site": "RAND Corporation",
+   "url": "https://www.rand.org/pubs/perspectives/PE198.html",
+   "date": "2016"
+  },
+  {
+   "kind": "paper",
+   "author": "Shannon, Claude E.",
+   "year": 1948,
+   "title": "A Mathematical Theory of Communication",
+   "journal": "Bell System Technical Journal",
+   "volume": "27",
+   "issue": "3",
+   "pages": "379-423",
+   "doi": "10.1002/j.1538-7305.1948.tb01338.x"
+  },
+  {
+   "kind": "post",
+   "id": "1033312365822050307",
+   "q": "Communication is information transfer as is memetics. Information can have signal, noise and filters."
+  },
+  {
+   "kind": "madru",
+   "page": "Memetic imposition"
+  },
+  {
+   "kind": "post",
+   "id": "1032951256795496448",
+   "q": "also the concept of information and noise need to learn information theory"
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+  "title": "Cultural Transmission and Evolution",
+  "type": "work",
+  "short": "Cavalli-Sforza and Feldman's 1981 book that modelled culture with population genetics and named vertical, oblique and horizontal transmission.",
+  "aliases": [
+    "Cultural Transmission and Evolution: A Quantitative Approach"
+  ],
+  "categories": [
+    "Books",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Author": "[[Luigi Luca Cavalli-Sforza]] and [[Marcus Feldman]]",
+    "Published": "1981",
+    "Publisher": "Princeton University Press (Monographs in Population Biology, 16)",
+    "Pages": "xiv, 388",
+    "ISBN": "0-691-08283-9"
+  },
+  "lead": [
+    "**Cultural Transmission and Evolution: A Quantitative Approach** is a 1981 book by the geneticists [[Luigi Luca Cavalli-Sforza]] and [[Marcus Feldman]], published by Princeton University Press as volume 16 of its Monographs in Population Biology.[1][2] It gathered and extended the models of cultural inheritance the two had published since 1973, and it was one of the earliest book-length attempts to treat culture with the mathematics of population genetics.[3][4]",
+    "The book gave the field of [[Cultural evolution|cultural evolution]] much of its basic vocabulary, above all the distinction between vertical, oblique and horizontal [[Cultural transmission|cultural transmission]]. It is one of the two founding texts of the field, with [[Robert Boyd]] and [[Peter Richerson]]'s [[Culture and the Evolutionary Process]] (1985), and it took a quantitative route to the question that [[Memetics|memetics]] would approach through the analogy of the [[Meme|meme]].[4][5]"
+  ],
+  "sections": [
+    {
+      "title": "Background",
+      "paras": [
+        "Cavalli-Sforza and Feldman began working together at Stanford in the early 1970s. Their first joint papers on cultural inheritance appeared in Theoretical Population Biology in 1973, and in 1976 they published one of the first models of a trait transmitted both genetically and culturally.[3][6] The book drew this work together.[1]"
+      ]
+    },
+    {
+      "title": "Contents",
+      "paras": [
+        "The book treats a cultural trait as something an individual acquires by learning from others, and asks how the frequency and variation of such traits change in a population. It borrows the structure of population genetics: there are analogues of mutation (copying errors and innovation), of drift (chance effects in small populations) and of selection.[1][2]",
+        "It separates two kinds of selection. Natural selection acts through the effect of a trait on its holders' survival and reproduction. Cultural selection acts through individuals' decisions about which traits to adopt, and it can favour traits that natural selection would not.[1][5]",
+        "Its best-known contribution is a classification of transmission by who learns from whom. Vertical transmission runs from parents to children; oblique transmission from other members of the parents' generation, such as teachers; and horizontal transmission between members of the same generation.[1][7] The authors also distinguished one-to-many transmission, as from a teacher or a broadcaster to many learners, from many-to-one transmission, in which a learner is pressed to conform by many people at once. Their models suggest that vertical transmission changes culture slowly and preserves variation between families, while one-to-many transmission can spread a new trait through a population very quickly.[1][7]"
+      ]
+    },
+    {
+      "title": "Reception and influence",
+      "paras": [
+        "The book was reviewed in Science by [[C. Robert Cloninger]], in The Quarterly Review of Biology by [[Brian Charlesworth]], and in BioScience by Peter Richerson and Robert Boyd, who were then building their own models.[2][8][9] The Stanford Encyclopedia of Philosophy names it, alongside Boyd and Richerson's work, as one of the two research traditions from which the modern field grew.[4]",
+        "Cavalli-Sforza and Feldman later tested their predictions on data from Stanford students and their parents, and with the anthropologist [[Barry Hewlett]] on the learning of skills among Aka foragers.[10][7]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "The book appeared five years after [[Richard Dawkins]] introduced the meme in [[The Selfish Gene]] (1976), but it came from a different line of thought. Instead of a replicator with interests of its own, it modelled traits held by people and passed between them, with transmission described by probabilities that could be measured.[1][4] Most later researchers in cultural evolution followed its population-based framing rather than the [[Meme's-eye view|meme's-eye view]].[4][5]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Luigi Luca Cavalli-Sforza",
+    "Marcus Feldman",
+    "Cultural transmission",
+    "Culture and the Evolutionary Process",
+    "Dual inheritance theory"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Cavalli-Sforza, L. L.; Feldman, M. W.",
+      "year": 1981,
+      "title": "Cultural Transmission and Evolution: A Quantitative Approach",
+      "publisher": "Princeton University Press",
+      "place": "Princeton",
+      "isbn": "0-691-08283-9"
+    },
+    {
+      "kind": "paper",
+      "author": "Cloninger, C. Robert",
+      "year": 1981,
+      "title": "The dynamics of social learning: Cultural Transmission and Evolution (review)",
+      "journal": "Science",
+      "volume": "213",
+      "issue": "4510",
+      "pages": "858-859",
+      "doi": "10.1126/science.213.4510.858"
+    },
+    {
+      "kind": "paper",
+      "author": "Cavalli-Sforza, L. L.; Feldman, Marcus W.",
+      "year": 1973,
+      "title": "Models for cultural inheritance I. Group mean and within group variation",
+      "journal": "Theoretical Population Biology",
+      "volume": "4",
+      "issue": "1",
+      "pages": "42-55",
+      "doi": "10.1016/0040-5809(73)90005-1"
+    },
+    {
+      "kind": "web",
+      "author": "Lewens, Tim; Buskell, Andrew",
+      "title": "Cultural Evolution",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/evolution-cultural/",
+      "date": "2023-05-22"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph; McElreath, Richard",
+      "year": 2003,
+      "title": "The evolution of cultural evolution",
+      "journal": "Evolutionary Anthropology",
+      "volume": "12",
+      "issue": "3",
+      "pages": "123-135",
+      "doi": "10.1002/evan.10110"
+    },
+    {
+      "kind": "paper",
+      "author": "Feldman, Marcus W.; Cavalli-Sforza, L. L.",
+      "year": 1976,
+      "title": "Cultural and biological evolutionary processes, selection for a trait under complex transmission",
+      "journal": "Theoretical Population Biology",
+      "volume": "9",
+      "issue": "2",
+      "pages": "238-259",
+      "doi": "10.1016/0040-5809(76)90047-2"
+    },
+    {
+      "kind": "paper",
+      "author": "Hewlett, Barry S.; Cavalli-Sforza, L. L.",
+      "year": 1986,
+      "title": "Cultural transmission among Aka pygmies",
+      "journal": "American Anthropologist",
+      "volume": "88",
+      "issue": "4",
+      "pages": "922-934",
+      "doi": "10.1525/aa.1986.88.4.02a00100"
+    },
+    {
+      "kind": "paper",
+      "author": "Charlesworth, Brian",
+      "year": 1982,
+      "title": "Cultural and biological evolution: Cultural Transmission and Evolution (review)",
+      "journal": "The Quarterly Review of Biology",
+      "volume": "57",
+      "pages": "300-302",
+      "doi": "10.1086/412806",
+      "issue": "3"
+    },
+    {
+      "kind": "paper",
+      "author": "Richerson, Peter J.; Boyd, Robert",
+      "year": 1981,
+      "title": "Models to study cultural transmission (review of Cultural Transmission and Evolution)",
+      "journal": "BioScience",
+      "volume": "31",
+      "issue": "2",
+      "pages": "164",
+      "doi": "10.2307/1308277"
+    },
+    {
+      "kind": "paper",
+      "author": "Cavalli-Sforza, L. L.; Feldman, M. W.; Chen, K. H.; Dornbusch, S. M.",
+      "year": 1982,
+      "title": "Theory and observation in cultural transmission",
+      "journal": "Science",
+      "volume": "218",
+      "issue": "4567",
+      "pages": "19-27",
+      "doi": "10.1126/science.7123211"
+    }
+  ]
+}

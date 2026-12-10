@@ -1,0 +1,61 @@
+{
+  "title": "Vladimir Lefebvre",
+  "type": "person",
+  "short": "Russian mathematical psychologist (1936 to 2020) who developed reflexive theory, the basis of the Soviet and Russian doctrine of reflexive control.",
+  "aliases": [
+    "Lefebvre",
+    "Vladimir A. Lefebvre"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda",
+    "Systems theory"
+  ],
+  "infobox": {
+    "Born": "22 September 1936",
+    "Died": "9 April 2020",
+    "Nationality": "Russian",
+    "Fields": "Mathematical psychology",
+    "Known for": "Reflexive theory"
+  },
+  "lead": [
+    "**Vladimir Lefebvre** (1936 to 2020) was a Russian mathematical psychologist, born in Leningrad, who developed what became known as reflexive theory: mathematical models of how people's images of themselves and of others shape their actions.[1][2] His work was taken up by Soviet military theorists as a framework for deception (maskirovka) and [[Disinformation]], a doctrine now called [[Reflexive control]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "Life",
+      "paras": [
+        "Lefebvre worked in the Soviet Union as a military researcher and emigrated to the United States in 1974 with his wife, V. I. Dubovskaya.[1] He later worked at the University of California, Irvine.[1] He died in 2020.[1]"
+      ]
+    },
+    {
+      "title": "Reflexive theory",
+      "paras": [
+        "Reflexive theory is a mathematical approach to social psychology.[1] Its equations take a person's self-image and the way they perceive an action through that self-image as parameters, and give the probability that the person will take a given action.[1] Lefebvre also set out a theory of ethical cognition with three levels: the person, their perception, and their perception of their communication partner.[1] The Stanford mathematician Jonathan Farley has described it as a Soviet alternative to game theory.[1]",
+        "Soviet military theorists built on this work as a framework for deceiving an opponent, and Timothy Thomas's analysis of reflexive control traces that line of thought.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Reflexive control",
+    "Disinformation"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Vladimir Lefebvre",
+      "url": "https://en.wikipedia.org/wiki/Vladimir_Lefebvre"
+    },
+    {
+      "kind": "paper",
+      "author": "Thomas, Timothy L.",
+      "year": 2004,
+      "title": "Russia's Reflexive Control Theory and the Military",
+      "journal": "The Journal of Slavic Military Studies",
+      "volume": "17",
+      "issue": "2",
+      "pages": "237 to 256",
+      "doi": "10.1080/13518040490450529"
+    }
+  ]
+}

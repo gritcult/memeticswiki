@@ -1,0 +1,158 @@
+{
+  "title": "George Lakoff",
+  "type": "person",
+  "short": "American cognitive linguist (born 1941) who, with Mark Johnson, founded conceptual metaphor theory and wrote on framing in politics.",
+  "aliases": [
+    "George P. Lakoff",
+    "Lakoff"
+  ],
+  "categories": [
+    "Abstraction",
+    "People",
+    "Linguistics",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "24 May 1941",
+    "Nationality": "American",
+    "Fields": "Linguistics, [[Cognitive science|cognitive science]]",
+    "Known for": "[[Conceptual metaphor]], [[Embodied cognition|embodied cognition]], generative semantics, political framing",
+    "Notable works": "[[Metaphors We Live By]] (1980), Women, Fire, and Dangerous Things (1987), Moral Politics (1996), Don't Think of an Elephant! (2004)"
+  },
+  "lead": [
+    "**George Lakoff** (born 24 May 1941) is an American linguist and cognitive scientist. He taught linguistics at Berkeley, on the University of California's main campus, for over forty years, joining in 1972 and retiring in 2016.[1] With the philosopher [[Mark Johnson (philosopher)|Mark Johnson]] he founded [[Conceptual metaphor|conceptual metaphor]] theory in [[Metaphors We Live By]] (1980), which holds that metaphor is a basic tool of thought and that most abstract concepts are understood through concrete, bodily experience.[1][2]",
+    "Lakoff became one of the leading figures of cognitive linguistics and of the [[Embodied cognition|embodied cognition]] movement, and from the 1990s applied his ideas to politics, arguing that political views rest on competing moral metaphors and that the way an issue is framed shapes what people think about it.[1][3][4] His account of how frames spread through repetition bears on the question, central to [[Memetics|memetics]], of why some political phrases catch on.[4]"
+  ],
+  "sections": [
+    {
+      "title": "Early career and generative semantics",
+      "paras": [
+        "Lakoff studied mathematics and literature at the Massachusetts Institute of Technology and took a PhD in linguistics at Indiana University in 1966.[1] He taught at Harvard from 1965 to 1969 and at the University of Michigan from 1969 to 1972 before moving to Berkeley.[1]",
+        "He began his career within [[Noam Chomsky]]'s generative grammar, and in the late 1960s developed generative semantics with [[John R. Ross|Haj Ross]] and [[James D. McCawley|James McCawley]], an approach that tried to derive sentences from underlying representations of meaning and abandoned Chomsky's level of deep structure.[1] The quarrel between the two camps, later called the linguistics wars, was one of the most bitter in modern linguistics.[5]"
+      ]
+    },
+    {
+      "title": "Cognitive linguistics and metaphor",
+      "paras": [
+        "In the 1970s Lakoff joined the group at Berkeley that founded cognitive linguistics, influenced by Charles Fillmore's frame semantics and [[Eleanor Rosch]]'s work on categories.[1] Metaphors We Live By, written with Johnson and published by the University of Chicago Press in 1980, argued that everyday language is full of systematic metaphors, such as ARGUMENT IS WAR and TIME IS MONEY, which reveal how people conceptualise abstract domains in terms of concrete ones.[2]",
+        "Women, Fire, and Dangerous Things (1987) extended Rosch's [[Prototype theory|prototype theory]] into a general account of categories, taking its title from a category in the Australian language Dyirbal that groups women, fire and dangerous things together. Lakoff used such cases to argue against the classical view that categories are defined by shared necessary and sufficient features.[6] With Mark Turner he applied metaphor theory to poetry in More than Cool Reason (1989).[7]",
+        "Lakoff and Johnson's Philosophy in the Flesh (1999) set out the philosophical consequences: that reason is shaped by the body, that most thought is unconscious, and that abstract concepts are largely metaphorical.[8] In Where Mathematics Comes From (2000), Lakoff and the psychologist [[Rafael E. Núñez|Rafael Núñez]] argued that even mathematical ideas are built from embodied metaphors, such as arithmetic understood as collecting objects or moving along a path.[9]"
+      ]
+    },
+    {
+      "title": "Politics and framing",
+      "paras": [
+        "In Moral Politics (1996) Lakoff argued that American conservatives and liberals reason from two different models of the family applied to the nation: a \"strict father\" model and a \"nurturant parent\" model.[3][1] Don't Think of an Elephant! (2004), a short book addressed to progressive activists, popularised his view that facts alone do not persuade, that frames are activated even when they are negated, and that repeating an opponent's language strengthens it.[4] He founded the Rockridge Institute, a progressive think tank, in 2003; it later closed.[1]",
+        "These books brought conceptual metaphor theory to a wide public and also drew criticism. Reviewing Lakoff's Whose Freedom? (2006), the psychologist [[Steven Pinker]] argued that the ubiquity of metaphor in language does not show that thought is concrete, that familiar metaphors are mostly not processed as metaphors at all, and that Lakoff's portrait of conservatives and progressives failed on its own terms.[10] Lakoff replied in the same magazine that Pinker had misstated his position and the experimental evidence.[11]"
+      ]
+    },
+    {
+      "title": "Relevance to abstraction and memetics",
+      "paras": [
+        "Lakoff's central claim, that abstract concepts are built by mapping structure from concrete experience, is one of the main modern accounts of how [[Abstraction|abstraction]] works in the mind, and is discussed under [[Abstract and concrete concepts]] and [[Embodied cognition]].[2][8] His account of frames as shared mental structures that are strengthened each time they are repeated, even in negation, describes in cognitive terms what [[Memetics|memetics]] describes as the replication of a [[Meme|meme]] through public language.[4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Conceptual metaphor",
+    "Metaphors We Live By",
+    "Embodied cognition",
+    "Abstract and concrete concepts",
+    "Concept formation",
+    "General semantics"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Simonsen, Hanne Gram; Eiesland, Eli Anne",
+      "title": "George Lakoff",
+      "site": "Store norske leksikon",
+      "url": "https://snl.no/George_Lakoff",
+      "date": "2025-07-07"
+    },
+    {
+      "kind": "book",
+      "author": "Lakoff, George; Johnson, Mark",
+      "year": 1980,
+      "title": "Metaphors We Live By",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago"
+    },
+    {
+      "kind": "book",
+      "author": "Lakoff, George",
+      "year": 1996,
+      "title": "Moral Politics: What Conservatives Know That Liberals Don't",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago",
+      "isbn": "0-226-46796-1"
+    },
+    {
+      "kind": "book",
+      "author": "Lakoff, George",
+      "year": 2004,
+      "title": "Don't Think of an Elephant! Know Your Values and Frame the Debate",
+      "publisher": "Chelsea Green",
+      "place": "White River Junction, Vermont",
+      "isbn": "1-931498-71-7"
+    },
+    {
+      "kind": "book",
+      "author": "Harris, Randy Allen",
+      "year": 1993,
+      "title": "The Linguistics Wars",
+      "publisher": "Oxford University Press",
+      "place": "New York"
+    },
+    {
+      "kind": "book",
+      "author": "Lakoff, George",
+      "year": 1987,
+      "title": "Women, Fire, and Dangerous Things: What Categories Reveal about the Mind",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago",
+      "isbn": "0-226-46804-6"
+    },
+    {
+      "kind": "book",
+      "author": "Lakoff, George; Turner, Mark",
+      "year": 1989,
+      "title": "More than Cool Reason: A Field Guide to Poetic Metaphor",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago"
+    },
+    {
+      "kind": "book",
+      "author": "Lakoff, George; Johnson, Mark",
+      "year": 1999,
+      "title": "Philosophy in the Flesh: The Embodied Mind and Its Challenge to Western Thought",
+      "publisher": "Basic Books",
+      "place": "New York",
+      "isbn": "0-465-05673-3"
+    },
+    {
+      "kind": "book",
+      "author": "Lakoff, George; Núñez, Rafael E.",
+      "year": 2000,
+      "title": "Where Mathematics Comes From: How the Embodied Mind Brings Mathematics into Being",
+      "publisher": "Basic Books",
+      "place": "New York"
+    },
+    {
+      "kind": "web",
+      "author": "Pinker, Steven",
+      "title": "Block That Metaphor! Review of Whose Freedom? by George Lakoff",
+      "site": "The New Republic",
+      "url": "https://newrepublic.com/article/77730/block-metaphor-steven-pinker-whose-freedom-george-lakoff",
+      "date": "2006-10-09"
+    },
+    {
+      "kind": "web",
+      "author": "Lakoff, George",
+      "title": "Defending Freedom",
+      "site": "The New Republic",
+      "url": "https://newrepublic.com/article/74049/defending-freedom",
+      "date": "2006-10-16"
+    }
+  ]
+}

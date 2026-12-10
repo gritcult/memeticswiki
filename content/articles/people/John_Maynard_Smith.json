@@ -1,0 +1,182 @@
+{
+  "title": "John Maynard Smith",
+  "type": "person",
+  "short": "British evolutionary biologist (1920-2004) who brought game theory into evolution and was an early, careful critic of the meme concept.",
+  "aliases": [
+    "Maynard Smith",
+    "J. Maynard Smith"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "Criticism"
+  ],
+  "infobox": {
+    "Born": "6 January 1920, London, England",
+    "Died": "19 April 2004, Lewes, East Sussex, England",
+    "Nationality": "British",
+    "Fields": "Evolutionary biology, genetics",
+    "Institutions": "University College London; University of Sussex",
+    "Known for": "Evolutionarily stable strategy; evolutionary game theory; the evolution of sex; the major transitions in evolution",
+    "Notable works": "The Evolution of Sex (1978); Evolution and the Theory of Games (1982); The Major Transitions in Evolution (1995, with Eörs Szathmáry)"
+  },
+  "lead": [
+    "**John Maynard Smith** (1920 to 2004) was a British evolutionary biologist and geneticist, the founding dean of biological sciences at the University of Sussex, who introduced the evolutionarily stable strategy and with it game theory into the study of evolution.[1][2][10]",
+    "In [[Memetics|memetics]] he was one of the earliest serious commentators on the [[Meme|meme]]. Reviewing [[Richard Dawkins]] in 1982 and [[Daniel Dennett]] in 1995, he accepted that minds could host a new kind of replicator but pointed out that, unlike genes, memes had no known laws of transmission, so that no predictive science of memetics was yet possible.[7][8] His account with [[Eörs Szathmáry]] of the major transitions in evolution treated the origin of language as one of a series of changes in how information is stored and passed on.[5][6] [[Stephen Jay Gould]] named him, with Dawkins and Dennett, as one of the \"Darwinian fundamentalists\".[9]"
+  ],
+  "sections": [
+    {
+      "title": "Life",
+      "paras": [
+        "Maynard Smith was the son of a London surgeon. He went to Eton and then to Cambridge, where he studied engineering.[2] During the Second World War he worked on aircraft design, but afterwards he decided that aircraft were \"noisy and old-fashioned\" and turned to biology, studying zoology at University College London under J. B. S. Haldane.[2] He joined the zoology department there without completing a doctorate, and in 1965 left to become the founding dean of the School of Biological Sciences at the new University of Sussex.[2] He received the Darwin, Royal and Copley Medals of the Royal Society and the Balzan, Crafoord and Kyoto Prizes.[2]"
+      ]
+    },
+    {
+      "title": "Game theory and the evolution of sex",
+      "paras": [
+        "His most influential single contribution, developed first with George Price, was the evolutionarily stable strategy: a trait is at equilibrium under natural selection only if every possible deviant form is at a disadvantage when it appears at low frequency in the population.[2][3] He set out the approach in Evolution and the Theory of Games (1982).[4] He also identified the difficulty of explaining why sexual reproduction is so common among complex organisms, and summed up the problem in The Evolution of Sex (1978).[2]"
+      ]
+    },
+    {
+      "title": "Contribution to memetics",
+      "paras": [
+        "In a 1982 review of Dawkins's The Extended Phenotype for the London Review of Books, Maynard Smith wrote that Dawkins had introduced the meme in [[The Selfish Gene]] \"perhaps unwisely\".[7] He noted that the typical meme of 1976 had been a limerick, but that Dawkins would now, rightly in his view, reserve the word for the structure in the brain that represents the limerick, with the spoken limerick as its phenotypic expression.[7] He flagged a possibly crucial difference: memes can replicate only by producing an outward version of themselves, whereas genes copy by a direct template.[7] Yet he was astonished at the confidence with which critics declared that an 'atomic' theory of culture must be wrong, since an atomic theory of genetics had explained a great deal about animal bodies, which are far more tightly integrated than human societies.[7]",
+        "Reviewing Dennett's [[Darwin's Dangerous Idea]] for The New York Review of Books in 1995, he agreed that once a mind capable of harbouring memes had evolved, a new and much faster cultural evolution became possible, and that language was what made the harbouring and transmission of memes possible.[8] But he added: \"My uneasiness with the notion of memes arises because we do not know the rules whereby they are transmitted.\"[8] Population genetics works because Mendel's laws are known, and since no comparable laws were known for memes, he read Dennett's case as philosophical rather than scientific.[8]"
+      ]
+    },
+    {
+      "title": "Major transitions",
+      "paras": [
+        "In 1995 Maynard Smith and Szathmáry published, as a paper in Nature and as a book, an account of the major transitions in evolution, from the origin of chromosomes and of eukaryotic cells to the origin of language, each of which, they argued, changed the way information is stored and transmitted.[5][6] The scheme overlaps with [[Valentin Turchin]]'s idea of the [[Metasystem transition|metasystem transition]] while being grounded in population biology.[11]"
+      ]
+    },
+    {
+      "title": "Reception",
+      "paras": [
+        "The same 1995 review contrasted Gould's standing among non-biologists, for whom his essays had made him the pre-eminent evolutionary theorist, with the view of the evolutionary biologists Maynard Smith had talked to, who found his ideas confused.[8] Two years later, in \"Darwinian Fundamentalism\", Gould grouped Maynard Smith with Dawkins and Dennett as ultra-Darwinians who, in his view, held that natural selection regulates everything of importance in evolution.[9]"
+      ]
+    },
+    {
+      "title": "Selected works",
+      "paras": [
+        {
+          "list": [
+            "With G. R. Price, \"The logic of animal conflict\", Nature 246 (1973), pp. 15 to 18.[3]",
+            "The Evolution of Sex (Cambridge University Press, 1978).[2]",
+            "Evolution and the Theory of Games (Cambridge University Press, 1982).[4]",
+            "\"Genes and Memes\", London Review of Books 4, no. 2 (1982).[7]",
+            "With E. Szathmáry, The Major Transitions in Evolution (W. H. Freeman, 1995).[6]",
+            "\"Genes, Memes, & Minds\", The New York Review of Books (30 November 1995).[8]"
+          ]
+        }
+      ]
+    }
+  ],
+  "see_also": [
+    "Richard Dawkins",
+    "Daniel Dennett",
+    "Darwin's Dangerous Idea",
+    "Metasystem transition",
+    "Stephen Jay Gould"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "John Maynard Smith (Q323207)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q323207"
+    },
+    {
+      "kind": "paper",
+      "author": "Charlesworth, Brian",
+      "year": 2004,
+      "title": "John Maynard Smith: January 6, 1920 to April 19, 2004",
+      "journal": "Genetics",
+      "volume": "168",
+      "issue": "3",
+      "pages": "1105-1109",
+      "doi": "10.1093/genetics/168.3.1105"
+    },
+    {
+      "kind": "paper",
+      "author": "Maynard Smith, J.; Price, G. R.",
+      "year": 1973,
+      "title": "The Logic of Animal Conflict",
+      "journal": "Nature",
+      "volume": "246",
+      "issue": "5427",
+      "pages": "15-18",
+      "doi": "10.1038/246015a0"
+    },
+    {
+      "kind": "book",
+      "author": "Maynard Smith, John",
+      "year": 1982,
+      "title": "Evolution and the Theory of Games",
+      "publisher": "Cambridge University Press",
+      "place": "Cambridge",
+      "isbn": "0-521-28884-3"
+    },
+    {
+      "kind": "paper",
+      "author": "Szathmáry, Eörs; Maynard Smith, John",
+      "year": 1995,
+      "title": "The major evolutionary transitions",
+      "journal": "Nature",
+      "volume": "374",
+      "issue": "6519",
+      "pages": "227-232",
+      "doi": "10.1038/374227a0"
+    },
+    {
+      "kind": "book",
+      "author": "Maynard Smith, John; Szathmáry, Eörs",
+      "year": 1995,
+      "title": "The Major Transitions in Evolution",
+      "publisher": "W. H. Freeman Spektrum",
+      "place": "Oxford",
+      "isbn": "0-7167-4525-9"
+    },
+    {
+      "kind": "paper",
+      "author": "Maynard Smith, John",
+      "year": 1982,
+      "title": "Genes and Memes",
+      "journal": "London Review of Books",
+      "volume": "4",
+      "issue": "2",
+      "url": "https://www.lrb.co.uk/the-paper/v04/n02/john-maynard-smith/genes-and-memes"
+    },
+    {
+      "kind": "web",
+      "author": "Maynard Smith, John",
+      "title": "Genes, Memes, & Minds",
+      "site": "The New York Review of Books",
+      "url": "https://www.nybooks.com/articles/1995/11/30/genes-memes-minds/",
+      "date": "1995-11-30"
+    },
+    {
+      "kind": "web",
+      "author": "Gould, Stephen Jay",
+      "title": "Darwinian Fundamentalism",
+      "site": "The New York Review of Books",
+      "url": "https://www.nybooks.com/articles/1997/06/12/darwinian-fundamentalism/",
+      "date": "1997-06-12"
+    },
+    {
+      "kind": "paper",
+      "author": "Charlesworth, Brian; Harvey, Paul",
+      "year": 2005,
+      "title": "John Maynard Smith. 6 January 1920 to 19 April 2004",
+      "journal": "Biographical Memoirs of Fellows of the Royal Society",
+      "volume": "51",
+      "pages": "253-265",
+      "doi": "10.1098/rsbm.2005.0016"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Metasystem transition",
+      "url": "https://en.wikipedia.org/wiki/Metasystem_transition"
+    }
+  ]
+}

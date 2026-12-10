@@ -1,0 +1,56 @@
+{
+  "title": "Tom Truscott",
+  "type": "person",
+  "short": "American computer scientist (born 1956) who, with Jim Ellis, created Usenet as a graduate student at Duke University.",
+  "aliases": [
+    "Truscott"
+  ],
+  "categories": [
+    "People",
+    "Internet culture",
+    "Computing"
+  ],
+  "infobox": {
+    "Born": "1956",
+    "Nationality": "American",
+    "Fields": "Computer science",
+    "Known for": "Co-creating Usenet",
+    "Notable works": "Netizens: On the History and Impact of Usenet and the Internet (1997, co-author)"
+  },
+  "lead": [
+    "**Tom Truscott** (born 1956) is an American computer scientist who created [[Usenet]] with [[Jim Ellis]] while both were graduate students at Duke University.[1][2] Usenet grew into an international discussion network that Duke credits with spreading emoticons, acronyms such as LOL and flame wars, which makes it a part of the [[History of internet memes]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Truscott studied at Duke, and also wrote a computer chess program that placed second at the 1977 Toronto tournament and third at the 1980 Linz tournament.[1] He worked on a global optimiser for C at Bell Labs and later became a software developer at the SAS Institute.[1] He received the USENIX Lifetime Achievement Award for Usenet and co-authored Netizens: On the History and Impact of Usenet and the Internet (1997) with Michael and Ronda Hauben.[1]"
+      ]
+    },
+    {
+      "title": "Usenet",
+      "paras": [
+        "Usenet was created in 1979 by Truscott and Ellis, and grew into a network of more than 120,000 newsgroups.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Usenet",
+    "History of internet memes"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Tom Truscott",
+      "url": "https://en.wikipedia.org/wiki/Tom_Truscott"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "A Piece of Internet History",
+      "site": "Duke Today",
+      "url": "https://today.duke.edu/2010/05/usenet.html",
+      "date": "2010-05-17"
+    }
+  ]
+}

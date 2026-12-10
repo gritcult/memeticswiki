@@ -1,0 +1,47 @@
+{
+  "title": "Mark Poster",
+  "type": "person",
+  "short": "American historian and philosopher (1941 to 2012) of media and critical theory, who read A Thousand Plateaus as the start of a postmodern theory of society.",
+  "aliases": [
+    "Poster"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Born": "5 July 1941, New York",
+    "Died": "10 October 2012",
+    "Nationality": "American",
+    "Fields": "Critical theory; media studies; history",
+    "Notable works": "Foucault, Marxism, and History (1985); The Mode of Information (1990)"
+  },
+  "lead": [
+    "**Mark Poster** (1941 to 2012) was an American philosopher and historian, professor emeritus of history, film and media studies at the University of California, Irvine.[1] His work centred on critical theory, Marxism, existentialism and media studies, and he is credited with helping to bring French critical theory to the United States.[1]",
+    "He is cited for his reading of Deleuze and Guattari's [[A Thousand Plateaus]], in which he saw the beginnings of a postmodern theory of society and politics.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Work",
+      "paras": [
+        "Poster studied at the Wharton School of the University of Pennsylvania and took his PhD in history at New York University in 1968.[1] He applied the ideas of French theorists to new media, including television, databases, hypertext and the internet, and co-edited the Electronic Mediations book series at the University of Minnesota Press.[1] His main books include Foucault, Marxism, and History (1985) and The Mode of Information: Post-structuralism and Social Contexts (1990).[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "A Thousand Plateaus"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Mark Poster",
+      "url": "https://en.wikipedia.org/wiki/Mark_Poster"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "A Thousand Plateaus",
+      "url": "https://en.wikipedia.org/wiki/A_Thousand_Plateaus"
+    }
+  ]
+}

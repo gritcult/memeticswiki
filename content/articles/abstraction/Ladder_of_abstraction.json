@@ -1,0 +1,127 @@
+{
+  "title": "Ladder of abstraction",
+  "type": "concept",
+  "short": "Hayakawa's picture of language as a ladder running from concrete things at the bottom to ever more general words at the top.",
+  "aliases": [
+    "Abstraction ladder",
+    "Orders of abstraction",
+    "Levels of abstraction (general semantics)"
+  ],
+  "categories": [
+    "Abstraction",
+    "Linguistics",
+    "Cognitive science"
+  ],
+  "madru": "Abstraction, Low level",
+  "infobox": {
+    "Coined by": "[[S. I. Hayakawa]], after [[Alfred Korzybski]]",
+    "First use": "Language in Action (1939 to 1941)",
+    "Field": "[[General semantics]], rhetoric, writing instruction",
+    "Related": "[[Map and territory]], [[Up and Down the Ladder of Abstraction]], [[Concept formation]]"
+  },
+  "lead": [
+    "The **ladder of abstraction** (also **abstraction ladder**) is a model of language in which words are arranged by how much of the concrete world they leave out, from a particular thing at the bottom to very general terms at the top. It was popularised by [[S. I. Hayakawa]] in Language in Action, whose 1941 edition illustrates it with a cow named Bessie, and was adapted from [[Alfred Korzybski]]'s account of orders of abstraction in [[General semantics|general semantics]].[1][2]",
+    "Hayakawa used the ladder to warn against talk that stays at high levels without ever pointing down to things that can be checked. The image has since been taken up in journalism and writing teaching, and in design and computing, where moving between levels of abstraction is treated as a skill.[3][4] The old MADRU wiki used the same picture of low and high orders of abstraction to describe how [[Meme|memes]] range from close copies of objects to abstractions of abstractions.[5][6]"
+  ],
+  "sections": [
+    {
+      "title": "Korzybski's orders of abstraction",
+      "paras": [
+        "Korzybski held that knowing is a process of abstracting in stages. An event, which he took to be a process with endless characteristics, is abstracted by the nervous system into an object of experience; the object is abstracted into a label; and labels are abstracted into descriptions, inferences and theories, each of a higher order.[1] He taught this with a hanging model called the structural differential and warned that the main source of confusion was reacting to a higher order of abstraction as if it were a lower one, or to a word as if it were an event.[1][7]"
+      ]
+    },
+    {
+      "title": "Hayakawa's ladder",
+      "paras": [
+        "Hayakawa redrew Korzybski's model as a vertical chart, \"adapted, by kind permission\" from the structural differential, to be read from the bottom up.[2] At the base is the cow known to science, a process of particles known only by inference. Above it is the cow as experienced, then the word \"Bessie\", which leaves out the differences between Bessie on different days. Higher rungs are \"cow\", which ignores the differences between Bessie and other cows, then \"livestock\", \"farm assets\", \"assets\" and finally \"wealth\", each keeping only what Bessie shares with more and more unlike things.[2] A branch of the chart runs through \"bovine\", \"quadruped\", \"animal\" and \"organism\", to show that the same thing can be abstracted in different directions for different purposes.[2]",
+        "Hayakawa stressed that abstracting is necessary. His example is a village of four houses, each with its own name: to talk about building a fifth, the villagers need a general word, \"house\", which is a kind of shorthand for what the four have in common.[2] General words make planning and science possible."
+      ]
+    },
+    {
+      "title": "Going up and down",
+      "paras": [
+        "The danger Hayakawa saw was not abstraction but getting stuck. Definitions that point down the ladder, for example explaining \"red\" by sending a listener to look at a traffic light or a fire engine, connect words to experience. Definitions that climb upwards, explaining \"red\" as \"a colour\" and a colour as \"a quality\", push the listener \"into the clouds\".[2] He warned in particular against thinking that never leaves the higher verbal levels, illustrated by a chain of definitions of \"democracy\" and \"rights\" that never reaches a single case.[2] The stated purpose of the ladder was to make readers aware of the process of abstracting itself.[2]"
+      ]
+    },
+    {
+      "title": "Later uses",
+      "paras": [
+        "The ladder became a standard tool in teaching writing. The journalism teacher [[Roy Peter Clark]], crediting Hayakawa, advised writers to move up and down it, starting with concrete details such as objects and people and rising to their meaning, and warned against prose stuck on the middle rungs, where teachers become \"instructional units\".[3]",
+        "In 2011 the designer [[Bret Victor]] used the phrase for an interactive essay, [[Up and Down the Ladder of Abstraction]], about understanding a dynamic system by abstracting over its variables and then stepping back down to particular cases. His ladder concerns levels of abstraction in a model rather than levels of generality in words, but he makes the same claim as Hayakawa: understanding comes from moving between the levels.[4]"
+      ]
+    },
+    {
+      "title": "In memetics and MADRU",
+      "paras": [
+        "The MADRU wiki adopted Korzybski's distinction between low and high orders of abstraction. Its page on low-level abstraction describes the first label attached to an object as already well into the process of abstraction, a long way below terms such as truth, beauty and goodness.[5] Its page on high-level abstraction gives economics as an example of a term with no object behind it that depends on many other abstractions, and treats such abstractions of abstractions as memes in their own right.[6] MADRU's term [[Abstraction clash|abstraction clash]] names the disagreements that arise when people bring different definitions, or frames of reference, to the same words.[8]"
+      ]
+    }
+  ],
+  "see_also": [
+    "General semantics",
+    "S. I. Hayakawa",
+    "Language in Thought and Action",
+    "Alfred Korzybski",
+    "Up and Down the Ladder of Abstraction",
+    "Abstraction",
+    "Abstract and concrete concepts"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Korzybski, Alfred",
+      "year": 1994,
+      "title": "Science and Sanity: An Introduction to Non-Aristotelian Systems and General Semantics",
+      "edition": "5th",
+      "publisher": "Institute of General Semantics",
+      "place": "Englewood, New Jersey",
+      "isbn": "0-937298-01-8"
+    },
+    {
+      "kind": "book",
+      "author": "Hayakawa, S. I.",
+      "year": 1941,
+      "title": "Language in Action: A Guide to Accurate Thinking, Reading and Writing",
+      "publisher": "Harcourt, Brace and Company",
+      "place": "New York",
+      "pages": "94-102",
+      "url": "https://archive.org/details/languageinaction00inhaya"
+    },
+    {
+      "kind": "web",
+      "author": "Clark, Roy Peter",
+      "title": "Writing Tool #13: Show and Tell",
+      "site": "Poynter",
+      "url": "https://poynter.org/?p=23159",
+      "date": "2004-05-19"
+    },
+    {
+      "kind": "web",
+      "author": "Victor, Bret",
+      "title": "Up and Down the Ladder of Abstraction: A Systematic Approach to Interactive Visualization",
+      "site": "worrydream.com",
+      "url": "https://worrydream.com/LadderOfAbstraction/",
+      "date": "2011-10"
+    },
+    {
+      "kind": "madru",
+      "page": "Abstraction, Low level"
+    },
+    {
+      "kind": "madru",
+      "page": "Abstraction, High level"
+    },
+    {
+      "kind": "web",
+      "author": "Institute of General Semantics",
+      "title": "Alfred Korzybski",
+      "site": "Institute of General Semantics",
+      "url": "https://generalsemantics.org/Alfred-Korzybski"
+    },
+    {
+      "kind": "post",
+      "id": "1096655649059102720",
+      "q": "abstraction clash = difference in frames of reference"
+    }
+  ]
+}

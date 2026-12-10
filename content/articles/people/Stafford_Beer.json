@@ -1,0 +1,60 @@
+{
+  "title": "Stafford Beer",
+  "type": "person",
+  "short": "British cybernetician and management theorist (1926 to 2002), founder of management cybernetics and principal architect of Project Cybersyn in Chile.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Cybernetics",
+    "Systems theory"
+  ],
+  "infobox": {
+    "Born": "25 September 1926",
+    "Died": "23 August 2002",
+    "Nationality": "British",
+    "Fields": "Cybernetics; management theory",
+    "Known for": "Viable System Model; Project Cybersyn",
+    "Notable works": "Brain of the Firm (1972)"
+  },
+  "lead": [
+    "**Stafford Beer** (1926 to 2002) was a British cybernetician, management theorist and consultant, born in Fulham, London, and the first to apply [[Cybernetics]] to management.[1] He is best known for Project Cybersyn, a system for steering the Chilean economy under [[Salvador Allende]].[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Management cybernetics",
+      "paras": [
+        "Beer is regarded as the founder of management cybernetics.[1] He developed the Viable System Model mainly in the 1960s and early 1970s, a model of the organisational structure of any autonomous system, and set it out in books including Brain of the Firm (1972).[1] He also popularised the heuristic that the purpose of a system is what it does, so that a system's actual outcomes matter more than its stated goals.[1]"
+      ]
+    },
+    {
+      "title": "Project Cybersyn",
+      "paras": [
+        "Between 1971 and 1973 Beer was principal architect of Project Cybersyn, a computer and telex network meant to manage Chile's state-run economy.[1] It was never completed and ended with the 1973 coup.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cybernetics",
+    "Salvador Allende"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Stafford Beer",
+      "url": "https://en.wikipedia.org/wiki/Stafford_Beer"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Cybernetics",
+      "url": "https://en.wikipedia.org/wiki/Cybernetics"
+    },
+    {
+      "kind": "book",
+      "author": "Kline, Ronald R.",
+      "year": 2015,
+      "title": "The Cybernetics Moment: Or Why We Call Our Age the Information Age",
+      "publisher": "Johns Hopkins University Press",
+      "place": "Baltimore"
+    }
+  ]
+}

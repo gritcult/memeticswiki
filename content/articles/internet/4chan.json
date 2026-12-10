@@ -1,0 +1,179 @@
+{
+  "title": "4chan",
+  "type": "organisation",
+  "short": "Anonymous English-language imageboard founded in 2003, the source of many of the best-known internet memes and a centre of trolling, hacktivism and far-right online culture.",
+  "aliases": [
+    "4chan.org",
+    "/b/",
+    "/pol/"
+  ],
+  "categories": [
+    "Organisations",
+    "Internet culture",
+    "Internet memes"
+  ],
+  "infobox": {
+    "Founded": "October 2003",
+    "Founder": "Christopher Poole (\"moot\")",
+    "Owner": "Hiroyuki Nishimura (since 2015)",
+    "Modelled on": "Futaba Channel (Japan)",
+    "Known for": "Anonymous posting, ephemeral threads, /b/ and /pol/ boards"
+  },
+  "lead": [
+    "**4chan** is an English-language imageboard: a set of discussion boards where users post images and text, almost always anonymously, in threads that expire quickly. It was started in October 2003 by [[Christopher Poole]], a fifteen-year-old in New York who posted as \"moot\", as a place to discuss Japanese comics and anime, copying the format of the Japanese imageboard Futaba Channel.[1][2][13][9] Poole sold it in 2015 to [[Hiroyuki Nishimura]], the founder of the Japanese forum 2channel.[2]",
+    "4chan has been one of the most productive sources of [[Internet meme|internet memes]]. Lolcats, rickrolling and the advice animal [[Image macro|image macros]] all developed there, as did later meme families such as [[Pepe the Frog]] and [[Wojak]].[1][3][4] It is equally known for trolling, harassment campaigns and, from the mid-2010s, as a hub of far-right meme-making, which has made it a frequent object of research on online culture and extremism.[5][6]"
+  ],
+  "sections": [
+    {
+      "title": "Design",
+      "paras": [
+        "The site is organised into themed boards, each made of threads that begin with an image. There are no user accounts; nearly all posts are signed \"Anonymous\", and threads that stop receiving replies fall off the board and are deleted.[1] Its first and most popular board, /b/ (\"random\"), had a reputation for shock content and in-jokes.[1]",
+        "A 2011 study of /b/ by Michael Bernstein and colleagues measured these features at scale. Using more than five million posts, they found that most threads spent about five seconds on the board's first page and less than five minutes on the site before expiring, and that over 90 per cent of posts were fully anonymous.[1] The board then carried around 35,000 threads and 400,000 posts a day.[1] The authors argued that this speed and deletion pushed users to iterate quickly on content, and quoted Poole's view that the lack of retention meant only the fittest material survived.[1]"
+      ]
+    },
+    {
+      "title": "A meme factory",
+      "paras": [
+        "Because nothing persists unless users choose to save and repost it, 4chan works as a strong selection environment for memes: a picture or phrase survives only if enough people keep it on their own computers and post it again.[1] Bernstein's team noted that /b/ users kept personal folders of images for reuse and that the board had originated memes including lolcats, Advice Dog and rickrolling.[1] In a grounded study of /b/, Asaf Nissenbaum and [[Limor Shifman]] found that memes function there as contested cultural capital: knowing them marks an insider, their correct use is constantly argued over, and they are deployed as weapons in disputes.[4]",
+        "Many memes that later reached mass audiences followed this path, among them [[Lolcats|lolcats]] (from 4chan's \"Caturday\"), the advice animal genre, [[Rage comics|rage comics]] and [[Rickrolling|rickrolling]].[1][3][7] Large-scale measurement supports the picture. In a 2018 study of around 160 million images across several platforms, Savvas Zannettou and colleagues found that 4chan's /pol/ board produced a large share of the memes they tracked and strongly influenced the wider meme ecosystem.[5]"
+      ]
+    },
+    {
+      "title": "Anonymous, raids and controversies",
+      "paras": [
+        "Some 4chan users took part in coordinated actions off the site, from manipulating a Time magazine online poll to the hacktivist collective [[Anonymous (hacker group)|Anonymous]], which grew in part out of /b/ and staged protests against the Church of Scientology.[1][8]",
+        "In September 2014 Poole removed threads about Gamergate, a harassment campaign against women in the video game industry, citing rules against posting personal information and organising raids; many of its participants moved to the newer imageboard 8chan.[9] He stepped down as administrator in January 2015, describing himself as \"an uncomfortably large single point of failure\" for the site, and announced its sale to Nishimura in September 2015.[2][8]"
+      ]
+    },
+    {
+      "title": "/pol/ and the far right",
+      "paras": [
+        "The board /pol/ (\"politically incorrect\") became central to online far-right culture during the 2016 United States election. A 2017 measurement study by Gabriel Hine and colleagues, based on more than eight million posts, found that hate speech and links to YouTube were prominent there and presented the work as evidence on trends in online harassment and hate speech.[6] The figure known as Q, whose posts started the QAnon conspiracy theory, first posted on 4chan in late October 2017 before moving to 8chan.[10] The use of memes by /pol/ users in this period is covered in [[Great Meme War]] and [[Memetic warfare]].",
+        "In 2025 the British regulator Ofcom opened an investigation into 4chan under the Online Safety Act and in October fined it £20,000, with daily penalties, for failing to respond to statutory information requests.[11] In March 2026 it imposed further fines, including £450,000 for not using age checks to keep children from pornography on the site.[12]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Internet meme",
+    "History of internet memes",
+    "Shitposting",
+    "Copypasta",
+    "Pepe the Frog",
+    "Wojak",
+    "Great Meme War"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Bernstein, Michael S.; Monroy-Hernández, Andrés; Harry, Drew; André, Paul; Panovich, Katrina; Vargas, Greg",
+      "year": 2011,
+      "title": "4chan and /b/: An Analysis of Anonymity and Ephemerality in a Large Online Community",
+      "journal": "Proceedings of the International AAAI Conference on Web and Social Media",
+      "volume": "5",
+      "pages": "50-57",
+      "doi": "10.1609/icwsm.v5i1.14134",
+      "url": "https://people.csail.mit.edu/msbernst/papers/4chan-icwsm2011.pdf"
+    },
+    {
+      "kind": "web",
+      "author": "Agence France-Presse",
+      "title": "4chan sold to founder of hit Japanese message board",
+      "site": "Phys.org",
+      "url": "https://phys.org/news/2015-09-4chan-sold-founder-japanese-message.html",
+      "date": "2015-09-21"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "The Origin of the LOLCat Meme",
+      "site": "Today I Found Out",
+      "url": "https://todayifoundout.com/?p=747",
+      "date": "2011-08-01"
+    },
+    {
+      "kind": "paper",
+      "author": "Nissenbaum, Asaf; Shifman, Limor",
+      "year": 2017,
+      "title": "Internet memes as contested cultural capital: The case of 4chan's /b/ board",
+      "journal": "New Media & Society",
+      "volume": "19",
+      "issue": "4",
+      "pages": "483-501",
+      "doi": "10.1177/1461444815609313"
+    },
+    {
+      "kind": "paper",
+      "author": "Zannettou, Savvas; Caulfield, Tristan; Blackburn, Jeremy; De Cristofaro, Emiliano; Sirivianos, Michael; Stringhini, Gianluca; Suarez-Tangil, Guillermo",
+      "year": 2018,
+      "title": "On the Origins of Memes by Means of Fringe Web Communities",
+      "journal": "Proceedings of the Internet Measurement Conference 2018",
+      "pages": "188-202",
+      "doi": "10.1145/3278532.3278550"
+    },
+    {
+      "kind": "paper",
+      "author": "Hine, Gabriel; Onaolapo, Jeremiah; De Cristofaro, Emiliano; Kourtellis, Nicolas; Leontiadis, Ilias; Samaras, Riginos; Stringhini, Gianluca; Blackburn, Jeremy",
+      "year": 2017,
+      "title": "Kek, Cucks, and God Emperor Trump: A Measurement Study of 4chan's Politically Incorrect Forum and Its Effects on the Web",
+      "journal": "Proceedings of the International AAAI Conference on Web and Social Media",
+      "volume": "11",
+      "issue": "1",
+      "pages": "92-101",
+      "doi": "10.1609/icwsm.v11i1.14893"
+    },
+    {
+      "kind": "thesis",
+      "author": "Peck, Andrew",
+      "year": 2017,
+      "title": "The Memetic Vernacular: Everyday Argument in the Digital Age",
+      "publisher": "University of Wisconsin-Madison",
+      "degree": "PhD dissertation",
+      "url": "https://asset.library.wisc.edu/1711.dl/ZPZFB6YGYWVDS8I/R/file-5655b.pdf"
+    },
+    {
+      "kind": "web",
+      "author": "Gorton, Thomas",
+      "title": "Controversial 4chan founder Moot steps down after 11 years",
+      "site": "Dazed",
+      "url": "https://www.dazeddigital.com/artsandculture/article/23316/1/controversial-4chan-founder-moot-steps-down-after-11-years",
+      "date": "2015-01-21"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "4chan",
+      "url": "https://en.wikipedia.org/wiki/4chan"
+    },
+    {
+      "kind": "web",
+      "author": "Zadrozny, Brandy; Collins, Ben",
+      "title": "How three conspiracy theorists took 'Q' and sparked Qanon",
+      "site": "NBC News",
+      "url": "https://www.nbcnews.com/tech/tech-news/how-three-conspiracy-theorists-took-q-sparked-qanon-n900531",
+      "date": "2018-08-14"
+    },
+    {
+      "kind": "web",
+      "author": "Jones, Connor",
+      "title": "Ofcom fines 4chan £20K and counting for pretending UK's Online Safety Act doesn't exist",
+      "site": "The Register",
+      "url": "https://theregister.com/2025/10/13/4chan_ofcom_fine",
+      "date": "2025-10-13"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "4chan fined £450,000 for not protecting children from online pornography",
+      "site": "Ofcom",
+      "url": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/4chan-fined-450000-for-not-protecting-children-from-online-pornography",
+      "date": "2026-03-19"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "4chan founder Christopher 'moot' Poole to depart the site after 11 years",
+      "site": "VentureBeat",
+      "url": "https://venturebeat.com/ai/4chan-founder-christopher-moot-poole-to-depart-the-site-after-11-years",
+      "date": "2015-01"
+    }
+  ]
+}

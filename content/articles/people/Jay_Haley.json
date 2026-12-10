@@ -1,0 +1,64 @@
+{
+  "title": "Jay Haley",
+  "type": "person",
+  "short": "American family therapist (1923 to 2007) and co-author, with Bateson, Jackson and Weakland, of \"Toward a Theory of Schizophrenia\" (1956).",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Systems theory",
+    "Cybernetics"
+  ],
+  "infobox": {
+    "Born": "19 July 1923",
+    "Died": "13 February 2007",
+    "Nationality": "American",
+    "Fields": "Family therapy, strategic psychotherapy",
+    "Known for": "Strategic family therapy; the Bateson project"
+  },
+  "lead": [
+    "**Jay Haley** (1923 to 2007) was an American therapist known for strategic family therapy.[1][2] He joined [[Gregory Bateson]]'s communications research project in Palo Alto and was a co-author, with Bateson, Donald Jackson and [[John Weakland]], of \"Toward a Theory of Schizophrenia\" (1956).[1][3]"
+  ],
+  "sections": [
+    {
+      "title": "The Bateson project",
+      "paras": [
+        "Haley met Bateson at Stanford, where he was studying communication, and Bateson invited him to the research project that became known as the Bateson Project.[1] The other central members were Jackson, Weakland and Bill Fry.[1] The project's 1956 paper argued that schizophrenia could arise in families where a person repeatedly receives contradictory messages at different levels and cannot escape or comment on the contradiction.[3]"
+      ]
+    },
+    {
+      "title": "Later work",
+      "paras": [
+        "Haley was founding editor of the journal Family Process in 1962 and worked closely with Milton Erickson and Salvador Minuchin.[1] His books include Strategies of Psychotherapy (1963), The Power Tactics of Jesus Christ and Other Essays (1969) and Uncommon Therapy: The Psychiatric Techniques of Milton H. Erickson (1973).[1] With Cloe Madanes he co-founded the Family Therapy Institute of Washington, D.C. in 1976.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Gregory Bateson",
+    "John Weakland",
+    "Cybernetics"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Jay Haley",
+      "url": "https://en.wikipedia.org/wiki/Jay_Haley"
+    },
+    {
+      "kind": "web",
+      "title": "Jay Haley (Q382562)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q382562"
+    },
+    {
+      "kind": "paper",
+      "author": "Bateson, Gregory; Jackson, Don D.; Haley, Jay; Weakland, John",
+      "year": 1956,
+      "title": "Toward a theory of schizophrenia",
+      "journal": "Behavioral Science",
+      "volume": "1",
+      "issue": "4",
+      "pages": "251-264",
+      "doi": "10.1002/bs.3830010402"
+    }
+  ]
+}

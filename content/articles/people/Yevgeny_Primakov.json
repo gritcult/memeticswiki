@@ -1,0 +1,50 @@
+{
+  "title": "Yevgeny Primakov",
+  "type": "person",
+  "short": "Russian politician, diplomat and orientalist (1929 to 2015), head of Russian foreign intelligence who in 1992 confirmed the KGB's part in the AIDS disinformation campaign.",
+  "aliases": [
+    "Primakov"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "29 October 1929",
+    "Died": "26 June 2015",
+    "Nationality": "Russian",
+    "Fields": "Oriental studies; diplomacy; politics",
+    "Known for": "Director of the Foreign Intelligence Service; Prime Minister of Russia, 1998 to 1999"
+  },
+  "lead": [
+    "**Yevgeny Primakov** (1929 to 2015) was a Russian politician and diplomat, an orientalist and Arabist and an academician of the Russian Academy of Sciences, born in Kyiv.[1] In the history of [[Disinformation]] he is cited because, in 1992, as head of Russian foreign intelligence, he confirmed the KGB's part in the AIDS disinformation campaign known as Operation INFEKTION.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Primakov graduated from the Moscow Institute of Oriental Studies in 1953.[1] He directed the Foreign Intelligence Service (SVR) from 1991 to 1996, was foreign minister from January 1996 to September 1998 and was prime minister from 11 September 1998 to 12 May 1999.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Disinformation"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Yevgeny Primakov",
+      "url": "https://en.wikipedia.org/wiki/Yevgeny_Primakov"
+    },
+    {
+      "kind": "paper",
+      "author": "Boghardt, Thomas",
+      "year": 2009,
+      "title": "Operation INFEKTION: Soviet Bloc Intelligence and Its AIDS Disinformation Campaign",
+      "journal": "Studies in Intelligence",
+      "volume": "53",
+      "issue": "4",
+      "url": "https://www.cia.gov/resources/csi/static/1-Operation_INFEKTION_Soviet_Bloc_AIDS_Disinformation_Campaign.pdf"
+    }
+  ]
+}

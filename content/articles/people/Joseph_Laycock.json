@@ -1,0 +1,65 @@
+{
+  "title": "Joseph Laycock",
+  "type": "person",
+  "short": "American scholar of religion at Texas State University whose work on new religious movements includes a study of the tulpa concept.",
+  "aliases": [
+    "Joseph P. Laycock",
+    "Laycock"
+  ],
+  "categories": [
+    "People",
+    "Occult and esoteric"
+  ],
+  "infobox": {
+    "Nationality": "American",
+    "Fields": "Religious studies; new religious movements",
+    "Education": "PhD, Boston University (2012)",
+    "Notable works": "Dangerous Games (2015); New Religious Movements: The Basics (2022); The Penguin Book of Cults (2025)"
+  },
+  "lead": [
+    "**Joseph P. Laycock** is an American scholar of religion at Texas State University, where he works on new religious movements and American religious history.[1] Memetics encounters him through the article on the [[Tulpa]], which he co-wrote with Natasha Mikles.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Laycock holds a BA in applied religion from Hampshire College (2002), a master's degree in theological studies from Harvard Divinity School (2005) and a PhD in religious studies from Boston University (2012).[1] His books include The Seer of Bayside (2014), Dangerous Games (2015), on the moral panic over role-playing games, New Religious Movements: The Basics (2022) and The Penguin Book of Cults (2025).[1]"
+      ]
+    },
+    {
+      "title": "Work on the tulpa",
+      "paras": [
+        "In \"Tracking the Tulpa\" (2015), Mikles and Laycock argued that the Western idea of the tulpa developed through Theosophy and the writings of European travellers, largely independent of Tibetan usage.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Tulpa",
+    "Egregore"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Joseph Laycock, faculty profile",
+      "site": "Texas State University",
+      "url": "https://faculty.txst.edu/profile/1922193"
+    },
+    {
+      "kind": "web",
+      "title": "Joseph Laycock (Q105691932)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q105691932"
+    },
+    {
+      "kind": "paper",
+      "author": "Mikles, Natasha L.; Laycock, Joseph P.",
+      "year": 2015,
+      "title": "Tracking the Tulpa: Exploring the 'Tibetan' Origins of a Contemporary Paranormal Idea",
+      "journal": "Nova Religio",
+      "volume": "19",
+      "issue": "1",
+      "pages": "87-97",
+      "doi": "10.1525/nr.2015.19.1.87"
+    }
+  ]
+}

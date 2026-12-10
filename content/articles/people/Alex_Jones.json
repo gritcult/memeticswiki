@@ -1,0 +1,55 @@
+{
+  "title": "Alex Jones",
+  "short": "American radio host and founder of Infowars, party to a 2019 settlement with Pepe the Frog's creator Matt Furie over a poster.",
+  "aliases": [],
+  "infobox": {
+    "Born": "11 February 1974",
+    "Nationality": "American",
+    "Occupation": "Radio host, founder of Infowars"
+  },
+  "lead": [
+    "**Alex Jones** (born 1974) is an American radio host and conspiracy theorist who founded the website Infowars.[1] He appears in the history of internet memes because of a copyright dispute over a poster that showed him with [[Pepe the Frog]], the character created by [[Matt Furie]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "The Pepe poster",
+      "paras": [
+        "Furie had been trying to reclaim Pepe after the character was taken up by the alt-right.[3] In June 2019 Infowars agreed to pay him $15,000 to settle his claim over an unauthorised poster that placed Pepe alongside Jones, [[Donald Trump]] and other right-wing figures.[2] The case followed Furie's resolution, the year before, of a separate lawsuit against a woman in Missouri who had sold paintings using the character to promote hate.[2]",
+        "The settlement is cited as an example of an author using copyright law against the political appropriation of a meme."
+      ]
+    }
+  ],
+  "see_also": [
+    "Pepe the Frog"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Alex Jones (Q319121)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q319121"
+    },
+    {
+      "kind": "web",
+      "author": "Associated Press",
+      "title": "Infowars to pay $15,000 for unauthorized Pepe the Frog posters",
+      "site": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/infowars-pay-15-000-unauthorized-pepe-frog-posters-n1016026",
+      "date": "2019-06-10"
+    },
+    {
+      "kind": "web",
+      "author": "Furie, Matt",
+      "title": "Pepe the Frog's Creator: I'm Reclaiming Him. He Was Never About Hate",
+      "site": "Time",
+      "url": "https://time.com/4530128/pepe-the-frog-creator-hate-symbol/",
+      "date": "2016-10-13"
+    }
+  ],
+  "type": "person",
+  "categories": [
+    "People",
+    "Internet memes",
+    "Meme warfare and propaganda"
+  ]
+}

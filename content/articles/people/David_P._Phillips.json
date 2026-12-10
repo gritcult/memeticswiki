@@ -1,0 +1,54 @@
+{
+  "title": "David P. Phillips",
+  "type": "person",
+  "short": "Sociologist who named the Werther effect in 1974 after studying imitative suicides.",
+  "aliases": [
+    "David Phillips",
+    "David Phillips (sociologist)"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution",
+    "Memetics"
+  ],
+  "infobox": {
+    "Fields": "Sociology",
+    "Known for": "The Werther effect",
+    "Notable works": "\"The Influence of Suggestion on Suicide\" (1974)"
+  },
+  "lead": [
+    "**David P. Phillips** is a sociologist who named the \"Werther effect\" in 1974.[1][2] Memetics and the study of [[Social contagion|social contagion]] cite his work as evidence that behaviour can spread through media reports.[2]"
+  ],
+  "sections": [
+    {
+      "title": "The Werther effect",
+      "paras": [
+        "The effect is named after the wave of imitative suicides said to have followed Goethe's novel *The Sorrows of Young Werther*. In a paper in the *American Sociological Review*, Phillips reported that suicides rose after newspaper suicide stories, in proportion to the coverage.[1][2]",
+        "Paul Marsden later discussed the work as a model of how memetics could be made empirical, in a paper titled \"Operationalising Memetics: Suicide, the Werther Effect, and the work of David P. Phillips\".[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Social contagion"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Phillips, David P.",
+      "year": 1974,
+      "title": "The Influence of Suggestion on Suicide: Substantive and Theoretical Implications of the Werther Effect",
+      "journal": "American Sociological Review",
+      "volume": "39",
+      "issue": "3",
+      "pages": "340-354",
+      "doi": "10.2307/2094294"
+    },
+    {
+      "kind": "web",
+      "author": "Marsden, Paul",
+      "title": "Operationalising Memetics: Suicide, the Werther Effect, and the work of David P. Phillips",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/Conf/MemePap/Marsden.html"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "title": "Mike Knoop",
+  "type": "person",
+  "short": "Co-founder of the ARC Prize competition and foundation, and of the research lab Ndea, with François Chollet.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Artificial intelligence",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Fields": "Artificial intelligence",
+    "Known for": "ARC Prize; Ndea (with François Chollet)"
+  },
+  "lead": [
+    "**Mike Knoop** is a co-founder of the ARC Prize, an annual competition built on the [[Abstraction and Reasoning Corpus]], and of its non-profit foundation.[1][2] With [[François Chollet]] he also co-founded the research lab Ndea.[3]"
+  ],
+  "sections": [
+    {
+      "title": "ARC Prize",
+      "paras": [
+        "The ARC Prize competitions are run by Chollet and Knoop and later by the ARC Prize Foundation.[1][2] They have made the benchmark a standard test of [[Abstraction]] in machines, which tests whether a system can form new abstractions from a few examples.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstraction and Reasoning Corpus",
+    "François Chollet"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "ARC Prize",
+      "title": "ARC Prize 2025",
+      "site": "ARC Prize",
+      "url": "https://arcprize.org/blog/arc-prize-2025",
+      "date": "2025-01-08"
+    },
+    {
+      "kind": "web",
+      "author": "ARC Prize Foundation",
+      "title": "About",
+      "site": "ARC Prize",
+      "url": "https://arcprize.org/about"
+    },
+    {
+      "kind": "web",
+      "author": "Ndea",
+      "title": "Ndea",
+      "site": "ndea.com",
+      "url": "https://ndea.com/about"
+    }
+  ]
+}

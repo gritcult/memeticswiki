@@ -1,0 +1,49 @@
+{
+  "title": "Alfred North Whitehead",
+  "short": "English mathematician and philosopher (1861 to 1947) who named the fallacy of misplaced concreteness, the error of treating an abstraction as a concrete thing.",
+  "aliases": [],
+  "infobox": {
+    "Born": "15 February 1861",
+    "Died": "30 December 1947",
+    "Nationality": "British",
+    "Fields": "Mathematics, logic, philosophy",
+    "Known for": "Process philosophy; the fallacy of misplaced concreteness"
+  },
+  "lead": [
+    "**Alfred North Whitehead** (1861 to 1947) was an English mathematician, logician and philosopher.[1] He is cited in the study of abstraction for naming the \"fallacy of misplaced concreteness\", the error of treating an abstraction as if it were a concrete thing, which bears directly on the idea of [[Map and territory]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "Misplaced concreteness",
+      "paras": [
+        "Whitehead described the fallacy in Science and the Modern World (1925).[2] The point is that useful abstractions, such as a point, a mass or a market, leave out features of the things they describe, and mistakes follow when the abstraction is then treated as the whole of reality.[2] The warning is often repeated in discussions of models, concepts and the reification of ideas, including the temptation to treat a meme or a cultural category as a thing in the world.[1][2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Map and territory",
+    "Abstract object"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Alfred North Whitehead (Q183372)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q183372"
+    },
+    {
+      "kind": "book",
+      "author": "Whitehead, Alfred North",
+      "year": 1925,
+      "title": "Science and the Modern World",
+      "publisher": "Macmillan",
+      "place": "New York"
+    }
+  ],
+  "type": "person",
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "title": "Bina Shah",
+  "type": "person",
+  "short": "Pakistani writer and journalist (born 1972) whose 2019 column in Dawn examined how fifth-generation and hybrid war were presented as threats.",
+  "aliases": [
+    "Shah"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "1972",
+    "Nationality": "Pakistani",
+    "Occupation": "Writer, journalist"
+  },
+  "lead": [
+    "**Bina Shah** (born 1972) is a Pakistani writer and journalist.[1] Writing on [[Fifth-generation warfare]] cites her 2019 column in the newspaper Dawn, which described how the concept was being used in Pakistani public debate."
+  ],
+  "sections": [
+    {
+      "title": "Column on fifth-generation warfare",
+      "paras": [
+        "In \"A 'unique' brand of warfare?\", published in Dawn on 4 February 2019, Shah described how commentators presented fifth-generation and hybrid war as urgent threats.[2] In their telling the enemies included militants, aid workers, ethnic rights activists and secularists, who were said to be paid by hostile foreign governments and to use online propaganda.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Fifth-generation warfare"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Bina Shah (Q4913808)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4913808"
+    },
+    {
+      "kind": "web",
+      "author": "Shah, Bina",
+      "title": "A 'unique' brand of warfare?",
+      "site": "Dawn",
+      "url": "https://www.dawn.com/news/1461712",
+      "date": "2019-02-04"
+    }
+  ]
+}

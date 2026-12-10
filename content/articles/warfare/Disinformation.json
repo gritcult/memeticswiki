@@ -1,0 +1,158 @@
+{
+  "title": "Disinformation",
+  "type": "concept",
+  "short": "False information created or spread on purpose to deceive or cause harm, as distinct from misinformation shared in error.",
+  "aliases": [
+    "Dezinformatsiya",
+    "Dis-information",
+    "Information disorder"
+  ],
+  "categories": [
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Also called": "dezinformatsiya (Russian)",
+    "First use": "Soviet Union, by 1952 in the Great Soviet Encyclopedia",
+    "Field": "Intelligence, political communication, media studies",
+    "Related": "[[Propaganda]], [[Computational propaganda]], [[Information warfare]], [[Astroturfing]]"
+  },
+  "lead": [
+    "**Disinformation** is false information that is deliberately created or spread to deceive people or to harm a person, group, organisation or country. Researchers separate it from misinformation, which is false but shared without the intent to harm, and from malinformation, which is genuine information used to cause harm.[1]",
+    "The word comes from the Russian *dezinformatsiya*, a term of Soviet intelligence for false or misleading material leaked into foreign media as part of what Western governments called active measures.[2][3] Since the mid-2010s it has become a central term in debates about social media, state influence operations such as those of Russia's [[Internet Research Agency]], and the regulation of online platforms, although critics argue that the size and effects of the problem are often overstated.[3][7][9]"
+  ],
+  "sections": [
+    {
+      "title": "Definitions",
+      "paras": [
+        "In a 2017 report for the Council of Europe, *Information Disorder*, Claire Wardle and [[Hossein Derakhshan]] defined disinformation as information that is false and deliberately created to harm, misinformation as information that is false but not created with the intention of causing harm, and malinformation as information based on reality but used to inflict harm, for example by moving private information into public view.[1]",
+        "Wardle and Derakhshan deliberately avoided the phrase \"fake news\", which they judged too crude for the problem and which politicians had begun to use against news organisations whose reporting they disliked. They also proposed analysing any case by its three phases (creation, production and distribution) and its three elements (the agent, the message and the interpreter), since the person who invents a false story may be different from those who produce and spread it.[1] In practice the line between the categories depends on intent, which is often hard to prove: the same false claim can be disinformation when a state agency plants it and misinformation when ordinary users repeat it in good faith.[1]"
+      ]
+    },
+    {
+      "title": "Soviet origins",
+      "paras": [
+        "The 1952 edition of the *Great Soviet Encyclopedia*, as quoted by the journalist [[Joseph Bernstein]], defined *dezinformatsiya* in openly ideological terms: as the spreading of false reports through the press, radio and similar channels to mislead public opinion, a method it attributed to the capitalist press and radio.[3]",
+        "In practice the Soviet bloc used the term for its own work. According to the historian [[Thomas Boghardt]], writing in the CIA journal *Studies in Intelligence*, *dezinformatsiya* covered a range of techniques for placing false or misleading information in the foreign media, and was one of the most effective tools of Soviet active measures. Within the KGB these operations were run by Service A, and officers of the foreign intelligence directorate were expected to give part of their time to them. Boghardt notes that, while Westerners saw such material as politically motivated lies, Soviet bloc propagandists believed their campaigns exposed deeper truths about capitalism.[2]"
+      ]
+    },
+    {
+      "title": "Operation INFEKTION",
+      "paras": [
+        "The best documented Cold War case is the campaign to blame the United States for AIDS. On 17 July 1983 *Patriot*, a small Indian newspaper, printed an anonymous letter claiming that AIDS had been created by Pentagon experiments to develop biological weapons.[2] The letter claimed that the US Army laboratory at Fort Detrick in Maryland had found the virus in samples collected abroad. When the KGB later brought in East German foreign intelligence, the HVA, it asked for material with a \"scientific\" approach arguing that the virus had been developed at Fort Detrick. The HVA, the KGB's junior partner in the campaign, code-named the operation INFEKTION and VORWÄRTS II, and the retired East German biophysicist [[Jakob Segal]] gave the story apparent scientific weight.[2]",
+        "By late 1987, Boghardt writes, the story had appeared in the media of 80 countries, in over 200 periodicals and in 25 languages. On 23 October 1987 the US Secretary of State George Shultz complained to [[Mikhail Gorbachev]] about it, and shortly afterwards the Soviet Academy of Sciences disavowed the claim in *Izvestia*. In 1992 [[Yevgeny Primakov]], then head of Russian foreign intelligence, confirmed the KGB's part in the campaign.[2]",
+        "The story outlived the campaign. Boghardt cites American surveys from 1992 to 2005 in which significant minorities, and among African Americans much larger shares, said that AIDS had been made in a laboratory, while cautioning that such beliefs cannot be blamed on the Soviet operation alone, given the long history of discrimination that made some groups distrust government.[2]"
+      ]
+    },
+    {
+      "title": "Disinformation online",
+      "paras": [
+        "Social media lowered the cost of the old techniques. The [[Internet Research Agency]] in St Petersburg ran fake American accounts and pages during the 2016 United States election, according to the Mueller report.[4] The Oxford Computational Propaganda Research Project found organised social media manipulation campaigns in 70 countries in 2019, run by governments or parties, often with fake human accounts and [[Social bot|bots]]; this is the field it called [[Computational propaganda|computational propaganda]].[5]",
+        "Governments set up bodies to track such campaigns. After the European Council of March 2015 asked for an action plan on strategic communication, the European External Action Service created the East StratCom Task Force to address Russian disinformation. Its EUvsDisinfo database had catalogued more than 11,000 cases of pro-Kremlin disinformation by spring 2021.[8] NATO's [[NATO Strategic Communications Centre of Excellence|Strategic Communications Centre of Excellence]] in Riga does related research.",
+        "A widely reported 2018 study by Soroush Vosoughi, [[Deb Roy]] and Sinan Aral followed about 126,000 rumour cascades on Twitter from 2006 to 2017 and found that false stories spread farther and faster than true ones; false stories were about 70 per cent more likely to be retweeted, and removing bots did not change the result, which suggested that people, not automated accounts, did most of the spreading.[6]"
+      ]
+    },
+    {
+      "title": "Criticism and debate",
+      "paras": [
+        "Some researchers argue that public alarm has run ahead of the evidence. Sacha Altay, Manon Berriche and Alberto Acerbi, in a 2023 review, wrote that the prevalence and impact of online misinformation are overstated: much of what circulates online is memes and entertainment rather than news, the large amount of engagement with a false item does not mean that people believe it, and its effect on behaviour is limited because it mostly reaches people who already agree. They also argued that whether falsehoods spread faster than the truth depends on how false news is defined.[7] Studies of the Internet Research Agency's Twitter campaign in 2016 found exposure concentrated among a small group of users, mostly strongly identified Republicans, and no measurable link to changes in attitudes or voting.[9]",
+        "In a 2021 essay for *Harper's Magazine*, Joseph Bernstein described the research, media and policy industry that grew up after 2016 as \"Big Disinfo\". He argued that it often borrowed the advertising industry's inflated claims about the power of persuasion, that its standards of evidence were unclear, and that the term had always been political and belligerent, from its Soviet use to modern talk of weaponised lies.[3] Wardle and Derakhshan's own reason for dropping \"fake news\", that politicians had turned it against the press, shows how such labels can themselves become weapons in the conflicts they describe.[1]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "From a memetic point of view, disinformation is an attempt to release a [[Meme|meme]] chosen for its effect on hosts rather than for its truth, and then to let ordinary people carry it. The AIDS story shows how such an idea can detach from its source: once it fitted existing suspicions it spread through newspapers and word of mouth long after the agencies that planted it had stopped.[2] The finding that people, more than bots, spread false stories points the same way, since a deliberately made falsehood succeeds only if it is the kind of content people want to pass on.[6] See also [[Memetic warfare]], [[Mind virus]], [[Virality]], [[Reflexive control]] and [[Psychological operations]]."
+      ]
+    }
+  ],
+  "see_also": [
+    "Propaganda",
+    "Computational propaganda",
+    "Internet Research Agency",
+    "Memetic warfare",
+    "Astroturfing",
+    "Reflexive control",
+    "Information warfare"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Wardle, Claire; Derakhshan, Hossein",
+      "title": "Information Disorder: Toward an interdisciplinary framework for research and policy making (DGI(2017)09)",
+      "site": "Council of Europe",
+      "url": "https://rm.coe.int/information-disorder-toward-an-interdisciplinary-framework-for-researc/168076277c",
+      "date": "2017-09-27"
+    },
+    {
+      "kind": "paper",
+      "author": "Boghardt, Thomas",
+      "year": 2009,
+      "title": "Operation INFEKTION: Soviet Bloc Intelligence and Its AIDS Disinformation Campaign",
+      "journal": "Studies in Intelligence",
+      "volume": "53",
+      "issue": "4",
+      "url": "https://www.cia.gov/resources/csi/static/1-Operation_INFEKTION_Soviet_Bloc_AIDS_Disinformation_Campaign.pdf"
+    },
+    {
+      "kind": "web",
+      "author": "Bernstein, Joseph",
+      "title": "Bad News: Selling the story of disinformation",
+      "site": "Harper's Magazine",
+      "url": "https://harpers.org/archive/2021/09/bad-news-selling-the-story-of-disinformation/",
+      "date": "2021-09"
+    },
+    {
+      "kind": "web",
+      "author": "Mueller, Robert S., III",
+      "title": "Report on the Investigation into Russian Interference in the 2016 Presidential Election, Volume I",
+      "site": "U.S. Department of Justice",
+      "url": "https://www.justice.gov/archives/sco/file/1373816/dl",
+      "date": "2019-03"
+    },
+    {
+      "kind": "web",
+      "author": "Bradshaw, Samantha; Howard, Philip N.",
+      "title": "The Global Disinformation Order: 2019 Global Inventory of Organised Social Media Manipulation",
+      "site": "Computational Propaganda Research Project, Oxford Internet Institute",
+      "url": "https://demtech.oii.ox.ac.uk/wp-content/uploads/sites/12/2020/10/CyberTroop-Report19_V2NOV.pdf",
+      "date": "2019"
+    },
+    {
+      "kind": "paper",
+      "author": "Vosoughi, Soroush; Roy, Deb; Aral, Sinan",
+      "year": 2018,
+      "title": "The spread of true and false news online",
+      "journal": "Science",
+      "volume": "359",
+      "issue": "6380",
+      "pages": "1146 to 1151",
+      "doi": "10.1126/science.aap9559"
+    },
+    {
+      "kind": "paper",
+      "author": "Altay, Sacha; Berriche, Manon; Acerbi, Alberto",
+      "year": 2023,
+      "title": "Misinformation on Misinformation: Conceptual and Methodological Challenges",
+      "journal": "Social Media + Society",
+      "volume": "9",
+      "issue": "1",
+      "doi": "10.1177/20563051221150412"
+    },
+    {
+      "kind": "web",
+      "author": "European External Action Service",
+      "title": "Questions and Answers about the East StratCom Task Force",
+      "site": "eeas.europa.eu",
+      "url": "https://www.eeas.europa.eu/eeas/questions-and-answers-about-east-stratcom-task-force_en"
+    },
+    {
+      "kind": "paper",
+      "author": "Eady, Gregory; Paskhalis, Tom; Zilinsky, Jan; Bonneau, Richard; Nagler, Jonathan; Tucker, Joshua A.",
+      "year": 2023,
+      "title": "Exposure to the Russian Internet Research Agency foreign influence campaign on Twitter in the 2016 US election and its relationship to attitudes and voting behavior",
+      "journal": "Nature Communications",
+      "volume": "14",
+      "doi": "10.1038/s41467-022-35576-9"
+    }
+  ]
+}

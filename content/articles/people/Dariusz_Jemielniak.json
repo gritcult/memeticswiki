@@ -1,0 +1,57 @@
+{
+  "title": "Dariusz Jemielniak",
+  "type": "person",
+  "short": "Polish professor of management who studies online communities and co-authored a 2021 Reddit study of Godwin's law.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Internet culture",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "17 March 1975",
+    "Nationality": "Polish",
+    "Fields": "Management; study of online communities",
+    "Known for": "Research on Wikipedia and online communities"
+  },
+  "lead": [
+    "**Dariusz Jemielniak** (born 1975) is a Polish professor of management at Kozminski University, whose research covers open collaboration projects such as Wikipedia, virtual communities and disinformation.[1][3] In memetics he appears as a co-author of a 2021 test of [[Godwin's law]] on [[Reddit]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "Role in memetics",
+      "paras": [
+        "In 2021 Gabriele Fariello, Jemielniak and Adam Sulkowski tested Godwin's law against 199 million Reddit posts. They found that, past a certain point, the chance of a thread containing the words Nazi or Hitler fell as threads grew longer, and that introducing those words was followed by longer conversations, not shorter ones.[3]",
+        "He was elected to the Wikimedia Foundation board of trustees and served three consecutive terms until 2025.[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Godwin's law",
+    "Reddit"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Dariusz Jemielniak (Q9202037)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q9202037"
+    },
+    {
+      "kind": "paper",
+      "author": "Fariello, Gabriele; Jemielniak, Dariusz; Sulkowski, Adam",
+      "year": 2021,
+      "title": "Does Godwin's law (rule of Nazi analogies) apply in observable reality? An empirical study of selected words in 199 million Reddit posts",
+      "journal": "New Media & Society",
+      "volume": "26",
+      "issue": "1",
+      "pages": "389-404",
+      "doi": "10.1177/14614448211062070"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Dariusz Jemielniak",
+      "url": "https://en.wikipedia.org/wiki/Dariusz_Jemielniak"
+    }
+  ]
+}

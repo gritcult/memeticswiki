@@ -1,0 +1,43 @@
+{
+  "title": "George H. Perry",
+  "type": "person",
+  "short": "Lead author of the 2007 study linking salivary amylase gene copies to starch diets.",
+  "aliases": [
+    "George Perry",
+    "George H. Perry"
+  ],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Known for": "Diet and the evolution of human amylase gene copy number variation (2007)"
+  },
+  "lead": [
+    "**George H. Perry** is the lead author of a 2007 paper in *Nature Genetics* on diet and the evolution of copy number variation in the human salivary amylase gene, AMY1.[1] The paper is a standard example in [[Gene-culture coevolution]] of a dietary practice that appears to shape human genes.[1]"
+  ],
+  "sections": [
+    {
+      "title": "The amylase study",
+      "paras": [
+        "With Nathaniel Dominy, Katrina Claw, Arthur Lee, Heike Fiegler and colleagues, Perry found that people from populations with traditionally high-starch diets carry on average more copies of AMY1 than people from populations with low-starch diets.[1] The paper appeared in volume 39, issue 10, pages 1256 to 1260.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Gene-culture coevolution"
+  ],
+  "sources": [
+    {
+      "kind": "paper",
+      "author": "Perry, George H.; Dominy, Nathaniel J.; Claw, Katrina G.; Lee, Arthur S.; Fiegler, Heike; et al.",
+      "year": 2007,
+      "title": "Diet and the evolution of human amylase gene copy number variation",
+      "journal": "Nature Genetics",
+      "volume": "39",
+      "issue": "10",
+      "pages": "1256-1260",
+      "doi": "10.1038/ng2123"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "title": "Charlie Munger",
+  "type": "person",
+  "short": "American investor and lawyer (1924 to 2023) whose 1994 talk on worldly wisdom urged building a latticework of mental models.",
+  "aliases": [
+    "Munger",
+    "Charles Munger"
+  ],
+  "categories": [
+    "People",
+    "Memes and markets"
+  ],
+  "infobox": {
+    "Born": "1 January 1924",
+    "Died": "28 November 2023",
+    "Nationality": "American",
+    "Occupation": "Lawyer, investor, businessman",
+    "Known for": "Latticework of mental models"
+  },
+  "lead": [
+    "**Charlie Munger** (1924 to 2023) was an American businessman, lawyer, financier and investor.[1] He is referred to in writing on the [[Meme ladder]] for his idea of a latticework of mental models drawn from many disciplines."
+  ],
+  "sections": [
+    {
+      "title": "Latticework of models",
+      "paras": [
+        "In a 1994 talk at the University of Southern California business school, titled \"A Lesson on Elementary Worldly Wisdom As It Relates To Investment Management & Business\", Munger urged students to arrange their experience \"on this latticework of models\" drawn from many fields.[2]",
+        "The phrase \"lattice frameworks\" in discussions of the meme ladder recalls that talk.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Meme ladder"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Charlie Munger (Q918630)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q918630"
+    },
+    {
+      "kind": "web",
+      "author": "Munger, Charlie",
+      "title": "A Lesson on Elementary Worldly Wisdom As It Relates To Investment Management & Business",
+      "site": "Farnam Street",
+      "url": "https://fs.blog/great-talks/a-lesson-on-worldly-wisdom/",
+      "date": "1994"
+    }
+  ]
+}

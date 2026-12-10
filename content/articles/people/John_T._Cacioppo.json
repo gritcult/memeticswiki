@@ -1,0 +1,64 @@
+{
+  "title": "John T. Cacioppo",
+  "type": "person",
+  "short": "American psychologist (1951 to 2018), a founder of social neuroscience and a researcher of loneliness and emotional contagion.",
+  "aliases": [
+    "John Cacioppo"
+  ],
+  "categories": [
+    "People",
+    "Cognitive science"
+  ],
+  "infobox": {
+    "Born": "12 June 1951",
+    "Died": "5 March 2018",
+    "Nationality": "American",
+    "Fields": "Social neuroscience, social psychology",
+    "Known for": "Social neuroscience; research on loneliness"
+  },
+  "lead": [
+    "**John T. Cacioppo** (1951 to 2018) was an American psychologist at the University of Chicago who co-founded the field of social neuroscience with Gary Berntson in the early 1990s.[1][2] In writing on [[Crowd psychology]] he is named among the psychologists, with [[Elaine Hatfield]] and [[Richard Rapson]], who have kept a narrower notion of emotional contagion: the tendency to mimic and synchronise with other people's expressions and so to converge emotionally.[3]"
+  ],
+  "sections": [
+    {
+      "title": "Work",
+      "paras": [
+        "Social neuroscience studies how social forces affect biology and how biology shapes social behaviour.[1] Cacioppo's research on loneliness linked subjective social isolation to disrupted perception, behaviour and physiology, and he wrote Loneliness: Human Nature and the Need for Social Connection (W. W. Norton, 2008) with William Patrick.[1] He was Tiffany and Margaret Blake Distinguished Service Professor at Chicago.[1]"
+      ]
+    },
+    {
+      "title": "Emotional contagion",
+      "paras": [
+        "The book Emotional Contagion (1993), in the series Studies in Emotion and Social Interaction, carries his name among its authors.[1][3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Crowd psychology",
+    "Social contagion"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "John T. Cacioppo",
+      "url": "https://en.wikipedia.org/wiki/John_T._Cacioppo"
+    },
+    {
+      "kind": "web",
+      "title": "John T. Cacioppo (Q4217992)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4217992"
+    },
+    {
+      "kind": "paper",
+      "author": "Hatfield, Elaine; Cacioppo, John T.; Rapson, Richard L.",
+      "year": 1993,
+      "title": "Emotional Contagion",
+      "journal": "Current Directions in Psychological Science",
+      "volume": "2",
+      "issue": "3",
+      "pages": "96 to 100",
+      "doi": "10.1111/1467-8721.ep10770953"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "title": "Matt Mahoney",
+  "type": "person",
+  "short": "Computer scientist and data compression researcher who runs the Hutter Prize contest and wrote the rationale for the Large Text Compression Benchmark.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Computing",
+    "Artificial intelligence"
+  ],
+  "infobox": {
+    "Fields": "Data compression, artificial intelligence",
+    "Known for": "PAQ compression; running the Hutter Prize competition"
+  },
+  "lead": [
+    "**Matt Mahoney** is a computer scientist and data compression researcher, and a developer of the PAQ family of compressors.[1][4] His place in the study of abstraction is as the person who runs the [[Hutter Prize]] competition and who set out its rationale: modelling text well enough to compress it ideally requires human-level knowledge of language.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "The Hutter Prize",
+      "paras": [
+        "The prize for compressing human knowledge is run by a committee of three: [[Marcus Hutter]] as arbiter and sponsor, Mahoney running the competition, and Jim Bowery handling verification and publicity.[2]",
+        "In his rationale for the underlying benchmark, Mahoney argued that compression is modelling plus coding, that coding is easy for computers, and that modelling natural language well enough to compress it ideally requires human-level knowledge of language, so that the task is \"AI-hard\".[3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Hutter Prize",
+    "Abstraction"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Matt Mahoney",
+      "url": "https://en.wikipedia.org/wiki/Matt_Mahoney"
+    },
+    {
+      "kind": "web",
+      "author": "Hutter, Marcus",
+      "title": "500'000 euro Prize for Compressing Human Knowledge",
+      "site": "Hutter Prize",
+      "url": "http://prize.hutter1.net/"
+    },
+    {
+      "kind": "web",
+      "author": "Mahoney, Matt",
+      "title": "Rationale for a Large Text Compression Benchmark",
+      "site": "mattmahoney.net",
+      "url": "http://mattmahoney.net/dc/rationale.html",
+      "date": "2009-07-23"
+    },
+    {
+      "kind": "web",
+      "title": "Matt Mahoney",
+      "site": "mattmahoney.net",
+      "url": "http://mattmahoney.net/"
+    }
+  ]
+}

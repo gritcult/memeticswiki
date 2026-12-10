@@ -1,0 +1,113 @@
+{
+  "title": "Iain Hamilton Grant",
+  "type": "person",
+  "short": "British philosopher of nature and Schelling scholar, a member of the Warwick CCRU and one of the four original speculative realists.",
+  "aliases": [
+    "Iain Grant",
+    "Grant"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Cybernetics"
+  ],
+  "infobox": {
+    "Born": "1963",
+    "Nationality": "British",
+    "Fields": "Philosophy of nature, German idealism, ontology",
+    "Institutions": "University of the West of England, Bristol",
+    "Education": "University of Warwick (PhD)",
+    "Known for": "Speculative realism; Philosophies of Nature After Schelling; the [[Cybernetic Culture Research Unit]]; translations of Lyotard and Baudrillard",
+    "Notable works": "Philosophies of Nature After Schelling (2006); Idealism: The History of a Philosophy (2011, with Jeremy Dunham and Sean Watson)"
+  },
+  "lead": [
+    "**Iain Hamilton Grant** (born 1963) is a British philosopher, senior lecturer in philosophy at the University of the West of England in Bristol, who works on ontology, German idealism, especially Schelling, and the philosophy of nature.[1][2][3] As a doctoral student at the University of Warwick he studied with [[Nick Land]] and took part in the [[Cybernetic Culture Research Unit]] (CCRU), and in 2007 he was one of the four speakers at the Goldsmiths conference that gave speculative realism its name.[2][5][6]",
+    "Grant first became known as the English translator of Jean-François Lyotard's Libidinal Economy and [[Jean Baudrillard]]'s Symbolic Exchange and Death, both published in 1993.[2][4]"
+  ],
+  "sections": [
+    {
+      "title": "Warwick and the CCRU",
+      "paras": [
+        "Grant wrote his PhD thesis on Kant and Lyotard in the philosophy department at Warwick, where he was part of the CCRU.[2] He is named, with [[Ray Brassier]] and the musician [[Kode9|Steve Goodman]], among those who studied with Land, and with [[Kodwo Eshun]] and Stephen Metcalf among the group's other major contributors once Land had replaced [[Sadie Plant]] as its driving force.[7][5] In the 1990s the group, which also included [[Mark Fisher]] and [[Maya B. Kronic]], drew on [[Gilles Deleuze|Deleuze]] and Guattari, cyberpunk fiction and jungle music to imagine a self-revolutionising capitalism ending in a technological singularity, the strand of thought later called [[Accelerationism|accelerationism]].[8][5] Grant has named William Gibson's Neuromancer as particularly influential on the group's formation.[5]",
+        "His CCRU-era writing has been republished by the press Urbanomic: the essays \"Cyberpunk and Political Economy\" and \"Burning AutoPoiOedipus\" appear in the collection CCRU Recursed, and \"LA 2019\" in the accelerationist reader #Accelerate.[4]"
+      ]
+    },
+    {
+      "title": "Speculative realism",
+      "paras": [
+        "Speculative realism takes its name from a conference at Goldsmiths College, London, in April 2007, at which Grant spoke with Ray Brassier, Graham Harman and Quentin Meillassoux; the proceedings appeared in the journal Collapse.[6][4] The four met again for a second conference at UWE Bristol in 2009, with Alberto Toscano in place of Meillassoux.[6] Land has been noted as an influence on the movement, having taught both Brassier and Grant.[6]"
+      ]
+    },
+    {
+      "title": "Philosophy of nature",
+      "paras": [
+        "Grant's reputation as an independent philosopher rests mainly on Philosophies of Nature After Schelling, published by Continuum in 2006.[2][9] The book criticises the repeated attempts of philosophers to reverse Platonism and argues that they should try to reverse Kant instead; Grant opposes both [[Aristotle]] and Kant for what he sees as their tendency to reduce reality to what can be expressed for human beings, and counts Plato and Schelling as his allies.[2] Against the philosophy of bodies, which he calls somatism, he proposes a return to a Platonic \"physics of the All\", in which matter is not only the building blocks of reality but the forces and powers that govern it, and he traces this line of thought through Fichte and Schelling.[6] He is critical of the prominence of ethics and the philosophy of life in recent continental philosophy, which in his view reinforce an undue privilege of human beings, and calls for renewed attention to the inorganic.[2]",
+        "His later work includes the history Idealism: The History of a Philosophy, written with Jeremy Dunham and Sean Watson, and a translation of Schelling's \"On the World Soul\" and other writings on nature.[2][4]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cybernetic Culture Research Unit",
+    "Nick Land",
+    "Accelerationism",
+    "Mark Fisher",
+    "Maya B. Kronic"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Iain Hamilton Grant (Q4147967)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4147967"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Iain Hamilton Grant",
+      "url": "https://en.wikipedia.org/wiki/Iain_Hamilton_Grant"
+    },
+    {
+      "kind": "web",
+      "title": "Iain Grant",
+      "site": "University of the West of England",
+      "url": "https://people.uwe.ac.uk/Person/IainGrant"
+    },
+    {
+      "kind": "web",
+      "title": "Iain Hamilton Grant",
+      "site": "Urbanomic",
+      "url": "https://www.urbanomic.com/contributor/iain-hamilton-grant/"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Cybernetic Culture Research Unit",
+      "url": "https://en.wikipedia.org/wiki/Cybernetic_Culture_Research_Unit"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Speculative realism",
+      "url": "https://en.wikipedia.org/wiki/Speculative_realism"
+    },
+    {
+      "kind": "web",
+      "author": "Fisher, Mark",
+      "title": "Nick Land: Mind Games",
+      "site": "Dazed",
+      "url": "https://www.dazeddigital.com/artsandculture/article/10459/1/nick-land-mind-games",
+      "date": "2011-06-01"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Accelerationism",
+      "url": "https://en.wikipedia.org/wiki/Accelerationism"
+    },
+    {
+      "kind": "book",
+      "author": "Grant, Iain Hamilton",
+      "year": 2006,
+      "title": "Philosophies of Nature After Schelling",
+      "publisher": "Continuum",
+      "place": "London",
+      "isbn": "978-0-8264-7902-0"
+    }
+  ]
+}

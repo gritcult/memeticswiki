@@ -1,0 +1,62 @@
+{
+  "title": "Franklin Henry Giddings",
+  "type": "person",
+  "short": "American sociologist (1855 to 1931) of Columbia University who introduced the idea of consciousness of kind.",
+  "aliases": [
+    "Franklin H. Giddings",
+    "Franklin Giddings"
+  ],
+  "categories": [
+    "People",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "23 March 1855, Sherman, Connecticut",
+    "Died": "11 June 1931, Scarsdale, New York",
+    "Nationality": "American",
+    "Fields": "Sociology",
+    "Known for": "Consciousness of kind",
+    "Notable works": "The Principles of Sociology (1896)"
+  },
+  "lead": [
+    "**Franklin Henry Giddings** (1855 to 1931) was an American sociologist and economist who taught at Columbia University.[1] He wrote the introduction to the English translation of [[Gabriel Tarde]]'s *The Laws of Imitation* (1903).[2]"
+  ],
+  "sections": [
+    {
+      "title": "Work",
+      "paras": [
+        "Giddings lectured at Bryn Mawr College from 1888 to 1894, joined Columbia in 1891 and became professor of sociology there in 1894.[1] His books include *The Theory of Sociology* (1894), *The Principles of Sociology* (1896), *Inductive Sociology* (1901) and *The Responsible State* (1918).[1]",
+        "His best-known concept is consciousness of kind, a state of mind in which one conscious being recognises another as being of like mind. In his account, association leads to conflict and then, through communication, imitation, toleration, co-operation and alliance, to consciousness of kind.[1]"
+      ]
+    },
+    {
+      "title": "Link to Tarde",
+      "paras": [
+        "The 1903 translation of *The Laws of Imitation* by [[Elsie Clews Parsons]], then a lecturer in sociology at Barnard College, carried Giddings's introduction and was published by Henry Holt in New York.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Gabriel Tarde",
+    "The Laws of Imitation",
+    "Elsie Clews Parsons"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Franklin Henry Giddings",
+      "url": "https://en.wikipedia.org/wiki/Franklin_Henry_Giddings"
+    },
+    {
+      "kind": "book",
+      "author": "Tarde, Gabriel",
+      "year": 1903,
+      "title": "The Laws of Imitation",
+      "publisher": "Henry Holt and Company",
+      "place": "New York",
+      "pages": "87",
+      "url": "https://archive.org/details/lawsofimitation00tard",
+      "note": "Translated from the second French edition by Elsie Clews Parsons, with an introduction by Franklin H. Giddings"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "title": "P. W. Singer",
+  "type": "person",
+  "short": "American political scientist (born 1974) and co-author of LikeWar (2018), a study of social media as a battlefield.",
+  "aliases": [
+    "Peter Warren Singer",
+    "Singer"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Born": "1974",
+    "Nationality": "American",
+    "Fields": "Political science; international relations; 21st-century warfare",
+    "Notable works": "LikeWar: The Weaponization of Social Media (2018, with Emerson T. Brooking)"
+  },
+  "lead": [
+    "**Peter Warren Singer** (born 1974), who writes as P. W. Singer, is an American political scientist, an international relations scholar and a specialist on 21st-century warfare.[1] He is also a New York Times bestselling author.[1]",
+    "In memetics he is cited for LikeWar (2018), written with Emerson T. Brooking, which applies the idea of [[Information warfare|information warfare]] to social media.[2]"
+  ],
+  "sections": [
+    {
+      "title": "LikeWar",
+      "paras": [
+        "In LikeWar, Singer and Brooking argued that states, militant groups such as ISIS, political campaigns and companies now fight over the same online space with the same tools: false stories, fake accounts and automated bots.[2][3] They argued that emotionally charged content, anger above all, spreads fastest, and that ordinary users decide which side wins through what they click and share.[3]",
+        "The book cites Russian hacking and disinformation aimed at an American election among its examples.[2][3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Information warfare",
+    "Propaganda"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "P. W. Singer",
+      "url": "https://en.wikipedia.org/wiki/P._W._Singer"
+    },
+    {
+      "kind": "book",
+      "author": "Singer, P. W.; Brooking, Emerson T.",
+      "year": 2018,
+      "title": "LikeWar: The Weaponization of Social Media",
+      "publisher": "Houghton Mifflin Harcourt",
+      "place": "Boston",
+      "isbn": "978-1-328-69574-1"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Why Social Media Is the New Weapon in Modern Warfare",
+      "site": "Knowledge at Wharton",
+      "url": "https://knowledge.wharton.upenn.edu/article/singer-weaponization-social-media/",
+      "date": "2019-01-17"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "title": "Saunders Mac Lane",
+  "type": "person",
+  "short": "American mathematician (1909 to 2005) who with Samuel Eilenberg founded category theory and wrote its standard textbook.",
+  "aliases": [
+    "Mac Lane",
+    "MacLane",
+    "Saunders MacLane"
+  ],
+  "categories": [
+    "People",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "4 August 1909",
+    "Died": "14 April 2005",
+    "Nationality": "American",
+    "Fields": "Algebra, category theory",
+    "Known for": "[[Category theory]] (with Samuel Eilenberg)",
+    "Notable works": "Categories for the Working Mathematician (1971); A Survey of Modern Algebra"
+  },
+  "lead": [
+    "**Saunders Mac Lane** (1909 to 2005) was an American mathematician who studied at Yale, Chicago and Göttingen and taught at Harvard, Cornell and Chicago.[1] With [[Samuel Eilenberg]] he created [[Category theory]], and his textbook made it a working language of mathematics.[2][3][4]"
+  ],
+  "sections": [
+    {
+      "title": "Category theory",
+      "paras": [
+        "Eilenberg and Mac Lane introduced category theory in papers of 1942 and 1945 as a way to make precise the idea of a 'natural' construction in algebraic topology.[2][3] A natural transformation is a family of morphisms that converts one functor into another in a way compatible with all the morphisms of the category, and making this notion precise was their original aim.[2]",
+        "Mac Lane's textbook *Categories for the Working Mathematician* (Springer, 1971) became the standard introduction.[4] Category theory has become a working language in algebraic geometry, logic and the semantics of programming languages.[5][6]"
+      ]
+    },
+    {
+      "title": "Recollections",
+      "paras": [
+        "In a 1997 memoir Mac Lane recalled that he and Eilenberg feared the paper was too unconventional for the journal, that it was accepted but then largely ignored until 1958, and that the subject was known as 'general abstract nonsense'.[7]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Category theory",
+    "Samuel Eilenberg",
+    "Abstraction"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Saunders Mac Lane (Q441223)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q441223"
+    },
+    {
+      "kind": "paper",
+      "author": "Eilenberg, Samuel; MacLane, Saunders",
+      "year": 1945,
+      "title": "General theory of natural equivalences",
+      "journal": "Transactions of the American Mathematical Society",
+      "volume": "58",
+      "pages": "231-294",
+      "doi": "10.1090/S0002-9947-1945-0013131-6"
+    },
+    {
+      "kind": "paper",
+      "author": "Eilenberg, Samuel; MacLane, Saunders",
+      "year": 1942,
+      "title": "Natural isomorphisms in group theory",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "28",
+      "issue": "12",
+      "pages": "537-543",
+      "doi": "10.1073/pnas.28.12.537"
+    },
+    {
+      "kind": "book",
+      "author": "Mac Lane, Saunders",
+      "year": 1971,
+      "title": "Categories for the Working Mathematician",
+      "publisher": "Springer",
+      "place": "New York",
+      "note": "Graduate Texts in Mathematics 5"
+    },
+    {
+      "kind": "web",
+      "author": "Marquis, Jean-Pierre",
+      "title": "Category Theory",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/category-theory/",
+      "date": "2019-08-29"
+    },
+    {
+      "kind": "paper",
+      "author": "Moggi, Eugenio",
+      "year": 1991,
+      "title": "Notions of computation and monads",
+      "journal": "Information and Computation",
+      "volume": "93",
+      "issue": "1",
+      "pages": "55-92",
+      "doi": "10.1016/0890-5401(91)90052-4"
+    },
+    {
+      "kind": "paper",
+      "author": "Mac Lane, Saunders",
+      "year": 1997,
+      "title": "The PNAS way back then",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "94",
+      "issue": "12",
+      "pages": "5983-5985",
+      "doi": "10.1073/pnas.94.12.5983"
+    }
+  ]
+}

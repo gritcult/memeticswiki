@@ -1,0 +1,68 @@
+{
+  "title": "William C. Wimsatt",
+  "type": "person",
+  "short": "American philosopher of biology (born 1941) whose 1999 paper argued that cultural heredity has no stable analogue of a genome or germ line.",
+  "aliases": [
+    "William Wimsatt",
+    "Wimsatt"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Criticism"
+  ],
+  "infobox": {
+    "Born": "27 May 1941",
+    "Nationality": "American",
+    "Fields": "Philosophy of biology",
+    "Known for": "Generative entrenchment; criticism of the gene-meme analogy",
+    "Notable works": "Re-Engineering Philosophy for Limited Beings (2007); \"Genes, Memes, and Cultural Heredity\" (1999)"
+  },
+  "lead": [
+    "**William C. Wimsatt** (born 1941) is an American philosopher of biology, professor emeritus at the University of Chicago, with interests in reductionism, heuristics, emergence and cultural evolution.[1] In \"Genes, Memes, and Cultural Heredity\" (1999) he pressed a well-known objection to [[Memetics]]: that culture has no stable counterpart of the gene.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Work",
+      "paras": [
+        "Wimsatt's best-known book is Re-Engineering Philosophy for Limited Beings: Piecewise Approximations to Reality (Harvard University Press, 2007), which starts from the idea that we are limited beings studying a complex world.[1] His 1986 paper on developmental constraints and generative entrenchment is also among his known contributions.[1]"
+      ]
+    },
+    {
+      "title": "Criticism of the meme analogy",
+      "paras": [
+        "In the account of the Stanford Encyclopedia of Philosophy, Wimsatt argued that because people are creative and inferential, an idea or technology can have a fluctuating number of cultural parents, and there is no stable analogue of a genome or germ line.[2] The plan for a pot, the potter's actions and the finished pot can each act as the replicator, depending on what the next artisan attends to.[2][3] The objection is part of the wider [[Criticism of memetics]].[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Criticism of memetics",
+    "Memetics"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "William C. Wimsatt",
+      "url": "https://en.wikipedia.org/wiki/William_C._Wimsatt"
+    },
+    {
+      "kind": "web",
+      "author": "Lewens, Tim; Buskell, Andrew",
+      "title": "Cultural Evolution",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/evolution-cultural/",
+      "date": "2023-05-22"
+    },
+    {
+      "kind": "paper",
+      "author": "Wimsatt, William C.",
+      "year": 1999,
+      "title": "Genes, Memes, and Cultural Heredity",
+      "journal": "Biology and Philosophy",
+      "volume": "14",
+      "issue": "2",
+      "pages": "279-310",
+      "doi": "10.1023/A:1006646703557"
+    }
+  ]
+}

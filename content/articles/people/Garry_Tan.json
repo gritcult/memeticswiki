@@ -1,0 +1,53 @@
+{
+  "title": "Garry Tan",
+  "type": "person",
+  "short": "Canadian-American venture capitalist, president and CEO of Y Combinator, among investors who added e/acc to their profiles in 2023.",
+  "aliases": [
+    "Garry Tan"
+  ],
+  "categories": [
+    "People",
+    "Internet culture",
+    "Memes and markets"
+  ],
+  "infobox": {
+    "Born": "1981, Winnipeg",
+    "Nationality": "Canadian-American",
+    "Occupation": "Venture capitalist",
+    "Known for": "Y Combinator; Initialized Capital; Posterous"
+  },
+  "lead": [
+    "**Garry Tan** (born 1981) is a Canadian-American venture capitalist who became president of Y Combinator in January 2023.[1] He appears in the account of effective accelerationism (e/acc) as one of the investors who added the label to their social media profiles in 2023, when it gained wide visibility.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Tan studied computer systems engineering at Stanford, worked at Microsoft and was the tenth employee at Palantir Technologies.[1] He co-founded the blogging platform Posterous in 2008, which Twitter acquired in 2012, and co-founded the venture fund Initialized Capital with Harj Taggar and Alexis Ohanian.[1] He joined Y Combinator in 2011 as a designer in residence and partner.[1]"
+      ]
+    },
+    {
+      "title": "Role in e/acc",
+      "paras": [
+        "Investors such as [[Marc Andreessen]] and Tan adding e/acc to their profiles in 2023 gave the term wide visibility.[2] Nick Land has expressed support for the movement, while one critic dismissed it as a watered-down Land for a LinkedIn audience.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Accelerationism",
+    "Marc Andreessen",
+    "Nick Land"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Garry Tan",
+      "url": "https://en.wikipedia.org/wiki/Garry_Tan"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Effective accelerationism",
+      "url": "https://en.wikipedia.org/wiki/Effective_accelerationism"
+    }
+  ]
+}

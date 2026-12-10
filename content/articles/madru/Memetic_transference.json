@@ -1,0 +1,164 @@
+{
+ "title": "Memetic transference",
+ "type": "concept",
+ "short": "A meme passing into a new mind, and the barrier it must overcome there to take hold.",
+ "aliases": [
+  "Memetic transfer",
+  "Law of memetic transfer",
+  "Transference (memetics)"
+ ],
+ "categories": [
+  "GRITCULT's concepts",
+  "Memetics"
+ ],
+ "infobox": {
+  "Introduced by": "[[GRITCULT]]",
+  "First use": "18 June 2018; defined 25 July 2018",
+  "Field": "[[Memetics]]",
+  "Related": "[[Memetic entropy]], [[Memetic velocity]], [[Memetic injection]], [[Social contagion]]"
+ },
+ "lead": [
+  "**Memetic transference** is the passage of a [[Meme|meme]] from one person to another, and in particular the barrier the meme has to overcome before it takes hold in its new host.[1] The term was introduced by [[GRITCULT]] in 2018.[19][1] It is the basic process in MADRU's memetics, with [[Memetic entropy|memetic entropy]] as the measure of how hard it is and [[Memetic velocity|memetic velocity]] as its speed.[2][3]"
+ ],
+ "sections": [
+  {
+   "title": "Definition",
+   "paras": [
+    "The term names the obstacle between a meme and a new host:",
+    {
+     "quote": "how much of a barrier there is in need to overcome for a meme to spread and take hold in the brain of its new node(human)",
+     "cite": 1,
+     "by": "GRITCULT"
+    },
+    "Some hosts have a low barrier because of proclivities to certain memes, and environmental bleed is a subset of transference.[1][4] A related law of memetic transfer holds that every node a piece of information passes through distorts and modifies it slightly, so that memes get lost in translation and arrive slightly mutated.[5][6]"
+   ]
+  },
+  {
+   "title": "Barriers and entropy",
+   "paras": [
+    "The baseline of any travelling meme is transference; what varies is memetic entropy, which depends on brain power, technology and the other memes already dominant in a culture.[2] Search engines and Wikipedia have created a low-entropy environment, so that transference is easier and faster than before, and the speed of the process is its memetic velocity.[7][3]",
+    "Each person also has an inner entropy barrier. Because people prefer confirmation to facts, there is a limit on whom a meme can influence, and culture can make a group fertile or hostile ground for a given meme.[8][9] Deliberately planting a meme in a receptive group to start the process is [[Memetic injection|memetic injection]].[10]"
+   ]
+  },
+  {
+   "title": "Applications",
+   "paras": [
+    "The term is used to explain imitation and escalation: one-upmanship is basic memetic transference, and [[Joseph Schumpeter]]'s theory of innovation could be recast in its terms.[11][12] In [[Memetic warfare|memetic warfare]], restricting transference means controlling the narrative, and [[Mirror meme|mirror memes]] can challenge the transference of a meme identified as toxic.[13][14]",
+    "Read through the [[Abstraction theory of mind|abstraction theory of mind]], communication is the transference of meme abstractions, and the evolution of technology is also an evolution of memetic transference.[15][16] In short, transference describes how a meme propagates as a social contagion.[17]"
+   ]
+  },
+  {
+   "title": "Relation to established memetics",
+   "paras": [
+    "Established memetics usually speaks of transmission. Francis Heylighen divided the life of a meme into four stages, assimilation, retention, expression and transmission, and treated assimilation, a meme being noticed, understood and accepted by a new host, as a separate hurdle.[18] Memetic transference joins transmission and assimilation, and puts the weight on the receiving mind's barrier. The process is also studied outside memetics as [[Social contagion|social contagion]].[17] A web search for this article found no earlier definition of \"memetic transference\" as a term."
+   ]
+  }
+ ],
+ "see_also": [
+  "Memetic entropy",
+  "Memetic velocity",
+  "Memetic injection",
+  "Social contagion",
+  "Memetic chimerism"
+ ],
+ "sources": [
+  {
+   "kind": "post",
+   "id": "1021946098250866689",
+   "q": "memetic transference (shieet im making up terms as im going along) how much of a barrier there is in need to overcome for a meme to spread and take hold in the brain of its new node(human)"
+  },
+  {
+   "kind": "post",
+   "id": "1026834245786972160",
+   "q": "the baseline of traveling memes is the transference what varies is the memetic entropy dependents : - genetic components (brain power) - corporeal components (technology) - other dominant memes"
+  },
+  {
+   "kind": "post",
+   "id": "1027188496556072960",
+   "q": "doubly true, considering memetic velocity of transference"
+  },
+  {
+   "kind": "post",
+   "id": "1021947025036849154",
+   "q": "can link with the notion of environmental bleed(which is itself a subset of memetic transference)"
+  },
+  {
+   "kind": "post",
+   "id": "982610529318572032",
+   "q": "law of memetic transfer, every node information goes through, it is distorted and modified by the node slightly."
+  },
+  {
+   "kind": "post",
+   "id": "1036053187386634240",
+   "q": "the brain may act as a meme abstraction transference model memes get lost in translation and find themselves on the otherside slightly mutated"
+  },
+  {
+   "kind": "post",
+   "id": "1026835048098619392",
+   "q": "we're moving from a high entropy memetic environment to a low memetic entropy environment ... easier access to ideas google : Wikipedia 1st order:^memetic transference"
+  },
+  {
+   "kind": "post",
+   "id": "1036646369027661825",
+   "q": "there will be a limit on who you can influence inner entropy barrier plays a role in memetic transference"
+  },
+  {
+   "kind": "post",
+   "id": "1036651467581648896",
+   "q": "culture affects memetic transference so they can be fertile for that specific meme ... or hostile"
+  },
+  {
+   "kind": "post",
+   "id": "1036647246727655426",
+   "q": "you have to tailor your memetic injection in order to target a small subset ... this is a simplified explanation of transference"
+  },
+  {
+   "kind": "post",
+   "id": "1026235768912707585",
+   "q": "one-up-manship monkey see, monkey do basic memetic transference"
+  },
+  {
+   "kind": "post",
+   "id": "1026236584578957314",
+   "q": "memetic transference, innovation and warfare coming down to it schumpeter and his theory on innovation"
+  },
+  {
+   "kind": "post",
+   "id": "1032302284884123648",
+   "q": "restricting memetic transference => controlling narrative"
+  },
+  {
+   "kind": "post",
+   "id": "1032949230254665728",
+   "q": "mirror can be a challenge to the transference of the identified toxic meme"
+  },
+  {
+   "kind": "post",
+   "id": "1054059449315479552",
+   "q": "communication is transference of meme abstractions"
+  },
+  {
+   "kind": "post",
+   "id": "1062126565327360000",
+   "q": "Evolution of tech is also evolution of memetic transference."
+  },
+  {
+   "kind": "post",
+   "id": "1073182295463481344",
+   "q": "MEMETIC transfer is described as how a meme propagates as a social contagion."
+  },
+  {
+   "kind": "web",
+   "author": "Heylighen, Francis",
+   "title": "Meme replication: the memetic life-cycle",
+   "site": "Principia Cybernetica Web",
+   "url": "http://pespmc1.vub.ac.be/MEMEREP.html",
+   "date": "2001-11-23"
+  },
+  {
+   "kind": "post",
+   "id": "1008809027760017412",
+   "q": "memetic transference into nodes"
+  }
+ ]
+}

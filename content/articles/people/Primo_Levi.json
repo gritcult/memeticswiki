@@ -1,0 +1,40 @@
+{
+  "title": "Primo Levi",
+  "type": "person",
+  "short": "Italian chemist, partisan, Holocaust survivor and writer (1919 to 1987), whose Auschwitz memoir shaped Mike Godwin's thinking before Godwin's law.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Born": "31 July 1919",
+    "Died": "11 April 1987",
+    "Nationality": "Italian",
+    "Fields": "Chemistry; literature",
+    "Notable works": "If This Is a Man (1947); The Periodic Table (1975)"
+  },
+  "lead": [
+    "**Primo Michele Levi** (1919 to 1987) was a Jewish Italian chemist, partisan, Holocaust survivor and writer.[1] His best-known works include If This Is a Man (1947, published in the United States as Survival in Auschwitz), an account of his year as a prisoner in Auschwitz, and The Periodic Table (1975), a collection of autobiographical stories each named after a chemical element.[1]",
+    "Memetics meets him through [[Godwin's law]]. Its author, Mike Godwin, has said that reading Levi's memoir of Auschwitz sharpened his discomfort with careless Nazi comparisons online, and that an article about memes in the Whole Earth Review gave him the idea of fighting one idea with another.[2]"
+  ],
+  "sections": [],
+  "see_also": [
+    "Godwin's law"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Primo Levi",
+      "url": "https://en.wikipedia.org/wiki/Primo_Levi"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "The Nazis, Hitler, the Internet, and Godwin's Law",
+      "site": "Today I Found Out",
+      "url": "https://www.todayifoundout.com/index.php/2016/12/nazis-hitler-origin-godwins-law/",
+      "date": "2016-12"
+    }
+  ]
+}

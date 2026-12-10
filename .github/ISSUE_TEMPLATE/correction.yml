@@ -1,0 +1,24 @@
+name: Correction
+description: Report a claim that its source does not support, or a wrong source record.
+title: "Correction: "
+labels: ["correction"]
+body:
+  - type: input
+    id: article
+    attributes:
+      label: Article
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: The claim as written
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: What the source says
+      description: Quote or summarise the source that contradicts it, with a link.
+    validations:
+      required: true

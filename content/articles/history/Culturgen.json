@@ -1,0 +1,136 @@
+{
+  "title": "Culturgen",
+  "type": "term",
+  "short": "Lumsden and Wilson's term for the basic unit of culture in their 1981 theory of gene-culture coevolution; a rival to the meme.",
+  "aliases": [
+    "Culturgens"
+  ],
+  "categories": [
+    "History of memetics",
+    "Cultural evolution",
+    "Core concepts"
+  ],
+  "infobox": {
+    "Coined by": "Charles J. Lumsden and Edward O. Wilson",
+    "First use": "By 1981, in Genes, Mind, and Culture",
+    "Field": "Sociobiology, [[Gene-culture coevolution|gene-culture coevolution]]",
+    "Related": "[[Meme]], epigenetic rules, [[Sociobiology]]"
+  },
+  "lead": [
+    "A **culturgen** is a unit of culture in the theory of [[Gene-culture coevolution|gene-culture coevolution]] proposed by the physicist [[Charles J. Lumsden]] and the [[Sociobiology|sociobiologist]] [[E. O. Wilson|Edward O. Wilson]].[9] Their book Genes, Mind, and Culture (1981) defined the culturgen in its glossary as the basic unit of culture, and illustrated it with sets of alternatives such as food items, carpenter's tools and marriage customs.[1][2]",
+    "In Lumsden and Wilson's scheme, genetically based epigenetic rules bias which culturgens individuals adopt, those biases add up to the cultural patterns that ethnographers observe, and natural selection on the rules feeds back into gene frequencies.[3] The word was a direct rival to [[Richard Dawkins]]'s [[Meme|meme]], which the authors acknowledged as a related idea, but it never caught on, and meme became the usual term.[2][4]"
+  ],
+  "sections": [
+    {
+      "title": "Origin",
+      "paras": [
+        "Lumsden and Wilson, both then at Harvard's Museum of Comparative Zoology, began publishing their joint model in 1980, with a paper in the Proceedings of the National Academy of Sciences on how small biases in individual development could add up to large differences between the ethnographic patterns of societies.[5][3] The full theory appeared in Genes, Mind, and Culture: The Coevolutionary Process, published by Harvard University Press in 1981, and was summarised in a précis published with open peer commentary in Behavioral and Brain Sciences in March 1982.[1][3] A popular version, Promethean Fire: Reflections on the Origin of Mind, followed in 1983.[6]"
+      ]
+    },
+    {
+      "title": "Culturgens in the theory",
+      "paras": [
+        "The culturgen was the cultural element on which the model operated: a behaviour, artefact or mental construct that people could adopt or not, transmitted from person to person through socialisation.[2][4] The other key term was the epigenetic rule, a genetically shaped regularity in the development of the mind, such as a bias in perception or learning, that directs which culturgens a person assembles.[2][3] Lumsden and Wilson argued that summing these biases across a population produces predictable distributions of cultural traits, which they called ethnographic curves; that natural selection favours some epigenetic rules over others according to their cultural consequences; and that the resulting changes in gene frequencies feed back into culture, so that genetic and cultural evolution form a single circuit.[3]",
+        "They held that this coevolution could be fast. In Stephen Jay Gould's summary of Promethean Fire, they argued that with culture as a boost, genetic change could play a role even over the short span of recent human history.[6]"
+      ]
+    },
+    {
+      "title": "Reception",
+      "paras": [
+        "The books were sharply criticised. Reviewing Genes, Mind, and Culture in The New York Review of Books, the biologist [[Peter Medawar]] called its prose obscure and its mathematics a display, faulted it for ignoring earlier ideas such as [[Ewald Hering]]'s mneme (see [[Mneme]]), and argued that culture often governs how genes are expressed rather than the other way round.[2] Gould, reviewing Promethean Fire, argued that human behaviour, unlike that of ants, cannot usefully be broken down into a series of single traits, and that the genetic universals the authors cited held culture only on a loose leash.[6]",
+        "The approach that came to dominate [[Cultural evolution|cultural evolution]] research, the [[Dual inheritance theory|dual inheritance theory]] of [[Robert Boyd]] and [[Peter Richerson]] (1985), took a different line, treating cultural transmission as an inheritance system with its own dynamics, in which cultural variants can spread even when they lower genetic fitness.[7]"
+      ]
+    },
+    {
+      "title": "Culturgen and meme",
+      "paras": [
+        "Culturgen and meme were coined within a few years of each other for nearly the same purpose: to name a discrete unit of culture that could be counted and modelled like a gene.[2][4] The difference lay in what each was meant to explain. Dawkins's meme was a [[Replicator|replicator]] with interests of its own, able to spread whether or not it helped its carriers; Lumsden and Wilson's culturgen was a choice among alternatives whose fate was ultimately governed by genetically based rules of the mind.[2][8] The [[Meme's-eye view|meme's-eye view]] therefore allowed culture to evolve against the interests of genes, while the culturgen model kept culture tied to them, which is what its critics attacked.[8][6]",
+        "Meme proved the more successful word, and culturgen now appears mainly in histories of the field.[4] See [[History of memetics]] and [[Meme-gene coevolution]]."
+      ]
+    }
+  ],
+  "see_also": [
+    "Meme",
+    "Gene-culture coevolution",
+    "Sociobiology",
+    "F. T. Cloak",
+    "History of memetics"
+  ],
+  "sources": [
+    {
+      "kind": "book",
+      "author": "Lumsden, Charles J.; Wilson, Edward O.",
+      "year": 1981,
+      "title": "Genes, Mind, and Culture: The Coevolutionary Process",
+      "publisher": "Harvard University Press",
+      "place": "Cambridge, Massachusetts"
+    },
+    {
+      "kind": "web",
+      "author": "Medawar, P. B.",
+      "title": "Stretch Genes",
+      "site": "The New York Review of Books",
+      "url": "https://www.nybooks.com/articles/1981/07/16/stretch-genes/",
+      "date": "1981-07-16"
+    },
+    {
+      "kind": "paper",
+      "author": "Lumsden, Charles J.; Wilson, Edward O.",
+      "year": 1982,
+      "title": "Précis of Genes, Mind, and Culture",
+      "journal": "Behavioral and Brain Sciences",
+      "volume": "5",
+      "issue": "1",
+      "pages": "1 to 7",
+      "doi": "10.1017/S0140525X00010128"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Culturgen",
+      "url": "https://en.wikipedia.org/wiki/Culturgen"
+    },
+    {
+      "kind": "paper",
+      "author": "Lumsden, Charles J.; Wilson, Edward O.",
+      "year": 1980,
+      "title": "Translation of epigenetic rules of individual behavior into ethnographic patterns",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+      "volume": "77",
+      "issue": "7",
+      "pages": "4382 to 4386",
+      "doi": "10.1073/pnas.77.7.4382",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC349839"
+    },
+    {
+      "kind": "web",
+      "author": "Gould, Stephen Jay",
+      "title": "Genes on the Brain",
+      "site": "The New York Review of Books",
+      "url": "https://www.nybooks.com/articles/1983/06/30/genes-on-the-brain",
+      "date": "1983-06-30"
+    },
+    {
+      "kind": "book",
+      "author": "Boyd, Robert; Richerson, Peter J.",
+      "year": 1985,
+      "title": "Culture and the Evolutionary Process",
+      "publisher": "University of Chicago Press",
+      "place": "Chicago"
+    },
+    {
+      "kind": "chapter",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "Memes: the new replicators",
+      "book": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford"
+    },
+    {
+      "kind": "web",
+      "title": "Genes, Mind, and Culture: The Co-evolutionary Process (review)",
+      "site": "Kirkus Reviews",
+      "url": "https://www.kirkusreviews.com/book-reviews/charles-j-edward-o-wilson-lumsden-3/genes-mind-and-culture-the-co-evolutionary-proc/"
+    }
+  ]
+}

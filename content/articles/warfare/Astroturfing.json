@@ -1,0 +1,149 @@
+{
+  "title": "Astroturfing",
+  "type": "term",
+  "short": "Disguising an organised campaign by a government, party or company as spontaneous support from ordinary people.",
+  "aliases": [
+    "Astroturf",
+    "Astroturf campaign",
+    "Digital astroturfing",
+    "Fake grassroots"
+  ],
+  "categories": [
+    "Meme warfare and propaganda",
+    "Internet culture"
+  ],
+  "infobox": {
+    "Also called": "fake grassroots, digital astroturfing",
+    "Coined by": "Senator Lloyd Bentsen (popularised)",
+    "First use": "1985",
+    "Related": "[[Social bot]], [[Computational propaganda]], [[Disinformation]], [[Propaganda]]"
+  },
+  "lead": [
+    "**Astroturfing** is the practice of disguising an organised, top-down campaign as the spontaneous activity of independent citizens. The name is a play on AstroTurf, a brand of artificial grass: astroturf is fake grass roots.[1][2] Typical methods include letter-writing campaigns run by interested parties, front groups, paid or fake reviews, and networks of sock-puppet accounts and [[Social bot|bots]] on social media.[2][4]",
+    "In online politics, astroturfing is one of the main techniques of [[Computational propaganda|computational propaganda]] and state influence operations. Researchers define digital astroturfing as manufactured, deceptive and strategic activity on the internet, started by political actors, that imitates genuine grassroots behaviour.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Origin of the term",
+      "paras": [
+        "The political sense is usually traced to Senator Lloyd Bentsen of Texas. In August 1985, faced with a large volume of cards and letters opposing provisions affecting the insurance industry, he told *The Washington Post* that a fellow from Texas could tell the difference between grass roots and AstroTurf, meaning that the mail had been generated rather than written spontaneously.[1] He used the image again in 1986 about an advertising campaign by the distilled spirits industry against tax increases, and by the late 1980s the word was being used by other American politicians and activists.[1]"
+      ]
+    },
+    {
+      "title": "Definition and types",
+      "paras": [
+        "In a 2018 paper, Marko Kovic, Adrian Rauchfleisch, Marc Sele and Christian Caspar defined digital astroturfing as a form of manufactured, deceptive and strategic top-down activity on the internet, initiated by political actors, that mimics the bottom-up activity of autonomous individuals. They classified campaigns by their target, the type of actor behind them and their goals, and described the \"repertoires\" of tools, platforms and actions that a campaign combines.[2] The key element is concealment: an openly sponsored campaign or a real movement that receives outside money is not astroturfing in this sense, whereas a campaign that hides its sponsor behind apparently independent voices is.[2]"
+      ]
+    },
+    {
+      "title": "Examples",
+      "paras": [
+        "**State commentary in China.** A 2017 study by [[Gary King]], [[Jennifer Pan]] and [[Margaret E. Roberts]], using leaked documents, estimated that the Chinese government fabricates about 448 million social media comments a year, posted as if they were the opinions of ordinary users. Contrary to the common assumption that these \"50 Cent Party\" posts argue with critics, the authors found that they mostly avoided controversy and instead cheered for China and the Communist Party, apparently to distract the public and change the subject.[3]",
+        "**South Korea's 2012 election.** Court records in South Korea identified more than 1,000 Twitter accounts used by agents of the country's intelligence service in a campaign to boost a candidate in the 2012 presidential election. Studying them, Franziska Keller and colleagues found that only a small share of the accounts appeared to be bots; the campaign was mostly run by people, and it could be detected through the traces of coordination it left, such as several accounts posting or retweeting the same message within a short time.[4][5]",
+        "**Russia's Internet Research Agency.** The Mueller report described how the [[Internet Research Agency]] created social media groups that claimed to be American grassroots organisations, from conservative and anti-immigration pages to Black activist and Muslim community pages, and in some cases imitated real organisations.[6]",
+        "**Fake reviews.** In September 2013 the New York Attorney General announced the results of \"Operation Clean Turf\", in which investigators posing as the owners of a Brooklyn yoghurt shop asked search engine optimisation firms for help with bad reviews. Nineteen companies agreed to stop writing fake reviews for sites such as Yelp, Google Local and Citysearch and paid about $350,000 in penalties.[7]"
+      ]
+    },
+    {
+      "title": "Regulation and countermeasures",
+      "paras": [
+        "In August 2024 the United States Federal Trade Commission adopted a rule banning the creation, sale and purchase of fake reviews and testimonials, including reviews generated by artificial intelligence, and the buying or selling of fake indicators of social media influence such as bot-generated followers or views; the commission can seek civil penalties against knowing violators.[8] Platforms remove coordinated inauthentic accounts, but research for the [[NATO Strategic Communications Centre of Excellence]] in 2019 showed that fake engagement could still be bought cheaply and that most of it stayed online for weeks.[9] Researchers such as Keller and colleagues argue that detection works best by looking at patterns of coordination across many accounts rather than by judging single accounts.[5]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Astroturfing works on the cues that people use to judge whether an idea is popular. If a message appears to come from many independent people, others are more likely to take it seriously and repeat it, so a fake show of support can become real support. In memetic terms it fakes the signs of a successful [[Meme|meme]] in the hope of producing one, and it is a basic method of [[Memetic warfare|memetic warfare]] and of attempts to move the [[Overton window]].[2][3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Computational propaganda",
+    "Social bot",
+    "Internet Research Agency",
+    "Disinformation",
+    "Overton window",
+    "Memetic warfare"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Popik, Barry",
+      "title": "Astroturf (Astroturfing)",
+      "site": "The Big Apple",
+      "url": "https://barrypopik.com/blog/astroturf_astroturfing"
+    },
+    {
+      "kind": "paper",
+      "author": "Kovic, Marko; Rauchfleisch, Adrian; Sele, Marc; Caspar, Christian",
+      "year": 2018,
+      "title": "Digital astroturfing in politics: Definition, typology, and countermeasures",
+      "journal": "Studies in Communication Sciences",
+      "volume": "18",
+      "issue": "1",
+      "doi": "10.24434/j.scoms.2018.01.005"
+    },
+    {
+      "kind": "paper",
+      "author": "King, Gary; Pan, Jennifer; Roberts, Margaret E.",
+      "year": 2017,
+      "title": "How the Chinese Government Fabricates Social Media Posts for Strategic Distraction, Not Engaged Argument",
+      "journal": "American Political Science Review",
+      "volume": "111",
+      "issue": "3",
+      "pages": "484 to 501",
+      "doi": "10.1017/S0003055417000144"
+    },
+    {
+      "kind": "paper",
+      "author": "Keller, Franziska B.; Schoch, David; Stier, Sebastian; Yang, JungHwan",
+      "year": 2020,
+      "title": "Political Astroturfing on Twitter: How to Coordinate a Disinformation Campaign",
+      "journal": "Political Communication",
+      "volume": "37",
+      "issue": "2",
+      "pages": "256 to 280",
+      "doi": "10.1080/10584609.2019.1661888"
+    },
+    {
+      "kind": "web",
+      "author": "University of Illinois College of Liberal Arts and Sciences",
+      "title": "Interference and fake grassroots political movements can be exposed by the right approach, according to study",
+      "site": "University of Illinois",
+      "url": "https://las.illinois.edu/news/2019-10-30/evidence-human-behavior-not-bots-reveals-disinformation-campaigns",
+      "date": "2019-10-30"
+    },
+    {
+      "kind": "web",
+      "author": "Mueller, Robert S., III",
+      "title": "Report on the Investigation into Russian Interference in the 2016 Presidential Election, Volume I",
+      "site": "U.S. Department of Justice",
+      "url": "https://www.justice.gov/archives/sco/file/1373816/dl",
+      "date": "2019-03"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Fake reviewers snared in NY Attorney General yogurt sting",
+      "site": "CNBC",
+      "url": "https://www.cnbc.com/2013/09/24/fake-reviewers-snared-in-ny-attorney-general-yogurt-sting.html",
+      "date": "2013-09-24"
+    },
+    {
+      "kind": "web",
+      "author": "Federal Trade Commission",
+      "title": "Federal Trade Commission Announces Final Rule Banning Fake Reviews and Testimonials",
+      "site": "ftc.gov",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials",
+      "date": "2024-08-14"
+    },
+    {
+      "kind": "web",
+      "author": "Fredheim, Rolf; Bay, Sebastian",
+      "title": "Falling Behind: How Social Media Companies are Failing to Combat Inauthentic Behaviour Online",
+      "site": "NATO Strategic Communications Centre of Excellence",
+      "url": "https://stratcomcoe.org/publications/how-social-media-companies-are-failing-to-combat-inauthentic-behaviour-online/33",
+      "date": "2019-12-05"
+    }
+  ]
+}

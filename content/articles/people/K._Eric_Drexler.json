@@ -1,0 +1,47 @@
+{
+  "title": "K. Eric Drexler",
+  "type": "person",
+  "short": "American engineer known for molecular nanotechnology and the book Nanosystems (1992).",
+  "aliases": [
+    "Eric Drexler",
+    "Kim Eric Drexler"
+  ],
+  "categories": [
+    "People",
+    "Computing"
+  ],
+  "infobox": {
+    "Born": "25 April 1955",
+    "Nationality": "American",
+    "Fields": "Engineering; molecular nanotechnology",
+    "Known for": "Molecular nanotechnology",
+    "Notable works": "Nanosystems: Molecular Machinery, Manufacturing and Computation (1992)"
+  },
+  "lead": [
+    "**Kim Eric Drexler** (born 1955) is an American engineer known for his work on molecular nanotechnology, which he studied in the 1970s and 1980s.[1] His 1991 MIT doctoral thesis was revised as Nanosystems: Molecular Machinery, Manufacturing and Computation (1992), and he has been called the godfather of nanotechnology.[1]",
+    "His link to memetics is through the writer [[Keith Henson]], who co-wrote papers on space manufacturing with him for conferences at Princeton.[2]"
+  ],
+  "sections": [
+    {
+      "title": "Early work",
+      "paras": [
+        "Drexler was strongly influenced by The Limits to Growth in the early 1970s. During his first year at MIT he sought out Gerard K. O'Neill of Princeton, a physicist known for his proposals on space colonisation, and he took part in NASA summer studies on space colonies in 1975 and 1976.[1] He made metal thin films to show the potential of high-performance solar sails and was active in space politics, helping the L5 Society oppose the Moon Treaty.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Keith Henson"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "K. Eric Drexler",
+      "url": "https://en.wikipedia.org/wiki/K._Eric_Drexler"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Keith Henson",
+      "url": "https://en.wikipedia.org/wiki/Keith_Henson"
+    }
+  ]
+}

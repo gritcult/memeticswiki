@@ -1,0 +1,57 @@
+{
+  "title": "Charles Webster Leadbeater",
+  "type": "person",
+  "short": "British Theosophist and occultist (1854 to 1934) who co-wrote Thought-Forms (1905) with Annie Besant.",
+  "aliases": [
+    "C. W. Leadbeater",
+    "Leadbeater"
+  ],
+  "categories": [
+    "People",
+    "Occult and esoteric"
+  ],
+  "infobox": {
+    "Born": "1854",
+    "Died": "1934",
+    "Nationality": "British",
+    "Fields": "Theosophy, occultism",
+    "Known for": "Thought-Forms (1905, with Annie Besant)"
+  },
+  "lead": [
+    "**Charles Webster Leadbeater** (1854 to 1934) was a British Theosophist, writer, editor and former Anglican priest.[1] In the study of the [[Thoughtform]] he is cited as the co-author, with [[Annie Besant]], of the illustrated book Thought-Forms, which set the idea out most fully.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Thought-Forms",
+      "paras": [
+        "Besant and Leadbeater published Thought-Forms: A Record of Clairvoyant Investigation in London through the Theosophical Publishing Society in 1905.[2][3] The book claimed to record what the authors saw clairvoyantly, presenting thoughts and emotions as coloured shapes that take form around a person.[2][3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Thoughtform",
+    "Annie Besant"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Charles Webster Leadbeater (Q544314)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q544314"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Thought-Forms",
+      "url": "https://en.wikipedia.org/wiki/Thought-Forms"
+    },
+    {
+      "kind": "book",
+      "author": "Besant, Annie; Leadbeater, C. W.",
+      "year": 1905,
+      "title": "Thought-Forms: A Record of Clairvoyant Investigation",
+      "publisher": "Theosophical Publishing Society",
+      "place": "London",
+      "url": "https://www.gutenberg.org/files/16269/16269-h/16269-h.htm"
+    }
+  ]
+}

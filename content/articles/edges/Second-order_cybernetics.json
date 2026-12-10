@@ -1,0 +1,126 @@
+{
+  "title": "Second-order cybernetics",
+  "type": "field",
+  "short": "The 'cybernetics of cybernetics': a reflexive turn, led by Heinz von Foerster from the late 1960s, that treats observers as part of the systems they observe.",
+  "aliases": [
+    "Cybernetics of cybernetics",
+    "Second order cybernetics",
+    "New cybernetics",
+    "Cybernetics of observing systems"
+  ],
+  "categories": [
+    "Cybernetics",
+    "Systems theory",
+    "Philosophy"
+  ],
+  "infobox": {
+    "Developed by": "Heinz von Foerster, Margaret Mead, Gordon Pask and others",
+    "Period": "late 1960s to mid 1970s",
+    "Centre": "Biological Computer Laboratory, University of Illinois",
+    "Key texts": "Cybernetics of Cybernetics (1974); Observing Systems (1981)",
+    "Related": "[[Autopoiesis]], radical constructivism, [[Strange loop]]"
+  },
+  "lead": [
+    "**Second-order cybernetics**, also called the cybernetics of cybernetics, is the application of [[Cybernetics|cybernetics]] to itself: the study of observing systems, in which the observer is treated as part of what is observed rather than standing outside it.[1][2] It was developed between the late 1960s and the mid 1970s by the physicist [[Heinz von Foerster]] and his circle at the Biological Computer Laboratory of the University of Illinois, with an important early push from the anthropologist [[Margaret Mead]].[1]",
+    "Von Foerster set the \"cybernetics of observed systems\" of the 1940s and 1950s against a \"cybernetics of observing systems\".[1] The movement gave rise to or influenced the theory of [[Autopoiesis|autopoiesis]], conversation theory, radical constructivism and [[Niklas Luhmann]]'s theory of social systems.[1][3] For [[Memetics|memetics]] it raises a reflexive question: the people who theorise about ideas spreading through minds are themselves minds through which those theories spread.[4]"
+  ],
+  "sections": [
+    {
+      "title": "Origins",
+      "paras": [
+        "Mead and von Foerster had both taken part in the Macy conferences on cybernetics from 1946 to 1953.[1][5] In 1967 Mead gave the keynote address at the first meeting of the American Society for Cybernetics, describing cybernetics as a way of looking at things and a language for expressing what one sees, and urging cyberneticians to take responsibility for the social effects of that language and to organise their own society by its principles.[1] Von Foerster printed the address in a 1968 volume he co-edited; Mead was away on fieldwork and could not be consulted, so he chose its title himself: 'Cybernetics of Cybernetics'.[1]",
+        "Von Foerster then made the phrase the name of a course at the Biological Computer Laboratory, in which students analysed cybernetic texts by the principles those texts proposed; the result was published in 1974 as the book Cybernetics of Cybernetics.[1] His essays were later collected as Observing Systems (1981).[1] He traced the turn to the attempt to model the mind: a brain is needed to write a theory of the brain, so a complete theory of the brain must account for the writing of that theory, and the cybernetician, entering his own domain, must account for his own activity.[1]"
+      ]
+    },
+    {
+      "title": "Ideas",
+      "paras": [
+        {
+          "list": [
+            "The participant observer: observers, designers and modellers are participants in the systems they work with, not detached outsiders. Mead and Bateson noted that they and Wiener had always seen themselves this way, in contrast to the detached input and output approach of engineering.[1]",
+            "Order from noise: in place of the reproduction of order from order, von Foerster stressed how systems generate order out of random disturbance.[1]",
+            "Eigenforms: stable forms that arise when a process is applied recursively to its own results, which von Foerster used as a model of how stable objects and concepts emerge for an observer.[1]",
+            "Conversation: [[Gordon Pask]]'s conversation theory treats learning and understanding as exchanges between participants rather than transmissions of data.[1]",
+            "Radical constructivism: [[Ernst von Glasersfeld]] argued that knowledge is built by the knower to fit experience rather than copied from an independent reality.[1][2]"
+          ]
+        },
+        "Gordon Pask summed up the change of emphasis as four moves: from information to coupling, from order reproduced out of order to order generated out of noise, from sending data to holding conversations, and from watching a system from outside to taking part in it.[1]"
+      ]
+    },
+    {
+      "title": "Influence",
+      "paras": [
+        "The Chilean biologists [[Humberto Maturana]] and [[Francisco Varela]], whose work is closely associated with second-order cybernetics, developed the theory of [[Autopoiesis|autopoiesis]], which describes living systems as self-producing and was presented as a new cybernetics fitted to the autonomy of living things.[1][6] Bateson's work in family therapy, [[Stafford Beer]]'s management cybernetics and the sociologist Niklas Luhmann's account of society as a self-reproducing system of communications belong to the same second wave.[3]"
+      ]
+    },
+    {
+      "title": "Relation to memetics",
+      "paras": [
+        "Second-order cybernetics and memetics meet at the problem of self-reference. Memetics describes ideas as replicators that use human minds; the idea of the meme is itself an idea that spreads from mind to mind, so the memetic theorist is inside the system being studied.[4][7] The MADRU wiki put this in terms of Hofstadter's [[Strange loop|strange loop]], describing the observer of memes as caught in a loop with them, since perceiving symbols and copying them are part of the same process that produces the lineages of memes.[4]",
+        "The [[Principia Cybernetica Project]] of [[Francis Heylighen]], [[Cliff Joslyn]] and [[Valentin Turchin]], one of the main homes of 1990s memetics, treated first- and second-order cybernetics together, describing knowledge as a model held by a cybernetic system rather than a mirror of the world.[2][8]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Cybernetics",
+    "Autopoiesis",
+    "Gregory Bateson",
+    "Strange loop",
+    "Principia Cybernetica Project"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Second-order cybernetics",
+      "url": "https://en.wikipedia.org/wiki/Second-order_cybernetics"
+    },
+    {
+      "kind": "chapter",
+      "author": "Heylighen, Francis; Joslyn, Cliff",
+      "year": 2003,
+      "title": "Cybernetics and Second-Order Cybernetics",
+      "journal": "Encyclopedia of Physical Science and Technology (3rd edition)",
+      "publisher": "Academic Press",
+      "pages": "155-169",
+      "doi": "10.1016/B0-12-227410-5/00161-7"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Cybernetics",
+      "url": "https://en.wikipedia.org/wiki/Cybernetics"
+    },
+    {
+      "kind": "madru",
+      "page": "Strange loop"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Macy conferences",
+      "url": "https://en.wikipedia.org/wiki/Macy_conferences"
+    },
+    {
+      "kind": "paper",
+      "author": "Varela, F. G.; Maturana, H. R.; Uribe, R.",
+      "year": 1974,
+      "title": "Autopoiesis: The organization of living systems, its characterization and a model",
+      "journal": "BioSystems",
+      "volume": "5",
+      "issue": "4",
+      "pages": "187-196",
+      "doi": "10.1016/0303-2647(74)90031-8"
+    },
+    {
+      "kind": "book",
+      "author": "Blackmore, Susan",
+      "year": 1999,
+      "title": "The Meme Machine",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "isbn": "978-0-19-286212-0"
+    },
+    {
+      "kind": "madru",
+      "page": "Cybernetic manifesto"
+    }
+  ]
+}

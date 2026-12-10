@@ -1,0 +1,53 @@
+{
+  "title": "Enrico Caruso",
+  "type": "person",
+  "short": "Italian opera tenor (1873 to 1921) who was among the clients of the early press agent Edward Bernays.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "1873",
+    "Died": "2 August 1921",
+    "Nationality": "Italian",
+    "Fields": "Opera"
+  },
+  "lead": [
+    "**Enrico Caruso** (1873 to 1921) was an Italian opera singer.[1] He appears in the history of propaganda and public relations as one of the clients for whom [[Edward Bernays]] worked as a press agent.[2][3]"
+  ],
+  "sections": [
+    {
+      "title": "Link to Bernays",
+      "paras": [
+        "Between 1913 and 1917 Bernays worked as a press agent, promoting the play *Damaged Goods* through a committee of sponsors, the tenor Caruso and Sergei Diaghilev's ballet company on its American tour.[2][3]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Edward Bernays"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Enrico Caruso (Q170726)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q170726"
+    },
+    {
+      "kind": "web",
+      "author": "Tye, Larry",
+      "title": "Bernays, Edward L.",
+      "site": "The Scribner Encyclopedia of American Lives, via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/bernays-edward-l"
+    },
+    {
+      "kind": "web",
+      "author": "",
+      "title": "Edward L. Bernays",
+      "site": "Encyclopedia of World Biography, via Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/edward-l-bernays"
+    }
+  ]
+}

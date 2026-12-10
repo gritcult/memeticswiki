@@ -1,0 +1,59 @@
+{
+  "title": "Michael Muthukrishna",
+  "type": "person",
+  "short": "Economic psychologist at the London School of Economics who applies cultural evolution research to public policy.",
+  "aliases": [],
+  "categories": [
+    "People",
+    "Cultural evolution"
+  ],
+  "infobox": {
+    "Fields": "Economic psychology; cultural evolution",
+    "Known for": "The when and who of social learning and conformist transmission (2016)"
+  },
+  "lead": [
+    "**Michael Muthukrishna** is a professor of economic psychology at the London School of Economics and Political Science, whose main interest is applying cultural evolution research to public policy.[1][2] He is cited in work on [[Conformist transmission|conformist transmission]] for a 2016 paper with [[Thomas J. H. Morgan|Thomas Morgan]] and [[Joseph Henrich]].[3]"
+  ],
+  "sections": [
+    {
+      "title": "Conformist transmission",
+      "paras": [
+        "In \"The when and who of social learning and conformist transmission\" (Evolution and Human Behavior, 2016), Muthukrishna, Morgan and Henrich found that social learning and the strength of conformity both rose with the number of options, their payoff relevance and the accuracy of transmission. They argued that experiments offering only two options had underestimated conformity.[3]"
+      ]
+    },
+    {
+      "title": "Positions",
+      "paras": [
+        "Muthukrishna is an affiliate of the Developmental Economics Group at the LSE's STICERD, technical director of the Database of Religious History at the University of British Columbia, and an Azrieli Global Scholar of CIFAR.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Conformist transmission",
+    "Joseph Henrich"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Michael Muthukrishna (Q58324092)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q58324092"
+    },
+    {
+      "kind": "wikipedia",
+      "title": "Michael Muthukrishna",
+      "url": "https://en.wikipedia.org/wiki/Michael_Muthukrishna"
+    },
+    {
+      "kind": "paper",
+      "author": "Muthukrishna, Michael; Morgan, Thomas J. H.; Henrich, Joseph",
+      "year": 2016,
+      "title": "The when and who of social learning and conformist transmission",
+      "journal": "Evolution and Human Behavior",
+      "volume": "37",
+      "issue": "1",
+      "pages": "10-20",
+      "doi": "10.1016/j.evolhumbehav.2015.05.004"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "title": "Howard Rheingold",
+  "type": "person",
+  "short": "American writer and critic (born 1947), author of The Virtual Community and Smart Mobs, credited with the word earworm.",
+  "aliases": [
+    "Rheingold"
+  ],
+  "categories": [
+    "People",
+    "Internet culture",
+    "History of memetics"
+  ],
+  "infobox": {
+    "Born": "7 July 1947, Phoenix, Arizona",
+    "Nationality": "American",
+    "Occupation": "Writer; critic; teacher",
+    "Known for": "The Virtual Community (1993); Smart Mobs (2002)"
+  },
+  "lead": [
+    "**Howard Rheingold** (born 1947) is an American writer and teacher who studies the social and cultural effects of communication media such as the internet, mobile phones and virtual communities.[1] The word earworm, for a tune that spreads quickly through a population, is credited to him in the [[Memetic Lexicon]].[2]"
+  ],
+  "sections": [
+    {
+      "title": "Career",
+      "paras": [
+        "Rheingold edited the Whole Earth Review and in 1994 became the founding executive editor of HotWired, one of the first commercial content websites, published by Wired magazine.[1] He wrote *The Virtual Community* after logging on to The WELL, an early online community.[1]",
+        "His books include *Virtual Reality* (1991), *The Virtual Community* (1993), *Smart Mobs* (2002) and *Net Smart* (2012).[1]"
+      ]
+    },
+    {
+      "title": "Memetic Lexicon",
+      "paras": [
+        "The Memetic Lexicon, compiled by Glenn Grant in 1990 for the Principia Cybernetica Web, credits Rheingold with the term earworm, along with sources including Douglas Hofstadter, Keith Henson and [[Allen Wheelis]].[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetic Lexicon",
+    "Douglas Hofstadter"
+  ],
+  "sources": [
+    {
+      "kind": "wikipedia",
+      "title": "Howard Rheingold",
+      "url": "https://en.wikipedia.org/wiki/Howard_Rheingold"
+    },
+    {
+      "kind": "web",
+      "author": "Grant, Glenn",
+      "title": "Memetic Lexicon",
+      "site": "Principia Cybernetica Web",
+      "url": "https://pespmc1.vub.ac.be/MEMLEX.html",
+      "date": "1990"
+    }
+  ]
+}

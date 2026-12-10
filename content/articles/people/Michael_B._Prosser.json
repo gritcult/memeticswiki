@@ -1,0 +1,44 @@
+{
+  "title": "Michael B. Prosser",
+  "type": "person",
+  "short": "US Marine Corps officer whose 2005 paper proposed a Meme Warfare Center for military operations.",
+  "aliases": [
+    "Michael Prosser"
+  ],
+  "categories": [
+    "People",
+    "Meme warfare and propaganda"
+  ],
+  "infobox": {
+    "Nationality": "American",
+    "Fields": "Military operations; memetics",
+    "Known for": "Memetics: A Growth Industry in US Military operations (2005)"
+  },
+  "lead": [
+    "**Michael B. Prosser** is a US Marine Corps officer who, as a major, wrote \"Memetics: A Growth Industry in US Military operations\" in 2005.[1] The paper is treated as an early military treatment of [[Memetic warfare|meme warfare]], and it was discussed alongside Jeff Giesea's later essay for the [[NATO Strategic Communications Centre of Excellence]].[1]"
+  ],
+  "sections": [
+    {
+      "title": "The Marine Corps paper",
+      "paras": [
+        "Prosser wrote the paper as an assignment for the Marine Corps' School of Advanced Warfighting and included a disclaimer that it reflected only his own views.[1] His main proposal was a \"Meme Warfare Center\" that would advise commanders on creating and spreading memes, guided by analysis of enemy, friendly and noncombatant populations.[1]",
+        "A 2017 Vice (Motherboard) article, \"Is America Prepared for Meme Warfare?\", discussed the paper alongside Giesea's 2015 call for a more aggressive, meme-based approach to social media strategy, as an early military treatment of the idea.[1]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Memetic warfare",
+    "Jeff Giesea",
+    "NATO Strategic Communications Centre of Excellence"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "author": "Siegel, Jacob",
+      "title": "Is America Prepared for Meme Warfare?",
+      "site": "Vice (Motherboard)",
+      "url": "https://www.vice.com/en/article/meme-warfare/",
+      "date": "2017-01-31"
+    }
+  ]
+}

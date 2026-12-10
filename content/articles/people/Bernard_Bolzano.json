@@ -1,0 +1,51 @@
+{
+  "title": "Bernard Bolzano",
+  "type": "person",
+  "short": "Bohemian mathematician, logician and priest (1781 to 1848) who argued in 1837 for objects that exist independently of minds.",
+  "aliases": [
+    "Bolzano"
+  ],
+  "categories": [
+    "People",
+    "Philosophy",
+    "Abstraction"
+  ],
+  "infobox": {
+    "Born": "5 October 1781",
+    "Died": "18 December 1848",
+    "Nationality": "Bohemian",
+    "Fields": "Mathematics, logic, philosophy",
+    "Known for": "Early realist account of propositions and ideas"
+  },
+  "lead": [
+    "**Bernard Bolzano** (1781 to 1848) was a Bohemian mathematician, logician, philosopher and Catholic priest.[1] In the philosophy of [[Abstract object|abstract objects]] he is cited as an early defender of the view that propositions and ideas exist independently of anyone thinking them."
+  ],
+  "sections": [
+    {
+      "title": "Place in the abstract objects debate",
+      "paras": [
+        "Accounts of the subject trace a new realism about non-mental entities to [[Gottlob Frege]], and note that Bolzano had made similar claims in 1837, as did [[Franz Brentano]] and his pupils [[Alexius Meinong]] and [[Edmund Husserl]].[2] Frege did not call these entities abstract; the older word was enlisted for them as the new realism was absorbed into English-speaking philosophy.[2]"
+      ]
+    }
+  ],
+  "see_also": [
+    "Abstract object",
+    "Alexius Meinong"
+  ],
+  "sources": [
+    {
+      "kind": "web",
+      "title": "Bernard Bolzano (Q184735)",
+      "site": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q184735"
+    },
+    {
+      "kind": "web",
+      "author": "Falguera, José L.; Martínez-Vidal, Concha; Rosen, Gideon",
+      "title": "Abstract Objects",
+      "site": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/abstract-objects/",
+      "date": "2001-07-19"
+    }
+  ]
+}
