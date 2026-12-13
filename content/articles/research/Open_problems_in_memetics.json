@@ -17,19 +17,19 @@
     "Related": "[[Criticism of memetics]], [[Datasets for memetics research]]"
   },
   "lead": [
-    "**Open problems in memetics** are the questions about cultural copying that [[Memetics|memetics]] raised and has not settled. Most come from the objections made to the field in the 1990s and 2000s (see [[Criticism of memetics]]): what counts as a single meme, whether culture is copied or rebuilt in each mind, whether cultural items descend from one another in lines that can be traced, and whether memetic explanations predict anything that other theories of culture do not.[1][2][3]",
-    "In 2002 [[Bruce Edmonds]], publisher of the [[Journal of Memetics]], set the field three challenges, and in 2005 he judged that they had not been met on the terms he had set.[4][3] Since then, large records of online copying, methods borrowed from evolutionary biology and laboratory experiments on retelling have made several of the questions testable, and the spread of text and images made by AI systems has raised new ones.[5][6][7][8] This page sets out each problem, the main work on it so far, and the kind of result that would settle it."
+    "**Open problems in memetics** are the questions about cultural copying that [[Memetics|memetics]] raised and has not settled. Most come from the objections made to the field in the 1990s and 2000s (see [[Criticism of memetics]]): what counts as a single meme, whether culture is copied or rebuilt in each mind, whether cultural items descend from one another in lines that can be traced, and whether memetic explanations predict anything that other theories of culture do not.[1][2][3] Others ask whether memes serve the people who carry them, how culture accumulates and why traditions die out.[4][5][6]",
+    "In 2002 [[Bruce Edmonds]], publisher of the [[Journal of Memetics]], set the field three challenges, and in 2005 he judged that they had not been met on the terms he had set.[7][3] Since then, large records of online copying, methods borrowed from evolutionary biology and laboratory experiments on retelling have made several of the questions testable, and the spread of text and images made by AI systems has raised new ones.[8][9][10][11] This page sets out each problem, the main work on it so far, and the kind of result that would settle it."
   ],
   "sections": [
     {
       "title": "Edmonds's three challenges",
       "paras": [
-        "Edmonds asked for a conclusive case study of a cultural process that is evolutionary in the narrow, gene-like sense; a theory of when memetic models are the right ones to use; and a simulation in which a memetic process emerges. He warned that if they went unmet memetics would not die at once but would be passed over more and more, ending as a minor episode in the history of science.[4] Later work bears on each of them.",
+        "Edmonds asked for a conclusive case study of a cultural process that is evolutionary in the narrow, gene-like sense; a theory of when memetic models are the right ones to use; and a simulation in which a memetic process emerges. He warned that if they went unmet memetics would not die at once but would be passed over more and more, ending as a minor episode in the history of science.[7] Later work bears on each of them.",
         {
           "list": [
-            "**A case study.** Candidates include Andrew Lord and If Price's reconstruction of the descent of post-Reformation churches from their present-day traits (2001), the family tree of a chain letter, and a large study of copy-and-paste status updates on Facebook in which variants further apart in a sharing cascade differed more in their wording, as repeated imperfect copying would predict.[9][10][11]",
-            "**A theory of when memetic models apply.** [[Dan Sperber]] set out conditions for true replication: the copy must be caused by the original, must resemble it in relevant respects, and must take from the original the information that makes it similar. Much cultural recurrence meets the first two conditions but not the third, and for that part of culture replicator models would not apply.[2] [[Cultural attraction theory]] developed Sperber's alternative to replication.[12]",
-            "**A simulation.** Larry Bull, [[Owen Holland (roboticist)|Owen Holland]] and [[Susan Blackmore]] modelled memes and genes evolving together in 2000.[13] In 2024 Jérémy Perez and colleagues proposed simulating cultural evolution in populations of large language models, suggesting that their ability to mimic human behaviour could capture how minds transform the social information they pass on, which formal and agent-based models have found hard to represent.[14]"
+            "**A case study.** Candidates include Andrew Lord and If Price's reconstruction of the descent of post-Reformation churches from their present-day traits (2001), the family tree of a chain letter, and a large study of copy-and-paste status updates on Facebook in which variants further apart in a sharing cascade differed more in their wording, as repeated imperfect copying would predict.[12][13][14]",
+            "**A theory of when memetic models apply.** [[Dan Sperber]] set out conditions for true replication: the copy must be caused by the original, must resemble it in relevant respects, and must take from the original the information that makes it similar. Much cultural recurrence meets the first two conditions but not the third, and for that part of culture replicator models would not apply.[2] [[Cultural attraction theory]] developed Sperber's alternative to replication.[15]",
+            "**A simulation.** Larry Bull, [[Owen Holland (roboticist)|Owen Holland]] and [[Susan Blackmore]] modelled memes and genes evolving together in 2000.[16] In 2024 Jérémy Perez and colleagues proposed simulating cultural evolution in populations of large language models, suggesting that their ability to mimic human behaviour could capture how minds transform the social information they pass on, which formal and agent-based models have found hard to represent.[17]"
           ]
         }
       ]
@@ -37,68 +37,164 @@
     {
       "title": "What is a single meme?",
       "paras": [
-        "Genetics has the gene as its unit; memetics has no agreed way to cut culture into memes. [[Adam Kuper]] argued that cultural traits are not particulate: an idea about God cannot be separated from the other ideas of the religion it belongs to.[15] Rosa Cao argued in 2020 that much of what memes are said to explain is done by a basic process of information transmission, which depends mainly on the interests of the people who use the information, not on any interest of the memes themselves.[16][1]",
-        "[[Michael J. O'Brien (archaeologist)|Michael O'Brien]] and colleagues argued that units of transmission are never observed directly, in genetics or in culture, and that cultural units can be studied through artefacts and other features of the archaeological record, provided they are defined and measured clearly.[17] Students of [[Internet meme|internet memes]] have sidestepped the question by treating a meme as a family of related items, which [[Limor Shifman]] analyses by content, form and stance.[18]",
+        "Genetics has the gene as its unit; memetics has no agreed way to cut culture into memes. [[Adam Kuper]] argued that cultural traits are not particulate: an idea about God cannot be separated from the other ideas of the religion it belongs to.[18] Rosa Cao argued in 2020 that much of what memes are said to explain is done by a basic process of information transmission, which depends mainly on the interests of the people who use the information, not on any interest of the memes themselves.[19][1]",
+        "[[Michael J. O'Brien (archaeologist)|Michael O'Brien]] and colleagues argued that units of transmission are never observed directly, in genetics or in culture, and that cultural units can be studied through artefacts and other features of the archaeological record, provided they are defined and measured clearly.[20] Students of [[Internet meme|internet memes]] have sidestepped the question by treating a meme as a family of related items, which [[Limor Shifman]] analyses by content, form and stance.[21]",
         "**What would count as progress:** a way of dividing a cultural record into units that predicts which parts are copied together and which vary independently, tested on records whose copying history is known."
       ]
     },
     {
       "title": "Copying or reconstruction?",
       "paras": [
-        "The most influential objection to memetics is that most culture is not copied but rebuilt. A listener does not take in the speaker's thought but forms one of their own, so that faithful reproduction is a limiting case of transformation.[19] [[Scott Atran]] argued that in culture high-fidelity transmission is the exception rather than the rule.[20] [[Richard Dawkins]] answered the low-fidelity objection in his foreword to Susan Blackmore's book with a thought experiment about origami: demonstrated instructions for folding a paper junk, he held, normalise themselves as they are followed, so they can be passed on faithfully even when each fold is imperfect. Sperber replied that it is the observer's attribution of intentions, not the instructions, that does the normalising.[21][2]",
-        "Cultural attraction theory predicts that variants drift towards forms that suit human minds, whatever their source. Olivier Morin argued that the shift of European portrait sitters towards facing the viewer reflects an attraction towards eye contact.[22] Online copying lets fidelity be measured directly. In the Facebook study, which followed thousands of memes copied hundreds of millions of times, a meme's mutation rate shaped how its variants were distributed, some text sequences gave a replicative advantage and moved between different memes, and parts of the network favoured the variants that matched their beliefs.[11]",
+        "The most influential objection to memetics is that most culture is not copied but rebuilt. A listener does not take in the speaker's thought but forms one of their own, so that faithful reproduction is a limiting case of transformation.[22] [[Scott Atran]] argued that in culture high-fidelity transmission is the exception rather than the rule.[23] [[Richard Dawkins]] answered the low-fidelity objection in his foreword to Susan Blackmore's book with a thought experiment about origami: demonstrated instructions for folding a paper junk, he held, normalise themselves as they are followed, so they can be passed on faithfully even when each fold is imperfect. Sperber replied that it is the observer's attribution of intentions, not the instructions, that does the normalising.[24][2]",
+        "Cultural attraction theory predicts that variants drift towards forms that suit human minds, whatever their source. Olivier Morin argued that the shift of European portrait sitters towards facing the viewer reflects an attraction towards eye contact.[25] Online copying lets fidelity be measured directly. In the Facebook study, which followed thousands of memes copied hundreds of millions of times, a meme's mutation rate shaped how its variants were distributed, some text sequences gave a replicative advantage and moved between different memes, and parts of the network favoured the variants that matched their beliefs.[14]",
         "**What would count as progress:** estimates, for a given kind of item, of how much of its form is inherited from its source and how much is supplied by the mind of the person who passes it on."
       ]
     },
     {
       "title": "Can cultural lineages be traced?",
       "paras": [
-        "A copy of a gene has a single parent, but a person usually picks up an idea from many sources at once, which makes cultural family trees hard to draw.[23][24] Methods from evolutionary biology have nonetheless reconstructed some. Charles Bennett, [[Ming Li]] and Bin Ma built the family tree of 33 versions of a chain letter that collected between 1980 and 1995.[10] David Liben-Nowell and [[Jon Kleinberg]] traced forwarded internet chain letters person by person and found narrow, very deep trees that ran for hundreds of steps.[25] Jamshid Tehrani applied cladistic, Bayesian and network methods to 58 folk tales and found that \"Little Red Riding Hood\" (ATU 333) and \"The Wolf and the Kids\" (ATU 123) can be told apart as distinct international types, against critics who held such types to be artificial.[6]",
-        "Quoted phrases change as they are copied, too. Following up the [[Memetracker]] project, Matthew Simmons, [[Lada Adamic]] and Eytan Adar found that quotations mutated often as they passed between sites, with the chance of change depending on the authority of the source and the kind of site copying it.[5][26]",
+        "A copy of a gene has a single parent, but a person usually picks up an idea from many sources at once, which makes cultural family trees hard to draw.[26][27] Methods from evolutionary biology have nonetheless reconstructed some. Charles Bennett, [[Ming Li]] and Bin Ma built the family tree of 33 versions of a chain letter that collected between 1980 and 1995.[13] David Liben-Nowell and [[Jon Kleinberg]] traced forwarded internet chain letters person by person and found narrow, very deep trees that ran for hundreds of steps.[28] Jamshid Tehrani applied cladistic, Bayesian and network methods to 58 folk tales and found that \"Little Red Riding Hood\" (ATU 333) and \"The Wolf and the Kids\" (ATU 123) can be told apart as distinct international types, against critics who held such types to be artificial.[9]",
+        "Quoted phrases change as they are copied, too. Following up the [[Memetracker]] project, Matthew Simmons, [[Lada Adamic]] and Eytan Adar found that quotations mutated often as they passed between sites, with the chance of change depending on the authority of the source and the kind of site copying it.[8][29]",
         "**What would count as progress:** lineage reconstructions checked against cases where the true copying history is known."
       ]
     },
     {
       "title": "Selection, drift and fitness",
       "paras": [
-        "To say that a meme spread because it was fit explains nothing if fitness is judged only by how far it spread. Studies avoid the circle by measuring properties of the content first and testing whether they predict transmission. [[Francis Heylighen]] listed selection criteria for each stage of a meme's replication.[27] [[Chip Heath]] and colleagues found that people were more willing to pass on urban legends that evoked stronger disgust, and that legends with more disgust motifs were more widely posted online.[28] [[Jonah Berger]] and Katherine Milkman found that New York Times articles evoking high-arousal emotions, such as awe, anger or anxiety, were more likely to be among the most emailed.[29]",
-        "The alternative to selection is chance. Under random copying, variants rise and fall with no difference in fitness. Matthew Hahn and R. Alexander Bentley found that the popularity of American baby names fits such a model, and drift has become a standard null model against which claims of selection are tested (see [[Memetic drift]]).[30][31] Mitchell Newberry and colleagues applied the test to the history of English grammar and found selection behind some changes, such as a shift towards irregular past tenses in certain verbs, and drift behind others.[31]",
+        "To say that a meme spread because it was fit explains nothing if fitness is judged only by how far it spread. Studies avoid the circle by measuring properties of the content first and testing whether they predict transmission. [[Francis Heylighen]] listed selection criteria for each stage of a meme's replication.[30] [[Chip Heath]] and colleagues found that people were more willing to pass on urban legends that evoked stronger disgust, and that legends with more disgust motifs were more widely posted online.[31] [[Jonah Berger]] and Katherine Milkman found that New York Times articles evoking high-arousal emotions, such as awe, anger or anxiety, were more likely to be among the most emailed.[32]",
+        "The alternative to selection is chance. Under random copying, variants rise and fall with no difference in fitness. Matthew Hahn and R. Alexander Bentley found that the popularity of American baby names fits such a model, and drift has become a standard null model against which claims of selection are tested (see [[Memetic drift]]).[33][34] Mitchell Newberry and colleagues applied the test to the history of English grammar and found selection behind some changes, such as a shift towards irregular past tenses in certain verbs, and drift behind others.[34]",
         "**What would count as progress:** content features, measured before an item spreads, that predict its spread in new data better than a drift model does."
       ]
     },
     {
       "title": "Can spread be predicted?",
       "paras": [
-        "In an experiment by [[Matthew J. Salganik|Matthew Salganik]], Peter Sheridan Dodds and Duncan Watts, letting people see what others had downloaded made the success of songs both more unequal and less predictable.[32] A model by Lilian Weng and colleagues showed that competition for limited attention, together with network structure, can make a handful of memes very popular and leave most unnoticed, without assuming that the winners are intrinsically better.[33] On Facebook, Justin Cheng and colleagues predicted well whether a cascade of reshared photos would keep growing once its first reshares had been seen.[34] Travis Martin and colleagues, predicting the size of Twitter cascades, could account for less than half of the variance with their best models, and argued that realistic limits on prediction lie well short of certainty.[35]",
+        "In an experiment by [[Matthew J. Salganik|Matthew Salganik]], Peter Sheridan Dodds and Duncan Watts, letting people see what others had downloaded made the success of songs both more unequal and less predictable.[35] A model by Lilian Weng and colleagues showed that competition for limited attention, together with network structure, can make a handful of memes very popular and leave most unnoticed, without assuming that the winners are intrinsically better.[36] On Facebook, Justin Cheng and colleagues predicted well whether a cascade of reshared photos would keep growing once its first reshares had been seen.[37] Travis Martin and colleagues, predicting the size of Twitter cascades, could account for less than half of the variance with their best models, and argued that realistic limits on prediction lie well short of certainty.[38]",
         "**What would count as progress:** forecasts registered before the outcome is known and scored on shared data, so that memetic, attraction-based and purely statistical models can be compared on equal terms."
       ]
     },
     {
       "title": "Contagion or shared taste?",
       "paras": [
-        "In 1998 [[Paul Marsden (psychologist)|Paul Marsden]] observed that social contagion research had built up a body of evidence without theory, while memetics was a body of theory without evidence.[36] Observational data cannot easily separate contagion from homophily, the tendency of similar people to be connected and to adopt the same things for their own reasons: [[Cosma Shalizi]] and [[Andrew C. Thomas|Andrew Thomas]] showed that the two are generically confounded in such studies.[37] Sinan Aral and colleagues studied the adoption of a mobile service on a large instant messaging network and found that homophily accounted for more than half of the apparent contagion, and that earlier methods had overstated peer influence.[38] Experiments avoid the problem. [[Damon Centola]] built artificial online networks for a health forum and found that sign-ups spread further and faster through clustered networks than through random ones.[39]",
+        "In 1998 [[Paul Marsden (psychologist)|Paul Marsden]] observed that social contagion research had built up a body of evidence without theory, while memetics was a body of theory without evidence.[39] Observational data cannot easily separate contagion from homophily, the tendency of similar people to be connected and to adopt the same things for their own reasons: [[Cosma Shalizi]] and [[Andrew C. Thomas|Andrew Thomas]] showed that the two are generically confounded in such studies.[40] Sinan Aral and colleagues studied the adoption of a mobile service on a large instant messaging network and found that homophily accounted for more than half of the apparent contagion, and that earlier methods had overstated peer influence.[41] Experiments avoid the problem. [[Damon Centola]] built artificial online networks for a health forum and found that sign-ups spread further and faster through clustered networks than through random ones.[42]",
         "**What would count as progress:** randomised experiments and natural experiments on real platforms that separate copying from shared preference."
       ]
     },
     {
       "title": "Where is a meme stored?",
       "paras": [
-        "Memetics has no agreed account of how a meme is held in a brain. [[Robert Aunger]] proposed in [[The Electric Meme]] (2002) that a meme is a distinct pattern of electrical charges in a node of the brain.[40] [[Adam McNamara]] proposed in 2011 to distinguish memes held in the nervous system from those held in the environment, and argued that neuroimaging could track the internal ones as they change.[41]",
+        "Memetics has no agreed account of how a meme is held in a brain. [[Robert Aunger]] proposed in [[The Electric Meme]] (2002) that a meme is a distinct pattern of electrical charges in a node of the brain.[43] [[Adam McNamara]] proposed in 2011 to distinguish memes held in the nervous system from those held in the environment, and argued that neuroimaging could track the internal ones as they change.[44]",
         "**What would count as progress:** a measurable trace of a copied item in the brain that can be followed from one person to the next."
       ]
     },
     {
       "title": "Memes and artificial intelligence",
       "paras": [
-        "AI systems now take part in cultural transmission. Levin Brinkmann and colleagues argued in 2023 that intelligent machines are changing all three processes of cultural evolution: recommender algorithms alter social learning, chatbots act as a new kind of cultural model, and machines generate cultural traits of their own.[8] Alberto Acerbi and Joseph Stubbersfield ran five preregistered transmission chain experiments with ChatGPT-3 and found that the model showed biases like those of human participants towards five kinds of content: material consistent with gender stereotypes, social, negative, threat-related and biologically counterintuitive. The authors suggested that this content is common in the training data and that such systems could magnify a human taste for content that appeals but may not inform.[42] Ilia Shumailov and colleagues showed that training generative models on content produced by earlier models causes irreversible defects in the resulting models, which they called model collapse, so that the rarer parts of the original data vanish.[43]",
-        "These results open questions that memetics is well placed to ask: whether machines raise or lower the fidelity of cultural copying, whether their content biases amplify those of the people who use them, and whether copying from machine output narrows cultural variation over time.[8][42][43] Transmission chain experiments and simulated populations of AI agents allow these questions to be tested directly.[7][14]",
+        "AI systems now take part in cultural transmission. Levin Brinkmann and colleagues argued in 2023 that intelligent machines are changing all three processes of cultural evolution: recommender algorithms alter social learning, chatbots act as a new kind of cultural model, and machines generate cultural traits of their own.[11] Alberto Acerbi and Joseph Stubbersfield ran five preregistered transmission chain experiments with ChatGPT-3 and found that the model showed biases like those of human participants towards five kinds of content: material consistent with gender stereotypes, social, negative, threat-related and biologically counterintuitive. The authors suggested that this content is common in the training data and that such systems could magnify a human taste for content that appeals but may not inform.[45] Ilia Shumailov and colleagues showed that training generative models on content produced by earlier models causes irreversible defects in the resulting models, which they called model collapse, so that the rarer parts of the original data vanish.[46]",
+        "These results open questions that memetics is well placed to ask: whether machines raise or lower the fidelity of cultural copying, whether their content biases amplify those of the people who use them, and whether copying from machine output narrows cultural variation over time.[11][45][46] Transmission chain experiments and simulated populations of AI agents allow these questions to be tested directly.[10][17]",
         "**What would count as progress:** measurements of how a piece of content changes as it passes through chains that mix people and AI systems, compared with chains of people alone."
+      ]
+    },
+    {
+      "title": "Do memes serve their hosts?",
+      "paras": [
+        "A central claim of memetics is that a cultural item can spread because it is good at getting itself copied, whether or not it does any good to the people who carry it. [[Richard Dawkins]] quoted N. K. Humphrey's view that a fertile meme planted in a mind parasitises the brain, turning it into a vehicle for the meme's propagation, and [[Susan Blackmore]] described each person, from the [[Meme's-eye view|meme's-eye view]], as a vehicle for propagation and a resource for memes to compete for.[4][47] Critics reply that cultural traits are better identified by the interests of the people who learn and pass them on, who are not mere [[Host (memetics)|hosts]].[1][19]",
+        "Some findings fit the memetic picture. [[Chip Heath]] and colleagues found that people more readily passed on urban legends that evoked stronger disgust, an emotional pull rather than an informational one such as truth or a moral lesson.[31] In the model by Weng and colleagues described above, a few memes became very popular through competition for limited attention and the structure of the network, without any assumption that they were better than the rest.[36]",
+        "**What would count as progress:** measurements, in settings where an item's cost or benefit to the person who carries it is known, of whether costly items spread as well as useful ones."
+      ]
+    },
+    {
+      "title": "Do memes travel in packs?",
+      "paras": [
+        "Dawkins conjectured in 1976 that memes form co-adapted complexes as genes do, and offered an organised church, with its architecture, rituals, laws, music and art, as a possible example.[4] [[Hans-Cees Speel]] called such a group a [[Memeplex|memeplex]], arguing that the rules in many religions that make believers spread the faith and the rules that discourage them from questioning it are copied better together than apart.[48] Later writers named the parts of such complexes: the bait that draws people in, the hook that urges them to pass the system on, and the threat that discourages them from leaving it.[49][50]",
+        "[[Bruce Edmonds]] singled out memetic explanations of whole religions, offered before any evidence or detailed causal model, as theorising at an extreme of abstraction.[3] The objection that it is hard to say what is being copied applies with more force to a complex than to a single meme.[23] Online records give finer detail: in the Facebook study, text sequences that gave a replicative advantage moved from one meme to another.[14]",
+        "**What would count as progress:** evidence, from records in which joint copying can be counted, that items copied together spread better than the same items copied separately."
+      ]
+    },
+    {
+      "title": "Which transmission biases are real?",
+      "paras": [
+        "Experiments have found that people pass on some kinds of content more readily than others. Gossip about intense relationships survived chains of retelling better than equivalent non-social material, and New York Times articles that evoked awe, anger or anxiety were shared more.[51][32] The results are not always consistent. Joseph Stubbersfield and colleagues found that urban legends containing social or survival information were recalled more accurately, but in a separate test the kind of legend made no significant difference to which stories people chose to pass on.[52] Acerbi and Stubbersfield later found similar content biases in a language model taking part in transmission chain experiments.[45]",
+        "Biases about whom to copy are also disputed. [[Prestige bias]], copying people whom others defer to, and [[Conformist transmission|conformist transmission]], adopting the commonest variant more often than its frequency, are central to [[Dual inheritance theory|dual inheritance theory]].[53][1] Kimmo Eriksson and colleagues found neither strong evidence nor a strong theoretical case for a general conformist bias, while [[Michael Muthukrishna]] and colleagues argued that experiments offering only two options had underestimated conformity.[54][55] Azita Chellappoo argued that the evidence does not clearly favour a dedicated prestige bias over a simpler account in which learners copy whoever seems useful.[56]",
+        "**What would count as progress:** estimates of the strength of each bias that hold up across materials, populations and laboratories, with the conditions under which each one applies."
+      ]
+    },
+    {
+      "title": "Do memes compete for attention?",
+      "paras": [
+        "[[Herbert A. Simon]] observed in 1971 that an abundance of information leaves attention scarce, so that it has to be shared out among everything bidding for it.[57] Memetics drew the same conclusion for minds: since a person can carry and pass on only a limited number of memes, memes compete for room in what [[Keith Henson]] called belief-space.[50]",
+        "In the [[Memetracker|MemeTracker]] data, the rise and fall of quoted phrases could be reproduced by a model combining imitation of other sources with a preference for recent stories, so that new phrases constantly displaced old ones.[8] The model of limited attention by Weng and colleagues, described above, builds the same competition into the spread of memes on a social network.[36]",
+        "**What would count as progress:** experiments or natural experiments that measure how far one item's spread reduces the spread of others, and whether the total that can spread at once has a limit."
+      ]
+    },
+    {
+      "title": "Where do new variants come from?",
+      "paras": [
+        "Cultural variants could arise from copying errors, deliberate changes or the joining of pieces from different sources, the cultural counterparts of mutation and recombination. Early memetics stressed error: Glenn Grant's [[Memetic Lexicon]] defined [[Memetic drift|memetic drift]] as the build-up of copying mistakes.[50]",
+        "Online records show more than one source at work. Matthew Simmons, [[Lada Adamic]] and Eytan Adar found that quotations mutate often as they are copied, at rates that depend on the source and on the kind of site copying them, and the Facebook study found sequences of text moving between different memes.[29][14] [[Alex Mesoudi]] and Alex Thornton counted the combination of traits from different lineages among the features of cumulative culture so far found only in humans.[5]",
+        "**What would count as progress:** measured rates of copying error, deliberate change and recombination in lineages whose history is known, compared across kinds of cultural item such as jokes, tools and scientific ideas."
+      ]
+    },
+    {
+      "title": "What does cumulative culture need?",
+      "paras": [
+        "Human traditions build on themselves, so that tools, languages and sciences come to exceed what any one person could invent.[5] [[Michael Tomasello]] described this as a ratchet held in place by faithful social learning, and [[Claudio Tennie]], [[Josep Call]] and Tomasello argued that the traditions of other apes do not ratchet.[58][59] Memetics took [[Cumulative culture|cumulative culture]] for granted, and Blackmore argued that imitation made it possible by copying memes faithfully enough.[60]",
+        "Experiments now ask what the process requires. Paper aeroplanes built by chains of participants improved over generations, and a physical system was improved by generations of learners who never came to understand how it worked.[61][62] Artificial languages passed from learner to learner became more structured and easier to learn without anyone designing them.[63]",
+        "**What would count as progress:** experiments that vary copying fidelity, population structure and understanding separately, in people and in populations of AI agents, and show which of them improvement over generations depends on."
+      ]
+    },
+    {
+      "title": "Does population size matter?",
+      "paras": [
+        "[[Joseph Henrich]] modelled how the size and connectedness of a population affect cumulative culture: in larger, well-connected groups learners are more likely to find a highly skilled model, so complex skills are kept and improved, while in small or isolated groups they tend to decay. He argued that after Tasmania was cut off from mainland Australia at the end of the last ice age, its small population lost skills and technologies that were probably once present, among them bone tools and fishing spears.[64]",
+        "Laboratory studies support a link. Maxime Derex and colleagues found that players in larger groups kept more complex traits in a computer game, and Marius Kempe and Mesoudi found a similar effect of group size on the accumulation of a skill.[65][66] The archaeological case is disputed: Krist Vaesen and colleagues argued that the models link population size to complexity only under implausible conditions and conflict with the evidence from the past.[67]",
+        "**What would count as progress:** tests that vary population size and connectedness separately, with an account of why laboratory results and the archaeological record seem to disagree."
+      ]
+    },
+    {
+      "title": "Why do memes die?",
+      "paras": [
+        "Dawkins named [[Fidelity, fecundity and longevity|longevity]], with fecundity and copying fidelity, among the qualities that make a meme successful.[4] Lifespans vary enormously. Using phylogenetic methods, Sara Graça da Silva and Jamshid Tehrani found that many Indo-European tales of magic probably originated long before written records, and traced one, The Smith and the Devil, back to the Bronze Age.[6]",
+        "Online, attention moves faster. In the MemeTracker data the news cycle turned over continually as new phrases displaced old ones, and Jaewon Yang and [[Jure Leskovec]] identified six typical shapes in which online content gains and loses attention.[8][68]",
+        "**What would count as progress:** a model that predicts how long a meme lasts from features measured early in its life, tested on records ranging from folk tales to online memes."
+      ]
+    },
+    {
+      "title": "Does a meme survive a change of medium?",
+      "paras": [
+        "[[Limor Shifman]] analyses internet memes by their content, their form and the stance they take, which separates what an item says from the shape it takes.[21] An experiment with AI systems tested what survives when the form changes again and again. Arend Hintze and colleagues set an image generator and an image-describing model passing content back and forth between pictures and text. Across 700 runs of 100 cycles each, from varied starting prompts, the images converged on 12 dominant motifs, such as stormy lighthouses and palatial interiors, a result the authors called \"visual elevator music\".[69]",
+        "The authors compared the convergence to human cultural transmission, where iterated learning amplifies the biases of learners, and described the loops as drawn to high-probability attractors in the models' training data.[69] The term echoes [[Cultural attraction theory|cultural attraction theory]], in which variants drift towards forms that suit the minds that pass them on.[15]",
+        "**What would count as progress:** a measure of fidelity that works across media, and evidence from human and AI chains on which parts of a meme survive a change of form."
+      ]
+    },
+    {
+      "title": "Can a population become immune?",
+      "paras": [
+        "Memetics borrowed the vocabulary of immunity from epidemiology. Glenn Grant's [[Memetic Lexicon]] described a [[Vaccime|vaccime]] as a meme that lets a person be exposed to another meme without being infected, and listed conditions such as isolation, exhaustion and repeated exposure that lower [[Memetic immunity|memetic immunity]].[50] [[Francis Heylighen]] argued that a new meme is more easily accepted if it fits what its host already knows, so that the memes a person holds filter the ones they can take up.[30]",
+        "Social psychology tested a related idea. [[William McGuire]]'s inoculation theory, begun in 1961, held that exposure to weakened counterarguments, with their refutations, strengthens a belief against later persuasion.[70] In 2019 Jon Roozenbeek and Sander van der Linden found that playing an online game about the techniques of misinformation improved people's ability to spot and resist it, and follow-up experiments found that the effect lasted at least three months with regular testing but faded without it.[71][72] These studies measured individuals, not the spread of a meme through a population.[71][72]",
+        "**What would count as progress:** measurements of how earlier exposure and warnings change the spread of a meme through a whole population, and how long the effect lasts."
+      ]
+    },
+    {
+      "title": "Does selection act on groups?",
+      "paras": [
+        "[[Cultural group selection]] holds that some cultural traits spread because they help the groups that hold them to outcompete other groups, through warfare, faster growth, imitation by outsiders or migration.[73] Its proponents use it to explain cooperation among large groups of unrelated strangers, and it sits uneasily with the focus on replicators that memetics took from Dawkins.[73][4]",
+        "The evidence comes mainly from ethnography and history. Joseph Soltis, [[Robert Boyd]] and [[Peter Richerson]] estimated from the rate at which New Guinea clans were defeated and dispersed that group selection would need at least 500 to 1,000 years to spread a new trait, and [[Peter Turchin]] and colleagues modelled the rise of large states on the premise that warfare selected for costly institutions.[74][75] [[Steven Pinker]] argued that the idea is not a faithful application of natural selection, and Olivier Morin that its mechanisms have little in common.[76][77]",
+        "**What would count as progress:** cases, from history or from artificial cultures in which groups compete, where advantage at the level of the group explains which norms spread better than individual learning does."
+      ]
+    },
+    {
+      "title": "Is culture getting less diverse?",
+      "paras": [
+        "Several recent studies suggest that copying from AI systems narrows variation. Besides model collapse, described above, Anil Doshi and Oliver Hauser found in an online experiment that writers given story ideas by a language model wrote stories judged more creative, but more similar to one another than stories written without help.[46][78] The AI image loops in the previous section converged on a handful of motifs, which their authors took as a sign of homogenising tendencies in the systems themselves.[69]",
+        "Dmitry Kobak and colleagues found an abrupt rise in certain style words in biomedical abstracts after large language models appeared, and estimated that at least 13.5 per cent of abstracts published in 2024 had been processed with them.[79]",
+        "**What would count as progress:** measures of diversity applied on a common scale to records from before and after a change such as a new medium, platform or AI tool, with the effect of copying separated from other causes."
       ]
     },
     {
       "title": "Where the field stands",
       "paras": [
-        "The 2023 Stanford Encyclopedia of Philosophy entry on cultural evolution concludes that memetics has not become well established in science, and that error-prone imitation and the recurrence of traits without replication limit its generality.[1] Most of the problems above are now studied within [[Cultural evolution|cultural evolution]] research, under frameworks such as [[Dual inheritance theory|dual inheritance theory]] and cultural attraction theory, which do not require culture to be made of replicators.[1][12] Records of copying are now far larger than anything available before the Journal of Memetics closed in 2005; see [[Datasets for memetics research]].[3][5]"
+        "The 2023 Stanford Encyclopedia of Philosophy entry on cultural evolution concludes that memetics has not become well established in science, and that error-prone imitation and the recurrence of traits without replication limit its generality.[1] Most of the problems above are now studied within [[Cultural evolution|cultural evolution]] research, under frameworks such as [[Dual inheritance theory|dual inheritance theory]] and cultural attraction theory, which do not require culture to be made of replicators.[1][15] Records of copying are now far larger than anything available before the Journal of Memetics closed in 2005; see [[Datasets for memetics research]].[3][8]"
       ]
     }
   ],
@@ -112,7 +208,14 @@
     "Memetracker",
     "Virality",
     "Social contagion",
-    "Fidelity, fecundity and longevity"
+    "Fidelity, fecundity and longevity",
+    "Memeplex",
+    "Cumulative culture",
+    "Conformist transmission",
+    "Prestige bias",
+    "Cultural group selection",
+    "Memetic immunity",
+    "Attention economy"
   ],
   "sources": [
     {
@@ -142,6 +245,37 @@
       "journal": "Journal of Memetics: Evolutionary Models of Information Transmission",
       "volume": "9",
       "url": "http://cfpm.org/jom-emit/2005/vol9/edmonds_b.html"
+    },
+    {
+      "kind": "book",
+      "author": "Dawkins, Richard",
+      "year": 1976,
+      "title": "The Selfish Gene",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "chapter": "11, Memes: the new replicators"
+    },
+    {
+      "kind": "paper",
+      "author": "Mesoudi, Alex; Thornton, Alex",
+      "year": 2018,
+      "title": "What is cumulative cultural evolution?",
+      "journal": "Proceedings of the Royal Society B",
+      "volume": "285",
+      "issue": "1880",
+      "pages": "20180712",
+      "doi": "10.1098/rspb.2018.0712"
+    },
+    {
+      "kind": "paper",
+      "author": "da Silva, Sara Graça; Tehrani, Jamshid J.",
+      "year": 2016,
+      "title": "Comparative phylogenetic analyses uncover the ancient roots of Indo-European folktales",
+      "journal": "Royal Society Open Science",
+      "volume": "3",
+      "issue": "1",
+      "pages": "150645",
+      "doi": "10.1098/rsos.150645"
     },
     {
       "kind": "paper",
@@ -554,6 +688,350 @@
       "issue": "8022",
       "pages": "755-759",
       "doi": "10.1038/s41586-024-07566-y"
+    },
+    {
+      "kind": "paper",
+      "author": "Blackmore, Susan",
+      "year": 2000,
+      "title": "The Power of Memes",
+      "journal": "Scientific American",
+      "volume": "283",
+      "issue": "4",
+      "pages": "64-73",
+      "doi": "10.1038/scientificamerican1000-64"
+    },
+    {
+      "kind": "web",
+      "author": "Speel, Hans-Cees",
+      "title": "Memetics: On a conceptual framework for cultural evolution",
+      "site": "Delft University of Technology (archived)",
+      "url": "http://web.archive.org/web/20000829065840/http://www.sepa.tudelft.nl/webstaf/hanss/einst.asc",
+      "date": "1996-01-12"
+    },
+    {
+      "kind": "chapter",
+      "author": "Hofstadter, Douglas R.",
+      "year": 1985,
+      "title": "On Viral Sentences and Self-Replicating Structures",
+      "book": "Metamagical Themas: Questing for the Essence of Mind and Pattern",
+      "publisher": "Basic Books",
+      "place": "New York",
+      "isbn": "0-465-04540-5"
+    },
+    {
+      "kind": "web",
+      "author": "Grant, Glenn",
+      "title": "Memetic Lexicon",
+      "site": "Principia Cybernetica Web",
+      "url": "http://pespmc1.vub.ac.be/MEMLEX.html",
+      "date": "1990"
+    },
+    {
+      "kind": "paper",
+      "author": "Mesoudi, Alex; Whiten, Andrew; Dunbar, Robin",
+      "year": 2006,
+      "title": "A bias for social information in human cultural transmission",
+      "journal": "British Journal of Psychology",
+      "volume": "97",
+      "issue": "3",
+      "pages": "405-423",
+      "doi": "10.1348/000712605X85871"
+    },
+    {
+      "kind": "paper",
+      "author": "Stubbersfield, Joseph M.; Tehrani, Jamshid J.; Flynn, Emma G.",
+      "year": 2015,
+      "title": "Serial killers, spiders and cybersex: Social and survival information bias in the transmission of urban legends",
+      "journal": "British Journal of Psychology",
+      "volume": "106",
+      "issue": "2",
+      "pages": "288-307",
+      "doi": "10.1111/bjop.12073"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph; Gil-White, Francisco J.",
+      "year": 2001,
+      "title": "The evolution of prestige: freely conferred deference as a mechanism for enhancing the benefits of cultural transmission",
+      "journal": "Evolution and Human Behavior",
+      "volume": "22",
+      "issue": "3",
+      "pages": "165-196",
+      "doi": "10.1016/S1090-5138(00)00071-4"
+    },
+    {
+      "kind": "paper",
+      "author": "Eriksson, Kimmo; Enquist, Magnus; Ghirlanda, Stefano",
+      "year": 2007,
+      "title": "Critical points in current theory of conformist social learning",
+      "journal": "Journal of Evolutionary Psychology",
+      "volume": "5",
+      "issue": "1",
+      "pages": "67-87",
+      "doi": "10.1556/JEP.2007.1009"
+    },
+    {
+      "kind": "paper",
+      "author": "Muthukrishna, Michael; Morgan, Thomas J. H.; Henrich, Joseph",
+      "year": 2016,
+      "title": "The when and who of social learning and conformist transmission",
+      "journal": "Evolution and Human Behavior",
+      "volume": "37",
+      "issue": "1",
+      "pages": "10-20",
+      "doi": "10.1016/j.evolhumbehav.2015.05.004"
+    },
+    {
+      "kind": "paper",
+      "author": "Chellappoo, Azita",
+      "year": 2021,
+      "title": "Rethinking prestige bias",
+      "journal": "Synthese",
+      "volume": "198",
+      "issue": "9",
+      "pages": "8191-8212",
+      "doi": "10.1007/s11229-020-02565-8"
+    },
+    {
+      "kind": "chapter",
+      "author": "Simon, Herbert A.",
+      "year": 1971,
+      "title": "Designing Organizations for an Information-Rich World",
+      "book": "Computers, Communications, and the Public Interest",
+      "editor": "Greenberger, Martin",
+      "publisher": "Johns Hopkins Press",
+      "place": "Baltimore",
+      "pages": "37-72"
+    },
+    {
+      "kind": "book",
+      "author": "Tomasello, Michael",
+      "year": 1999,
+      "title": "The Cultural Origins of Human Cognition",
+      "publisher": "Harvard University Press",
+      "place": "Cambridge, MA",
+      "isbn": "0-674-00070-6"
+    },
+    {
+      "kind": "paper",
+      "author": "Tennie, Claudio; Call, Josep; Tomasello, Michael",
+      "year": 2009,
+      "title": "Ratcheting up the ratchet: on the evolution of cumulative culture",
+      "journal": "Philosophical Transactions of the Royal Society B",
+      "volume": "364",
+      "issue": "1528",
+      "pages": "2405-2415",
+      "doi": "10.1098/rstb.2009.0052"
+    },
+    {
+      "kind": "book",
+      "author": "Blackmore, Susan",
+      "year": 1999,
+      "title": "The Meme Machine",
+      "publisher": "Oxford University Press",
+      "place": "Oxford",
+      "isbn": "0-19-850365-2"
+    },
+    {
+      "kind": "paper",
+      "author": "Caldwell, Christine A.; Millen, Ailsa E.",
+      "year": 2008,
+      "title": "Experimental models for testing hypotheses about cumulative cultural evolution",
+      "journal": "Evolution and Human Behavior",
+      "volume": "29",
+      "issue": "3",
+      "pages": "165-171",
+      "doi": "10.1016/j.evolhumbehav.2007.12.001"
+    },
+    {
+      "kind": "paper",
+      "author": "Derex, Maxime; Bonnefon, Jean-François; Boyd, Robert; Mesoudi, Alex",
+      "year": 2019,
+      "title": "Causal understanding is not necessary for the improvement of culturally evolving technology",
+      "journal": "Nature Human Behaviour",
+      "volume": "3",
+      "issue": "5",
+      "pages": "446-452",
+      "doi": "10.1038/s41562-019-0567-9"
+    },
+    {
+      "kind": "paper",
+      "author": "Kirby, Simon; Cornish, Hannah; Smith, Kenny",
+      "year": 2008,
+      "title": "Cumulative cultural evolution in the laboratory: an experimental approach to the origins of structure in human language",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "105",
+      "issue": "31",
+      "pages": "10681-10686",
+      "doi": "10.1073/pnas.0707835105"
+    },
+    {
+      "kind": "paper",
+      "author": "Henrich, Joseph",
+      "year": 2004,
+      "title": "Demography and cultural evolution: how adaptive cultural processes can produce maladaptive losses: the Tasmanian case",
+      "journal": "American Antiquity",
+      "volume": "69",
+      "issue": "2",
+      "pages": "197-214",
+      "doi": "10.2307/4128416"
+    },
+    {
+      "kind": "paper",
+      "author": "Derex, Maxime; Beugin, Marie-Pauline; Godelle, Bernard; Raymond, Michel",
+      "year": 2013,
+      "title": "Experimental evidence for the influence of group size on cultural complexity",
+      "journal": "Nature",
+      "volume": "503",
+      "issue": "7476",
+      "pages": "389-391",
+      "doi": "10.1038/nature12774"
+    },
+    {
+      "kind": "paper",
+      "author": "Kempe, Marius; Mesoudi, Alex",
+      "year": 2014,
+      "title": "An experimental demonstration of the effect of group size on cultural accumulation",
+      "journal": "Evolution and Human Behavior",
+      "volume": "35",
+      "issue": "4",
+      "pages": "285-290",
+      "doi": "10.1016/j.evolhumbehav.2014.02.009"
+    },
+    {
+      "kind": "paper",
+      "author": "Vaesen, Krist; Collard, Mark; Cosgrove, Richard; Roebroeks, Wil",
+      "year": 2016,
+      "title": "Population size does not explain past changes in cultural complexity",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "113",
+      "issue": "16",
+      "doi": "10.1073/pnas.1520288113",
+      "pages": "E2241-E2247"
+    },
+    {
+      "kind": "paper",
+      "author": "Yang, Jaewon; Leskovec, Jure",
+      "year": 2011,
+      "title": "Patterns of temporal variation in online media",
+      "journal": "Proceedings of the Fourth ACM International Conference on Web Search and Data Mining",
+      "pages": "177-186",
+      "doi": "10.1145/1935826.1935863"
+    },
+    {
+      "kind": "paper",
+      "author": "Hintze, Arend; Proschinger Åström, Frida; Schossau, Jory",
+      "year": 2026,
+      "title": "Autonomous language-image generation loops converge to generic visual motifs",
+      "journal": "Patterns",
+      "volume": "7",
+      "issue": "1",
+      "pages": "101451",
+      "doi": "10.1016/j.patter.2025.101451"
+    },
+    {
+      "kind": "paper",
+      "author": "McGuire, W. J.; Papageorgis, D.",
+      "year": 1961,
+      "title": "The relative efficacy of various types of prior belief-defense in producing immunity against persuasion",
+      "journal": "Journal of Abnormal and Social Psychology",
+      "volume": "62",
+      "issue": "2",
+      "pages": "327-337",
+      "doi": "10.1037/h0042026"
+    },
+    {
+      "kind": "paper",
+      "author": "Roozenbeek, Jon; van der Linden, Sander",
+      "year": 2019,
+      "title": "Fake news game confers psychological resistance against online misinformation",
+      "journal": "Palgrave Communications",
+      "volume": "5",
+      "pages": "65",
+      "doi": "10.1057/s41599-019-0279-9"
+    },
+    {
+      "kind": "paper",
+      "author": "Maertens, Rakoen; Roozenbeek, Jon; Basol, Melisa; van der Linden, Sander",
+      "year": 2021,
+      "title": "Long-term effectiveness of inoculation against misinformation: Three longitudinal experiments",
+      "journal": "Journal of Experimental Psychology: Applied",
+      "volume": "27",
+      "issue": "1",
+      "pages": "1-16",
+      "doi": "10.1037/xap0000315"
+    },
+    {
+      "kind": "paper",
+      "author": "Richerson, Peter; Baldini, Ryan; Bell, Adrian V.; Demps, Kathryn; Frost, Karl; Hillis, Vicken; et al.",
+      "year": 2016,
+      "title": "Cultural group selection plays an essential role in explaining human cooperation: a sketch of the evidence",
+      "journal": "Behavioral and Brain Sciences",
+      "volume": "39",
+      "pages": "e30",
+      "doi": "10.1017/S0140525X1400106X"
+    },
+    {
+      "kind": "paper",
+      "author": "Soltis, Joseph; Boyd, Robert; Richerson, Peter J.",
+      "year": 1995,
+      "title": "Can group-functional behaviors evolve by cultural group selection? An empirical test",
+      "journal": "Current Anthropology",
+      "volume": "36",
+      "issue": "3",
+      "pages": "473-494",
+      "doi": "10.1086/204381"
+    },
+    {
+      "kind": "paper",
+      "author": "Turchin, Peter; Currie, Thomas E.; Turner, Edward A. L.; Gavrilets, Sergey",
+      "year": 2013,
+      "title": "War, space, and the evolution of Old World complex societies",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "volume": "110",
+      "issue": "41",
+      "pages": "16384-16389",
+      "doi": "10.1073/pnas.1308825110"
+    },
+    {
+      "kind": "web",
+      "author": "Pinker, Steven",
+      "title": "The false allure of group selection",
+      "site": "Edge",
+      "url": "https://www.edge.org/conversation/steven_pinker-the-false-allure-of-group-selection",
+      "date": "2012-06-18"
+    },
+    {
+      "kind": "paper",
+      "author": "Morin, Olivier",
+      "year": 2016,
+      "title": "The disunity of cultural group selection",
+      "journal": "Behavioral and Brain Sciences",
+      "volume": "39",
+      "pages": "e46",
+      "doi": "10.1017/S0140525X15000199"
+    },
+    {
+      "kind": "paper",
+      "author": "Doshi, Anil R.; Hauser, Oliver P.",
+      "year": 2024,
+      "title": "Generative AI enhances individual creativity but reduces the collective diversity of novel content",
+      "journal": "Science Advances",
+      "volume": "10",
+      "issue": "28",
+      "pages": "eadn5290",
+      "doi": "10.1126/sciadv.adn5290"
+    },
+    {
+      "kind": "paper",
+      "author": "Kobak, Dmitry; González-Márquez, Rita; Horvát, Emőke-Ágnes; Lause, Jan",
+      "year": 2025,
+      "title": "Delving into LLM-assisted writing in biomedical publications through excess vocabulary",
+      "journal": "Science Advances",
+      "volume": "11",
+      "issue": "27",
+      "pages": "eadt3813",
+      "doi": "10.1126/sciadv.adt3813"
     }
   ]
 }
