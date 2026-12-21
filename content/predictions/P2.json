@@ -1,0 +1,16 @@
+{
+  "id": "P2",
+  "type": "prediction",
+  "title": "Selection outweighs transmission in some domains",
+  "statement": "In some domains, which variants get copied changes culture more than how copies change in the copying: the selection term of the Price equation is larger than the transmission term. If transmission dominates everywhere, cultural attraction theory explains more than memetics does.",
+  "supported_if": "In at least one domain, studied under NC-1 or by a Price decomposition of observational data, with at least two model families or two datasets, the selection share has a 95% interval lying entirely above 0.5.",
+  "refuted_if": "In every one of at least five domains tested, the selection share has a 95% interval lying entirely below 0.5.",
+  "protocols": [
+    "NC-1",
+    "NT-1"
+  ],
+  "registered": "2026-12-21",
+  "registered_by": "madru",
+  "status": "open",
+  "verdict": null
+}

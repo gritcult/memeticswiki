@@ -1,0 +1,192 @@
+{
+  "format": "tc1-materials/0.1",
+  "id": "seed-2026-12",
+  "licence": "CC BY-SA 4.0",
+  "description": "Eight short original stories, each in four starting versions, written for the TC-1 seed run.",
+  "stories": [
+    {
+      "id": "s1",
+      "kind": "social",
+      "title": "A Kindness Repaid",
+      "versions": [
+        {
+          "id": "s1-v1",
+          "text": "At the Saturday market, Nell found a green purse under the fish stall. Inside were eleven pounds and a bus pass. She went from stall to stall asking until she found the owner, a flower seller called Mrs Odell, who hugged her. Mrs Odell offered her a reward, but Nell would not take it. A month later, Nell's mum was ill on the day of the school fair, and Nell had no way to get there with her thirty cakes. Mrs Odell heard about it and drove her there in the flower van."
+        },
+        {
+          "id": "s1-v2",
+          "text": "After the village fete, Tom found a brown wallet in the grass behind the tea tent. Inside were twenty pounds and a library card. He asked at the library until he tracked down the owner, an old man called Arthur Penn, who nearly wept. Mr Penn offered him a reward, but Tom refused, so he got a mug of cocoa instead. That winter, Tom's bike had a puncture miles from home in the rain, and he had no way to get back. A car stopped. It was Mr Penn, who drove him home, bike and all."
+        },
+        {
+          "id": "s1-v3",
+          "text": "On the ferry home, Priya found a blue handbag on a bench by the window. Inside were car keys and a diary. She asked the crew until they found the owner, a woman called Mrs Cole, who was searching the car deck in a panic. Mrs Cole offered a reward, but Priya said no, so Mrs Cole wrote her number on a napkin instead. Weeks later, Priya missed the last ferry after a swimming gala and had no money to get home. She rang the number, and Mrs Cole came to fetch her."
+        },
+        {
+          "id": "s1-v4",
+          "text": "Sam found a red purse on the bench outside the bakery. Inside were seven pounds and a photo of a black cat. He waited for half an hour until the owner came back, a baker called Mrs Hale, who was nearly in tears. She offered him a cake as a reward, but Sam would not accept it. The next spring, his dad dropped the cake for his teacher's leaving party, and there was no time to buy another. Mrs Hale heard about it, and by lunch she had sent a huge lemon sponge to the school for free."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "kind": "threat",
+      "title": "The Signal from the Shore",
+      "versions": [
+        {
+          "id": "s2-v1",
+          "text": "Ivy and her brother Joe rowed out to the seal rocks one calm afternoon. While they watched the seals, dark clouds came in from the west and the wind turned cold. Soon the rain hid the shore, and they did not know which way to row. Then they heard a bell ringing. It was their grandad on the jetty, swinging the old school bell as hard as he could. They rowed towards the sound and reached the jetty safely, and Grandad wrapped them in blankets and gave them hot soup."
+        },
+        {
+          "id": "s2-v2",
+          "text": "Two cousins, Megan and Ali, rowed out to the sandbank to fish one summer evening. At about eight a squall came racing across the bay, and Ali lost an oar over the side. The fog grew so thick that they could not see the shore or tell which way to go. Then they saw a light flashing on the cliff. It was Megan's aunt in her car, flashing the headlamps over the water. They paddled towards the light with one oar and bumped onto the beach, soaked but unhurt."
+        },
+        {
+          "id": "s2-v3",
+          "text": "One morning, twins Rosa and Kit sailed out to the island to look for puffins. On the way back the sky went black, thunder rolled and the sail ripped. They drifted for an hour in the rain and could not see the harbour at all. Then they spotted a lantern swinging at the end of the pier. It was their mum, holding up the lamp from the kitchen. Kit rowed towards the lantern while Rosa steered, and they reached the pier safely. That night they ate toast by the fire."
+        },
+        {
+          "id": "s2-v4",
+          "text": "Ben and his older sister Lou rowed across the lake to pick blackberries one Sunday. As they started home, a storm broke over the hills and hail drummed on the boat. The mist closed in so thickly that the shore vanished and they went round in circles. Then they heard a whistle, three short blasts, again and again. It was their dad on the boathouse steps, blowing his football whistle. They rowed towards the whistle and reached the boathouse safely, and Dad gave them dry jumpers from the car."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "kind": "counterintuitive",
+      "title": "The Backwards Clock",
+      "versions": [
+        {
+          "id": "s3-v1",
+          "text": "Martha bought an old clock at a jumble sale for two pounds. At home she saw that its hands ran backwards. The next morning, the glove she had lost on Monday was lying on her doormat. Soon other lost things came back too: a pencil, a teaspoon, the cat's collar. Then Martha lost her grandmother's silver ring in the garden. She wound the clock tightly that night, and in the morning the ring was on the kitchen table. Martha thanked the clock and gave it to her forgetful neighbour."
+        },
+        {
+          "id": "s3-v2",
+          "text": "Owen found an old brass clock in his grandad's shed. Its hands ran backwards, but he hung it in the hall anyway. The next morning, his missing football boot was standing by the back door. Before long a library book, his sister's hair clip and a single sock had turned up as well. Owen worked out that the clock brought back whatever had been lost. Then his dog's name tag fell off in the park. Owen wound the clock that night, and by breakfast the tag was lying under it. The next day the clock stopped for good."
+        },
+        {
+          "id": "s3-v3",
+          "text": "Silas, a fisherman, bought an old clock from a harbour shop. Its hands ran anticlockwise. The next morning, the knife he had lost a week before was in his boot. Over the next few days his reading glasses and a fishing hook came back too. Silas realised that the clock returned whatever had been lost. Then one windy night he dropped his wedding ring off the harbour wall. He wound the clock twice before bed, and in the morning the ring was in his teacup. Silas took the clock back to the shop to keep it safe."
+        },
+        {
+          "id": "s3-v4",
+          "text": "The clock in the school office was very old, and its hands ran backwards. Whenever the secretary, Mrs Penrose, wound it, lost things came back overnight and appeared in the lost property box: hats, lunchboxes, a recorder. One Friday a girl named Hana lost the locket her mum had given her. She cried all afternoon. Mrs Penrose climbed on a chair and wound the clock as far as it would go, and on Monday morning the locket was at the top of the box. After that, nobody ever let the clock run down."
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "kind": "everyday",
+      "title": "The Birthday Cake",
+      "versions": [
+        {
+          "id": "s4-v1",
+          "text": "On the morning of his mum's birthday, Leo baked her a chocolate cake. But he forgot the baking powder, and the cake came out as flat as a plate. Leo nearly cried. Then he had an idea. He cut the cake into squares, stacked them up with jam and cream, and stuck a candle in the top. When his mum saw it, she laughed and said it was the best birthday tower she had ever seen. She ate two pieces for breakfast."
+        },
+        {
+          "id": "s4-v2",
+          "text": "Grace baked a lemon sponge for her dad's fortieth birthday while he was out. But as she was icing it, the cat jumped onto the counter and half the cake slid onto the floor. Grace nearly cried. Then she thought of something. She scooped the good half into four bowls, poured warm custard over it, and put a raspberry on each one. When her dad saw the bowls, he laughed and told her it was the best pudding of his life. He ate three and asked for it again next year."
+        },
+        {
+          "id": "s4-v3",
+          "text": "Two sisters, Amy and Beth, baked a carrot cake for their gran's eightieth birthday. But they used salt instead of sugar, and the first bite was horrible. The guests were coming at three, so there was no time to start again. Then Beth thought of something clever. They crumbled the cake into a dish, stirred in honey and chopped apples, and baked it again as a crumble. When Gran tasted it, she laughed and told them it was the most surprising pudding she had eaten in years. She asked for the recipe."
+        },
+        {
+          "id": "s4-v4",
+          "text": "Ravi baked a strawberry cake for his mother's birthday while she was at work. But he took it out of the oven too early, and the middle sank into a deep hole. Ravi stared at it and nearly cried. After a while an idea came to him. He filled the hole with strawberries and whipped cream and wrote MUM round the edge in chocolate buttons. When his mother saw it, she laughed and said it looked like a crown. She took a photo of it before anyone was allowed a slice."
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "kind": "social",
+      "title": "The Rumour",
+      "versions": [
+        {
+          "id": "s5-v1",
+          "text": "A rumour went round the village that old Mr Fenn kept a wolf in his shed. The postman said he had heard howling, the baker said she had seen yellow eyes, and the story grew bigger every time it was told. Soon the children ran past his gate. One afternoon a girl called Daisy knocked on his door to see for herself. In the shed was a shaggy grey dog that howled whenever it thundered. Daisy told everyone the truth, and after that the children took turns walking the dog."
+        },
+        {
+          "id": "s5-v2",
+          "text": "A rumour went round the town that the woman at number nine was a witch. Someone said green smoke came from her chimney, someone else said she talked to crows, and the story grew bigger each week. Soon nobody would knock on her door. One morning a paper boy named Finn found the door open and peeped in to see for himself. She was only making soap in big pots, and the green smoke came from the herbs. Finn told the whole town what he had seen, and by Friday half of them were buying her soap."
+        },
+        {
+          "id": "s5-v3",
+          "text": "A rumour went round the market that the new man at the fruit stall was a pirate. He had a beard and a scar, people said he had sunk three ships, and the story grew bigger every day. Soon nobody would buy his apples. On Thursday Kemi's gran sent her to the stall to buy pears anyway. The man told her he had been a sailor on cargo ships and had got the scar from a snapped rope. Kemi spread the real story round the market, and on Saturday his stall had a long queue."
+        },
+        {
+          "id": "s5-v4",
+          "text": "A rumour went round the school that the caretaker, Mr Holt, kept snakes in the boiler room. Someone said they had heard hissing, someone else said it was a crocodile, and the story grew bigger every playtime. Soon nobody would go near the boiler room door. Then Ollie was sent there to fetch a ladder. Inside, Mr Holt was feeding a hedgehog with a hurt leg in a cardboard box, and the hissing came from the hedgehog in its straw. Ollie told his class the truth, and in the spring they helped to set the hedgehog free."
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "kind": "threat",
+      "title": "The Wrong Path",
+      "versions": [
+        {
+          "id": "s6-v1",
+          "text": "On a school trip to the moors, Hattie stopped to look at a beetle and lost sight of her class. Mist came rolling down the hill, and she could not see anyone. She was frightened, but she remembered what her teacher had said that morning: if you get lost, stay where you are and blow your whistle. So Hattie sat on a rock and blew three times every minute. Half an hour later, Mr Dale came out of the mist and found her. She got to sit at the front of the coach all the way home."
+        },
+        {
+          "id": "s6-v2",
+          "text": "On a walk in the pine forest, Callum stopped to watch a red squirrel and lost sight of his uncle. It was getting dark, and he could not find the path. He was worried, but then he remembered his uncle's words in the car: the stream runs down past the car park. So Callum listened for water, found the stream and followed it downhill, slipping twice in the mud. An hour later he came out at the car park, where his uncle was talking to a ranger. They drove home with the heater on full."
+        },
+        {
+          "id": "s6-v3",
+          "text": "On a family walk along the cliffs, six-year-old Poppy ran ahead and lost sight of everyone. Fog rolled in from the sea, and she could not see the path. Poppy was scared, but she remembered her nan's advice: if you get lost, stay by something big and make lots of noise. So she sat beside a huge white stone and sang as loudly as she could. Her older brother found her by following the singing. Her nan wrapped her in a coat and gave her the last biscuit in the tin."
+        },
+        {
+          "id": "s6-v4",
+          "text": "On a camping weekend with his youth club, Eli went to gather firewood and lost sight of the tents. Snow began to fall, and he could not see the way back. He was frightened until he remembered what the leader had said: camp is always to the south. So Eli took out his compass and walked south, counting his steps, until he smelt woodsmoke. Half an hour later he reached camp just as Mrs Akers was setting out to search for him. She gave him hot chocolate and made him sit nearest the fire."
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "kind": "counterintuitive",
+      "title": "The Goat That Spoke Once",
+      "versions": [
+        {
+          "id": "s7-v1",
+          "text": "Bryn kept a white goat that had never made a sound. One autumn he was short of money, so he decided to sell the top field. The night before the buyer came, the goat looked up from its hay and said, \"Dig under the oak.\" Bryn was too shocked to argue. In the morning he dug beneath the old oak and found a clay pot full of coins. He paid what he owed and kept the field. The goat never spoke again, but it got the best hay for the rest of its life."
+        },
+        {
+          "id": "s7-v2",
+          "text": "Ada, a widow on a hill farm, had a brown goat called Pepper that had never said a word. One dry spring the farm was struggling, so she decided to sell Pepper at the fair. As she tied the rope, the goat looked at her and said, \"Look in the well.\" Ada dropped the rope in shock. She lowered a lantern into the old dry well and found fresh water bubbling up at the bottom. Her vegetables grew well that summer, and she kept the goat. Pepper never spoke again."
+        },
+        {
+          "id": "s7-v3",
+          "text": "Gwen had a black goat that had never said a word. One year she owed money to the miller, so she decided to sell her orchard. On the morning the buyer came, the goat lifted its head and said, \"Wait for the frost.\" Gwen sent the buyer away. When the first frost came, the goat butted the old orchard wall until a stone fell out, and behind it she found a wild bees' nest full of honey. She sold the honey, paid what she owed and kept the orchard. The goat never spoke again, though she often asked."
+        },
+        {
+          "id": "s7-v4",
+          "text": "A young farmer named Huw had a grey goat that followed him everywhere but never made a sound. When a dry summer ruined his crops, he decided to sell his tools in town. As he loaded the cart, the goat stood in the road and said, \"The far meadow, by the white stones.\" Huw turned the cart round. Under the white stones he found an iron box holding his grandfather's lost savings. He paid the rent and kept his tools. The goat never spoke again, but Huw bought it a red collar."
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "kind": "everyday",
+      "title": "The First Day",
+      "versions": [
+        {
+          "id": "s8-v1",
+          "text": "Jess started a Saturday job at the cheese stall in the covered market. In the first hour she gave a man the wrong change and dropped a whole wheel of cheese on the floor. The owner, Mr Price, did not shout. He showed her how to count the change back into a customer's hand and how to cut thin slices for tasting. After that she got faster. By five o'clock the stall had sold out, and Mr Price paid her an extra five pounds."
+        },
+        {
+          "id": "s8-v2",
+          "text": "Marcus started a summer job as a waiter at a seaside cafe. On the first morning he broke two cups and mixed up three orders of beans on toast. The cook, Liz, only laughed. She showed him how to write every order on the back of his hand and how to carry three plates at once. After that the mistakes stopped. By the afternoon he was serving a coach party of forty without a single slip, and Liz gave him an apron with his name stitched on it."
+        },
+        {
+          "id": "s8-v3",
+          "text": "Freya started a Saturday job at the village bakery. On the first morning she mixed up the white and brown loaves and stuck the price labels on upside down. The baker, Mr Okafor, was patient. He showed her how to read the order book and how to pack the soft rolls last so they did not get squashed. After that she worked faster. By closing time the shelves were empty, and Mr Okafor gave her the last loaf to take home to her family."
+        },
+        {
+          "id": "s8-v4",
+          "text": "Danny started a holiday job at a flower stall outside the station. On the first day he watered the wrong buckets, sold roses for the price of daisies and knocked over a vase of tulips. The owner, Mrs Byrne, just smiled. She showed him how to read the colour tags on each bucket and how to wrap a bunch in paper. After that he learned quickly. By the evening rush he was selling faster than she was, and at the end of the week she gave him a pay rise and some sunflowers for his mum."
+        }
+      ]
+    }
+  ]
+}

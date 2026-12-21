@@ -1,0 +1,16 @@
+{
+  "id": "P4",
+  "type": "prediction",
+  "title": "Some items spread at a cost to their carriers",
+  "statement": "Some cultural items spread even though carrying them leaves the carrier worse off, by a payoff that can be measured. If spread always tracks benefit to carriers, the selfish meme is an unnecessary idea.",
+  "supported_if": "In at least one domain run under NC-1 or GC-1 with known payoffs, with at least two model families, items with a negative payoff to their carriers have a spread rate whose 95% interval lies entirely above that of items with no payoff.",
+  "refuted_if": "In every one of at least three domains tested, spread rate rises with payoff to carriers, and no class of costly items spreads faster than items with no payoff.",
+  "protocols": [
+    "NC-1",
+    "GC-1"
+  ],
+  "registered": "2026-12-21",
+  "registered_by": "madru",
+  "status": "open",
+  "verdict": null
+}

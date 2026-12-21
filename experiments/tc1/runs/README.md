@@ -1,0 +1,1 @@
+Lineage files and run records from TC-1 runs, one pair per run: `<id>.lineage.json` (the data, docs/LINEAGE.md) and `<id>.run.json` (models, calls, retries and broken chains). The runner also keeps `<id>.calls.jsonl` while it works so that a run can resume; that file is not committed.

@@ -1,0 +1,15 @@
+{
+  "id": "P3",
+  "type": "prediction",
+  "title": "Fitness predicts spread out of sample",
+  "statement": "A measure of an item's fitness, taken before the item spreads, predicts how far it spreads better than random copying or its present popularity. If it does not, memetic models add nothing to prediction.",
+  "supported_if": "Over at least three FC-1 forecast rounds, a model registered before each round beats both baselines (random copying and present popularity) in rank correlation with the spread observed, with the 95% interval for its improvement above zero when the rounds are pooled.",
+  "refuted_if": "After six or more FC-1 rounds, no model registered before its round has beaten the present popularity baseline over the rounds pooled.",
+  "protocols": [
+    "FC-1"
+  ],
+  "registered": "2026-12-21",
+  "registered_by": "madru",
+  "status": "open",
+  "verdict": null
+}

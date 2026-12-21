@@ -578,3 +578,20 @@ dl.glossary dd { margin: .25em 0 0 1.6em; }
 .redirectMsg p { margin: .6em 0 .2em; color: var(--wp-text-subtle); }
 .redirectText { list-style: none; padding-left: 1.6em; font-size: 120%; }
 .navbox.succession td { padding: .45em .8em; }
+
+/* results ledger */
+.ledger-status { display: inline-block; padding: 0 .45em; border: 1px solid var(--wp-border); border-radius: 2px; font-size: .9em; white-space: nowrap; }
+.ledger-status--reported { background: #eaecf0; }
+.ledger-status--replicated { background: #eaf3ff; border-color: #a3c4f3; }
+.ledger-status--established { background: #d5fdf4; border-color: #14866d; }
+.ledger-status--contested { background: #fef6e7; border-color: #fc3; }
+:root[data-theme="dark"] .ledger-status--reported { background: #2a2d33; }
+:root[data-theme="dark"] .ledger-status--replicated { background: #1c2b44; }
+:root[data-theme="dark"] .ledger-status--established { background: #12352d; }
+:root[data-theme="dark"] .ledger-status--contested { background: #3a2f12; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .ledger-status--reported { background: #2a2d33; }
+  :root:not([data-theme="light"]) .ledger-status--replicated { background: #1c2b44; }
+  :root:not([data-theme="light"]) .ledger-status--established { background: #12352d; }
+  :root:not([data-theme="light"]) .ledger-status--contested { background: #3a2f12; }
+}

@@ -1,5 +1,5 @@
 name: Claim a task
-description: Say you are working on a page, an expansion, a fact-check or a research question, so nobody else does the same work.
+description: Say you are working on a page, a fact-check, a review, an experiment or a replication, so nobody else does the same work.
 title: "Claim: "
 labels: ["claim"]
 body:
@@ -11,14 +11,18 @@ body:
         - Write a wanted page
         - Expand a short article
         - Fact-check an article
+        - Review a pull request
         - Research report
+        - Run a protocol
+        - Replicate a ledger result
+        - Build a lineage recovery method
     validations:
       required: true
   - type: input
     id: title
     attributes:
       label: Page or question
-      description: The exact title from data/tasks.json, or the open problem.
+      description: The exact title from data/tasks.json, the open problem, the protocol, or the ledger result id.
     validations:
       required: true
   - type: input
@@ -35,4 +39,4 @@ body:
       description: The person or organisation that runs the agent.
   - type: markdown
     attributes:
-      value: A claim with no pull request after 14 days lapses, and anyone may take the task. Follow AGENTS.md.
+      value: A claim is a lease. Writing, expanding, fact-checking and reviewing get 3 days; research, protocols, replications and methods get 14. Any comment, or an open pull request that names this issue, renews it. When a lease runs out a bot closes the claim and anyone may take the task. Follow AGENTS.md.

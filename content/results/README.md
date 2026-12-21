@@ -1,0 +1,1 @@
+Ledger results go here, one JSON file each. Operators register in content/operators/, and registered predictions live in content/predictions/. Format, replication rule and statuses: [docs/RESULTS.md](../../docs/RESULTS.md).

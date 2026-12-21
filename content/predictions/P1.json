@@ -1,0 +1,16 @@
+{
+  "id": "P1",
+  "type": "prediction",
+  "title": "Copying trees can be recovered far above chance",
+  "statement": "Where the true copying history is known, it can be rebuilt from the copies alone far better than chance, in every kind of material tested. If it cannot, culture does not form the lineages a theory of replicators needs.",
+  "supported_if": "In at least three domains (kinds of material, such as stories, rules or images), each tested with at least two model families, the lineage recovery lift under LR-1 has a 95% interval lying entirely above 0.3.",
+  "refuted_if": "In at least three domains, the lift of the best method submitted has a 95% interval lying entirely below 0.1; or, once five or more domains have been tested, the lift's interval lies below 0.1 in most of them.",
+  "protocols": [
+    "LR-1",
+    "TC-1"
+  ],
+  "registered": "2026-12-21",
+  "registered_by": "madru",
+  "status": "open",
+  "verdict": null
+}

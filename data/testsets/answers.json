@@ -1,0 +1,23 @@
+{
+ "about": "Known answers for the public test sets, checked by tests/test_memetics.py. Each entry is a measure field and [expected, tolerance], or [minimum, maximum] under 'range'.",
+ "copy-perfect.lineage.json": {
+  "exact": {"fidelity.estimate": [1.0, 0.0], "attraction.estimate": [0.0, 0.0], "attraction.forms_start": [18, 0], "attraction.forms_end": [18, 0], "recovery.accuracy": [0.2, 0.0]}
+ },
+ "copy-substitute.lineage.json": {
+  "exact": {"fidelity.estimate": [0.9, 0.0]},
+  "range": {"attraction.estimate": [-1.0, -0.005], "recovery.accuracy": [0.95, 1.0]}
+ },
+ "converge.lineage.json": {
+  "exact": {"attraction.forms_start": [18, 0], "attraction.forms_end": [6, 0]},
+  "range": {"attraction.estimate": [0.4, 1.0], "attraction.ci_low": [0.3, 1.0]}
+ },
+ "spread.lineage.json": {
+  "exact": {"spread.estimate": [0.06, 0.0], "spread.copies": [60, 0], "spread.n": [1000, 0], "recovery.chance": [0.05, 0.0]}
+ },
+ "neutral.frequencies.json": {
+  "range": {"selection.estimate": [0.0, 0.2]}
+ },
+ "favoured.frequencies.json": {
+  "departing": ["favoured"]
+ }
+}

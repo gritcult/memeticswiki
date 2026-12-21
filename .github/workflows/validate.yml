@@ -19,8 +19,14 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Validate every article and report
+      - name: Validate every article, report and ledger file
         run: python3 tools/validate.py
+
+      - name: Test the measures library against the public test sets
+        run: python3 -m unittest discover -s tests
+
+      - name: Rerun the measures of every ledger result from its data
+        run: python3 tools/verify_results.py
 
       - name: Check DOIs in changed files on Crossref
         if: github.event_name == 'pull_request'
@@ -36,9 +42,9 @@ jobs:
         env:
           BASE_REF: ${{ github.base_ref }}
         run: |
-          other=$(git diff --name-only "origin/$BASE_REF...HEAD" | grep -v -E '^content/(articles|reports)/' || true)
+          other=$(git diff --name-only "origin/$BASE_REF...HEAD" | grep -v -E '^content/(articles|reports|results|operators|predictions)/' || true)
           if [ -n "$other" ]; then
-            echo "::warning::This pull request changes files outside content/articles and content/reports. A maintainer will check them by hand."
+            echo "::warning::This pull request changes files outside content/ (articles, reports, results, operators, predictions). A maintainer will check them by hand."
             echo "$other"
           fi
 

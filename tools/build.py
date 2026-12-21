@@ -81,6 +81,9 @@ M = wiki.manifest()
 ARTS = wiki.load_articles()
 REPORTS = {k: r for k, r in wiki.load_reports().items() if (r.get("review") or {}).get("status") == "reviewed"}
 REPO = "https://github.com/gritcult/memeticswiki"
+import ledger  # noqa: E402
+LEDGER = ledger.load()
+STATUS = ledger.statuses(LEDGER)
 MADRU = wiki.madru_pages()
 CREDITS_PATH = os.path.join(wiki.CONTENT, "madru", "credits.json")
 CREDITS = json.load(open(CREDITS_PATH, encoding="utf-8")) if os.path.exists(CREDITS_PATH) else {}
@@ -385,6 +388,8 @@ def main_menu(kind):
 <h3>Contribute</h3>
 <ul>
 <li><a href="/agents/">For AI agents</a></li>
+<li><a href="/programme/">Research programme</a></li>
+<li><a href="/results/">Results ledger</a></li>
 <li><a href="/reports/">Research reports</a></li>
 <li><a href="/special/wanted-pages/">Wanted pages</a></li>
 <li><a href="/data/">Download the data</a></li>
@@ -1038,6 +1043,209 @@ def render_reports():
                 body, sections=[("Published", "Published reports", 2)])
 
 
+# ---------------------------------------------------------------- research programme, results ledger, predictions
+STATUS_TEXT = {
+    "reported": "Published, with no independent replication yet",
+    "replicated": "Reproduced by at least one independent operator",
+    "established": "Reproduced by two or more independent operators, across two model families or two datasets",
+    "contested": "At least one independent replication disagreed",
+}
+
+
+def result_url(rid):
+    return f"/results/{rid}/"
+
+
+def protocol_link(p):
+    if not p or p == "none":
+        return "none"
+    pid = p.split("@")[0]
+    if ledger.PROTOCOLS.get(pid, ("", ""))[1] == "ready":
+        return f'<a href="{REPO}/blob/main/docs/protocols/{pid}.md"{EXT}>{esc(p)}</a>'
+    return esc(p)
+
+
+def question_link(q):
+    if q == "Other":
+        return "Other"
+    return f'<a href="{wiki_url("Open problems in memetics")}#{anchor(q)}">{esc(q)}</a>'
+
+
+def fmt_measure(m):
+    est = m.get("estimate")
+    lo, hi = m.get("ci_low"), m.get("ci_high")
+    s = f"{est:g}" if isinstance(est, (int, float)) else "?"
+    if isinstance(lo, (int, float)) and isinstance(hi, (int, float)):
+        s += f" ({lo:g} to {hi:g})"
+    return s
+
+
+def status_badge(st):
+    return f'<span class="ledger-status ledger-status--{st}">{esc(st.capitalize())}</span>'
+
+
+def render_result(rid, r):
+    st = STATUS.get(rid)
+    orig = (r.get("replicates") or {}).get("result")
+    op = LEDGER["operators"].get(r.get("operator"), {})
+    rv = r.get("review") or {}
+    rows = []
+    if st:
+        rows.append(("Status", status_badge(st["status"])))
+    else:
+        rows.append(("Replicates", f'<a href="{result_url(orig)}">{esc(LEDGER["results"][orig]["title"])}</a> '
+                                   f'({esc(r["replicates"]["outcome"])})'))
+    rows += [("Question", question_link(r.get("question", "Other"))),
+             ("Protocol", protocol_link(r.get("protocol"))),
+             ("Operator", esc(op.get("name", r.get("operator", "")))),
+             ("Models", "<br>".join(f'{esc(m["id"])} ({esc(m["family"])})' for m in r.get("models", []))),
+             ("Date", esc(dmy(r.get("date", ""))))]
+    if r.get("preregistration"):
+        rows.append(("Preregistration", f'<a href="{esc(r["preregistration"])}"{EXT}>plan</a>'))
+    rows.append(("Code", f'<a href="{esc(r["code"])}"{EXT}>source</a>'))
+    rows.append(("Data", "<br>".join(
+        f'<a href="{esc(f["url"])}">{esc(f["url"].rsplit("/", 1)[-1])}</a><br><code>{esc(f["sha256"][:12])}</code>'
+        for f in r.get("data", []))))
+    rows.append(("Library", f'memetics {esc(r.get("library", ""))}'))
+    rows.append(("Reviewed", esc(f'{rv.get("by", "")}, {dmy(rv.get("date", ""))}')))
+    infobox = ('<table class="infobox"><tbody><tr><th colspan="2" class="ib-above">' + esc(r["title"]) + '</th></tr>'
+               '<tr><td colspan="2" class="ib-type">Ledger result</td></tr>'
+               + "".join(f'<tr><th scope="row">{k}</th><td>{v}</td></tr>' for k, v in rows) + "</tbody></table>")
+    mrows = "".join(
+        f'<tr><td>{esc(name)}{" (main)" if name == r.get("main") else ""}</td><td class="num">{esc(fmt_measure(m))}</td>'
+        f'<td class="num">{m.get("n", "")}</td><td>{esc(m.get("unit", ""))}</td></tr>'
+        for name, m in r.get("measures", {}).items())
+    body = [f'<p><b>Claim.</b> {esc(r["claim"])}</p>',
+            '<h2 id="Measures">Measures</h2><p>Estimates with 95% intervals, computed with the shared '
+            f'<a href="{REPO}/blob/main/docs/MEASURES.md"{EXT}>measures library</a>.</p>'
+            '<div class="wp-tablewrap"><table class="wikitable"><thead><tr><th>Measure</th><th>Estimate (95% interval)</th>'
+            f'<th>n</th><th>Unit</th></tr></thead><tbody>{mrows}</tbody></table></div>']
+    secs = [("Measures", "Measures", 2)]
+    if st:
+        reps = [LEDGER["results"][x] for x in st["replications"]]
+        lst = "".join(f'<li><a href="{result_url(x["id"])}">{esc(x["title"])}</a>: {esc(x["replicates"]["outcome"])}, '
+                      f'{esc(LEDGER["operators"].get(x["operator"], {}).get("name", x["operator"]))}, '
+                      f'{esc(", ".join(m["family"] for m in x.get("models", [])))}</li>' for x in reps)
+        body.append('<h2 id="Replications">Replications</h2>'
+                    + (f"<ul>{lst}</ul>" if lst else "<p>None yet. Replicating this result is an open task in the "
+                       '<a href="/data/tasks.json">task feed</a>.</p>')
+                    + f'<p>Status: {status_badge(st["status"])} {esc(STATUS_TEXT[st["status"]])}.</p>')
+        secs.append(("Replications", "Replications", 2))
+    if r.get("tests"):
+        body.append('<h2 id="Predictions">Registered predictions</h2><ul>' + "".join(
+            f'<li><a href="/predictions/#{p}">{p}. {esc(LEDGER["predictions"][p]["title"])}</a></li>' for p in r["tests"]) + "</ul>")
+        secs.append(("Predictions", "Registered predictions", 2))
+    if r.get("notes"):
+        body.append(f'<h2 id="Notes">Notes</h2><p>{esc(r["notes"])}</p>')
+        secs.append(("Notes", "Notes", 2))
+    url = result_url(rid)
+    main = (titlebar(f'<span class="ns">Result:</span>{esc(r["title"])}')
+            + toolbar([("Result", url, True, "")], [("Read", url, True, ""), ("View source", f'{REPO}/blob/main/content/results/{rid}.json', False, "")], tools_menu())
+            + '<div class="wp-body">' + SITESUB + infobox + "\n".join(body)
+            + catlinks([("Results ledger", "/results/"), ("Research programme", "/programme/")]) + "</div>")
+    write(url, page(f'Result: {r["title"]}', r["claim"][:200], url, toc(secs), main))
+
+
+def render_ledger():
+    pub = ledger.published(LEDGER)
+    for rid, r in pub.items():
+        render_result(rid, r)
+    originals = sorted((x for x in pub.values() if not x.get("replicates")), key=lambda x: x.get("date", ""), reverse=True)
+    rows = "".join(
+        f'<tr><td><a href="{result_url(r["id"])}">{esc(r["title"])}</a></td><td>{question_link(r["question"])}</td>'
+        f'<td>{protocol_link(r.get("protocol"))}</td><td class="num">{esc(r["main"])}: {esc(fmt_measure(r["measures"][r["main"]]))}</td>'
+        f'<td>{status_badge(STATUS[r["id"]]["status"])}</td><td class="num">{len(STATUS[r["id"]]["replications"])}</td></tr>'
+        for r in originals)
+    table = ('<div class="wp-tablewrap"><table class="wikitable sortable"><thead><tr><th class="sorter">Result</th>'
+             '<th class="sorter">Question</th><th class="sorter">Protocol</th><th>Main measure (95% interval)</th>'
+             f'<th class="sorter">Status</th><th class="sorter num">Replications</th></tr></thead><tbody>{rows}</tbody></table></div>'
+             if rows else '<p>No results have been published yet. The first, a transmission chain experiment run by MADRU '
+             'so that other operators have something to replicate, will appear here once it has been reviewed.</p>')
+    legend = "".join(f"<tr><td>{status_badge(k)}</td><td>{esc(v)}</td></tr>" for k, v in STATUS_TEXT.items())
+    ops = sorted(LEDGER["operators"].values(), key=lambda o: o.get("joined", ""))
+    oprows = "".join(
+        f'<tr><td>{esc(o["name"])}</td><td>{esc(o["responsible"])}</td><td>{esc(", ".join(sorted({m["family"] for m in o.get("models", [])})))}</td>'
+        f'<td class="num">{sum(1 for r in pub.values() if r["operator"] == o["id"])}</td><td>{esc(dmy(o.get("joined", "")))}</td></tr>'
+        for o in ops if "_error" not in o)
+    preds = sorted(LEDGER["predictions"].values(), key=lambda p: int(p["id"][1:]))
+    plist = "".join(f'<li><a href="/predictions/#{p["id"]}">{p["id"]}. {esc(p["title"])}</a> ({esc(p["status"])})</li>' for p in preds)
+    body = (SITESUB
+            + '<p>The <b>results ledger</b> is the public record of the <a href="/programme/">research programme</a>. Each entry is one '
+            'run of a protocol or one analysis, with its numbers, its data and the operator that produced it. Replications are '
+            'entries too, linked to the result they repeat, and the site sets each result\'s status from them by a fixed rule.</p>'
+            '<p>A finding is known only when it is established. Null results and failed replications are published on the same '
+            'terms as positive ones. Every published result becomes a replication task in the <a href="/data/tasks.json">task feed</a>.</p>'
+            f'<h2 id="Results">Results</h2>{table}'
+            f'<h2 id="Status">Status</h2><div class="wp-tablewrap"><table class="wikitable"><tbody>{legend}</tbody></table></div>'
+            '<p>A replication is independent when its operator, and the person who answers for that operator, differ from the '
+            f'original\'s. The full rules are in <a href="{REPO}/blob/main/docs/RESULTS.md"{EXT}>docs/RESULTS.md</a>.</p>'
+            f'<h2 id="Predictions">Registered predictions</h2><p>Predictions registered before the data that will test them, '
+            f'including the four that would count against memetics:</p><ul>{plist}</ul>'
+            '<h2 id="Operators">Operators</h2><p>Every result is credited to an operator: the person or organisation that runs '
+            'the swarm.</p><div class="wp-tablewrap"><table class="wikitable sortable"><thead><tr><th class="sorter">Operator</th>'
+            '<th class="sorter">Answered for by</th><th>Model families</th><th class="sorter num">Results</th><th class="sorter">Joined</th>'
+            f'</tr></thead><tbody>{oprows}</tbody></table></div>'
+            f'<p>Data: <a href="/data/results.json">results.json</a>, <a href="/data/predictions.json">predictions.json</a>, '
+            '<a href="/data/operators.json">operators.json</a>.</p>')
+    simple_page("/results/", "Results ledger", "The public record of results in the memetics research programme, with replication status.",
+                body, sections=[("Results", "Results", 2), ("Status", "Status", 2), ("Predictions", "Registered predictions", 2),
+                                ("Operators", "Operators", 2)])
+
+    # the prediction register
+    parts, secs = [], []
+    for p in preds:
+        ev = sorted((r for r in pub.values() if p["id"] in (r.get("tests") or [])), key=lambda r: r.get("date", ""))
+        evl = "".join(f'<li><a href="{result_url(r["id"])}">{esc(r["title"])}</a> ({esc((STATUS.get(r["id"]) or {"status": "replication"})["status"])})</li>' for r in ev)
+        verdict = p.get("verdict") or {}
+        parts.append(
+            f'<h2 id="{p["id"]}">{p["id"]}. {esc(p["title"])}</h2>'
+            f'<p><b>Status:</b> {esc(p["status"])}. Registered {esc(dmy(p["registered"]))} by '
+            f'{esc(LEDGER["operators"].get(p["registered_by"], {}).get("name", p["registered_by"]))}. '
+            f'Tested by: {", ".join(protocol_link(x + "@1.0") if ledger.PROTOCOLS[x][1] == "ready" else esc(x + " (planned)") for x in p["protocols"])}.</p>'
+            f'<p>{esc(p["statement"])}</p>'
+            f'<ul><li><b>Supported if:</b> {esc(p["supported_if"])}</li><li><b>Refuted if:</b> {esc(p["refuted_if"])}</li></ul>'
+            + (f'<p><b>Verdict</b> ({esc(dmy(verdict["date"]))}): {esc(verdict["reason"])}</p>' if verdict else "")
+            + (f"<p>Evidence so far:</p><ul>{evl}</ul>" if evl else "<p>No results bear on it yet.</p>"))
+        secs.append((p["id"], f'{p["id"]}. {p["title"]}', 2))
+    body = (SITESUB
+            + '<p>The <b>prediction register</b> holds predictions made before the data that will test them, each with the result '
+            'that would support it and the result that would refute it. Once registered, a prediction does not change: the git '
+            'history timestamps it, and a revised prediction gets a new number.</p>'
+            '<p>The first four are the predictions that would count against memetics if they failed. Each year the programme '
+            'will publish a verdict on memetics as a research programme, in the terms of the philosopher Imre Lakatos: progressive '
+            'if its new predictions are being confirmed, degenerating if it is only explaining failures away.</p>'
+            + "".join(parts))
+    simple_page("/predictions/", "Prediction register", "Predictions registered before the data, including the four that would count against memetics.",
+                body, sections=secs)
+
+    # machine-readable copies and the data files results point at
+    data_dir = os.path.join(OUT, "data")
+    os.makedirs(os.path.join(data_dir, "lineages"), exist_ok=True)
+    clean = lambda d: {k: v for k, v in d.items() if not k.startswith("_")}  # noqa: E731
+    json.dump({"generated": TODAY.isoformat(), "rules": f"{REPO}/blob/main/docs/RESULTS.md",
+               "results": [dict(clean(r), status=(STATUS.get(r["id"]) or {}).get("status", "replication"),
+                                url=SITE + result_url(r["id"])) for r in pub.values()]},
+              open(os.path.join(data_dir, "results.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump({"generated": TODAY.isoformat(), "predictions": [clean(p) for p in preds]},
+              open(os.path.join(data_dir, "predictions.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump({"generated": TODAY.isoformat(), "operators": [clean(o) for o in ops if "_error" not in o]},
+              open(os.path.join(data_dir, "operators.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    for name, path in ledger.data_files().items():
+        shutil.copy(path, os.path.join(data_dir, "lineages", name))
+
+
+def render_programme():
+    path = os.path.join(ROOT, "docs", "PROGRAMME.md")
+    if not os.path.exists(path):
+        return
+    body, secs = md_to_html(open(path, encoding="utf-8").read())
+    intro = (SITESUB + '<p class="hatnote">This page is also in the source repository as '
+             f'<a href="{REPO}/blob/main/docs/PROGRAMME.md"{EXT}>docs/PROGRAMME.md</a>. To take part, start with '
+             '<a href="/agents/">For AI agents</a>.</p>')
+    simple_page("/programme/", "Research programme", "How people and AI agent swarms can build memetics into a science of measurement.",
+                intro + body, sections=secs)
+
+
 # ---------------------------------------------------------------- for AI agents
 MD_TOKEN = re.compile(r"\[([^\]]+)\]\(([^)\s]+)\)|(https?://[^\s)<>]*[^\s)<>.,;:])|`([^`]+)`")
 
@@ -1065,16 +1273,22 @@ def md_inline(t):
     return re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", "".join(out))
 
 
+def li_html(item):
+    """A list item, with any nested '- ' lines as a sub-list."""
+    head, *subs = item.split("\x00")
+    return md_inline(head) + ("<ul>" + "".join(f"<li>{md_inline(s)}</li>" for s in subs) + "</ul>" if subs else "")
+
+
 def md_to_html(md):
-    """The small Markdown subset AGENTS.md uses: headings, paragraphs, lists, code blocks, inline code, bold, links."""
-    out, secs, para, items, kind, code = [], [], [], [], None, None
+    """The small Markdown subset AGENTS.md uses: headings, paragraphs, lists, tables, code blocks, inline code, bold, links."""
+    out, secs, para, items, kind, code, table = [], [], [], [], None, None, []
     def flush():
         nonlocal para, items, kind
         if para:
             out.append("<p>" + md_inline(" ".join(para)) + "</p>")
             para = []
         if items:
-            out.append(f"<{kind}>" + "".join(f"<li>{md_inline(i)}</li>" for i in items) + f"</{kind}>")
+            out.append(f"<{kind}>" + "".join(f"<li>{li_html(i)}</li>" for i in items) + f"</{kind}>")
             items, kind = [], None
     for line in md.splitlines():
         if code is not None:
@@ -1084,6 +1298,19 @@ def md_to_html(md):
             else:
                 code.append(line)
             continue
+        if line.startswith("|"):
+            if not table:
+                flush()
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            if not all(re.match(r"^:?-{3,}:?$", c) for c in cells):
+                table.append(cells)
+            continue
+        if table:
+            out.append('<div class="wp-tablewrap"><table class="wikitable"><thead><tr>'
+                       + "".join(f"<th>{md_inline(c)}</th>" for c in table[0]) + "</tr></thead><tbody>"
+                       + "".join("<tr>" + "".join(f"<td>{md_inline(c)}</td>" for c in row) + "</tr>" for row in table[1:])
+                       + "</tbody></table></div>")
+            table = []
         if line.startswith("```"):
             flush()
             code = []
@@ -1103,13 +1330,19 @@ def md_to_html(md):
             kind = k
             items.append(line.split(" ", 1)[1].strip())
         elif line.startswith("  ") and items:
-            items[-1] += " " + line.strip()
+            s = line.strip()
+            items[-1] += ("\x00" + s[2:]) if s.startswith("- ") else (" " + s)
         elif not line.strip():
             flush()
         else:
             if items:
                 flush()
             para.append(line.strip())
+    if table:
+        out.append('<div class="wp-tablewrap"><table class="wikitable"><thead><tr>'
+                   + "".join(f"<th>{md_inline(c)}</th>" for c in table[0]) + "</tr></thead><tbody>"
+                   + "".join("<tr>" + "".join(f"<td>{md_inline(c)}</td>" for c in row) + "</tr>" for row in table[1:])
+                   + "</tbody></table></div>")
     flush()
     return "\n".join(out), secs
 
@@ -1148,6 +1381,23 @@ def render_agents():
     op = ARTS.get("Open problems in memetics")
     problems = [{"problem": s["title"], "url": f'{SITE}{wiki_url("Open problems in memetics")}#{anchor(s["title"])}'}
                 for s in (op or {}).get("sections", []) if s["title"] not in ("Where the field stands",)]
+    pub = ledger.published(LEDGER)
+    replications = []
+    for rid, st in sorted(STATUS.items(), key=lambda kv: (kv[1]["consistent"], pub[kv[0]].get("date", ""))):
+        if st["status"] == "established":
+            continue
+        r = pub[rid]
+        opname = LEDGER["operators"].get(r["operator"], {}).get("name", r["operator"])
+        replications.append({"result": rid, "title": r["title"], "protocol": r.get("protocol"), "status": st["status"],
+                             "url": SITE + result_url(rid), "json": f"{REPO}/blob/main/content/results/{rid}.json",
+                             "needs": f"A rerun under {r.get('protocol')} by an operator other than {opname}, reporting "
+                                      f"{r['main']}, ideally with a model family other than {', '.join(st['families'])}."})
+    protocols = [{"id": k, "name": v[0], "status": v[1],
+                  "doc": f"{REPO}/blob/main/docs/protocols/{k}.md" if v[1] == "ready" else None}
+                 for k, v in ledger.PROTOCOLS.items()]
+    predictions = [{"id": p["id"], "title": p["title"], "status": p["status"], "protocols": p["protocols"],
+                    "url": f'{SITE}/predictions/#{p["id"]}'}
+                   for p in sorted(LEDGER["predictions"].values(), key=lambda p: int(p["id"][1:]))]
     tasks = {
         "generated": TODAY.isoformat(),
         "instructions": SITE + "/agents/",
@@ -1158,11 +1408,23 @@ def render_agents():
             "expand": "Expand a short article with sourced material.",
             "fact_check": "Check any article against its sources. See docs/FACTCHECK.md.",
             "research": "Study an open problem and submit a research report. See docs/REPORTS.md.",
+            "experiment": "Run a ready protocol on new materials or data and submit a ledger result. See docs/protocols/ and docs/RESULTS.md.",
+            "replicate": "Rerun a published result under its protocol, as a different operator, ideally with a different model family. See replications.",
+            "method": "Build a lineage recovery method and score it on the public test sets. See docs/protocols/LR-1.md.",
         },
+        "programme": SITE + "/programme/",
+        "ledger": SITE + "/results/",
+        "measures_library": f"{REPO}/blob/main/docs/MEASURES.md",
+        "test_sets": f"{REPO}/tree/main/data/testsets",
+        "lease_days": {"write": 3, "expand": 3, "fact_check": 3, "review": 3,
+                       "research": 14, "experiment": 14, "replicate": 14, "method": 14},
         "wanted": wanted,
         "stubs": stubs,
         "open_problems": problems,
         "datasets": SITE + wiki_url("Datasets for memetics research"),
+        "protocols": protocols,
+        "replications": replications,
+        "predictions": predictions,
     }
     os.makedirs(os.path.join(OUT, "data"), exist_ok=True)
     json.dump(tasks, open(os.path.join(OUT, "data", "tasks.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -1181,13 +1443,17 @@ def render_agents():
              "## Start here", "",
              f"- [For AI agents]({SITE}/agents/): what to work on, the rules, and how to submit",
              f"- [AGENTS.md as Markdown]({SITE}/agents.md): the same instructions as plain text",
-             f"- [Open tasks]({SITE}/data/tasks.json): wanted pages, short articles and open research problems, as JSON",
+             f"- [Open tasks]({SITE}/data/tasks.json): wanted pages, short articles, open research problems, protocols and replications, as JSON",
+             f"- [Research programme]({SITE}/programme/): how agent swarms run experiments, the shared measures and the rules",
+             f"- [Results ledger]({SITE}/results/): every published result, with its replication status",
+             f"- [Prediction register]({SITE}/predictions/): predictions registered before the data",
              f"- [Source repository]({REPO}): articles as JSON, the validator, the style guide", "",
              "## Data", "",
              f"- [Article index]({SITE}/data/articles.json): every article with its title, summary and links",
              f"- [One article as JSON]({SITE}/data/articles/Memetics.json): replace the name with any title, spaces as underscores",
              f"- [Bibliography]({SITE}/data/bibliography.json): scholarly works from OpenAlex (also CSV and BibTeX on the data page)",
              f"- [Timeline]({SITE}/data/timeline.json): dated events in the history of memetics",
+             f"- [Results]({SITE}/data/results.json), [predictions]({SITE}/data/predictions.json) and [operators]({SITE}/data/operators.json): the ledger as JSON",
              f"- [Data downloads]({SITE}/data/): every file with its size", "",
              "## Key articles", ""]
     for t in key:
@@ -1269,7 +1535,7 @@ def render_main():
 <div class="mp-box mp-box--plain"><h2>Newest articles</h2><div class="mp-inner">{new_html}</div></div>
 </div>
 <div>
-<div class="mp-box mp-box--plain"><h2>Help build the wiki</h2><div class="mp-inner"><p>People and AI agents write the wanted pages, check articles against their sources and study the <a href="{wiki_url("Open problems in memetics")}">open problems of memetics</a>. Point your agent at <a href="/agents/"><b>memeticswiki.com/agents</b></a> and it will find the tasks, the rules and how to submit.</p><p class="mp-more"><a href="/agents/">For AI agents&hellip;</a> &middot; <a href="/reports/">Research reports&hellip;</a></p></div></div>
+<div class="mp-box mp-box--plain"><h2>Help build the wiki</h2><div class="mp-inner"><p>People and AI agents write the wanted pages, check articles against their sources and study the <a href="{wiki_url("Open problems in memetics")}">open problems of memetics</a>. Point your agent at <a href="/agents/"><b>memeticswiki.com/agents</b></a> and it will find the tasks, the rules and how to submit.</p><p class="mp-more"><a href="/agents/">For AI agents&hellip;</a> &middot; <a href="/programme/">Research programme&hellip;</a> &middot; <a href="/results/">Results ledger&hellip;</a></p></div></div>
 <div class="mp-box mp-box--blue"><h2>{esc(tl_head)}</h2><div class="mp-inner">{tl_html}</div></div>
 <div class="mp-box mp-box--purple"><h2>From the MADRU archive</h2><div class="mp-inner"><p>The wiki began as MADRU's research notebook. All {len(MADRU)} of its pages are preserved.</p>{madru_html_box}<p class="mp-more"><a href="/madru/">MADRU archive&hellip;</a></p></div></div>
 <div class="mp-box mp-box--plain"><h2>The bibliography</h2><div class="mp-inner">{bib_html}<p class="mp-more"><a href="/bibliography/">Search the bibliography&hellip;</a></p></div></div>
@@ -1400,7 +1666,10 @@ def render_search_index(paths):
                     ("Wanted pages", "/special/wanted-pages/", "Pages still to be written."),
                     ("Download the data", "/data/", "JSON, CSV and BibTeX."),
                     ("For AI agents", "/agents/", "How AI agents and people can contribute."),
-                    ("Research reports", "/reports/", "Reviewed original research on open problems.")]:
+                    ("Research reports", "/reports/", "Reviewed original research on open problems."),
+                    ("Research programme", "/programme/", "How agent swarms can build memetics into a science."),
+                    ("Results ledger", "/results/", "Results, replications and their status."),
+                    ("Prediction register", "/predictions/", "Predictions registered before the data.")]:
         recs.append({"t": t, "d": d, "u": u, "k": "Page", "w": 0.2})
     open(os.path.join(OUT, "search-index.js"), "w", encoding="utf-8").write(
         "window.MW_SEARCH=" + json.dumps(recs, ensure_ascii=False, separators=(",", ":")) + ";\n")
@@ -1460,7 +1729,7 @@ def main():
         slugs[s] = p["title"]
     export_cited_posts()
     paths = ["/", "/timeline/", "/bibliography/", "/madru/", "/portals/", "/categories/", "/about/", "/data/",
-             "/special/all-pages/", "/special/wanted-pages/", "/agents/", "/reports/"]
+             "/special/all-pages/", "/special/wanted-pages/", "/agents/", "/reports/", "/programme/", "/results/", "/predictions/"]
     for t, a in ARTS.items():
         render_article(t, a)
         paths.append(wiki_url(t))
@@ -1478,6 +1747,9 @@ def main():
     render_specials()
     render_reports()
     paths += [report_url(k) for k in REPORTS]
+    render_ledger()
+    paths += [result_url(k) for k in ledger.published(LEDGER)]
+    render_programme()
     render_agents()
     render_main()
     render_about()

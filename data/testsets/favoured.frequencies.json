@@ -1,0 +1,344 @@
+{
+ "format": "frequencies/0.1",
+ "id": "favoured",
+ "description": "One variant rising under selection (s = 0.08) from 20%, sampled from 10,000 each step.",
+ "source": {
+  "kind": "artificial",
+  "protocol": null,
+  "dataset": null,
+  "licence": "CC0"
+ },
+ "unit": "generation",
+ "series": [
+  {
+   "t": 0,
+   "total": 10000,
+   "counts": {
+    "favoured": 1969,
+    "other1": 1934,
+    "other2": 2064,
+    "other3": 2075,
+    "other4": 1956
+   }
+  },
+  {
+   "t": 1,
+   "total": 10000,
+   "counts": {
+    "favoured": 2129,
+    "other1": 1947,
+    "other2": 2045,
+    "other3": 2008,
+    "other4": 1869
+   }
+  },
+  {
+   "t": 2,
+   "total": 10000,
+   "counts": {
+    "favoured": 2264,
+    "other1": 1967,
+    "other2": 2024,
+    "other3": 1943,
+    "other4": 1799
+   }
+  },
+  {
+   "t": 3,
+   "total": 10000,
+   "counts": {
+    "favoured": 2419,
+    "other1": 1977,
+    "other2": 1987,
+    "other3": 1874,
+    "other4": 1740
+   }
+  },
+  {
+   "t": 4,
+   "total": 10000,
+   "counts": {
+    "favoured": 2556,
+    "other1": 1982,
+    "other2": 1946,
+    "other3": 1811,
+    "other4": 1703
+   }
+  },
+  {
+   "t": 5,
+   "total": 10000,
+   "counts": {
+    "favoured": 2670,
+    "other1": 1980,
+    "other2": 1901,
+    "other3": 1760,
+    "other4": 1687
+   }
+  },
+  {
+   "t": 6,
+   "total": 10000,
+   "counts": {
+    "favoured": 2847,
+    "other1": 1944,
+    "other2": 1832,
+    "other3": 1702,
+    "other4": 1673
+   }
+  },
+  {
+   "t": 7,
+   "total": 10000,
+   "counts": {
+    "favoured": 2974,
+    "other1": 1904,
+    "other2": 1772,
+    "other3": 1666,
+    "other4": 1682
+   }
+  },
+  {
+   "t": 8,
+   "total": 10000,
+   "counts": {
+    "favoured": 3184,
+    "other1": 1825,
+    "other2": 1690,
+    "other3": 1620,
+    "other4": 1679
+   }
+  },
+  {
+   "t": 9,
+   "total": 10000,
+   "counts": {
+    "favoured": 3329,
+    "other1": 1751,
+    "other2": 1627,
+    "other3": 1599,
+    "other4": 1693
+   }
+  },
+  {
+   "t": 10,
+   "total": 10000,
+   "counts": {
+    "favoured": 3581,
+    "other1": 1642,
+    "other2": 1543,
+    "other3": 1559,
+    "other4": 1674
+   }
+  },
+  {
+   "t": 11,
+   "total": 10000,
+   "counts": {
+    "favoured": 3747,
+    "other1": 1553,
+    "other2": 1489,
+    "other3": 1543,
+    "other4": 1666
+   }
+  },
+  {
+   "t": 12,
+   "total": 10000,
+   "counts": {
+    "favoured": 3932,
+    "other1": 1464,
+    "other2": 1439,
+    "other3": 1523,
+    "other4": 1640
+   }
+  },
+  {
+   "t": 13,
+   "total": 10000,
+   "counts": {
+    "favoured": 4123,
+    "other1": 1382,
+    "other2": 1396,
+    "other3": 1499,
+    "other4": 1597
+   }
+  },
+  {
+   "t": 14,
+   "total": 10000,
+   "counts": {
+    "favoured": 4285,
+    "other1": 1320,
+    "other2": 1368,
+    "other3": 1478,
+    "other4": 1547
+   }
+  },
+  {
+   "t": 15,
+   "total": 10000,
+   "counts": {
+    "favoured": 4514,
+    "other1": 1256,
+    "other2": 1329,
+    "other3": 1431,
+    "other4": 1468
+   }
+  },
+  {
+   "t": 16,
+   "total": 10000,
+   "counts": {
+    "favoured": 4550,
+    "other1": 1249,
+    "other2": 1341,
+    "other3": 1428,
+    "other4": 1430
+   }
+  },
+  {
+   "t": 17,
+   "total": 10000,
+   "counts": {
+    "favoured": 4959,
+    "other1": 1167,
+    "other2": 1260,
+    "other3": 1320,
+    "other4": 1291
+   }
+  },
+  {
+   "t": 18,
+   "total": 10000,
+   "counts": {
+    "favoured": 5067,
+    "other1": 1164,
+    "other2": 1253,
+    "other3": 1285,
+    "other4": 1230
+   }
+  },
+  {
+   "t": 19,
+   "total": 10000,
+   "counts": {
+    "favoured": 5373,
+    "other1": 1118,
+    "other2": 1191,
+    "other3": 1193,
+    "other4": 1122
+   }
+  },
+  {
+   "t": 20,
+   "total": 10000,
+   "counts": {
+    "favoured": 5538,
+    "other1": 1108,
+    "other2": 1161,
+    "other3": 1135,
+    "other4": 1056
+   }
+  },
+  {
+   "t": 21,
+   "total": 10000,
+   "counts": {
+    "favoured": 5689,
+    "other1": 1101,
+    "other2": 1128,
+    "other3": 1080,
+    "other4": 1000
+   }
+  },
+  {
+   "t": 22,
+   "total": 10000,
+   "counts": {
+    "favoured": 5925,
+    "other1": 1066,
+    "other2": 1068,
+    "other3": 1004,
+    "other4": 934
+   }
+  },
+  {
+   "t": 23,
+   "total": 10000,
+   "counts": {
+    "favoured": 6173,
+    "other1": 1022,
+    "other2": 999,
+    "other3": 929,
+    "other4": 875
+   }
+  },
+  {
+   "t": 24,
+   "total": 10000,
+   "counts": {
+    "favoured": 6291,
+    "other1": 1003,
+    "other2": 960,
+    "other3": 889,
+    "other4": 855
+   }
+  },
+  {
+   "t": 25,
+   "total": 10000,
+   "counts": {
+    "favoured": 6501,
+    "other1": 951,
+    "other2": 894,
+    "other3": 832,
+    "other4": 821
+   }
+  },
+  {
+   "t": 26,
+   "total": 10000,
+   "counts": {
+    "favoured": 6644,
+    "other1": 908,
+    "other2": 844,
+    "other3": 795,
+    "other4": 807
+   }
+  },
+  {
+   "t": 27,
+   "total": 10000,
+   "counts": {
+    "favoured": 6828,
+    "other1": 847,
+    "other2": 784,
+    "other3": 754,
+    "other4": 785
+   }
+  },
+  {
+   "t": 28,
+   "total": 10000,
+   "counts": {
+    "favoured": 7009,
+    "other1": 782,
+    "other2": 727,
+    "other3": 718,
+    "other4": 762
+   }
+  },
+  {
+   "t": 29,
+   "total": 10000,
+   "counts": {
+    "favoured": 7125,
+    "other1": 732,
+    "other2": 690,
+    "other3": 699,
+    "other4": 752
+   }
+  }
+ ]
+}

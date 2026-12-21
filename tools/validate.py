@@ -3,7 +3,8 @@
     python3 tools/validate.py [path ...]      # files or folders; default: every article and report
     python3 tools/validate.py --online ...    # also check each DOI on Crossref
 
-Research reports (content/reports/*.json) get extra checks; see docs/REPORTS.md.
+Research reports (content/reports/*.json) get extra checks; see docs/REPORTS.md. The ledger
+(content/operators, content/results, content/predictions) is checked as a whole; see docs/RESULTS.md.
 
 Errors must be fixed. Warnings are judgement calls.
 """
@@ -301,6 +302,8 @@ def main():
                 files += [os.path.join(root, f) for f in fs if f.endswith(".json")]
         else:
             files.append(p)
+    ledger_dirs = tuple(os.path.join(wiki.CONTENT, d) for d in ("operators", "results", "predictions"))
+    files = [f for f in files if not os.path.abspath(f).startswith(ledger_dirs)]
     man = wiki.manifest()
     known = {t for c in man["clusters"].values() for t in c["pages"]}
     known |= set(wiki.load_articles())
@@ -318,7 +321,21 @@ def main():
                 print(f"  ERROR {e}")
             for w in warns:
                 print(f"  warn  {w}")
-    print(f"\n{len(files)} files: {te} errors, {tw} warnings")
+    nl = 0
+    if not args or any(os.path.abspath(a).startswith(ledger_dirs) for a in args):
+        import ledger
+        for f, (errs, warns) in sorted(ledger.check().items()):
+            nl += 1
+            te += len(errs)
+            tw += len(warns)
+            if errs or warns:
+                print(f"\n{os.path.relpath(f, wiki.ROOT)}")
+                for e in errs:
+                    print(f"  ERROR {e}")
+                for w in warns:
+                    print(f"  warn  {w}")
+    extra = f" and {nl} ledger files" if nl else ""
+    print(f"\n{len(files)} files{extra}: {te} errors, {tw} warnings")
     sys.exit(1 if te else 0)
 
 
