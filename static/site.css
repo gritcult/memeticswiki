@@ -27,8 +27,10 @@ blockquote.wq footer { font-size: 90%; color: var(--wp-text-subtle); }
 .madru-original pre { white-space: pre-wrap; }
 .wp-title .ns { color: var(--wp-text-subtle); }
 
-/* references: long URLs wrap */
+/* references and page text: long URLs wrap, code blocks scroll */
 .references li { overflow-wrap: anywhere; }
+.wp-body > p, .wp-body > ul, .wp-body > ol { overflow-wrap: anywhere; }
+.wp-body > pre { overflow-x: auto; }
 
 /* timeline */
 .tl-filter { display: flex; flex-wrap: wrap; gap: 6px; margin: .4em 0 1em; }

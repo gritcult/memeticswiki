@@ -315,6 +315,7 @@ sup.reference a { color: var(--wp-link); }
 }
 .wikitable th, .wikitable td { border: 1px solid var(--wp-border); padding: .25em .5em; vertical-align: top; overflow-wrap: break-word; }
 .wikitable td:has(> .post-thumb), .wikitable td:last-child { white-space: nowrap; }
+.wikitable.wrap td:last-child { white-space: normal; }
 .wikitable td.num, .wikitable th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .wikitable td.date { white-space: nowrap; }
 .wikitable.sortable th.sorter { cursor: pointer; padding-right: 1.4em; position: relative; }

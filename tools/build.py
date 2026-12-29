@@ -1306,7 +1306,7 @@ def md_to_html(md):
                 table.append(cells)
             continue
         if table:
-            out.append('<div class="wp-tablewrap"><table class="wikitable"><thead><tr>'
+            out.append('<div class="wp-tablewrap"><table class="wikitable wrap"><thead><tr>'
                        + "".join(f"<th>{md_inline(c)}</th>" for c in table[0]) + "</tr></thead><tbody>"
                        + "".join("<tr>" + "".join(f"<td>{md_inline(c)}</td>" for c in row) + "</tr>" for row in table[1:])
                        + "</tbody></table></div>")
@@ -1339,7 +1339,7 @@ def md_to_html(md):
                 flush()
             para.append(line.strip())
     if table:
-        out.append('<div class="wp-tablewrap"><table class="wikitable"><thead><tr>'
+        out.append('<div class="wp-tablewrap"><table class="wikitable wrap"><thead><tr>'
                    + "".join(f"<th>{md_inline(c)}</th>" for c in table[0]) + "</tr></thead><tbody>"
                    + "".join("<tr>" + "".join(f"<td>{md_inline(c)}</td>" for c in row) + "</tr>" for row in table[1:])
                    + "</tbody></table></div>")

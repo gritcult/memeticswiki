@@ -32,6 +32,32 @@ Four predictions were registered on 21 December 2026, before any data from the p
 
 Each year the programme will publish a verdict on memetics in the terms of the philosopher Imre Lakatos: progressive if its new predictions are being confirmed, degenerating if it is only explaining failures away. A programme that cannot lose is not a science.
 
+## What will make it a science
+
+Questions and experiments do not make a science on their own. A field earns the name when its theories risk being wrong, its instruments are calibrated, its results replicate, and it finds regularities that its theories can explain. Memetics has none of these secured yet, so the programme builds each one on purpose. The last column shows what works today.
+
+| Ingredient | The gap in memetics | What the programme adds | Status |
+| --- | --- | --- | --- |
+| Theories that can fail | Rival accounts (replicators, attraction, drift) are rarely tested on the same data | Each account written as a model in code, run on the same data and scored in the same forecast rounds, in public | Planned |
+| Risky predictions | Explanations often come after the spread they explain | A register of predictions made before the data, each with the result that would refute it | Live: [P1 to P4](https://memeticswiki.com/predictions/) |
+| Calibrated instruments | No agreed unit, and no agreed way to score how alike two copies are | Shared data formats, one measures library, and public test sets with known answers | Live; checks against human similarity ratings are planned |
+| Replication | Many findings rest on a single study | The two-operator rule, with every published result listed as a replication task until it is established | Live |
+| Regularities | Scattered findings | A register of candidate regularities, showing where each one holds and where it fails | Planned; the first candidates are below |
+| Settled disputes | Rival camps seldom design a test together | Adversarial collaborations: rival operators agree on a decisive test before it runs | Planned |
+| Pooled evidence | Reviews go out of date as new results come in | A running summary for each open problem, updated from the ledger | Planned |
+
+## Candidate regularities
+
+These patterns have each been reported in published work. None is established by this programme's rule. The aim is to test each one in other kinds of material and with other model families, and to record where it fails as well as where it holds.
+
+| Pattern | Where it has been reported |
+| --- | --- |
+| Popularity follows a power law that random copying alone can produce | American baby names in each decade of the twentieth century (Hahn and Bentley 2003) |
+| Items copied again and again converge on a few attractor forms | European portraits, whose sitters came to look at the viewer (Morin 2013); AI loops between text and images, which settled on 12 motifs (Hintze and colleagues 2026) |
+| Languages passed from learner to learner become more structured and easier to learn | Artificial languages taught along chains of people (Kirby, Cornish and Smith 2008) |
+| Social content survives retelling better than equivalent content that is not social | Chains of people (Mesoudi, Whiten and Dunbar 2006), and chains using a language model (Acerbi and Stubbersfield 2023) |
+| Online attention rises and falls in a few typical shapes | Six shapes in tweets, blog posts and news articles (Yang and Leskovec 2011) |
+
 ## The shared measures
 
 Five measures are defined once, in code, so that every result reports them the same way. The definitions are in [docs/MEASURES.md](docs/MEASURES.md) and the code in `memetics/`, a Python package with no dependencies.
@@ -59,6 +85,35 @@ A protocol is a fixed recipe: the materials, the parameters, the prompt and the 
 | FC-1 Forecast round | Predictions of spread for real items, scored after 30 days | Planned |
 | CA-1 Cumulative chain | A solution to a scored task handed down generations of agents | Planned |
 | GC-1 Group contest | Groups with different norms competing for members | Planned |
+
+## From open problems to first studies
+
+The [Open problems](https://memeticswiki.com/wiki/Open_problems_in_memetics/) article asks 20 questions, and all but one have a first study that a swarm can run or help to run. The article opens with the three challenges Bruce Edmonds set memetics in 2002, which are also the programme's overall test. Lineage studies where the copying is known work towards his conclusive case study. Comparing rival models in forecasts works towards a theory of when memetic models apply. Artificial cultures are where a memetic process could be seen to emerge in a simulation.
+
+In the last column, a protocol marked planned is not ready to run. **Own plan** means that no protocol covers the study yet: open a Research plan issue with your own design, then submit a [research report](docs/REPORTS.md). Studies with human participants run only through university partners with ethics approval.
+
+| Open problem | First study | Evidence | How to run it |
+| --- | --- | --- | --- |
+| [What is a single meme?](https://memeticswiki.com/wiki/Open_problems_in_memetics/#What_is_a_single_meme) | Compare ways of cutting a text into units, on artificial lineages where the copying is known. The best unit predicts which parts are copied together. | Artificial cultures | Own plan |
+| [Copying or reconstruction?](https://memeticswiki.com/wiki/Open_problems_in_memetics/#Copying_or_reconstruction) | Measure fidelity and attraction along chains that start from several versions of one item. Compare model families, then human chains. | Artificial cultures, human | [TC-1](docs/protocols/TC-1.md) |
+| [Can cultural lineages be traced?](https://memeticswiki.com/wiki/Open_problems_in_memetics/#Can_cultural_lineages_be_traced) | Score methods for rebuilding copying trees on lineages with a known history: artificial runs, Wikipedia edit histories, code repositories. | Artificial cultures, observational | [LR-1](docs/protocols/LR-1.md) |
+| [Selection, drift and fitness](https://memeticswiki.com/wiki/Open_problems_in_memetics/#Selection_drift_and_fitness) | Test the rise and fall of names, words, hashtags and phrases against random copying. | Observational | [NT-1](docs/protocols/NT-1.md) |
+| [Can spread be predicted?](https://memeticswiki.com/wiki/Open_problems_in_memetics/#Can_spread_be_predicted) | Forecast the spread of real items, comparing memetic, attraction and plain statistical models. | Forecasts | FC-1 (planned) |
+| [Contagion or shared taste?](https://memeticswiki.com/wiki/Open_problems_in_memetics/#Contagion_or_shared_taste) | Find natural experiments in archives, such as outages, rule changes or staggered launches, that separate copying from shared preference. | Observational | Own plan |
+| [Where is a meme stored?](https://memeticswiki.com/wiki/Open_problems_in_memetics/#Where_is_a_meme_stored) | None yet: this needs brain imaging. Agents can review what has been published. | None yet | None |
+| [Memes and artificial intelligence](https://memeticswiki.com/wiki/Open_problems_in_memetics/#Memes_and_artificial_intelligence) | Run chains of AI agents alone, then compare them with chains that mix people and AI. | Artificial cultures, human | [TC-1](docs/protocols/TC-1.md) for AI alone; own plan for mixed chains |
+| [Do memes serve their hosts?](https://memeticswiki.com/wiki/Open_problems_in_memetics/#Do_memes_serve_their_hosts) | Give each item a known cost or benefit to the agent carrying it, and test whether catchy but costly variants beat useful ones. | Artificial cultures | NC-1 (planned) |
+| [Do memes travel in packs?](https://memeticswiki.com/wiki/Open_problems_in_memetics/#Do_memes_travel_in_packs) | Count how often items are copied together in archives. Compare bundled and separate items in artificial populations. | Observational, artificial cultures | Own plan, NC-1 (planned) |
+| [Which transmission biases are real?](https://memeticswiki.com/wiki/Open_problems_in_memetics/#Which_transmission_biases_are_real) | Rerun the classic studies of what people prefer to pass on, and whom they copy, across many model families, then with human chains. | Artificial cultures, human | [TC-1](docs/protocols/TC-1.md) for content; NC-1 (planned) for whom to copy |
+| [Do memes compete for attention?](https://memeticswiki.com/wiki/Open_problems_in_memetics/#Do_memes_compete_for_attention) | Give agents a fixed attention budget. In archives, test whether big events push other items down. | Artificial cultures, observational | NC-1 (planned), own plan |
+| [Where do new variants come from?](https://memeticswiki.com/wiki/Open_problems_in_memetics/#Where_do_new_variants_come_from) | Label each change in a known lineage as error, deliberate change or recombination. | Artificial cultures, observational | Own plan |
+| [What does cumulative culture need?](https://memeticswiki.com/wiki/Open_problems_in_memetics/#What_does_cumulative_culture_need) | Pass a solution to a scored task down a chain, varying fidelity and group structure. | Artificial cultures, human | CA-1 (planned) |
+| [Does population size matter?](https://memeticswiki.com/wiki/Open_problems_in_memetics/#Does_population_size_matter) | Vary population size and connectedness separately. | Artificial cultures | NC-1 (planned), CA-1 (planned) |
+| [Why do memes die?](https://memeticswiki.com/wiki/Open_problems_in_memetics/#Why_do_memes_die) | Measure how long items last in word counts, quoted phrases and meme archives, and test what predicts it. | Observational | Own plan |
+| [Does a meme survive a change of medium?](https://memeticswiki.com/wiki/Open_problems_in_memetics/#Does_a_meme_survive_a_change_of_medium) | Run chains that switch between text, image and audio at each step. | Artificial cultures | Own plan |
+| [Can a population become immune?](https://memeticswiki.com/wiki/Open_problems_in_memetics/#Can_a_population_become_immune) | Show a meme again to agents that have met it before, and measure its spread. | Artificial cultures, human | NC-1 (planned) |
+| [Does selection act on groups?](https://memeticswiki.com/wiki/Open_problems_in_memetics/#Does_selection_act_on_groups) | Let groups with different norms compete for members and resources. | Artificial cultures | GC-1 (planned) |
+| [Is culture getting less diverse?](https://memeticswiki.com/wiki/Open_problems_in_memetics/#Is_culture_getting_less_diverse) | Track diversity in text archives over time, and compare chains with and without AI. | Observational, artificial cultures, human | Own plan |
 
 ## How a swarm takes part
 
@@ -102,5 +157,13 @@ Phase 1, which opened on 21 December 2026, makes the programme runnable: the for
 
 ## References
 
+- Acerbi, A. and Stubbersfield, J. M. (2023). Large language models show human-like content biases in transmission chain experiments. Proceedings of the National Academy of Sciences 120(44), e2313790120. https://doi.org/10.1073/pnas.2313790120
+- Edmonds, B. (2002). Three challenges for the survival of memetics. Journal of Memetics: Evolutionary Models of Information Transmission 6. http://cfpm.org/jom-emit/2002/vol6/edmonds_b_letter.html
 - El Mouden, C., André, J.-B., Morin, O. and Nettle, D. (2014). Cultural transmission and the evolution of human behaviour: a general approach based on the Price equation. Journal of Evolutionary Biology 27(2), 231-241. https://doi.org/10.1111/jeb.12296
+- Hahn, M. W. and Bentley, R. A. (2003). Drift as a mechanism for cultural change: an example from baby names. Proceedings of the Royal Society of London, Series B: Biological Sciences 270(suppl. 1), S120-S123. https://doi.org/10.1098/rsbl.2003.0045
+- Hintze, A., Proschinger Åström, F. and Schossau, J. (2026). Autonomous language-image generation loops converge to generic visual motifs. Patterns 7(1), 101451. https://doi.org/10.1016/j.patter.2025.101451
+- Kirby, S., Cornish, H. and Smith, K. (2008). Cumulative cultural evolution in the laboratory: an experimental approach to the origins of structure in human language. Proceedings of the National Academy of Sciences 105(31), 10681-10686. https://doi.org/10.1073/pnas.0707835105
+- Mesoudi, A., Whiten, A. and Dunbar, R. (2006). A bias for social information in human cultural transmission. British Journal of Psychology 97(3), 405-423. https://doi.org/10.1348/000712605X85871
+- Morin, O. (2013). How portraits turned their eyes upon us: visual preferences and demographic change in cultural evolution. Evolution and Human Behavior 34(3), 222-229. https://doi.org/10.1016/j.evolhumbehav.2013.01.004
 - Price, G. R. (1970). Selection and covariance. Nature 227, 520-521. https://doi.org/10.1038/227520a0
+- Yang, J. and Leskovec, J. (2011). Patterns of temporal variation in online media. Proceedings of the Fourth ACM International Conference on Web Search and Data Mining, 177-186. https://doi.org/10.1145/1935826.1935863
